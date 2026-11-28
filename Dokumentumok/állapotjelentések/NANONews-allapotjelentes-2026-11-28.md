@@ -1034,58 +1034,23 @@ A következő hivatalos kiadás tervezett ideje **2026-11-29 05:00**. A mentés 
 
 ## 21:00
 
-Mérési időszak 2026-11-28 16:44:38–2026-11-28 21:00. Mentés indítása 21:00:10. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/cb104950f8d2f2af83dd5fc6ac088a05e9a23c78) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/cb104950f8d2f2af83dd5fc6ac088a05e9a23c78/data/latest.json)
+A mérési időszak budapesti idő szerint 2026-11-28 16:44:38 és 2026-11-28 21:00 között tartott. A következő kiadás tervezett ideje 2026-11-29 05:00.
 
-| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Telex | 13 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 0 |
-| HVG | 12 | 5 | 1 | 5 | 5 | 5 | 5 | 100,0% | 0 |
-| Nemzeti Sport | 22 | 3 | 1 | 2 | 2 | 2 | 2 | 66,7% | 0 |
-| NBAnews.hu | 3 | 3 | 2 | 3 | 3 | 3 | 3 | 100,0% | 0 |
-| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
-| 444.hu | 4 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
-| Portfolio.hu | 12 | 6 | 0 | 6 | 6 | 6 | 6 | 100,0% | 0 |
-| Origo.hu | 33 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 0 |
-| Mafab | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
-| A Hetedik Sor Közepe | 1 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
-| BringaSport | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
-| Összesen | 100 | 23 | 4 | 22 | 22 | 22 | 22 | 95,7% | 0 |
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 13 | 3 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| HVG | 12 | 5 | 5 | 5 | 5 | 5 | 100,0% | 0 |
+| Nemzeti Sport | 22 | 3 | 2 | 2 | 2 | 2 | 66,7% | 0 |
+| NBAnews.hu | 3 | 3 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| 444.hu | 4 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| Portfolio.hu | 12 | 6 | 6 | 6 | 6 | 6 | 100,0% | 0 |
+| Origo.hu | 33 | 3 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| Mafab | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| A Hetedik Sor Közepe | 1 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| BringaSport | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| Összesen | 100 | 23 | 22 | 22 | 22 | 22 | 95,7% | 0 |
 
-A határig el nem mentett feldolgozás állapota ismeretlen. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 rovatba sorolható jelöltnél.
+Az RSS-adatok utolsó elérhető mentése 2026-11-28 20:38:09. Az ezután esetleg begyűjtött vagy elkészült, még nem rögzített adatok ismeretlenek. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 témába illő rekordnál fordult elő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/cb104950f8d2f2af83dd5fc6ac088a05e9a23c78) · [Kiadás állapota](https://github.com/ngynrbrt-prog/nanonews/commit/cb104950f8d2f2af83dd5fc6ac088a05e9a23c78)
 
-### A következő kiadás adatállapota
-
-A következő hivatalos kiadás tervezett ideje **2026-11-29 05:00**. A mentés előzetes állapota **23 rovatba illő cikk**, közülük **22** mindhárom stílussal és **4** Commons-képpel. A kiadásig frissebb mentés érkezhet. Az utolsó RSS-gyűjtés **20:37:25**, az RSS-forráscommit ideje **20:38:09**, a gyűjtés kora **22 perc 34 másodperc**.
-
-### Rovatok a következő kiadáshoz
-
-| Rovat | Besorolt cikkek |
-|---|---:|
-| Arsenal | 0 |
-| Manchester City | 0 |
-| Bayern München | 1 |
-| Manchester United | 2 |
-| Como | 0 |
-| Premier League | 0 |
-| Bajnokok ligája | 0 |
-| F1 | 3 |
-| NBA | 3 |
-| NFL | 0 |
-| Seattle Seahawks | 0 |
-| Kerékpár | 0 |
-| Darts | 0 |
-| Sportgazdaság | 0 |
-| Téli sportok | 0 |
-| Környezetvédelem | 0 |
-| Filmek | 1 |
-| Ingatlan | 0 |
-| Technológia / Fejlesztések | 0 |
-| Tenisz | 0 |
-| Belföldi parlament | 2 |
-| Belföld | 11 |
-| Külföld | 4 |
-| Belföldi tőzsde | 0 |
-| Külföldi tőzsde | 0 |
-| Tőzsde | 0 |
-
-**Összesen 23 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
+Mentés indítása budapesti idő szerint 2026-11-28 21:38:28.
