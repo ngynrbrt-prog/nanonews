@@ -14,8 +14,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/o/r/s/orszaggyules-parlament-budapest-873584.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "b1841d26a3440a1dfff7524e84d2e4a95c518d982e1c119503b000db233002a7",
       "relatedStories": [
         {
           "source": "Telex",
@@ -48,7 +48,20 @@
           },
           "archiveDate": "2026. 11. 28."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Technológia / Fejlesztések rovat kapcsolódcsaként a Debreceni Egyetemen elindulhat Magyarország első mesterséges intelligencia alapszakja, miután a szaklétesítési kérelem megkapta a miniszteri támogatást. A hír érinti még a kecskeméti Neumann János Egyetemért Alapítványt, a Nemzeti Pedagógus Kart, valamint a Bécstől és a fővárostól független hazai régiókat is. A Belföld rovat híreként pedig a Tisza-kormány tervei között szerepel a vízmegtartás, a haderőfejlesztési források átcsoportosítása és költségvetési megtakarítások elérése. A fejlesztések a Gidrán-program keretében harcjárművek hazai gyártását és új munkahelyek teremtését is magukban foglalják."
+        },
+        "tolkien": {
+          "title": "A vizek ébredése és a bércek mögötti fegyverkovácsok",
+          "body": "A Technológia / Fejlesztések szent csarnokaiban megszületett az első mesterséges intelligencia alapszak a Debreceni Egyetemen, miután a miniszteri pecsét megpecsételte a bölcsek kérelmét. A Belföld sötét mezein a Tisza-kormány emelte pajzsra a vízmegtartás szent ügyét, a haderőfejlesztési források bástyáit és a költségvetés megtakarításainak kardját. A Gidrán-program tüzes kohóiból előtörő harcjárművek fémjelezték a hazai föld védelmét, új utakat nyitva a vállalkozásoknak. Így épül újjá a birodalom a szárazság évei után, hogy a tiszta források újra szabadon áradhassanak."
+        },
+        "reito": {
+          "title": "Mesterséges intelligencia a pusztában és a Gidránok büfékocsija",
+          "body": "A Technológia / Fejlesztések frontján a Debreceni Egyetem zöld utat kapott, így hivatalosan is elindulhat az ország első mesterséges intelligencia alapszakja. A Belföld színpadán közben a Tisza-kormány osztja a lapokat: terítéken a vízmegtartás, a költségvetési spórolás és a haderőfejlesztés. A Gidrán-program harcjárművei pedig ott gurulnak be a gazdaságba, ahol a leginkább feni a fogát a hazai ipar. Nincs itt semmi látnivaló, csak pár milliárdos tétel, meg egy új szak a zsebben."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -60,9 +73,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1967690224-orszaghaz-parlament-budapest-magyarorszag-varoskep-epiteszet-epulet-864954.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "1f59cc0047f54e9db634e017e1cc7ae5d120e1a5fd4492493bebcf253ad1d9ff",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Európai Bizottság kedden a Magyarországgal és Bulgáriával szembeni túlzottdeficit-eljárás szigorítását javasolta, amire a Pénzügyminisztérium közleménnyel reagált. A brüsszeli döntés közvetlen következménye az, hogy a testület határozata szerint a két ország eddigi válaszai elégtelenek, és különösen súlyos esetnek minősülnek, ezért Valdis Dombrovskis gazdaságért felelős uniós biztos keddi strasbourgi bejelentése alapján már a folyó évben szigorítják az eljárást. A magyar tárca válasza szerint a helyzet az előző kormány nehéz költségvetési örökségének és a 2025-ös, valamint 2026-os megalapozatlan költségvetéseknek a következménye, amelyekben a kiadások növekedési üteme meghaladta az uniós fiskális előírások szerinti plafonértékeket. A Pénzügyminisztérium kiemelte: a nyári költségvetési átvilágítás által kimutatott, kormányváltás nélkül a GDP 8,3 százalékára rúgó örökölt hiányt az új kormány intézkedései az elmúlt hónapokban a GDP 7,5 százalékára mérsékelték, így segítve Magyarországot az uniós szabályok betartása felé."
+        },
+        "tolkien": {
+          "title": "A brüsszeli mérleg súlya és a kincstár viharai",
+          "body": "Az Európai Bizottság kedden a Magyarországgal és Bulgáriával szembeni túlzottdeficit-eljárás szigorítását javasolta, miközben a Pénzügyminisztérium sietett válaszolni a trónusáról érkező dorgálásra. Valdis Dombrovskis gazdaságért felelős uniós biztos a strasbourgi plenáris ülés egekbe kiáltó csarnokában kongatta meg a vészharangot kedden, kijelentve, hogy a fegyelmezetlen birodalmi válaszok miatt már a folyó esztendőben keményebb láncra verik az eljárást. A magyar tárca védelmében elhangzott, hogy a vihar magva az előző idők nehéz örökségéből fakad, hiszen a korábbi esztendők megalapozatlan kincstári tervei átlépték a szigorú uniós fiskális törvények szabta kiadási korlátokat. Ám a jelen új uraesztendejének mélyreható átvilágítása és hiánycsökkentő rendeletei a GDP tornyosuló, 8,3 százalékosra taksált örökölt hiányát a GDP 7,5 százalékára faragták le az elmúlt holdtölték alatt, vezérelve az országot a szabályok viharos ösvényére."
+        },
+        "reito": {
+          "title": "Brüsszeli csavar: így faragja a hiányt a kormánypénztár",
+          "body": "Az Európai Bizottság kedden a Magyarországgal és Bulgáriával szembeni túlzottdeficit-eljárás szigorítását javasolta, a Pénzügyminisztérium pedig azonnal tollat ragadott, hogy helyre tegye a jegyzőkönyvet. A gyakorlati csattanó az, hogy Valdis Dombrovskis gazdaságért felelős uniós biztos strasbourgi bejelentése nyomán Brüsszel a válaszokat elégtelennek minősítette, így máris, még ebben az évben rácsapnak a bürokratikus lakatot a renitens tagállamokra. A magyar tárca szerint mindez persze tiszta örökségvédelem: az előző kormány olyan légiós költségvetéseket hozott össze 2025-re és 2026-ra, amelyek köszönőviszonyban sem voltak az uniós kiadási plafonokkal. Közben a bátor kormányzati átvilágítás a nyáron még a GDP 8,3 százalékára lőtt hiányt rántotta vissza a GDP 7,5 százalékára az elmúlt hónapok spórolós manővereivel."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -74,9 +100,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/11/z4QAFKL1cPBaeQ6d3fy-2zLu2Tvh07zrJ8VBX0P0IpQ/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2RmOTUyNmZmZTFmMTRlZDhhZjBlMjFkYjQyYWFmM2Nh.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "35e13abf109a8d62dded65de10a4e3d6d65cb9af4189502f04c8cc0dce4332f0",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A labdarúgó NB I 15. fordulójában a Vasas FC hazai pályán 2–1-re legyőzte a Kispest-Honvéd FC-t az Illovszky Rudolf Stadionban 2918 néző előtt, a találkozót Káprály Mihály vezette. A fővárosi összecsapáson a Honvéd szerzett vezetést a 11. percben Alberto Marí góljával, de a Vasas a második félidőben fordított: a 62."
+        },
+        "tolkien": {
+          "title": "A piócaként tapadó árnyék és a piros-kékek feltámadása az angyalföldi mezőn",
+          "body": "Az Illovszky Rudolf Stadion szent gyepén, kétezer-kilencszáztizennyolc lélek gyűrűjében a labdarúgó NB I tizenötödik viadalán csapott össze a Vasas és a Kispest-Honvéd csapata, miközben Káprály Mihály bíró fújta a sípot. A kispestiek hadvezére, Maurizio Jacobacci ismét arra ítélte Pekár Istvánt, hogy mint hűséges, de terhes árnyék, lépésről lépésre követő emberfogással tapadjon Urblík Józsefre, megpecsételve az angyalföldi lángot. A harc elején a Honvéd örvendezhetett, miután a tizenegyedik percben Alberto Marí megpattanó lövése utat talált a kapuba, sőt Engedi Márk kapusnak is csodás tettre flett szüksége, hogy megállítsa a ziccerre törő Marít. Ám a sors forgandó: a hatvankettedik percben Hidi M."
+        },
+        "reito": {
+          "title": "Pekár, a kispesti pióca és a Vasas késői ébredése",
+          "body": "A labdarúgó NB I 15. fordulójában a Vasas FC és a Kispest-Honvéd FC csapott össze az Illovszky Rudolf Stadionban, ahol 2918 néző előtt Káprály Mihály vezényelte le a békésnek semmiképpen nem mondható fővárosi randevút. Maurizio Jacobacci kispesti mester újfent előhúzta a csodafegyvert: Pekár Istvánt egész meccsen ráállította Urblíkéra, mint egy ragaszkodó piócát, aki hiába menekült, nem tudott szabadulni az őrzőjétől. A Honvéd ennek, na meg Alberto Marí 11."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -88,8 +127,8 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/11/ZoD0oEkwUW8MK06X_DFGX3xhDMrsOBBLKB-DBBAAbWY/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzE4MzAyOGQzYTdmYzQzMmY4OTU4ZTk2ZjNjZjQ4ZDM3.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "a28ffc88e72cae80409d8d02f93c9ac7a41902bab807980ab090c13a5b5d26bf",
       "relatedStories": [
         {
           "source": "Nemzeti Sport",
@@ -122,7 +161,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Katari Nagydíj szombati 3. szabadedzésén a Mercedes megőrizte fölényét, miután házon belül Andrea Kimi Antonelli zárta az élen a gyakorlást, 249 ezreddel megelőzve a második helyen végző George Russellt. A gyakorlati következmény az volt, hogy a harmadik helyre felzárkózó Max Verstappen lemaradása már a fél másodpercet is meghaladta a Mercedes mögött. Az F1-es Katari Nagydíj szombati 3."
+        },
+        "tolkien": {
+          "title": "Az ezüstös szekerek viadala a sivatagi éj kapujában",
+          "body": "A Katari Nagydíj harmadik viadalán az ezüst színű gépezetek urai, a Mercedes bajnokai őrizték meg hatalmukat a pályán, miközben Andrea Kimi Antonelli ragadta magához az élen a fonalat, 249 ezreddel maga mögé utasítva társát, George Russellt. E dicsőséges száguldás gyümölcseként a trónkövetelők közül Max Verstappen is csak oly távolról követte őket, hogy lemaradása a fél tengeri ívnyi időt is meghaladta. Az F1 birodalmának e sivatagi küzdelmében a gyorsaság viharában Isack Hadjar és Charles Leclerc törtek még az élmezőny élére, míg a McLaren, a Racing Bulls, Lewis Hamilton és az Audi seregrészei a porondon osztoztak a maradék helyeken. A nap első negyedórájában még csönd borult a homoktenger szélén fekvő aszfaltra, mert a bajnokok ifjai kivárták az időmérő és a végső harc óráját, mielőtt lángra lobbantották volna a motorok tüzeit."
+        },
+        "reito": {
+          "title": "Ezüstnyilak csatája Katarban: Antonelli visszavágott",
+          "body": "A Katari Nagydíj 3. szabadedzésén a Mercedes csapata hozta a kötelezőt, és Andrea Kimi Antonelli 249 ezreddel utasította maga mögé George Russellt a tabella csúcsán. Ennek a belső háziversenynek az lett a szépséghíre, hogy a harmadik helyre feltámadó Max Verstappen is simán becsúszott fél másodpercnél nagyobb hátránnyal a csillagosok árnyékába. Az F1 mezőnye ráadásul nem kapkodta el a kezdést: az első tizenöt percben csupán négy bátor lélek merészkedett ki a garázsból a szokatlan pályakörülmények miatt."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -134,9 +186,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261125/1795637765-temp-2oj470mh6nak3enfjoe_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "bb16477bcbd533f596bdc248247be78c9e296e71f767f18f25e582e9446c263b",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Egy szlovákiai sajtóút keretében a résztvevők bejárták a szlovákiai Jelšava (Jolsva) melletti Lubényből indítható 32 kilométeres kerékpáros kört, amely érinti Európa leghosszabb kerékpáros alagútját, a 2,4 kilométer hosszú Slavošovský tunelt (Slavosov tunnel vagy Nagyszabosi alagút) és a 250 méteres Koprášsky tunelt (Koprási-alagút). A két alagutat és a Koprášsky viaduktot (Baráttelkei-viadukt) eredetileg 1940 és 1944–1945 között építette a csehszlovák állam a Gömöri-áttörés részeként az első bécsi döntés miatt, de 2022-től a szlovák állam kerékpáros alagútként kezdte hasznosítani őket. A túra során a bringások érintik a viaduktot, a Koprási-alagutat, a nagyszabosi kijáratot, az Ochtinský potok völgyét, a Hotel Hrádokot (ahol 2027-re ígérnek kijelölt kerékpárutat a völgy felső szakaszán), a Martonházi-aragonitbarlangot, a via ferratákat, a kőzetkiállítást és Jolsvát. A körút indítható Lubényból, Jolsvából, a hágóból vagy Slavošovcéból (Nagyszabos), a cikkhez a Besztercebányai Önkormányzati Régió fizette az újságíró kint tartózkodási költségeit."
+        },
+        "tolkien": {
+          "title": "A Homolyka árnyas gyomrában: Utazás a leghosszabb kőboltozat alatt",
+          "body": "A fénylő kerékpárok serege átkellett a Homolyka-hegy titokzatos, éjfekete gyomarán, érintve a Slavošovský tunel 2,4 kilométeres, rejtélyes kőfolyosóját és a Koprási-alagút rövidebb járatát. A Gömöri-áttörés egykori, vasérc rabigájára tervezett, de sorsfordító évtizedek után kerékpárosok szentélyévé nemesült boltívei alatt tért vissza az élet a 2022-es esztendő újjászületése óta. A vaskos viaduktok kőmementói és a Baráttelkei-viadukt fenséges maradványai őrzik a viharos múlt idõit, míg a távolban a Martonházi-aragonitbarlang és a hágó csúcsai intenek a vándoroknak. A 32 kilométeres vitézi körút Lubény és Jolsva földjéről indíttatik, hogy a vitézek csapata elérje a hegyek koszorúját, ahol a jövőben, 2027 hajnalára új ösvények is nyílnak a vöndörök völgyében."
+        },
+        "reito": {
+          "title": "Pedállal a feketeségben: Megvan Európa leghosszabb biciklis alagútja",
+          "body": "Egy szlovákiai sajtóút résztvevői kerékpárral átkeltek a 2,4 kilométer hosszú Slavošovský tunelen és a 250 méteres Koprášsky tunelen, amelyek a Gömöri-áttörés részeként épültek 1940 és 1944–1945 között, majd 2022 óta szolgálnak kerékpáros alagútként. A 32 kilométeres bringás kör Lubényből, Jolsvából, a hágóból vagy Slavošovcéból indítható, és érinti a Koprášsky viaduktot, a Hotel Hrádokot, valamint a Martonházi-aragonitbarlangot. A völgy felső szakaszán a tervek szerint 2027-re lesz kész a kijelölt kerékpárút, addig sima erdei út várja a tekerőket. A Besztercebányai Önkormányzati Régió kifizette az újságíró kint tartózkodását, de a szerkesztőségi tartalomba nem szólt bele."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -148,9 +213,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-md/z/o/l/zold-vilag-felmelegedes-klimavaltozas-idojaras-mezogazdasag-szarazsag-forrosag-kukori-849650.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "f58863ae61be45c7abf1ef15dabe983ee47883b3535db5689ce9cfba52067d1a",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az idén betakarított 1,4 millió tonna kukorica a mintegy 3,4 millió tonnás éves hazai igény alig több mint 40 százalékát fedezi Bóna Szabolcs Facebook-bejegyzése szerint. A feldolgozók szeptember óta az új termést használják, míg a takarmánygyártók és az állattartók egyre nehezebben jutnak elegendő alapanyaghoz, miközben az Agrárközgazdasági Intézet adatai szerint október utolsó hetében a tonnánkénti átlagos termelői ár 85 100 forint volt. A belföldi hiány enyhítése érdekében román és lengyel beszerzésekből is fedeznek mennyiségeket, és a behozatal lehetősége felmerült Magyar Péter és Volodimir Zelenszkij kárpátaljai tárgyalásán is, bár Bóna csütörtöki nyilatkozata alapján ukrán kukorica egyelőre nem érkezik Magyarországra. A miniszter által említett korábbi, 2022–2023-as időszaki ukrán importtal ellentétben a most mérlegelt behozatal – amely a két ország szakminisztériumainak egyeztetése után, ellenőrzés és kvóta mellett indulhatna el – jóval kisebb mennyiségre lenne korlátozva."
+        },
+        "tolkien": {
+          "title": "Az aranyló magvak szűk esztendeje és a rögös mezők éhsége",
+          "body": "Az idén betakarított 1,4 millió tonna kukorica a torkos hazai földek 3,4 millió tonnás éves igényének alig több mint negyvenötödét, alig több mint negyven százalékát éri el Bóna Szabolcs krónikája szerint. E miatt a súlyos ínség miatt a feldolgozók már szeptember óta a zsenge új termést emésztik, a takarmánygyártók és állattartók pedig nehéz igák alatt küzdenek a fogyatkozó magvakért, míg az Agrárközgazdasági Intézet által mért termelői ár október végén tonnánként a 85 100 ezüstpénzt is elérte. A hazai magtárak védelmében a vitézek román és lengyel földekről hordják a pótlást, sőt Magyar Péter és Volodimir Zelenszkij kárpátaljai tanácskozásán is felhangzott az ukrán behozatal ígérete. Ám az északi és keleti kapuk még zárva tartanak, így az ukrán gabona egyelőre nem lépi át a határokat, és a jövőbeli, szigorú kvótákhoz kötött vándorlás is csak a felek hosszas egyezkedése után indulhat meg."
+        },
+        "reito": {
+          "title": "Amikor a kukoricásban megjön a mankó, vagyis a zord magyar termés esete a határokkal",
+          "body": "Az idei 1,4 millió tonnás kukoricatermés nagyjából arra elég, hogy a 3,4 millió tonnás éves magyar gyomor alig több mint negyven százalékát dugja el Bóna Szabolcs szerint. A feldolgozók szeptember óta az új termésen rágnák át magukat, de a takarmányosok és állattartók már kongó raktárakkal néznek szembe, miközben október végén a tonnánkénti átlagár 85 100 forinton tetőzött. Mivel a magyar termés a 2022-es aszályos siralomházas év adataihoz képest is karcsú, a hiányt eddig román és lengyel portyákkal tömködik be. A nagy ukrán kaland híre Magyar Péter és Volodimir Zelenszkij kárpátaljai randevúján is felmerült, de Bóna csütörtöki hírverése szerint ukrán kukorica egyelőre nem csurog be az országba, a határ csak hivatalos minisztériumi egyeztetés, szigorú ellenőrzés és kvóták mellett nyílhat majd meg."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -162,9 +240,22 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "2738dbf3c5530de8d2aa680a064d037f1341902848a432018415dc117fdf42ea",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Guardianben megjelent szakértői figyelmeztetések alapján a mesterséges intelligenciát fejlesztő cégek olyan matematikai áttöréseket értek el, amelyek a titkosítás szempontjából kulcsfontosságú, évtizedek óta megoldatlan problémákban hozhatnak előrelépést. Ez a technológiai fejlesztés alapjaiban fenyegetheti a banki adatok, a diplomáciai üzenetek és a magánlevelezések biztonságát, veszélybe sodorva a digitális kommunikációt. A bankok, kormányok és titkosszolgálatok eddig úgy számoltak, hogy éveik vannak a kvantumszámítógépek miatt szükségessé váló kvantumbiztos titkosításra való átállásra. Az AI váratlan fejlődése miatt azonban akár már hónapokon belül is szükségessé válhat a gyors változtatás, amire a jelenlegi feltételezések szerint még jó pár évre lenne szükség."
+        },
+        "tolkien": {
+          "title": "A Kódok Végzete és a Mesterséges Elme Áttörése",
+          "body": "A mesterséges intelligenciát fejlesztő cégek oly titkos és hatalmas matematikai áttöréseket értek el, melyek alapjaiban rengethetik meg a digitális kommunikáció és a banki adatok biztonságát. Scott Aaronson elméleti informatikus és más szakértők figyelmeztetése szerint a legerősebb AI-modellek olyan évtizedek óta lakat alatt őrzött rejtélyeket oldhatnak meg, amelyek eddig ellenálltak a halandó elmének. Ha e gépezetek hatékony módszert találnak a titkosítások feltörésére, akkor az érzékeny kincsek, a birodalmi üzenetek és a legféltettebb levelek fénylő pajzsa omlhat porba. Bár a hatalmak eddig úgy vélték, hogy éveik maradtak a kvantumszámítógépek árnyékában a kvantumbiztos védőművek megépítésére, e sötét és sebes technológiai fejlődés miatt akár már holdtölték múltán, hónapokon belül sürgős fordulatra kényszerülhetnek."
+        },
+        "reito": {
+          "title": "Hónapok alatt dőlhet be a bankok és a kémek évtizedes titkosítása",
+          "body": "A mesterséges intelligenciát fejlesztő cégek olyan matematikai áttöréseket értek el, amelyek a Guardian szerint alapjaiban fenyegetik a banki adatok, a diplomáciai üzenetek és a magánlevelezések biztonságát. Scott Aaronson és más szakértők arra figyelmeztetnek, hogy a legerősebb AI-modellek évtizedek óta megoldatlan, titkosítási szempontjából kulcsfontosságú matematikai problémákban jutottak előre. A bankok, kormányok és titkosszolgálatok eddig nyugodtan készültek a kvantumszámítógépek okozta távoli jövőbeli veszélyekre, azt gondolva, hogy bőven van idejük a kvantumbiztos titkosításra való átállásra. Az AI gyors fejlődése miatt azonban most akár már hónapokon belül rákényszerülhetnek a kapkodó változtatásokra, borítva a sokéves terveket."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -177,9 +268,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/c/o/p/cop31-klimacsucs-873368.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "cc8441c7b9cca40634e4737b928efe7e55216bebd7a49c709920c5ef737a1564",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az ENSZ Törökországban tartott 31. éves klímakonferenciája (COP31) átfogó politikai megállapodás és zárónyilatkozat nélkül ért véget múlt vasárnap, miután a két hétig tartó tárgyalások és egy rendkívüli, 44 órás hosszabbítás után sem született konszenzus a részt vevő 195 ország és az EU delegációi között. A 2009-es koppenhágai csúcs óta ez az első alkalom, hogy egy ENSZ klímakonferencia fő politikai megállapodása meghiúsult a fosszilis energiahordozók kivezetése és a fejlődő országoknak szánt klímafinanszírozás körüli éles viták miatt. Az Európai Bizottság és Wopke Hoekstra klímaügyi biztos a jelenlegi, konszenzusra épülő döntéshozatal átalakítását szorgalmazza, hogy egy szűk kisebbség ne blokkolhassa a megállapodásokat."
+        },
+        "tolkien": {
+          "title": "A Kőbe Vésett Akarat és a Fosszilis Árnyak Csatája",
+          "body": "Törökország földjén, az ENSZ harmincegyedik nagy gyűlésén, a COP31 elnevezésű tanácskozáson vérre menő vita dúlt, amely végül átfogó politikai megállapodás és zárónyilatkozat nélkül ért véget múlt vasárnap, megpecsételve a 195 ország és az Európai Unió sorsát a két hét és a negyvennégy órás rendkívüli hosszabbítás után. A koppenhágai fagyos napok, azaz 2009 óta nem hasadt meg ekként a világ tanácsa, miután az olajtermelő királyságok és Oroszország vasként zárkóztak el a fosszilis energiahordozók kivezetésétől, miközben az EU és szövetségesei a föld megmentését követelték. E sötét viharban Wopke Hoekstra klímaügyi biztos és a Bizottság azért emeli szavát, hogy a konszenzus láncait feltörve önkéntes szövetségek törjenek előre a tisztább jövő felé. Az eljövendő vihar, az etiópiai Addisz-Abeba kapujában várakozó COP32 pedig már nem meddő vitákkal, hanem cselekvési program lángoló kardjával kívánja áttörni az akadályokat."
+        },
+        "reito": {
+          "title": "Klímacsúcs Törökországban: Ha a füst felszáll, de szerződés nem",
+          "body": "Az ENSZ Törökországban rendezett COP31 nevű konferenciája múlt vasárnap zárult le – pontosabban akadt el tökéletesen –, miután a 195 ország meg az EU két hét és egy extra 44 órás ráadás után sem bírt egymással dűlőre jutni. 2009 óta nem volt példa ilyen grandiózus füstbe ment tervre, ahol a fosszilis energiahordozók kivezetésén és a fejlődő országoknak szánt klímafinanszírozási dollárokon a felek egyszerűen összerohantak. Az Európai Bizottság és Wopke Hoekstra klímaügyi biztos most azon töri a fejét, hogy átszabja ezt a nehézkes, konszenzusra épülő rendszert, mielőtt még egyetlen makacs állam megint mindent bedöntene. A következő, etiópiai Addisz-Abebában esedékes COP32-n ezért a bürokratikus papírok helyett már egy cselekvési programra (Action Agenda) terelnék a szót, a júniusi bonni technikai egyeztetéseken pedig remélhetőleg elkerülik a hajnalig tartó ajtócsapkodásokat."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -191,8 +295,8 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/11/D-UnrNwVTSbfxDraKiz3xYbolV3wsLnSZmqjO6ehw8A/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2EwYzkzNjYyOGY1MTRkYWY4YTY4MTAwYmViZTdkY2M5.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "603730bc0d749801e817ca1a9816ce1479f2d1984b35dbf03147f069dac53ee0",
       "relatedStories": [
         {
           "source": "Nemzeti Sport",
@@ -204,7 +308,20 @@
           ],
           "archiveDate": "2026. 11. 22."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Nemzeti Sport NB II-es élő eredménykövetője szerint hátrányból idegenben nyert a Szentlőrinc és a BVSC, míg a Szeged 2–0-ra vezet az Ajka ellen. A Mezőkövesd–Szentlőrinc mérkőzés 1–2-es, a Kozármisleny–BVSC-Zugló találkozó pedig 1–2-es végeredménnyel zárult, a Kazincbarcika és a Tiszakécske meccse pedig 0–0-ra végződött. A hazai labdarúgó-bajnokság ezen eseményei közvetlenül formálják a magyar bajnoki küzdelmek alakulását. A szurkolók a pontos fordulókövetés révén folyamatosan követhetik a hazai pontvadászat állását."
+        },
+        "tolkien": {
+          "title": "A futball mezejének krónikája: diadalok és ferde esések napja",
+          "body": "A magyar futball hazai bástyáin, az NB II küzdőterén a Szentlőrinc és a BVSC serege aratott idegenbeli győzelmet hátrányból felállva, míg a Szeged bátor harcosai kétgólos előnyt szereztek az Ajka ellen. A Mezőkövesd falai alatt 1–2-es végeredmény született a Szentlőrinc javára, a Kozármisleny és a BVSC csatája ugyancsak 1–2-es eredménnyel zárult, a Kazincbarcika és a Tiszakécske viadala pedig 0–0-s döntetlennel ért véget. E csaták sorsa pecsételi meg a hazai pontvadászat sorsát, miközben a nép a krónikákból értesül a fegyverek füstjéről. A zöld gyep küzdelmei örökre beíródnak a magyar bajnokság nagykönyvébe."
+        },
+        "reito": {
+          "title": "Ahol a tizenegyesek sebtaplasza helyett a gólok gyógyítanak",
+          "body": "Az NB II zöld gyepén a Szentlőrinc és a BVSC hozta a bravúrt, amikor idegenben, hátrányból fordítva nyert, a Szeged pedig 2–0-val lépett le az Ajkát. A Mezőkövesd otthonában 1–2-es vereség könyvelhető el a Szentlőrinc ellen, Kozármislenyben a BVSC 1–2-vel húzta be a meccst, míg a Kazincbarcika és a Tiszakécske gól nélküli békét kötött 0–0-val. Ezek a hazai bajnoki találatok alaposan összekeverik a kártyákat a magyar focitérképen. A magyar labdarúgás vérkeringésében most minden egyes rúgott labda a helyére illeszti a következő forduló puzzle-darabkáját."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -216,8 +333,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukran-dron-katona-arok-haboru-fegyver-873582.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "8869fa81e53c4bac385f93d2b164bc1457e07877cd1848bd29930f44db886e92",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -246,7 +363,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "November 28-ra virradó éjjel újabb ukrán dróntámadás érte a rosztovi területen lévő novosahtyinszki olajfinomítót, miközben az orosz védelmi minisztérium közlése szerint az ország felett több mint ezerkétszáz drónt semmisítettek meg. Az éjszakai csapások és a légvédelmi intézkedések miatt Moszkvában és több orosz régióban is fennakadások alakultak ki a légi közlekedésben, és repülőtereket zártak be. A Fekete-tengeren haladó, ukrán árut szállító teherhajót, valamint Ukrajna energetikai és logisztikai infrastruktúráját is több orosz csapás érte. Az ukrán oldalon november 27-én és 28-án tíz ember vesztette életét, ötvenöten megsebesültek, és az év 7,5 millió tonna kőolaj feldolgozására képes novosahtyinszki üzem is súlyos károkat szenvedett a korábbi, november 23-i támadásban."
+        },
+        "tolkien": {
+          "title": "Az éji szárnyasok vihara és a lángoló olaj forrásai",
+          "body": "A sötétség leple alatt ezer meg ezer acélszárnyú ragadozó rontott rá az északi birodalom határvidékeire, hogy tűzzel és dübörgéssel eméssze meg a föld mélyének fekete kincseit. Rosztov földjén, a novosahtyinszki olajkutak gyűrűjében ismét felcsaptak a pusztítás lángjai, miközben a védekező seregek vasökle több mint ezerkétszáz égi vándort semmisített meg a fellegek között. E hatalmas ütközet napján Moszkva kapui is bezárultak a vándorok előtt, és a levegő országútjain elnémult a forgalom. A harcok árnyékában a civil nép otthonai romhalmazzá váltak, és tíz lélek költözött át az árnyékok világába a zuhanó fémzápor alatt."
+        },
+        "reito": {
+          "title": "Drónszüret Rosztovban: ezer darab a levesbe, a finomító meg izzad",
+          "body": "A november 28-i éjszakai műszakban az ukrán drónok ismét meglátogatták a rosztovi novosahtyinszki olajfinomítót, amely alig egy hét alatt a második adag forró figyelmességet kapta. Az orosz védelmi minisztérium könyvelése szerint a légvédelem nagyjából 1246 darab repülő kütyüt szedett össze az ország felett, amivel sikeresen bénították meg a főváros és a vidéki repülőterek légi közlekedését. Odessza környékén és a határ túloldalán is füstölögtek a létesítmények, miután az orosz erők is indítottak másfél száz drónt az éjjel. A mérleg sajnos nemcsak a fémben, hanem az emberéletekben is komoly mínuszokat hozott, hiszen tíz ember életét vesztette a pusztításban."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
