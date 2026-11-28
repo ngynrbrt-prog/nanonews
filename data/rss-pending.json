@@ -3654,7 +3654,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Telex",
@@ -3674,7 +3678,11 @@
       "categories": [
         "premier"
       ],
-      "image": ""
+      "image": "",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -3713,7 +3721,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -3818,7 +3830,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -3829,7 +3845,35 @@
       "categories": [
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/AzRQXGasKz7SlMcOiOwbjMbPObAhvGA0ZCeQVGZLgqs/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzkyZjRhNGEzODE3MzQ5ZWI5OTY4YzFiNDg3MmQzYzAw.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/AzRQXGasKz7SlMcOiOwbjMbPObAhvGA0ZCeQVGZLgqs/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzkyZjRhNGEzODE3MzQ5ZWI5OTY4YzFiNDg3MmQzYzAw.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Van Gerwen és Clayton is negyeddöntős a darts Players Championship Finals tornán",
+        "url": "https://nemzetisport.hu/egyeb-egyeni/2026/11/van-gerwen-es-clayton-is-negyeddontos-a-darts-players-championship-finals-tornan",
+        "published": "Sat, 28 Nov 2026 23:06:42 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/AzRQXGasKz7SlMcOiOwbjMbPObAhvGA0ZCeQVGZLgqs/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzkyZjRhNGEzODE3MzQ5ZWI5OTY4YzFiNDg3MmQzYzAw.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "09c9d3fcc7eb1d25e2316b22efe2435fb424c1608de649f063b3f5e3f9aee7d7",
+        "variants": {
+          "original": {
+            "body": "A mineheadi 2026 Players Championship Finals darts tornán Michael van Gerwen és Jonny Clayton is bejutott a negyeddöntőbe, miután előbbi 10–3-ra győzte le Chris Dobey-t, utóbbi pedig 10–9-re múlta felül Luke Humphries-t. Ez a fejlemény azt jelenti, hogy a kiemelt kedvencek közül többeknek sikerült továbbjutniuk a nyolcaddöntőből a megadott eredmények alapján. A tornán a világbajnoksághoz közeledve a háromszoros vb-győztes holland játékos egyre jobban formába lendült a mérkőzései során. Az első számú női játékos, Beau Greaves a 16 közé jutásért még 6–4-re nyert Rob Owen ellen, de a nyolcaddöntőben 6–10-re alulmaradt Niels Zonnevelddel szemben."
+          },
+          "tolkien": {
+            "title": "A nyilaik röpte eldöntötte a sorsot Minehead csarnokában",
+            "body": "A 2026-os Players Championship Finals darts tornán Michael van Gerwen és Jonny Clayton diadalmaskodott a nyolcaddöntők küzdelmében, megerősítve helyüket a negyeddöntőben. A harc meződjén a háromszoros bajnok holland 10–3-ra törte le Chris Dobey erejét, míg a walesi harcos, Jonny Clayton éles küzdelemben, 10–9 arányban győzte le Luke Humphries-t. E fegyverforgatók győzelme azt eredményezte, hogy tovább menetelhetnek a dicsőség felé a világbajnokság árnyékában kibontakozó küzdelemben. A fegyverek csörgése közepette az első számú női íjász, Beau Greaves szintén megvívta harcát a 16 közé jutásért, ám a nyolcaddöntőben Niels Zonneveld bizonyult túl erősnek számara egy 6–10-es ütközetben."
+          },
+          "reito": {
+            "title": "Ahol a nyilak pont a célba találnak: Van Gerwen és Clayton a negyeddöntőben",
+            "body": "A mineheadi 2026 Players Championship Finals darts tornán Michael van Gerwen és Jonny Clayton kőkemény küzdelemben lőtte magát a negyeddöntőbe, miután van Gerwen 10–3-ra intézte el Chris Dobey-t, Clayton pedig egy szoros 10–9-cel búcsúztatta Luke Humphries-t. A gyakorlatban ez azt jelenti, hogy mindketten ott lesznek a legjobb nyolc között, míg a világbajnokságra hangolódó holland kifejezetten elkapta a fonalat a menetelése során. A mezőnyben az első számú női játékos, Beau Greaves is megjárta a 16 közé jutás örömét a Rob Owen elleni 6–4-es győzelemmel, de a nyolcaddöntőben Niels Zonneveld 10–6-os sikere megállította a robogását."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -3841,7 +3885,46 @@
         "arsenal",
         "belfold"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/qOaq1ZkVNSy8f-367rk9TC6Tp-OepV79AES4Ti59h98/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzJlMjFjYzlhOTg0YTRjN2VhOGVmMmI4MGU3NDEzNzMw.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/qOaq1ZkVNSy8f-367rk9TC6Tp-OepV79AES4Ti59h98/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzJlMjFjYzlhOTg0YTRjN2VhOGVmMmI4MGU3NDEzNzMw.webp",
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bdp_Handball.jpg/960px-Bdp_Handball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Bdp_Handball.jpg",
+        "author": "Rune Moyo",
+        "credit": "Own work",
+        "title": "Bdp Handball.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 4
+      },
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Vasárnapi sportműsor: két NB I-es meccs, liverpooli rangadó, Arsenal–Man. City, Magyarország–Szlovákia női kézilabdameccs",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2026/11/vasarnapi-sportmusor-ket-nb-i-es-meccs-liverpooli-rangado-arsenal-man-city-magyarorszag-szlovakia-noi-kezilabdameccs",
+        "published": "Sat, 28 Nov 2026 22:58:00 +0000",
+        "categories": [
+          "arsenal",
+          "belfold"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/qOaq1ZkVNSy8f-367rk9TC6Tp-OepV79AES4Ti59h98/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzJlMjFjYzlhOTg0YTRjN2VhOGVmMmI4MGU3NDEzNzMw.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "705106af8b85eba53cf29c772ebafd920fde9fc0c231a9673b61d7d62b5c49b6",
+        "variants": {
+          "original": {
+            "body": "A vasárnapi sportműsorban többek között az Arsenal és a Manchester City angol bajnoki mérkőzése, valamint a Magyarország–Szlovákia női kézilabda felkészülési mérkőzés is szerepel. Az angol bajnokság 12. fordulójában az Arsenal és a Manchester City találkozója 17.30-kor kezdődik a Spíler1 közvetítésével. A belföldi események közül a Jysk-kupa keretében rendezett Magyarország–Szlovákia női kézilabda felkészülési mérkőzés 16.00-kor veszi kezdetét Tatabányán, a Sport1 műsorán."
+          },
+          "tolkien": {
+            "title": "Az Arsenal és a Manchester City viadala, valamint a magyar hölgyek kézilabda-harca",
+            "body": "A vasárnapi nap fegyverforgatói megkezdik küzdelmeiket, midőn az Arsenal és a Manchester City viadala lángra lobban az angol gyepen 17.30 órakor a Spíler1 lángoszlopai fényénél. Ezzel egy időben a hazai tájon, Tatabánya szent csarnokában a Jysk-kupa küzdelmében Magyarország és Szlovákia bátor leányai lépnek porondra 16.00 órakor a Sport1 tekintete előtt. Az Arsenal és Manchester City seregeinek összecsapása, valamint a magyar–szlovák kézilabda-összecsapás krónikáját az NSO népe is hűen őrzi az élő adások percmutatója szerint. E nemes vetélkedések sorsa pecsételődik meg a vasárnapi nap árnyékában."
+          },
+          "reito": {
+            "title": "Arsenal–Manchester City és magyar–szlovák kézilabda-roham vasárnap",
+            "body": "A vasárnapi sportőrületben az Arsenal és a Manchester City randevúzik 17.30-kor a Spíler1 képernyőjén, miközben Tatabányán a Jysk-kupáért harcol a magyar és a szlovák női kézilabda-válogatott 16.00-tól a Sport1 hullámain. Az Arsenal–Manchester City angol futballcsetepaté és a Magyarország–Szlovákia női kézilabda-mérkőzés természetesen élőben fut az NSO-n is, nehogy lemaradjon valaki a lényegről. Aki bírja szusszal, az 17.30-kor az Arsenal meccsén, 16.00-kor pedig a tatabányai kézilabdacsarnokban izgulhat végig a kötelező köröket."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
