@@ -1531,7 +1531,11 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261127/1795776575-temp-8f5ol1riheo6dlhollg_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261127/1795776575-temp-8f5ol1riheo6dlhollg_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Telex",
@@ -1569,7 +1573,11 @@
       "categories": [
         "premier"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/4wgUzSjSVyDgCWVDw7Srd8YOUmA4z_qaEpJKjEPmTNQ/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzdiMDQ2M2M0ZWU3ZTQxMjc4MjM5YjU0YmU1MzQ1ZGFm.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/4wgUzSjSVyDgCWVDw7Srd8YOUmA4z_qaEpJKjEPmTNQ/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzdiMDQ2M2M0ZWU3ZTQxMjc4MjM5YjU0YmU1MzQ1ZGFm.webp",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -1589,7 +1597,11 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/D-UnrNwVTSbfxDraKiz3xYbolV3wsLnSZmqjO6ehw8A/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2EwYzkzNjYyOGY1MTRkYWY4YTY4MTAwYmViZTdkY2M5.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/D-UnrNwVTSbfxDraKiz3xYbolV3wsLnSZmqjO6ehw8A/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2EwYzkzNjYyOGY1MTRkYWY4YTY4MTAwYmViZTdkY2M5.webp",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -1627,7 +1639,17 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Basketball_court_pinhole.jpg/960px-Basketball_court_pinhole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Basketball_court_pinhole.jpg",
+        "author": "Aatu Dorochenko",
+        "credit": "Own work",
+        "title": "Basketball court pinhole.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 4
+      }
     },
     {
       "source": "444.hu",
@@ -1656,7 +1678,11 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1301999387-termeszet-erdo-napsutes-ut-feny-zold-fa-reggel-kornyezet-idojaras-866514.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1301999387-termeszet-erdo-napsutes-ut-feny-zold-fa-reggel-kornyezet-idojaras-866514.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1668,7 +1694,17 @@
         "property",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/f/e/l/felhokarcolo-london-irodahaz-ingatlan-kereskedelmi-irodapiac-uveg-epulet-varos-873450.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/f/e/l/felhokarcolo-london-irodahaz-ingatlan-kereskedelmi-irodapiac-uveg-epulet-varos-873450.jpg",
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/D%C3%BClmen%2C_Alte_Brennerei_L%C3%B6hning_--_2015_--_8609-13.jpg/960px-D%C3%BClmen%2C_Alte_Brennerei_L%C3%B6hning_--_2015_--_8609-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Alte_Brennerei_L%C3%B6hning_--_2015_--_8609-13.jpg",
+        "author": "Dietmar Rabich",
+        "credit": "Own work",
+        "title": "Dülmen, Alte Brennerei Löhning -- 2015 -- 8609-13.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 4
+      }
     },
     {
       "source": "Origo.hu",
