@@ -388,8 +388,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/o/r/o/orosz-hadsereg-oroszorszag-hackerek-toborzas-new-york-times-veszteseg-adatszivargas-halaleset-872106.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "7f4bf1a33df55b381566456abef9e9b01a49a96333d5522fce38857823989101",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -405,7 +405,20 @@
           "sourceHash": "a28188838be65b6626fef8d130ed8db75617feb28f9aa76bca05df7cf01e8e07",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Külföld rovat hírei szerint az orosz támadások nyomán Ukrajnában több régióban is jelentős károk és személyi sérülések történtek: Csernyihiv megye Nyizsin nevű településén heten életüket vesztették, egy embert élve kimentettek, míg az elmúlt napban a megyében összesen nyolc halálos áldozatot és tíz sérültet regisztráltak Vjacseszlav Csausz kormányzó tájékoztatása alapján. Donyeck megyében ugyanebben az időszakban négy civil vesztette életét és tizenketten megsebesültek Vadim Filaskin jelentése szerint, Harkiv megyében pedig Oleh Szinyehubov közlése alapján pénteken 23 civil, köztük három gyermek sérült meg. Az ukrán légierő jelentése szerint Oroszország az éjjel 162 drónnal támadta Ukrajnát, amelyek közül a légvédelem 141-et semlegesíteni tudott. A vezérkar arról is beszámolt, hogy november 19."
+        },
+        "tolkien": {
+          "title": "A pusztulás tüzes árnyai északon és délen",
+          "body": "A Külföld rovat krónikája szerint az északi és déli földeken, valamint Ukrajna határain belül súlyos csapások sújtották a népet, miután Oroszország seregei és drónjainak sötét áradata – égi magasságokból 162 gépezettel támadva, melyből a védők 141-et vertek vissza – porig égették a békét. Csernyihiv várvidékén, Nyizsin bástyáinál heten lelték halálukat, és a romok alól csupán egyetlen élő lelket sikerült kimenteni, míg a megyében összesen nyolcan vestek oda és tízen megsebesültek Vjacseszlav Csausz úr szavai szerint. Donyeck földjén négy ártatlan lélek távozott az árnyékok világába és tizenketten sebesültek meg Vadim Filaskin hírnöke által, Harkiv tartományában pedig pénteken 23 ember, köztük három gyermek testét érte seb Oleh Szinyehubov ura szerint. A harcmezők titkos gyomrában az ukrán fegyveresek november 19."
+        },
+        "reito": {
+          "title": "Drónok az éjszakában: amikor a raktárak is lángra kapnak",
+          "body": "A Külföld rovat jelentése szerint Oroszország nem aprózta el a dolgot, és az éjjel kereken 162 drónnal rohanta le Ukrajnát, amiből a légvédelem végül 141 darabot szedett le a levegőből. Csernyihiv megyében, Nyizsinben csúnyán elszabadult a pokol: a mentési munkák végén kiderült, hogy heten meghaltak, egy embert viszont élve húztak ki a romok alól, míg az egész megyében egy nap alatt nyolc halott és tíz sérült maradt Vjacseszlav Csausz kormányzó számlájára. Donyeckben sem mentek jobban a dolgok, ott Vadim Filaskin jelentése alapján négy civil halt meg és tizenketten sebesültek meg, Harkivban pedig Oleh Szinyehubov adatai szerint pénteken 23 ember – köztük három gyerek – sérült meg az orosz csapásokban. A hab a tortán, hogy a zűrzavar közepette az ukrán vezérkar is akcióba lendült: november 19."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -417,8 +430,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/11/qUAW7KjkTxxp4ZXcxgs_yv6tZJoGKn4cYpDTrGHDULc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8wMy9kZjcxMjA0MmM4NmYwMzdhOGNkNjA5ZTI2ZTNiMTAzZTUwMzFkNjJhMWM0YWYxNDFlYmJlNGQwYmMwYTUyYTgy.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c5ab43d1480b085037241fe9e8b93fc71266f5ceb6d15a85b007e3e07ed260a8",
       "relatedStories": [
         {
           "source": "HVG",
@@ -472,7 +485,20 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Magyarországon Orbán Anita bejelentése szerint a belföldi energiaellátást érintően tartani kívánják az orosz gázról való leválás 2027 novemberi európai határidejét. A gyakorlatban ez azt jelenti, hogy már dolgoznak a beszerzési források diverzifikálásán, kihasználva a hat szomszédos országgal meglévő kétirányú földgáz-infrastruktúrát, valamint a lengyelországi Balti-tengeri LNG-terminálok elérésének lehetőségét. A külügyminiszter egy interjúban arról is beszélt, hogy az átállási projektek nem néhány hónapot, hanem éveket vesznek igénybe, azt viszont nem részletezte, hogy a máshonnan importált gáz mennyivel kerülne többe a jelenlegi szerződésekhez képest. A hazai ellátás biztonságát a vezetékes gázt és cseppfolyósított földgázt (LNG) egyaránt tartalmazó, kialakítás alatt álló diverzifikált portfólió hivatott szolgálni."
+        },
+        "tolkien": {
+          "title": "A Nagy Északi Út és a 2027-es Határkövek Krónikája",
+          "body": "Magyarország birodalmának határain belül Orbán Anita szólott eleddig a sorsdöntő időről, megnevezve, hogy a fagyos orosz kútvizek fűtőanyagától való elszakadás európai esztendeje 2027 novembere marad. Az eljövendő évek viharai ellen védekezve a belföldi útak építői máris kovácsolják a beszerzés új gyökereit, hogy a hat szomszédos földvár felé kétirányú kapuk nyíljanak. E szigorú határidő árnyékában a cseppfolyósított tengeri hullámok és északi fagyos révkapuk – a lengyel testvérekkel szőtt kereskedelmi szálak révén – új áramlással hálózhatják be déli tájakat. Joha a mesterek úgy nyilatkoztak, hogy e hatalmas átállás nem holnap, hanem hosszú esztendők munkájával éri el célját, az új útvonalak hálózata máris készen áll a jövő terheinek hordozására."
+        },
+        "reito": {
+          "title": "Gáz van, de legalább van alternatív cső is: 2027-es határidő a magyar horizonton",
+          "body": "Magyarországon Orbán Anita hivatalos bejelentése tette egyértelművé, hogy a belföldi energiaellátás terén nem kérnek haladékot, és tartani akarják az orosz gázról való leválás 2027 novemberi európai határidejét. A gyakorlatban ez azt jelenti, hogy az ország hat szomszédjával már eleve kiépített, mindkét irányban működő gázvezetékes hálózatra támaszkodva, valamint a lengyel Balti-tengeri LNG-terminálok felé kacsintgatva máris megkezdték a beszerzési források átrendezését. Miközben a külügyminiszter bölcsen hallgatott arról, hogy az új beszerzések mennyivel húzzák majd mélyebbre a hazai pénztárcákat, azt is leszögezte, hogy az ehhez hasonló átállási manőverek nem kétnapos haknik, hanem éveket emésztenek fel. A vezetékes gázt és cseppfolyósított földgázt egyaránt felvonultató portfólió terve mindenesetre körvonalazódik a magyar jövőképben."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -484,8 +510,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ed2c62d5-e8bb-467f-8c7e-5a45b06bebf1.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "37a303d69dacfc4a77579637bdc06d22b282b5b55014f54edc10fa30c9d02d4a",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -562,7 +588,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Pénzügyminisztérium folyamatosan egyeztet az Európai Bizottsággal Magyarország fiskális pályájáról és a költségvetési hiány csökkentési lehetőségeiről, miután a testület kedden a túlzottdeficit-eljárás szigorítását javasolta a tagállamoknak a követelmények nem teljesítése miatt. A gyakorlatban ez azt jelenti, hogy a bizottság szerint az ország nem tett hatékony intézkedéseket a hiány csökkentésére, miközben az S&P stabilra javította Magyarország adósbesorolásának kilátását a korábbi negatívról. A tárca közlése szerint a helyzet a nehéz költségvetési örökség következménye, az előző kormány ugyanis megalapozatlan, a megengedettnél nagyobb kiadásokat tartalmazó költségvetéseket készített 2025-re és 2026-ra. Az új kormány nyári átvilágítása nyomán a GDP-arányos hiány a várt 8,3 százalékról 7,5 százalékra mérséklődött, ami segít az uniós szabályok betartásában, így e belföldi gazdasági fejlemények révén hazánk gazdaságpolitikája közvetlenül kapcsolódik az uniós testület eljárásához."
+        },
+        "tolkien": {
+          "title": "A számok vihara és a brüsszeli mérlegek",
+          "body": "Az Európai Bizottság és a Pénzügyminisztérium küldöttei rituális egyeztetésbe kezdtek a magyar föld fiskális ösvényéről és a kincstári hiány árnyairól, miután a testület kedden a túlzottdeficit-eljárás szigorítását követelte a hazai birodalomtól. E sötét ítélet nyomán a brüsszeli bölcsek úgy határoztak, hogy a birodalom nem felelt meg a korrekciós parancsoknak, és nem tette meg a kellő lépéseket a hiány mezei vadjának megzabolázására. A régmúlt idők örökségeként a korábbi urak megalapozatlan és tévelygő költségvetéseket hagytak hátra 2025-re és 2026-ra, túllépve a megengedett ösvényeket, ám a Tisza-kormány nyári vizsgálata a GDP 8,3 százalékáról 7,5 százalékra törte le a hiány fenevadját. E belföldi gazdasági küzdelmek és szigorú intézkedések közepette az S&P mindeközben stabilra fordította a hazai korona adósbesorolásának korábbi, viharos kilátásait."
+        },
+        "reito": {
+          "title": "Brüsszeli csörték és a hiányvadászat anatómiája",
+          "body": "A Pénzügyminisztérium éppen az Európai Bizottság asztalánál egyeztet arról, hogy mennyit lehet még faragni a költségvetési hiányon, miután a testület kedden hivatalosan is a túlzottdeficit-eljárás szigorítását javasolta a tagállamoknak Magyarországgal szemben. Ennek a diplomáciai adok-kapoknak az a gyakorlati szépsége, hogy a bizottság szerint a magyar kormány nem tett hatékony intézkedéseket a hiány csökkentésére, míg az S&P ezt némileg más szemmel látva stabilra javította az ország adósbesorolásának kilátását. A tárca szerint mindez a nehéz költségvetési örökség számlájára írható, mivel az előző kormány 2025-re és különösen 2026-ra olyan megalapozatlan terveket hagyott hátra, amelyekben a kiadások jócskán túllépték a megengedett határokat. Szerencsére az új kormány nyári átvilágítása a GDP-arányos hiányt a várt 8,3 százalékról 7,5 százalékra gyalulta le, így e belföldi számháború és a brüsszeli intézkedések kereszttüzében Magyarország kitartóan küzd a fiskális egyensúlyért."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -574,9 +613,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1301999387-termeszet-erdo-napsutes-ut-feny-zold-fa-reggel-kornyezet-idojaras-866514.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "a7a5ee56107e6b9b7212faae71c35feabd05377efd4a4acbb8ba5d1d48b8a309",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A tárca bejelentése szerint Magyarországon a profitorientált erdőgazdálkodással végleg szakítva új, nonprofit alapú rendszert építenek ki, amely 21 állami erdőgazdálkodási társaságot érint. Az új vezetők kiválasztására pályázatokat írtak ki, amelyek benyújtásának határideje december 21., a feltételek közé pedig szakirányú végzettség, legalább 5 év releváns szakmai tapasztalat és ezen belül legalább 3 év vezetői gyakorlat tartozik. A gyakorlati következmény az, hogy januártól az erdőgazdaságok működése a nonprofit gazdálkodás irányába mozdul el, és a vágásos gazdálkodás helyett az ökológiai típusú gazdálkodásra, valamint a biológiai sokféleségre törekednek. Gajdos László élő környezetért felelős miniszter sajtóeseményen elhangzott tájékoztatása alapján a tervezettnél idén 300 ezer köbméterrel kevesebb fát termelnek ki, jövőre pedig már az 1 millió köbmétert is elérheti a kitermelés csökkentése."
+        },
+        "tolkien": {
+          "title": "A zöldellő birodalom újjászületése és a fabányák alkonya",
+          "body": "A tárca szigorú parancsára Magyarországon a profitorientált erdőgazdálkodás korszaka véget ért, és új, tiszta nonprofit rendet hirdettek meg 21 állami erdőgazdálkodási társaság földjén. Az ősi lombok védelmére hivatott új vezérek kiválasztására nyitott kapuk várnak, ahová szakirányú végzettséggel, legalább 5 év szakmai és 3 év vezetői tapasztalattal lehet belépni legkésőbb december 21-ig. E szent fogadalom nyomán a fakitermelés bilincsei lehullnak, hiszen idén már 300 ezer köbméterrel kevesebb fa hullott el, jövőre pedig a fák mentése az 1 millió köbméteres határt is elérheti a vágásos pusztítás helyett kibontakozó ökológiai gazdálkodás jegyében. A fák ősi otthona így megszabadul a termőföldet rabló céhektől, hogy a biológiai sokféleség csendes ligeteiben az erdők és védett berkek aránya végre felemelkedjék."
+        },
+        "reito": {
+          "title": "Hogyan lett a fűrészporból tiszta lelkiismeret és erdőcsere?",
+          "body": "A tárca egy Facebook-poszttal vágta át a gordiuszi csomót, amikor bejelentette: Magyarországon 21 állami erdőgazdálkodási társaság búcsút int a profitorientált erdőgazdálkodásnak, hogy átvigye a bólogató fákat a nonprofit ligetbe. A poszt nemcsak a rendszert fordítja ki a sarkából, hanem a vezetést is lecseréli, amihez december 21-ig kell benyújtani a pályázatokat szakirányú végzettséggel, legalább 5 év releváns tapasztalattal és 3 év vezetői kilométerrel. A gyakorlati csavar az, hogy a korábbi „fabánya” mentalitásnak lőttek: idén már 300 ezer köbméterrel kevesebb fa bánta a fűrészt, jövőre pedig akár az 1 millió köbméteres csökkenést is elérik az ökológiai szemléletű, vágásmentes idők kedvéért. Gajdos László miniszter novemberi menüje szerint a következő években a védett erdők és a zöld területek aránya is szépen felfelé kerekedik."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -588,9 +640,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/10ecc6f3-2dad-462f-b267-9e0e83a0ac5f.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "22f693b6b03f1a74422f06f72033d71ef4fb834d6bec1b722f2945a8f9556ac2",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Tidal streaming platform törli a rendszeréből és kitiltja az újonnan feltöltendő zenék közül azokat, amelyeket 100 százalékban mesterséges intelligenciával – például a Suno vagy a Lyria eszközökkel – készítettek, a drasztikus technológiai tisztogatást pedig december 9-től hajtják végre. Ez a fejlesztési lépés azt a gyakorlati következményt vonja maga után, hogy a platformon eddig látható módon megjelölt és jogdíjbevételtől megfosztott, teljes egészében gépi generálású szerzemények végleg eltűnnek, miközben a részben mesterséges intelligenciával készült dalok továbbra is a katalógusban maradhatnak. Az Ircam Amplify technológiai ellenőrzőrendszerét használó vállalat intézkedése hátterében az áll, hogy az elmúlt 90 napban feltöltött dalok 43 százalékáról állapította meg a vizsgálat a gépi eredetet, amelyeknek 96 százalékát egyetlen alkalommal sem indították el a hallgatók. A technológiai szektor más szereplői is hasonló irányt vettek, ugyanis a Spotify augusztusban, a YouTube Music pedig októberben kezdte meg az AI-zenék felcímkézését, míg a Deezer adatai szerint a katalógus 6,3 százalékát teszik ki a nem emberi készítésű művek."
+        },
+        "tolkien": {
+          "title": "A mesterséges gépek dalainak alkonya a Tidal birodalmában",
+          "body": "December kilencedikén veszi kezdetét a Tidal birodalmában az a hajnalt hozó technológiai tisztogatás, amely során a gépek által szült, tisztán mesterséges dalokat örökre eltörlik a platformról, és a kapukat is bezárják előlük. E fenséges fejlemény nyomán a holt kódokból formált, hallgatóra sosem lelő, üres dallamok végleg elnémulnak a birodalom határain belül, míg a hús-vér előadók művészete szabadon lélegezhet tovább. Az Ircam Amplify őrzőrendszere által leleplezett, az elmúlt kilencven nap feltöltéseinek közel felét kitevő gépi hangáradat – melyből a halandók füléhez szinte egyáltalán nem jutott el semmi – most felemeli a büntető kardot a jogbitorló és másokat utánozó szerzemények felett is. Miközben a távoli Spotify és YouTube Music tornyai még csak jelekkel ékesítik a gépi énekeket, ez az óriási technológiai úthenger kíméletlenül kisöpri a művi dalokat, hogy a valódi alkotók fényes csarnokát védelmezze."
+        },
+        "reito": {
+          "title": "A nap, amikor a Tidal kihúzta a konnektort a robotzenék alól",
+          "body": "December 9-én a Tidal hivatalosan is elindítja a technológiai úthengert, amellyel teljes egészében törli a platformjáról és kitiltja az újonnan érkezőket a Sunóhoz és Lyriához hasonló eszközökkel, százszázalékosan mesterséges intelligenciával gyártott zenék közül. Ennek a technológiai fejlesztésnek köszönhetően a hallgatók által az utóbbi három hónapban 96 százalékban hírből sem ismert, magányosan porosodó gépi dalok végleg eltűnnek a süllyesztőben, míg a csak félig robotkézzel rajzolt dallamok megússzák a selejtezést. Az Ircam Amplify rendszerével vezényelt nagytakarítás során kiderült, hogy az elmúlt 90 napban feltöltött szerzemények 43 százaléka volt tiszta gépi termék, ami a Spotify augusztusi és a YouTube Music októberi címkézős tempójához képest igazi mélyütés a virtuális zeneszerzőknek. A Deezer által is jelzett, nem emberi dallamáradat ellen bevetett drasztikus szigor végül nemcsak a jogdíjaktól fosztja meg az alkotókat, de a másokat másoló 65 ezer kalózdalt is kigyomlálja a rendszerből."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -604,7 +669,8 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "variants": {}
     },
     {
       "source": "Portfolio.hu",
@@ -617,8 +683,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/f/e/l/felhokarcolo-london-irodahaz-ingatlan-kereskedelmi-irodapiac-uveg-epulet-varos-873450.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "75deb9042e661189ba4132edd3b79cf79672f1929c83d4cb9e7ed60c6eaf940b",
       "commonsPhoto": {
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/D%C3%BClmen%2C_Alte_Brennerei_L%C3%B6hning_--_2015_--_8609-13.jpg/960px-D%C3%BClmen%2C_Alte_Brennerei_L%C3%B6hning_--_2015_--_8609-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Alte_Brennerei_L%C3%B6hning_--_2015_--_8609-13.jpg",
@@ -688,7 +754,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az európai kereskedelmiingatlan-piac hangulata a harmadik negyedévben tovább gyengült a magasabb állampapírhozamok és a szigorodó finanszírozási feltételek miatt, miközben Magyarország a pozitív várakozású piacok közé tartozik. Az RICS Global Commercial Property Monitor harmadik negyedéves felmérése szerint az európai befektetői érdeklődés mérséklődött, és a tranzakciós aktivitás a tízéves átlag alatt marad. A gazdasági bizonytalanságok és a magas állampapírhozamok szűkítik az ingatlanbefektetések hozamfelárát, de a hazai szakemberek várakozásai – a budapesti óvatosabb visszajelzések ellenére – a pozitív tartományban maradtak. A régión belül Lengyelországban a legpozitívabb a hangulat, ezt Csehország, majd Magyarország követte."
+        },
+        "tolkien": {
+          "title": "A kő paloták árnyéka és a magyar föld hitvallása",
+          "body": "Íme, a harmadik napforduló évadján az európai kereskedelmi paloták és csarnokok tartományaiban a nehéz adósságok igája és az emelkedő kincstári hozamok sötét árnya fojtogatta a kedélyeket. Ám a magyar föld büszke és dacoló vidékein a gazdák és mesterek reménye szilárdan a fényes tartományban maradt, dacolva a nyugati végek viharaival. Miközben a birodalom nagy folyói mentén a tranzakciók lassan fagyos mederbe terelődtek, a keleti tartományok hite lángolt, s a kerekedők és építők bízvást tekintettek a jövőre. Ezen a tájon a kövek és falak még dicsőn dacoltak a messziről fúvó vészszéllel."
+        },
+        "reito": {
+          "title": "Irány a mélypont, de a magyarok azért még kávét kérnek",
+          "body": "Az európai kereskedelmiingatlan-piac a harmadik negyedévben olyan eleganciával esett hasra a drága állampapírok és a szigorú bankárok előtt, mint egy balerina a banánhéjon. Simon Rubinsohn a stagnáló barlangjából hirdette, hogy a régióban a befektetők már a ciklus alját bámulják, miközben a tranzakciók száma mélyen a tízéves átlag alatt lapít. Ezzel szemben Magyarországon a szakemberek – némi budapesti szemöldökráncolás közepette – továbbra is a pozitív oldalon egyensúlyoznak a magas hozamok és a szűkülő felárak hullámain. Lengyelország és Csehország társaságában a magyar piac így vigyorgó arccal nézi, hogyan vacog a kontinens többi része."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -700,8 +779,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/11/54dlJSvLSJc4Kxoh2E8KO18IIcxS--jM9Ux5UdkcXGQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOC9iMTY3NDAwZGMzNWUxYmVmZDFlZTI3NTE3MTc5MDNkMzdiODM3YmQ3NzkyOTQzMTUzNWUxZmU4NDY0ZDE2N2Zj.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "09a5b9eafd3604ff79d35940eb0d33a6fe0b366bbccf97cf7733b2b2cebea329",
       "relatedStories": [
         {
           "source": "HVG",
@@ -713,8 +792,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c809cb6b-26a5-4644-bb86-e774ba672165.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "7458835182be381f725d32690b5fbac44109796a1938f1a1f09ba18a73850603",
+          "variants": {
+            "original": {
+              "body": "Elhunyt Dániel Péter ügyvéd és politikai aktivista, ami a külföldi közéletet és a határokon átnyúló magyar közbeszédet is érinti. A szélesebb közvélemény leginkább arról ismerhette meg, hogy 2012-ben festékkel öntött le egy Horthy-szobrot Kerekiben, ketchuppel mázolta be az alaptörvény asztalát, valamint kaszinótojással kente össze a Nemzeti Együttműködés Nyilatkozatát. Politikai aktivizmusa a korai DK-hoz is kapcsolódott, és az ellene ért támadások, valamint a demokratikus ellenzék megosztottsága miatt 2012-ben Izraelbe költözött. A szentendrei ügyvéd 2013 óta élt Izraelben, ahol korábban önkéntesként is jelentkezni kívánt az izraeli seregbe."
+            },
+            "tolkien": {
+              "title": "A vándorlások vége: távol a hazai földtől elhunyt Dániel Péter",
+              "body": "A sors viharaitól űzve, külföldi földön elhunyt Dániel Péter ügyvéd és politikai aktivista, kinek neve elválaszthatatlanul összefonódott a hazai politikum viharos napjaival. Az idők könyvében úgy maradt fenn, mint ki 2012-ben színes festékkel árasztotta el Kerekiben a Horthy-szobrot, ketchuppel gyalázta az alaptörvény asztalát, és kaszinótojással borította be a Nemzeti Együttműködés Nyilatkozatát. Az ellene indított, keserű támadások és a megosztott ellenzék miatt a szentendrei jogász maga mögött hagyta szülőföldjét, és 2013 óta Izrael szent földjén lelt otthonra, önkéntes szolgálatra vágyva a helyi seregben. Emléke makacsul él a küzdelmek krónikájában, hiszen tettei nem merültek feledésbe a mindent elborító homályban."
+            },
+            "reito": {
+              "title": "Kaszinótojástól a Közel-Keletig: elhunyt a magyar közélet örök fenegyereke",
+              "body": "Végleg lezárult a botrányokból épült életmű, miután elhunyt Dániel Péter ügyvéd és politikai aktivista, akinek a külföld és a hazai politika színterén is akadtak emlékezetes pillanatai. A jogászként induló férfi leginkább arról vált híressé, hogy 2012-ben kerekiben festékkel öntött le egy Horthy-szobrot, ketchuppel borította be az alaptörvény asztalát, és kaszinótojással kínálta meg a Nemzeti Együttműködés Nyilatkozatát. Miután a korai DK-ban is megfordult aktivista elégnek látta a hazai levegőt és az ellene irányuló támadásokat, 2012-ben bejelentette izraeli költözését, majd 2013-tól már ott tervezte bevetni magát önkéntesként a helyi seregben. A szentendrei fenegyerek így végleg letette a tollat és a konyhai kellékeket, miközben a tettei hűen őrzik a magyar közélet legabszurdabb perceit."
+            }
+          }
         },
         {
           "source": "Telex",
@@ -726,8 +818,21 @@
           ],
           "image": "https://assets.telex.hu/images/20261128/1795854622-temp-ddk3sgm90gp62nkhhke_cimlap-normal.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "8193590b73ab44520762ec34563e9fbfe658f66ffbeb525b292ae9bc1e51cad9",
+          "variants": {
+            "original": {
+              "body": "Megtörtént a tragédia: életének 57. évben elhunyt Dániel Péter Izraelben élő magyar ügyvéd és politikai aktivista, ami a külföldön élő magyar közéleti szereplők körében váltott ki visszhangot. A halálhírt a felesége, valamint a zsidó kultúrával és Izraellel foglalkozó Kidma Egyesület jelentette be a Facebookon. Az egykori Gyurcsány-támogató jogász 2013-ban költözött Izraelbe a magyarországi hatósági eljárások, a kormányzati üldöztetés és a szélsőjobboldali fenyegetések miatt, miután hazájában közhivatalban rongálta meg a Nemzeti Együttműködés Nyilatkozatát, paradicsomszósszal kente össze az alaptörvényt, valamint megrongálta a Horthy-szobrot is Kerekiben."
+            },
+            "tolkien": {
+              "title": "A Naptól Keletre eső földek vándora elszólíztatott",
+              "body": "Megszólalt a halál harangja a messzi déli homok tengerén túl: ötvenhét esztendős korában elhunyt Dániel Péter ügyvéd és vándor, akinek sorsa a messzi Izrael földjére vetette árnyékát. A gyászhírt felesége és a Kidma Egyesület hirdette meg a digitális rúnák mezőjén, jelezve a bujdosó végzetét. A hűvös hazából a szélsőjobboldali viharok és a jogi bilincsek elől 2013-ban menekült útra a vándor, ki egykor kaszinótojással és paradicsomszósszal bélyegezte meg a hatalom szent iratait, s kinek nyomát Kerekiben a Horthy-szobor elleni festékcsapások is őrizték. Bár távol eső várakban lelt menedéket, a magyar föld ügyeiért vívott csatáit soha meg nem unta, mígnem a hatóságok elfogatóparancsai és a Liszt Ferenc repülőtéren átélt fogság emléke után a sötétség végleg elragadta őt."
+            },
+            "reito": {
+              "title": "Kaszinótojástól a Közel-Keletig: végleg lezárult a botrányhős ügyvéd magyarországi és izraeli ügye",
+              "body": "Megállíthatatlanul utolérte a végzet az 57 évesen elhunyt Dániel Péter ügyvédet és politikai aktivistát, akinek Izraelbe szakadt élete és hazai balhéi évtizedekig lázban tartották a külföld és a magyar politika színterét. A gyászos hírt az elhunyt felesége és a Kidma Egyesület kürtölte szét a közösségi oldalon. A Gyurcsány Ferencet is támogató jogász még 2013-ban tette át székhelyét Izraelbe, miután hazájában annyira forró lett a talaj a Nemzeti Együttműködés Nyilatkozatára kent kaszinótojás, az alaptörvényt összefestékező paradicsomszósz és a Wittner Máriának szánt becsmérlő szavak miatt, hogy a hatóságok még elfogatóparancsot is kiadtak ellene. Bár a kötelező közmunkát szabó büntetőeljárások és a 2017-es ferihegyi rendőri lekapcsolás sem törte meg a távolból is tüzes hazai aktivitását, most végleg elhallgatott a magyar közélet egyik legszínesebb, Izraelből tüzelőfenegyereke."
+            }
+          }
         },
         {
           "source": "444.hu",
@@ -787,7 +892,20 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Elhunyt Dániel Péter ügyvéd, akinek halálát a Kidma közölte közösségi oldalán, ami a külföldi közéleti események és a Magyarországhoz köthető szereplők nemzetközi megítélése miatt érinti a külföld rovatot. Dániel Péter korábban Gyurcsány Ferenc és a korai Demokratikus Koalíció támogatójaként, valamint a Fidesz-kormány elleni tiltakozó akcióiról vált ismertté, 2012-ben festékkel öntött le egy Horthy Miklóst ábrázoló szobrot Kerekiben, és ugyanebben az évben első fokon kizárták a Budapesti Ügyvédi Kamarából. A gyakorlati következmény az, hogy a magyar közélet egy olyan meghatározó, külföldre – Izraelbe – költözött aktivistáját vesztette el, aki a távolság ellenére is folyamatosan kommentálta a hazai politikai eseményeket. A külföldi tartózkodása idején, 2017-ben édesanyja betegsége miatti hazatérésekor a rendőrség előállította és gyanúsítottként hallgatta ki egy Wittner Mária által 2011-ben indított rágalmazási ügyben, amelyben korábban távollétében közmunkára ítélték, ám néhány óra után szabadon engedték."
+        },
+        "tolkien": {
+          "title": "A bujdosó úr távozása az élők sorából",
+          "body": "Elhunyt Dániel Péter ügyvéd, mint azt a Kidma hírül adta a közösségi hálón, s e hír a magyar határokon túlra szakadt, Izrael földjén letelepedett lelkek sorsát kutató külföld rovat krónikájába égetve. E vitéz harcos ifjabb napjaiban Gyurcsány Ferenc és a korai Demokratikus Koalíció zászlaja alatt lépett porondra, majd 2010 után a Fidesz-kormány elleni tiltakozás tüzes fáklyájaként járta útját, mígnem 2012-ben Kerekiben festékkel öntötte le Horthy Miklós szobrát, és a Budapesti Ügyvédi Kamara kapui is bezárultak előtte. A sorsfordító következmény az lett, hogy a hazáját elhagyó, távoli földre menekült férfi örökre elnémult, így a magyar közélet viharait onnan tengerentúli szemmel szemlélő hang végleg elhallgatott. Mikor pedig 2017-ben az anyai szív szavára hazatért, a törvény árnyéka – a Wittner Mária feljelentése nyomán fakadt régi rágalmazási per – még utolérte őt a magyar határ atyanyiföldjén, börtönfalak nélkül is rövid időre foglyul ejtve lépteit."
+        },
+        "reito": {
+          "title": "Festéktől a pálmafákig: végleg lezárult a renitens ügyvéd aktája",
+          "body": "Megtért az örök vadászmezőkre Dániel Péter ügyvéd, amiről a Kidma rántotta le a leplet a közösségi oldalon, közvetlen vonalat nyitva a külföld rovat számára a Közel-Kelet és a magyar politika sajátos metszéspontjához. Az egykor Gyurcsány Ferencet és a korai Demokratikus Koalisyót éltető, majd 2010 után a Fidesz-kormány ellen gerillataktikát folytató aktivista 2012-ben még kerekiföldi szobrokat avatott festékkel, mielőtt a Budapesti Ügyvédi Kamara kinyújtotta volna kezét az eltiltásért. Ennek a zaklatott pályafutásnak a kézzelfogható eredménye, hogy a 2013 óta Izraelből a hazai közéletet hangosan kommentáló fenegyerek végleg lemondta a távolsági hozzászólás jogát. A történet pikantériája, hogy amikor 2017-ben egy puskalövésnyi időre hazaugrott édesanyját látogatni, a rendőrség azonnal lecsapott rá a Wittner Mária által még 2011-ben, egy „primitív, köztörvényes” jelző miatt indított rágalmazási per maradványai miatt, bár néhány óra múlva már ismét szabadon szedhette a lábát."
+        }
+      }
     },
     {
       "source": "HVG",
