@@ -2237,9 +2237,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/08/9AkdXrz97_vmKCiYpEeRRv6oIoqtRsVuVM1INf09egM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wOC8xNC84YWYzZjVhMmE0MTE3ZGQyYjQ4ZGY4YWRjOWVmNmNjMmNlOTJlMjhhOTZmZGVmZGRmZjNhZjUzNDY2ODA4NTU4.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "c6a9e04012623cd38e430b48079b883616b7df51b14c62b3d01e8f4e449cdf7e",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Ferrari vezetősége megtiltotta Charles Leclerc-nek a csapaton belüli belső intézkedések részletezését a Forma-1-es Katari Nagydíj előtt. A gyakorlati következmény az, hogy a monacói pilóta nem nyilatkozhat a Las Vegasban, Monzában és Mexikóban történt ütközésekről és a csapatszintű belső intézkedésekről, miközben csapattársával, Lewis Hamiltonnal szemben 17 pontos lemaradással a hatodik helyen áll az egyéni pontversenyben. A Forma-1 2026-os szezonjából hátra lévő két versenyhétvége (a katari futam és az abu-dzabi idényzáró) előtt a pilóta példátlanul magas figyelemről számolt be a korábbi csapattársaihoz – Marcus Ericssonhoz, Sebastian Vettelhez, Carlos Sainzhoz vagy Oliver Bearmanhez – képest. A helyzet rendezése érdekében Fred Vasseur csapatfőnök már a rádióban jelezte, hogy beszélni akar Leclerc-rel a sajtónyilatkozatok előtt, mivel a világbajnok Kimi Antonelli mögött a második helyen álló Max Verstappen és a harmadik Hamilton mellett a két Ferrari-pilóta idén már harmadszor ütközött Las Vegasban."
+        },
+        "tolkien": {
+          "title": "A vörös udvar csendje és a monacói láng",
+          "body": "A Ferrari hatalmas palotájának urai pecsétet tettek Charles Leclerc ajkára, elnémítva a belső viszályok szavait a Forma-1-es Katari Nagydíj kapujában. Ez a parancs gátat vet a nyílt beszédnek, így a monacói harcos nem tárhatja fel a Las Vegasban, Monzában és Mexikóban egymásnak feszülő, Lewis Hamilton elleni ütközések titkait. A bajnoki viadal végső stádiumában, mikor a 2026-os idény utolsó két viadala – a katari harc és az abu-dzabi zárás – közeleg, a Kimi Antonelli mögött tolongó Max Verstappen és a harmadik helyen álló Hamilton árnyékában a hatodik helyet birtokló Leclerc vállát példátlan súlyú figyelem nyomja. Fred Vasseur fővezér a viharos szezon eseményei után, Marcus Ericsson, Sebastian Vettel, Carlos Sainz és Oliver Bearman egykori küzdelmeit elhalványítva, szigorú rendet parancsolt a belső békét kereső istállónál, ahol a csapattárssal szembeni 17 pontos lemaradást és a közös összecsapásokat csak szigorú fegyelemmel lehet elsimítani."
+        },
+        "reito": {
+          "title": "Lakat a szájon, tűz a pályán: leblokkolták Leclerc-t",
+          "body": "A Ferrari vezérkara hivatalosan is befogta Charles Leclerc száját a Forma-1-es Katari Nagydíj előtt, miután a pilóta elárulta: nem kapott engedélyt a belső ügyek kibeszélésére. A gyakorlatban ez azt jelenti, hogy a Las Vegasban, Monzában és Mexikóban előadott ütközésfesztivál részletei mostantól szigorúan a bokszutcai pletykaraktárban maradnak. A 2026-os idény utolsó két felvonása – Katar és Abu-Dzabi – előtt a Kimi Antonelli, a második helyen álló Max Verstappen és a harmadik Hamilton alkotta mezőny sűrűjében a csapattársától 17 ponttal lemaradó, egyéni hatodik Leclerc kénytelen elviselni a Marcus Ericsson, Sebastian Vettel, Carlos Sainz és Oliver Bearman idejét is kispadosnak tűntető, példátlan sajtózuhatagot. Fred Vasseur csapatfőnök rádióban osztott észt a monacónak a médiahadjárat előtt, jelezve, hogy a házon belüli békét komolyabb energiákkal kell összetákolni."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -2332,8 +2345,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261128/1795847313-temp-8bsoltvbrfu8bjfdbdo_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "de120be5363af72819004101f5f42087471286ca8c62ee05772a18fcb5435838",
       "relatedStories": [
         {
           "source": "HVG",
@@ -2361,7 +2374,20 @@
             }
           }
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Negatívra rontotta az eddigi stabilról Franciaország kilátását az S&P Global Ratings nemzetközi hitelminősítő a vártnál rosszabb költségvetési folyamatok és a technikai recesszióba lépett gazdaság miatt. A szombat hajnalban Londonban bejelentett döntéssel egy időben az S&P megerősítette a hosszú és rövid futamú hazai és külső francia államadósság-kötelezettségek elsőrendű, „A plusz/A-1” szintű besorolását. A hitelminősítő a jövő évi költségvetésben szereplő 5 százalék helyett 5,3 százalékos államháztartási hiányt, az idei évre pedig az eddigi 0,8 százalék helyett 0,3 százalékos GDP-növekedést vár. Ezzel a nemzetközi gazdasági hírek rovatához kapcsolódó lépéssel a cég arra is rámutatott, hogy a GDP-arányos nettó államadósságráta 2029-ig 118 százalék környékére emelkedik."
+        },
+        "tolkien": {
+          "title": "A gall birodalom mérlegén túl",
+          "body": "Negatívra rontotta az eddigi stabilról Franciaország kilátását az S&P Global Ratings nemzetközi hitelminősítő a vártnál sötétebb költségvetési folyamatok és a technikai recesszióba süllyedő gazdaság viharai miatt. A szombat hajnalban London falai között kihirdetett határozat idején a cég hűségesen megőrizte a hosszú és rövid futamú hazai és külső francia államadósság-kötelezettségek elsőrendű, „A plusz/A-1” szintű besorolását. A küldöttek számításai szerint a jövő évi kincstári célok bástyáin túl a hiány 5,3 százalékra hág, míg az idei növekedés gyöngébb termést hozva 0,3 százalékra apad. E messzi földeket érintő nemzetközi gazdasági viharban a mélyülő adósság árnyéka 2029-ig akár a 118 százalékos magasságot is elérheti."
+        },
+        "reito": {
+          "title": "Pecsét a francia kincstáron: hitelminősítői hidegzuhany Londonból",
+          "body": "Negatívra rontotta az eddigi stabilról Franciaország kilátását az S&P Global Ratings nemzetközi hitelminősítő, miután a gazdaság elegánsan bebizdosta magát a technikai recesszióba. A szombat hajnalban Londonban elejtett bejelentés pillanatában azért megerősítették a hosszú és rövid futamú hazai és külső francia államadósság-kötelezettségek elsőrendű, „A plusz/A-1” szintű besorolását. A papírok szerint a büdzsébe tervezett 5 százalékos hiánycél helyett 5,3 százalékos mínusszal, az idei 0,8 százalékos növekedés helyett pedig sovány 0,3 százalékkal kell számolni. Ebben a nemzetközi gazdasági körhintában a cég előrevetítése alapján a nettó államadósságráta 2029-ig csupán 118 százalék környékére kúszik fel."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -2454,8 +2480,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/11/joTBoFuR1-NLwsjCWnlR5n2rUYJEBc_ypW93OBH6zYw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8xNi84MzczYTg5MmM0NzBmZmI0NzJlOTdkOGE1NzdmZmM4M2EzNjQ5NWJjOTVmZTg4ZDc1MDU3OTYxOWY4OTk0ZTIw.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "2c278a9b66637e53608e9fdac5bc8ac0fb0b3958be6ee20f6c4c83121221c59d",
       "commonsPhoto": {
         "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bdp_Handball.jpg/960px-Bdp_Handball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "page": "https://commons.wikimedia.org/wiki/File:Bdp_Handball.jpg",
@@ -2482,7 +2508,20 @@
           "sourceHash": "bad63bf5cca5ad86570180aa3d461f7116858de79c227845d7db4ec01d324f78",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Győri Audi ETO Kézilabda Klubot érintően egyhangú döntést hozott januárra vonatkozóan a győri város közgyűlése: a testület jóváhagyta, hogy a klub kérésére az önkormányzat egy összegben folyósítsa a szerződés szerinti éves szponzorációs pénzét, százmillió forintot. A gazdasági nehézségekkel küzdő, elmaradt bevételek miatt bajba jutott sportszervezet a támogatást a likviditási helyzet kezelésére és a bajnoki idény biztonságos befejezésére kapja. Az előrehozott, egyösszegű kifizetés feltétele, hogy a csapat befejezze a bajnoki idényt, részt vegyen valamennyi kötelező mérkőzésén, valamint biztosítsa a vállalt szponzorációs és városmarketing szolgáltatások teljesítését. A hazai belföldi hírek közé tartozó döntés szorosan kapcsolódik a városhoz azzal is, hogy a helyi önkormányzat 2006 és 2026 között összesen 3,6 millió forinttal támogatta a csapatot, miközben a közgyűlés a turizmus és a helyi gazdaság élénkítése érdekében az idegenforgalmi adót személyenként és vendégéjszakánként 450 forintról 650 forintra emelte, valamint döntött a Győri Turisztikai Nonprofit Kft."
+        },
+        "tolkien": {
+          "title": "A Rába partjának aranyló pajzsa: segítő kezet nyújt a város a bajban lévő bajnokoknak",
+          "body": "Győr városa a közgyűlés egyhangú akaratából egyetlen hatalmas, tiszta folyamként, egy összegben árasztja a Győri Audi ETO Kézilabda Klub kincstárába az évre szánt százmillió forintos szponzorációs aranyat. A dicső csarnomok viharait idéző, elapadt források és súlyos gazdasági terhek miatt megrendült sportszervezet e fegyverrel védekezhet a veszedelem ellen, hogy megőrizze méltóságát a bajnoki küzdelmek végtelen mezőjén. Pintér Bence vezér szavai szerint a csapat a város élő emlékezete és dicsősége, amelynek sorsa összefonódott a várfalak hírnevével, így a 2006 és 2026 között nyújtott 3,6 millió forintos támogatás szövedéke most újabb aranyszállal gazdagodik. Az ajándék szigorú próbája azonban az, hogy a bajnokcsapatnak végig kell járnia a küzdelmek ösvényét, teljesítenie kell minden kötelező ütközetet, és hűen kell szolgálnia a város hírnevét."
+        },
+        "reito": {
+          "title": "Százmilliós mentőöv a kéziseknek: Győrben előrehozzák a kasszanyitást",
+          "body": "A Győri Audi ETO Kézilabda Klub és a győri városi közgyűlés asztalán eldőlt a sors: a testület egyhangúlag rábólintott, hogy a klub számlájára még januárban egyetlen kövér összegben megérkezzen az éves, százmillió forintos szponzorációs pénz. A bevételi terveikben zátonyra futott, likviditási gondokkal küzdő kézilabdázók így levegőhöz juthatnak, feltéve, hogy tisztességesen lefutják a kötelező köreiket a bajnokságban, és teljesítik a vállalt marketing- és szponzorfeladataikat. A belföldi sportélet ezen fejezete szorosan összefonódik a várossal, hiszen a helyi önkormányzat 2006 és 2026 között 3,6 millió forinttal egyengette a csapat útját. A pénzügyi manővereket ráadásul a turisták sem ússzák meg szárazon: január 1-jétől a vendégéjszakánkénti idegenforgalmi adó 450 forintról ugrik fel 650 forintra, miközben az önkormányzat már készíti is elő a Győri Turisztikai Nonprofit Kft."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -2494,9 +2533,22 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "e56e18c7855efe27384bada4ccba717bc6d358f8f19a976ced007c265b87d58a",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Puzsér Róbert szembesítette G. Fodor Gábort az Orbán-kormány elmúlt 16 évének vitatott ügyeivel szerdán a Sznobjektív című műsor élő felvételén az UP Rendezvénytéren. A három és fél órás vitában a publicista a média legyalulásától a refeudalizációig sorolta a kritikus pontokat, mire GFG elismerte többek között Bayer Zsolt tusványosi kijelentéseinek, a kormányinfókról való kitiltásoknak és a női magazinok lebecsülésének hibáját. Az esemény a hazai közéleti viták sorába illeszkedik, ahol a kormánypárti ideológus és a kritikus publicista nyilvánosan csapott össze."
+        },
+        "tolkien": {
+          "title": "A Sznobjektív ítélőszéke és a technokrácia árnyai",
+          "body": "Az UP Rendezvénytér falai között, a hosszan kígyózó órák árnyékában Puzsér Róbert emelte magasra a számonkérés pallosát G. Fodor Gábor felett. A harminc esztendő szovjet gyökereiből és a hatalom szürke logikájából táplálkozó ideológus konokul védelmezte a hatalom bástyáit, miközben a nézők gyűrűjében a nyilvános kínvallatás tüze égette. Nem bűnöket, csupán árnyékos hibákat vallott be a viharos küzdelemben, elismerve a kitiltott sajtó és a tusványosi szavak keserű tévedéseit."
+        },
+        "reito": {
+          "title": "Három és fél óra purgatórium: GFG a Sznobjektív célkeresztjében",
+          "body": "Szerdán az UP Rendezvénytér csurig telt nézőtere előtt Puzsér Róbert nem kímélte G. Fodor Gábort, amikor három és fél órán át sorolta neki az elmúlt tizenhat év hazai anomáliáit. Az orbánista ideológus hősiesen tartotta a frontot a lakossági fórum hangulatában, miközben kiderült, hogy ő bizony bűnöket nem, csak hibákat ismer el – például Tusványost, a kormányinfós kitiltásokat vagy a női magazinok alulbecslését. A publicista kemény pofonokat osztott a média legyalulásától a refeudalizációig, a vendég pedig állta a sarat a nyilvános pódiumon."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -2508,9 +2560,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/11/WzZ9ccHRdfjJtsRPN5eKHqMZcmRalAmlAyY71IPkxN8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNi9kMThjOWM0MmY3YzEwYjgwNjNmN2Y3ZjAzNzlhYjM4NDFkOWE2NGViNTE0OTIzODhhMzI2MTkxZDYzMmI5ZjQw.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "41bb11d1f53e14f2bac89c1bcc19ecb4564d5ac62f6dc62e26e689d36980f8e5",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A 86 éves Gojko Mitić, a klasszikus Winnetou-filmek és a keletnémet DEFA stúdió indiánfilmjeinek egykori sztárja szerepet kapott a Heart of Aldoria című fantasyfilmben, amelyet 2027-ben mutatják be a mozikban. A filmben A Gyűrűk Ura-filmek Gimlijét alakító és a Sliders-sorozatban is feltűnő John Rhys-Davies is szerepel. A színész, aki évek óta nem vállalt munkát és Berlinben él, ezzel a visszatéréssel szakítja meg a visszavonulását. A Karl May-fesztiválokon korábban tizenöt nyáron át Winnetout alakító Mitić a tervek szerint nem fordít végleg hátat a filmezésnek."
+        },
+        "tolkien": {
+          "title": "A keleti harcos visszatérése",
+          "body": "A nyolcvanhatodik telét taposó Gojko Mitić, aki egykor a keleti vadon hősletéért és a Winnetou-filmek filmvásznaiért küzdött, új utakra lép a Heart of Aldoria című epikus fantasyfilmben, amelyet az ezred utáni harmadik esztendőben, 2027-ben tárnak a nép elé. Az idős vándor, ki éveken át pihenőt tartott berlini otthonában, a fagyos vizek edzett úszója, most újra felölti a mesék köntösét. A regényes úton nem akárki kíséri: a messze földön ismert, a Gyűrűk Ura krónikáiból és a Sliders krónikáiból megismert John Rhys-Davies is osztozik a szerepben. A vértezett lelkű művész, aki egykor a Karl May-fesztiválok színpadain ezer vihart élt át, most a filmvászon tüzében éled újjá."
+        },
+        "reito": {
+          "title": "A jégtörő indián főnök legújabb dobása",
+          "body": "A 86 éves Gojko Mitić, akit a nép egykor a keletnémet DEFA stúdió westernjeiből és a Karl May-fesztiválok ezer előadásából ismert, megunta a nyugdíjas punnyadást, és bejelentkezett a Heart of Aldoria című fantasyfilmbe, amely 2027-ben robban be a filmvászonra. A Berlinben párjával, Judithtal élő, télen a jeget saját kezűleg feltörő és rendszeresen úszó egykori indiánfőnök ezzel a húzással véget vet az évek óta tartó színészi szünetének. A filmben ráadásul nem akárkivel osztozik a stáblistán: ott lesz a produkcióban a Gyűrűk Ura Gimlije, John Rhys-Davies is, aki a Sliders sorozatból is ismerős lehet. Így aztán a nyugdíjas éveit a természetben töltő veterán sztár visszatérése aligha nevezhető csendes pihenőnek."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -2522,8 +2587,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261127/1795797883-temp-5gebvs4q4s4e6lajocp_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c967d1165d84deb4e6d5835de07971d6c67a7c34e080088a2ff9738a13295b1b",
       "relatedStories": [
         {
           "source": "HVG",
@@ -2556,7 +2621,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A novemberi EU-csúcson az állam- és kormányfők csütörtöki ülésén érdemben semmiről sem döntöttek a fő témáról, a 2028–2034-es hétéves költségvetésről, sőt az álláspontok még távolabb kerültek egymástól. A kétnaposra tervezett csúcs végül egynapos lett, és António Costa kisebb csoportokban tartott egyeztetéseit a nettó befizetők bojkottálták, a zárókövetkeztetéseket pedig több vezető, köztük Magyar Péter is elutasította. A költségvetési vitában a nettó befizető „fukarok” csoportja (7 ország) a főösszeg csökkentését szorgalmazza, míg a Kohézió Barátai (19 ország) a hagyományos politikákat, így a mezőgazdaságot és a felzárkóztatást védenék. Az egyetlen hivatalos eredményként csütörtök délelőtt új elnököt, Pablo Hernández de Cost jelöltek az Európai Központi Bank élére a 2027."
+        },
+        "tolkien": {
+          "title": "A Hét Esztendő Kincsének Veszélyes Útja",
+          "body": "Így futott zátonyra a novemberi napon az EU királyainak és vezéreinek nagytanácsa, hol a hét esztendőre vetett Kincstár dolgában egyetlen igaz szó sem született. António Costa, a Tanács főembere hiába hívta egybe a fejedelmeket kis gyűrűkbe, a gazdag északi uraik haraggal fordultak el, s a kerekasztal végére mélyebb sötétség borult, mint reggel vala. Hét szigorú uraság állja útját a bőségnek, kik a befizetett aranyakat féltik, míg tizenkilencen a felzárkóztatás és a mezőgazdaság régi földjeit védelmezik. Egyetlen gyümölcse termett e napnak: Pablo Hernández de Cost jelölék meg az Európai Bank trónjára, hogy nyolc esztendőn át őrizze a pénz vizeit a távozó Christine Lagarde után."
+        },
+        "reito": {
+          "title": "A milliárdos büdzsé esete a bojkottáló urakkal",
+          "body": "A csütörtöki uniós csúcson az állam- és kormányfők bravúrosan elérték, hogy a fő témáról, a 2028–2034-es hétéves költségvetésről érdemben semmit se döntsenek, sőt a résztvevők a nap végére jobban utálták egymást, mint reggel. António Costa kisebb csoportokra bontotta a mezőnyt, mire a nettó befizető fukarok megunták a szeletelést, és be se mentek a különórára. Az egyetlen kézzelfogható trófea egy bankelnöki poszt lett: Pablo Hernández de Cos kapta meg az Európai Központi Bank vezetését a lemondó Christine Lagarde helyére, nyolc évre szóló bérlettel. December 17-én pedig jön a ráadás, ahol a felek a karácsonyi bejgli árnyékában próbálnak majd dűlőre jutni a milliárdokról."
+        }
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -2568,8 +2646,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "ad6ff1a1d953b2716668a9b34e91ad88440cf2cb8d10eb8e9d184bb29f1c49d6",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -2602,7 +2680,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Los Angeles Lakers pénteken bejelentette, hogy a San Antonio Spurs elleni NBA-kupa-mérkőzés előtt a G League-ben szereplő Coachella Valley Lakershez irányította Bronny Jamest. A harmadik NBA-idényét tőlem függetlenül, de a kaliforniaiak sikeres szezonkezdése, valamint Luka Dončić, Austin Reaves, Quentin Grimes és Collin Sexton jelenléte miatt eddig kevés lehetőséget kapó 22 éves hátvéd a fiókcsapatban szerezhet több játékpercet. A fejlesztőligában, amelynek csapata korábban South Bay Lakers néven működött és az Acrisure Arenába költözött, James korábban, november 6-án a Salt Lake City Stars elleni 104–98-as győzelem során közel 30 perc alatt 22 pontot, öt lepattanót és hét gólpasszt jegyzett. A Coachella Valley következő két mérkőzését november 29-én és december 3-án játssza, a 2024-ben négyéves, 7,9 millió dollár értékű újoncszerződést kötött, utolsó évben klubopciós megállapodással rendelkező játékos pedig szükség esetén visszahívható az NBA-keretbe."
+        },
+        "tolkien": {
+          "title": "A Kakas-völgy ösvényein: Bronny James új harcai",
+          "body": "A Los Angeles Lakers vezkara pénteken, a San Antonio Spurs elleni viadal előestéjén ismét a fejlesztőligás Coachella Valley Lakers csapatához irányította Bronny Jamest, miután a harmadik NBA-évét taposó ifjú harcos eddig ritkán törhetett át JJ Redick mester pajzsain. A kaliforniai seregek győzedelmes hadjárata és a hátvédmezőny erős bástyái – Luka Dončić, Austin Reaves, Quentin Grimes és Collin Sexton – között elhalványuló ifjú most az Acrisure Arena falai között, a november 29-i és december 3-i ütközetek küszöbén kereshet magának dicsőséget. A 2024-ben négyéves, 7,9 millió aranyat érő láncra vert, s a záró évben a klubúr tetszésétől függő szerződéssel bíró ifjú már november 6-án, a Salt Lake City Stars elleni 104–98-as diadalban közel harminc lélegzetvételen át huszonkét pontot, öt pajzsot és hét győzedelmes átadást kovácsolt. E távoli mezőkön edződve kell bizonyítania, hogy méltó visszatérni a fővezér, JJ Redick asztalához, miközben apja, LeBron korábbi philadelphiai távozása óta egyedül kell megvívnia a jövőjéért járó csatákat."
+        },
+        "reito": {
+          "title": "A Coachella-völgyi körút: Bronny visszatér a tanoncok közé",
+          "body": "A Los Angeles Lakers pénteken, pont a San Antonio Spurs elleni NBA-kupa-meccs árnyékában pakolta ki Bronny Jamest a G League-be, ahol a Coachella Valley Lakers csapata tárt karokkal várja a ritka játékpercek elől menekülő ifjoncot. A Luka Dončić, Austin Reaves, Quentin Grimes és Collin Sexton fémjelezte sztárparádé mellett a 22 éves hátvéd eddig csak kispadi padkát koptatott JJ Redick irányítása alatt, így most a South Bayből a Coachella-völgybe, az Acrisure Arénába költözött fiókcsapatban próbál szerencsét. A november 6-i, Salt Lake City Stars elleni 104–98-as meccsen már összehozott 30 perc alatt 22 pontot, 5 lepattanót és 7 gólpasszt, szóval a november 29-én és december 3-án esedékes újabb ütközeteken sem a kávét fogja osztogatni. A 2024-ben aláírt, négy évre szóló, 7,9 millió dolláros újonckontraktus – amelynél a 2027/28-as évre a klubnak van opciója – biztos hátteret ad ahhoz, hogy a liga névtelen katonájából újra a főcsapat rotációjának tényezője legyen."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -2614,9 +2705,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/17ad1a7c-e675-4fd2-83b4-6a483d613e17.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "fa398da76441c2c8cc53f4669a858a89f0751499e4b315db87b009a30a57753d",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Gödöllőn, a Gödöllői Üzleti Parkban épít 36 milliárd forintos beruházással gyógyszeralapanyag-gyárat a szingapúri központú, kínai Hongene Biotech, amelyhez az Orbán-kormány 7,5 milliárd forintos egyedi támogatást adott, a projektet pedig nemzetgazdasági szempontból kiemelt jelentőségűvé nyilvánították. Az üzemben évente 18 tonna gyógyszer-alapanyagot állítanának elő, ami 6008 tonna szerves oldószer felhasználásával és 4282 tonna veszélyes hulladék keletkezésével jár, ám a helyiek az előzetes egyeztetések elmaradása miatt petíciót indítottak és felfüggesztést követeltek. A belföldi botrány és a lakossági felháborodás hatására a beruházás ügyében László Endre Márton helyi tiszás országgyűlési képviselő szervezett egyeztetést a civilek, a cég, a hatástanulmányt készítő Generisk és a vízmű képviselői között. A gyár környezethasználati engedélyét februárban adta ki a Pest megyei kormányhivatal, míg a helyiek októberben szembesültek az építkezéssel, és november 28-ára tervezett demonstrációjukat végül lefújták az egyezségi kísérletek miatt."
+        },
+        "tolkien": {
+          "title": "A keleti óriás árnyéka a gödöllői mezők felett",
+          "body": "Gödöllő rögös földjén, a Gödöllői Üzleti Park kapuinál harminchat milliárd arannyal egyenértékű forintos beruházásba kezd a távoli Hongene Biotech, miután az Orbán-kormány hétmilliárd-ötszázmillió forintos királyi támogatással és nemzetgazdasági kiemelt pecséttel ruházta fel a kínai óriás gyógyszergyárának terveit. E szentélyben évente tizennyolc tonna alapanyag szüntelen munkája mellett hatezer-nyolc tonna szerves oldószer tüze emészt, és négyezer-kettőszáznyolcvannyolc tonna veszedelmes hulladék maradványa sötétíti el a vidéket, miközben a nép ajkáról fojtott moraj és több mint nyolcezer kézjegyű petíció született az elhallgatott egyezkedések miatt. Hogy a belföldi vihar elüljön, László Endre Márton helyi tiszás követ hívott össze ülést a civilek, a cég, a Generisk és a vízmű bölcsei közé, mert a Pest megyei kormányhivatal februári engedélye és az októberi építkezés zaja váratlanul érte a gödöllőieket. Így a november huszonnyolcadikára, a főtérre hirdetett harsonás gyülekezést végül lefújták, mert a felek sátraiban megköttetni látszik a béke."
+        },
+        "reito": {
+          "title": "Ahol a kínai oldószercseppek és a gödöllői petíciók békét kötnek",
+          "body": "Gödöllő nyugati fertályán, a Gödöllői Üzleti Parkban a kínai Hongene Biotech épít harminchat milliárdos gyógyszergyárat, miután az Orbán-kormány kibélelte a projektet 7,5 milliárd forint állami támogatással és egy nemzetgazdasági kiemelt címmel. Az üzemben évi 18 tonna termékért cserébe 6008 tonna szerves oldószer fordul meg, és 4282 tonna veszélyes hulladék égi áldása marad hátra, ami a helyieket azonnali petíciózáris rohampózba kényszerítette a nulla darab előzetes egyeztetés miatt. A belföldi állóvizet felkavaró ügyben László Endre Márton helyi tiszás képviselő rángatta asztalhoz a civileket, a céget, a Generisk környezeti szakembereit és a vízművet, miután a Pest megyei kormányhivatal februári engedélye és az októberi építkezési robaj után a nép a főtérre vonult volna november 28-án. A tervezett tüntetést végül kifújták, mert a felek hirtelen egymásra találtak a tárgyalóasztalnál, így a több mint nyolcezer aláíró papírjai ellenére békésebb mederbe terelődött a gyógyszeripari invázió."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -2628,8 +2732,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/11/c-OUTGIttjFcqAbnlKXZvbekxpqEgFfoaY7aGbqgaOs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNy84OTdhODAyNzVlYWM5MjEyZWMyMTEyYTUwOTFkZWFjZDdhMjRlMGM1NWRiZWI1MzIxNjM0MTc3NmU5OGY1YWRl.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c9f597681a4f8780126f618b96df69370012bb76cfbc0576894105aa6e1c9d43",
       "relatedStories": [
         {
           "source": "HVG",
@@ -2658,7 +2762,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Oroszországban a Sber banki és technológiai vállalatcsoport GigaChat modelljének felhasználásával, valamint nyelvészek, mérnökök és történészek részvételével készítették el a Holt lelkek: Újjászületés című könyvet, amely Nyikolaj Gogol Holt lelkek című regénye elveszett második kötetének új változata. A technológia alkalmazása a művészi oldalon és a cselekmény kidolgozásában sikeresnek bizonyult az olvasói érdeklődés közepette, így a GigaChat és az alkotócsapat ezen technológiai fejlesztése a mesterséges intelligencia alapú irodalmi kísérletek új fejezetét nyitotta meg. Az 1852-ben elhunyt író eredeti, három tervezett kötetéből csak az első maradt fenn teljesen, mivel Gogol halála előtt elégette a kézirat egy részét, így a projekt célja annak vizsgálata volt, hogy a rendszer képes-e visszaadni egy klasszikus szerző stílusát és szellemiségét. A munkát irányító Vlagyiszlav Otrosenko szerint a rendszernek mintegy négy hónapra volt szüksége a hiteles irodalmi stílus kialakításához, ugyanakkor Artyom Nyikityin Gogol-kutató és más irodalmi szakértők kétségeiket fejezték ki a hitelességgel kapcsolatban az író korábbi munkássága és a főszereplő, Csicsikov meg nem írt erkölcsi megújulása miatt."
+        },
+        "tolkien": {
+          "title": "Az elhamvadt tekercsek árnyéka és a gép ébredő szava",
+          "body": "Az orosz földön a Sber technológiai óriás GigaChat nevű mesterséges intelligenciája élesztette újjá Nyikolaj Gogol elveszett művét, megalkotva a Holt lelkek: Újjászületés című könyvet, hogy általa a technológiai fejlesztések vihara érje el a klasszikus irodalom birodalmát. A rendszernek mintegy négy holdtöltére, azaz négy hónapra volt szüksége ahhoz, hogy nyelvészek, mérnökök és történészek gyűrűjében a múlt hamvaiból kihámozza a hitelesnek ható irodalmi stílust. Mikor az író 1852-es halála előtt tűzre vetette a kéziratokat, a Holt lelkek három tervezett kötetéből csak az első maradt fenn, ám most a gép próbálja megidézni a holtak lelkének és Csicsikov sorsának titkait. E sötét humorú és szatirikus világban a művészi cselekmény szövése széles olvasói érdeklődést szült, míg a bölcsek és kutatók, mint Artyom Nyikityin, kétes szemmel tekintenek e bűvös mesterség gyümölcsére."
+        },
+        "reito": {
+          "title": "Holt lelkek a vezérlőpulton: így vizsgázott a GigaChat a klasszikusok puskás tételén",
+          "body": "Oroszországban a Sber technológiai csapatának GigaChat modellje és egy mérnökökből, nyelvészekből meg történészekből álló stáb hozta tető alá a Holt lelkek: Újjászületés című kötetet, amely Nyikolaj Gogol elveszett második felvonásának pótlására vállalkozott a technológiai fejlesztések frontján. A rendszer négy hónap alatt kikeverte a művészi stílust, ám a kutatók máris a fejüket fogják, mondván: a holt lelkekkel üzletelő Csicsikov morális kanyarait nem lehet csak úgy gépiesíteni. Gogol 1852-es halála előtt a kandallónak adta a kézirat egy részét, így a maradék egyetlen kötet dacára most a mesterséges intelligencia próbálja megúszni a bukást a világirodalom legszigorúbb tanárai előtt. Az olvasóközönség mindenesetre kíváncsisan veti rá magát a digitális pátoszra, miközben a szakértők továbbra is szkeptikusan figyelik, ahogy a vezérlőpult megírja azt, amire Gogolnak már nem maradt ideje."
+        }
+      }
     }
   ],
   "scheduledAt": "2026-11-28T16:00:00+01:00",
