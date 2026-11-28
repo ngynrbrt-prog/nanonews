@@ -3679,10 +3679,34 @@
         "premier"
       ],
       "image": "",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 4
-      }
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Szoboszlai napjaink legjobb szabadrúgáslövője; egy történet véget ért Dunaújvárosban",
+        "url": "https://nemzetisport.hu/napilap/2026/11/szoboszlai-napjaink-legjobb-szabadrugaslovoje-egy-tortenet-veget-ert-dunaujvarosban",
+        "published": "Sat, 28 Nov 2026 22:55:00 +0000",
+        "categories": [
+          "premier"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "59a080a4ea77d805a0a139e2d3f30e4496c4d4cfb4db8fc87c741d0e045d7295",
+        "variants": {
+          "original": {
+            "body": "A StatMuse adatai szerint Szoboszlai Dominik, a Liverpool magyar középpályása szerezte a legtöbb közvetlen szabadrúgásgólt (5) a 2024–2025-ös idénytől a 2026–2027-es idény jelenlegi állásáig az angol Premier League-ben, valamint az öt európai topligát tekintve is. Ez a teljesítmény kiemelkedik abban a labdarúgási környezetben, ahol a közvetlen szabadrúgásgólok ritkává váltak, hiszen például az idei világbajnokságon a 308 gólból csupán hat született így, ami a találatok 1.95 százaléka. A Premier League-ben és az európai topligákban uralkodó gólszerzési statisztikák élén álló magyar játékos kiemelt szerepet visz ebben a műfajban. A hír további részletei más sportágakat és csapatokat is érintenek."
+          },
+          "tolkien": {
+            "title": "A holt labdák királya és a dunaújvárosi csarnok kihunyó fényei",
+            "body": "A zöld gyepszőnyegek hatalmas csatáiban, hol a Premier League porondján a hálók vitorláit duzzasztják a lövések, Szoboszlai Dominik, a Liverpool magyar vezére emelkedik fel mint a közvetlen szabadrúgások koronázatlan uralkodója. A StatMuse krónikái szerint a 2024–2025-ös idénytől a 2026–2027-es idény jelenlegi állásáig öt találatot aratott e haldokló műfajban, túlszárnyalva az öt európai topliga bajnokait is, miközben a nagy világtornákon e gólok aránya elenyésző, csupán 1.95 százalék. Ezzel szemben Dunaújváros falai között sötét árnyak borultak a csarnokra, miután november 27-én, pénteken a korábbi vezetők kezdeményezésére elindult a felszámolási eljárás, a szövetség pedig a sporttörvény alapján kizárta a klubot. A kézilabdázók ifjú serege számára csupán egy pislákoló reménysugár maradt, miközben Sveda Marcell, az MKSZ igazgatója az M4 Sportnak nyilatkozva vizsgálja a fiatalok versenyeztetésének és integrálásának útjait."
+          },
+          "reito": {
+            "title": "Szoboszlai szabadrúgás-aranya és a dunaújvárosi villanyóra lekapcsolása",
+            "body": "Az angol Premier League mezőnyében és az öt európai topligában Szoboszlai Dominik, a Liverpool magyar középpályása osztja a pofonokat pontrúgásokból, miután a StatMuse adatai alapján a 2024–2025-ös idénytől a 2026–2027-es idény jelenlegi állásáig ötször talált be közvetlen szabadrúgásból. Ezzel szemben a globális focipályákon ez a műfaj éppen nyugdíjba vonul, amit az idei világbajnokság 308 góljából összesen hat darab szabadrúgás – azaz a találatok 1.95 százaléka – híven igazol. Eközben Dunaújvárosban november 27-én, pénteken egy másik történetnek is pont került a végére: a klub korábbi vezetői által kezdeményezett felszámolási eljárás nyomán a szakszövetség a sporttörvény előírásai miatt kizárta a klubot, a csarnokban pedig lekapcsolták az áramot. A sötétben maradt fiatal kézilabdázók megmentéséért Sveda Marcell, az MKSZ versenyszervezési és monitoringigazgatója az M4 Sportnak elmondta, hogy vizsgálják a játékosok aktuális idénybe történő integrálásának lehetőségeit."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -3873,7 +3897,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
