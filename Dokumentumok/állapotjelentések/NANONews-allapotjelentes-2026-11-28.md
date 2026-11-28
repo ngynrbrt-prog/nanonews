@@ -1054,3 +1054,61 @@ A mérési időszak budapesti idő szerint 2026-11-28 16:44:38 és 2026-11-28 21
 Az RSS-adatok utolsó elérhető mentése 2026-11-28 20:38:09. Az ezután esetleg begyűjtött vagy elkészült, még nem rögzített adatok ismeretlenek. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 témába illő rekordnál fordult elő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/cb104950f8d2f2af83dd5fc6ac088a05e9a23c78) · [Kiadás állapota](https://github.com/ngynrbrt-prog/nanonews/commit/cb104950f8d2f2af83dd5fc6ac088a05e9a23c78)
 
 Mentés indítása budapesti idő szerint 2026-11-28 21:38:28.
+
+## 22:00
+
+Mérési időszak 2026-11-28 16:44:38–2026-11-28 22:00. Mentés indítása 22:05:29. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/f11ca5b0f1cef313ad456cbe367aef445d318c0d) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/810e2eed79c97ca4fa6bce7bd63bf88198d26f9b/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 15 | 4 | 0 | 4 | 4 | 4 | 4 | 100,0% | 0 |
+| HVG | 14 | 5 | 1 | 5 | 5 | 5 | 5 | 100,0% | 0 |
+| Nemzeti Sport | 30 | 6 | 2 | 6 | 6 | 6 | 6 | 100,0% | 0 |
+| NBAnews.hu | 3 | 3 | 2 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| 444.hu | 5 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| Portfolio.hu | 14 | 6 | 0 | 6 | 6 | 6 | 6 | 100,0% | 0 |
+| Origo.hu | 39 | 4 | 0 | 4 | 4 | 4 | 4 | 100,0% | 0 |
+| Mafab | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| A Hetedik Sor Közepe | 1 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| BringaSport | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| Összesen | 121 | 28 | 5 | 28 | 28 | 28 | 28 | 100,0% | 0 |
+
+A határig el nem mentett feldolgozás állapota ismeretlen. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 rovatba sorolható jelöltnél.
+
+### A következő kiadás adatállapota
+
+A következő hivatalos kiadás tervezett ideje **2026-11-29 05:00**. A mentés előzetes állapota **28 rovatba illő cikk**, közülük **28** mindhárom stílussal és **5** Commons-képpel. A kiadásig frissebb mentés érkezhet. Az utolsó RSS-gyűjtés **21:25:45**, az RSS-forráscommit ideje **21:26:13**, a gyűjtés kora **34 perc 14 másodperc**.
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 0 |
+| Bayern München | 1 |
+| Manchester United | 2 |
+| Como | 0 |
+| Premier League | 1 |
+| Bajnokok ligája | 0 |
+| F1 | 4 |
+| NBA | 3 |
+| NFL | 0 |
+| Seattle Seahawks | 0 |
+| Kerékpár | 0 |
+| Darts | 0 |
+| Sportgazdaság | 0 |
+| Téli sportok | 1 |
+| Környezetvédelem | 0 |
+| Filmek | 1 |
+| Ingatlan | 0 |
+| Technológia / Fejlesztések | 1 |
+| Tenisz | 0 |
+| Belföldi parlament | 2 |
+| Belföld | 12 |
+| Külföld | 5 |
+| Belföldi tőzsde | 0 |
+| Külföldi tőzsde | 0 |
+| Tőzsde | 0 |
+
+**Összesen 28 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
