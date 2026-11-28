@@ -668,7 +668,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -858,7 +862,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1028,7 +1036,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Origo.hu",
@@ -1231,7 +1243,17 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Manchester_United_v_Hull_City%2C_January_2017_%2819%29.JPG/960px-Manchester_United_v_Hull_City%2C_January_2017_%2819%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Hull_City,_January_2017_(19).JPG",
+        "author": "Ardfern",
+        "credit": "Own work",
+        "title": "Manchester United v Hull City, January 2017 (19).JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 4
+      }
     },
     {
       "source": "HVG",
@@ -1308,7 +1330,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -1439,7 +1465,58 @@
       "categories": [
         "man-united"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d96cea45-f754-4410-80e2-b217b19737dc.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d96cea45-f754-4410-80e2-b217b19737dc.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Pochettino második bajnoki meccsén is 4:0-ra kapott ki a Manchester United",
+        "url": "https://hvg.hu/sport/20261128_pochettino-masodik-bajnoki-meccsen-is-4-0-ra-kapott-ki-a-manchester-united",
+        "published": "Sat, 28 Nov 2026 17:28:41 Z",
+        "categories": [
+          "man-united"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d96cea45-f754-4410-80e2-b217b19737dc.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/elet/20261128_en-jatszom-rockyt-kritika-stallone-farrelly",
+          "https://hvg.hu/elet/20261128_koszonetnyilvanitas-mezokovesdi-vonatbalesetben-elhunyt-lany-szulei",
+          "https://hvg.hu/itthon/20261128_hegyi-zsolt-vezerigazgato-mav-mezokovesdi-baleset",
+          "https://hvg.hu/itthon/20261128_retvari-bencet-valasztottak-a-kdnp-elnokeve",
+          "https://hvg.hu/itthon/20261128_semjen-zsolt-mini-galeria",
+          "https://hvg.hu/itthon/20261128_sesztak-milliard-megtalalas-video-rendezoi-valtozat",
+          "https://hvg.hu/kultura/20261128_cserhalmi-gyorgy-nagy-ervin-penzosztas",
+          "https://hvg.hu/gazdasag/20261128_atlagfizetes-kereset-statisztika-legmagasabb-es-legalacsonyabb",
+          "https://hvg.hu/360/20261128_johan-rockstrom-inteju-sved-klima-es-fold-rendszer-kutato",
+          "https://pulzus.hvg.hu/egeszseg/20261128_futas-taplalkozas-feherje-szenhidrat",
+          "https://hvg.hu/vilag/20261128_eszak-korea-es-oroszorszag-epp-megszilarditotta-a-bajtarsi-testveriseget-baratsagot-es-szovetseget",
+          "https://hvg.hu/vilag/20261128_konkret-ugyek-egyuttmukodes-afd-szelsobal-bsw-moszkva-megegyezes",
+          "https://hvg.hu/gazdasag/20261128_kecskemet-egyetem-alapitvany-10-ugylet-szamvevoszek",
+          "https://hvg.hu/360/20261128_hvg-mohacs-isten-buntetese-nemzethalal-trianon-kolcsey-petofi-ady-szechenyi-istvan",
+          "https://hvg.hu/360/20261128_siro-tisza-kepviselo-goroghne-bocskai-eva-parlament-siras-fidesz",
+          "https://hvg.hu/elet/20261128_gajdos-laszlo-hodok",
+          "https://hvg.hu/360/20261128_hvg-annie-ernaux-nove-dermedve-konyv-csaladi-munkamegosztas-lazado-szellem-noi-szerepek",
+          "https://pulzus.hvg.hu/egeszseg/20261128_csiklo-klitorisz-anatomia-kutatas-noi-test-tudomany",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "3e59d7a93f24297947d86fbfa0422d0866f8640dcb7c12471b69dcdea96e1577",
+        "variants": {
+          "original": {
+            "body": "Mauricio Pochettino vezetőedző harmadik meccsén is nyeretlen maradt a Manchester Uniteddel, miután a csapat 4-0-ra kikapott a bajnokságban. A tíz kör óta nyeretlen, kieső helyen álló Vörös Ördögök a Premier League-ben egyedüliként állnak egyetlen sikerrel, 27 kapott góljuk pedig holtversenyben a legtöbb a mezőnyben. Pochettino debütálásakor szintén 4-0-ra maradt alul a Liverpoollal szemben, hétközben pedig 2-2-es döntetlent játszott a Sporting Lisboával."
+          },
+          "tolkien": {
+            "title": "A Vörös Ördögök sötét napjai és az argentin mester nyeretlen ösvényei",
+            "body": "A tíz elátkozott kör óta nyeretlen, mélyen a kieső helyek homályában veszteglő Manchester United élén Mauricio Pochettino vezetőedző harmadik csatáját is győzelem nélkül vívta meg, miközben fiai 4-0 arányú vereséget szenvedtek a bajnokság mezőnyében. E gyászos kimenetelű nap nyomán a Vörös Ördögök birodalma egyedüliként árválkodik egyetlen dicsőséges ütközettel a Premier League porondján, huszonhét kapott góljuk pedig a legsötétebb veszedelmekkel osztozik a bajnokok viadalában. Az argentin hadvezér első próbája is 4-0-s zivatarban ért véget a Szoboszlai Dominiket és Kerkez Milost számláló Liverpool serege előtt, míg hétköznap a portugál Sporting Lisbon harcosaival iktattak ki egy küzdelmes, 2-2-es döntetlent."
+          },
+          "reito": {
+            "title": "Négygólos pofonok és nyeretlen vágta: Pochettino újabb fejezete Manchesterben",
+            "body": "A tíz forduló óta győzelmet hírből sem halló, kiesőzónás Manchester United kispadján Mauricio Pochettino vezetőedző harmadik próbálkozásra is hozta a nyeretlen formáját, miután csapata sima 4-0-s vereséggel zárta a bajnoki meccset. Ezzel az eredménnyel a Vörös Ördögök lettek a Premier League egyetlen olyan alakulatai, amelyek mindössze egyetlen sikert tudnak felmutatni, a 27 kapott góljuk pedig holtversenyben a legvaskosabb mutató a mezőnyben. Pochettino debütálásakor ugyanezzel a csinos, 4-0-s eredménnyel kapott ki a Szoboszlai Dominiket és Kerkez Milost soraiban tudó Liverpooltól, míg a hétköznapon egy 2-2-es békés döntetlent hozott össze a Sporting Lisbon ellen a Bajnokok Ligájában."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -1504,7 +1581,11 @@
       "categories": [
         "f1"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/aCtOwdU7FmkzZkEaXcIXvDDBYBNMToOWfkSgKsXYejY/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2FiMjcyYjhlODY1MjQ5NzBiN2Q0M2RmOWVmZWEyNjY2.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/aCtOwdU7FmkzZkEaXcIXvDDBYBNMToOWfkSgKsXYejY/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2FiMjcyYjhlODY1MjQ5NzBiN2Q0M2RmOWVmZWEyNjY2.webp",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -1524,7 +1605,47 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "LeBron James újabb legendát előzött meg az NBA örökranglistáján",
+        "url": "https://nbanews.hu/lebron-james-charles-oakley-lepattano-orokranglista/",
+        "published": "Sat, 28 Nov 2026 17:33:40 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/player/lebron-james-lcwfglqens/",
+          "https://nbanews.hu/basketball/team/philadelphia-76ers-37u1ow755/",
+          "https://nbanews.hu/basketball/game/philadelphia-76ers-indiana-pacers-c7hfmpbi6zt/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://www.landofbasketball.com/all_time_leaders/rebounds_total_career_season.htm",
+          "https://nbanews.hu/wp-content/uploads/2026/11/Kepernyokep-2026-11-28-173528.png",
+          "https://nbanews.hu/wp-content/uploads/2026/11/Kepernyokep-2026-11-28-173539.png",
+          "https://nbanews.hu/stephen-curry-serulese-visszateres-golden-state-warriors/",
+          "https://nbanews.hu/szerzo/takacs-marcell/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "cfb8c97e426481529a00872a27b835c7509dff02d8420922b71244b91e54d965",
+        "variants": {
+          "original": {
+            "body": "A közel 42. születésnapjához járó LeBron James, a Philadelphia 76ers klasszisa az Indiana Pacers otthonában megrendezett mérkőzésen megelőzte Charles Oakley-t az NBA történetének legeredményesebb lepattanózói között, miközben csapata 111–87-es győzelemmel biztosította továbbjutását az NBA-kupában. A 21 ponttal és 7 lepattanóval záró James immár 12.206 lepattanónál jár, amivel az örökranglista 22. helyére lépett elő."
+          },
+          "tolkien": {
+            "title": "A palánkok ura: újabb legendás évgyűrű LeBron James krónikájában",
+            "body": "A mindössze negyvenkettedik tele felé tartó LeBron James, a Philadelphia 76ers bajnoka az Indiana Pacers birodalmában írt új fejezetet a kosárlabda örök könyvébe, miközben csapata 111–87 arányú diadallal pecsételte meg sorsát az NBA-kupában. A harcos huszonegy ponttal és hét megszerzett lepattanóval gyarapította kincseit, ezzel maga mögé utasítva a New York Knicks egykori dicső alakját, Charles Oakley-t. E szent számok révén a hős 12.206 lepattanó birtokosaként a huszonkettedik helyre hágott fel a dicsőség rangsorán. A viadal viharában a csillagok állása szerint a Sixers az Atlanta Hawks otthonába nyomul tovább, míg az alapszakasz útján magyar idő szerint vasárnap hajnali 2:30-kor a Houston Rockets csarnokában esnek neki a következő ütközetnek."
+          },
+          "reito": {
+            "title": "Kosárra magyar: James megkerülte Oakley-t, a Sixers meg behúzta a kupát",
+            "body": "A negyvenkettedik iksz felé robogó LeBron James a Philadelphia 76ers színeiben kanyarodott be az Indiana Pacers otthonába, ahol egy laza 111–87-es győzelemmel és a zsebben lévő NBA-kupa továbbjutással intézte el a kötelezőt. A 21 pontig és 7 lepattanóig jutó klasszis ezzel a húzással lehagyta Charles Oakley-t a legeredményesebb lepattanózók örökranglistáján, így 12.206 gyűjtött egységgel már a 22. helyen tetszeleg. A megállíthatatlan Sixers a csoportgyőzelem után az Atlanta Hawks otthonában folytatja a kupakalandot, de előtte még magyar idő szerint vasárnap hajnali 2:30-kor letudják a Houston Rockets elleni alapszakasz-meccset is."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -1571,7 +1692,78 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/n/y/u/nyugdij-kiberbiztonsag-egyesult-kiralysag-kibertamadas-reuters-jaguar-land-rover-hackertamad-873606.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/n/y/u/nyugdij-kiberbiztonsag-egyesult-kiralysag-kibertamadas-reuters-jaguar-land-rover-hackertamad-873606.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Támadás érte az Egyesült Királyság egyik minisztériumát, nagy erőket vetettek be a hackerek ellen",
+        "url": "https://www.portfolio.hu/global/20261128/tamadas-erte-az-egyesult-kiralysag-egyik-miniszteriumat-nagy-eroket-vetettek-be-a-hackerek-ellen-879890",
+        "published": "Sat, 28 Nov 2026 18:42:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/n/y/u/nyugdij-kiberbiztonsag-egyesult-kiralysag-kibertamadas-reuters-jaguar-land-rover-hackertamad-873606.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/global/20261128/ujabb-ukran-drontamadas-ert-egy-orosz-olajfinomito-kornyeket-az-oroszok-tobb-mint-ezer-dront-semmisitettek-meg-hireink-az-orosz-ukran-haborurol-szombaton-879830",
+          "https://www.portfolio.hu/global/20261128/kesz-a-megallapodas-csucstechnologias-radarrendszereket-kap-ukrajna-879888",
+          "https://www.portfolio.hu/global/20261128/tortenelmi-fordulat-elott-europa-egyik-ellovasa-karnyujtasnyira-a-hatalomtol-a-szelsojobboldal-osszeomolhat-a-baloldali-bastya-879872",
+          "https://www.portfolio.hu/cimke/nyugdíj",
+          "https://www.portfolio.hu/cimke/kiberbiztonság",
+          "https://www.portfolio.hu/cimke/egyesült királyság",
+          "https://www.portfolio.hu/cimke/kibertámadás",
+          "https://www.portfolio.hu/cimke/Reuters",
+          "https://www.portfolio.hu/cimke/jaguar land rover",
+          "https://www.portfolio.hu/cimke/hackertámadás",
+          "https://www.portfolio.hu/cimke/adatbiztonság",
+          "https://www.portfolio.hu/cimke/brit kormány",
+          "https://www.portfolio.hu/cimke/informatikai rendszer",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261128/evtizedek-ota-nem-latott-folyamat-indult-be-dramai-sebesseggel-apadnak-a-fold-vizrendszerei-879876",
+          "https://www.portfolio.hu/global/20261128/ket-reszre-szakad-az-idojaras-magyarorszagon-879884",
+          "https://www.portfolio.hu/uzlet/20261128/durvan-tulszarnyalta-a-tavalyit-az-online-forgalom-a-black-friday-alatt-879880",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/gazdasag/20261128/kozbeszerzesek-megkeruleset-gyanitja-az-allami-szamvevoszek-a-kecskemeti-egyetemi-alapitvanynal-879882",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261128/olyan-attorest-erhetett-el-a-mesterseges-intelligencia-ami-miatt-a-teljes-penzugyi-rendszer-veszelybe-kerulhet-879868",
+          "https://www.portfolio.hu/uzlet/20261128/konnyitest-jelentett-be-az-autogyartok-szamara-az-europai-bizottsag-879878",
+          "https://www.portfolio.hu/unios-forrasok/20261128/orban-viktor-es-a-fidesz-hangos-kritikusa-volt-brusszelnek-de-hivatalosan-alig-problemaztak-von-der-leyen-dontesein-879376",
+          "https://www.portfolio.hu/unios-forrasok",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261128/varatlan-fordulat-a-feszult-tersegben-hatat-forditott-az-azsiai-szuperhatalomnak-a-paranyi-szigetorszag-879392",
+          "https://www.portfolio.hu/gazdasag/20261128/tisza-kormany-teriteken-a-vizmegtartas-haderofejlesztesi-forrasok-es-koltsegvetesi-megtakaritasok-879832",
+          "https://www.portfolio.hu/gazdasag/20261128/beszakadt-az-aszfalt-egy-busz-alatt-budapesten-879892",
+          "https://www.portfolio.hu/global/20261128/tamadas-erte-az-egyesult-kiralysag-egyik-miniszteriumat-nagy-eroket-vetettek-be-a-hackerek-ellen-879890",
+          "https://www.portfolio.hu/gazdasag/20261128/megindultak-a-hokotrok-magyarorszagon-kiderult-melyik-orszagreszben-milyen-a-hohelyzet-879886",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261121/megjott-a-legfontosabb-tablazat-a-2027-es-minimalberrol-ennyi-lesz-a-brutto-es-netto-minimalber-877878",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3038",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "315c52bcb0d8eabc6ef12e52bdfe7a34b79a45ed13b21e489e94151b44f56e30",
+        "variants": {
+          "original": {
+            "body": "Informatikai rendszereket ért támadás vizsgálatáról adott ki közleményt a brit Munka- és Nyugdíjügyi Minisztérium az Egyesült Királyságban, miután a külföldi közigazgatási tárcát külső behatolási kísérlet érte. A technikai leállás ellenére a segélyeket és a nyugdíjakat a szokásos rendben folyósítják az érintetteknek. A brit Nemzeti Kiberbiztonsági Központ és a Kormányzati Kiberkoordinációs Központ szakértői közösen dolgoznak a körülmények feltárásán. Az Egyesült Királyságban működő vállalatokat és közintézményeket az utóbbi években egyre gyakrabban érik súlyos kibertámadások, amelyek korábban a Brit Nemzeti Könyvtárat, a londoni metrót, egy egészségügyi szolgáltatót, valamint a Marks & Spencer, a Co-op és a Jaguar Land Rover vállalatokat is érintették."
+          },
+          "tolkien": {
+            "title": "A brit minisztérium rejtett bástyáit sötét árnyék ostromolja",
+            "body": "Az Egyesült Királyság Munka- és Nyugdíjügyi Minisztériumának digitális kapuit külső behatolás árnyéka érte el, miközben szakértők serege vizsgálja a birodalmat ért csapást. A tárca a brit Nemzeti Kiberbiztonsági Központtal és a Kormányzati Kiberkoordinációs Központtal vállvetve kutatja a támadás titkos ösvényeit. A technikai zivatar dacára a segélyek és a nyugdíjak folyósításának ezüstös folyamzata a megszokott rend szerint áramlik az arra várókhoz. E messzi föld roppant intézményeit és vállalatait – mint a Brit Nemzeti Könyvtár, a londoni metró, egy egészségügyi szolgáltató, valamint a Marks & Spencer, a Co-op és a Jaguar Land Rover – az elmúlt években gyakran sújtották hasonló viharok."
+          },
+          "reito": {
+            "title": "Hackerek kopogtattak a brit minisztérium ajtaján, de a nyugdíjakat nem tudják megállítani",
+            "body": "Informatikai rendszereket ért támadás zavarta meg a békét az Egyesült Királyság Munka- és Nyugdíjügyi Minisztériumánál, ahol most szakértők bogozzák a kibertámadás szálait. Sietve a helyszínre teremtek a brit Nemzeti Kiberbiztonsági Központ és a Kormányzati Kiberkoordinációs Központ kommandósai is, hogy kiderítsék, ki próbált behatolni a rendszerbe. A technikai leállás ellenére a segélyek és a nyugdíjak továbbra is pontosan érkeznek az érintettek számlájára. A briteknél a cyber-ostromok már szinte népességgé váltak, hiszen korábban a Brit Nemzeti Könyvtár, a londoni metró, egy egészségügyi szolgáltató, meg olyan nagyágyúk is kaptak már találatot, mint a Marks & Spencer, a Co-op és a Jaguar Land Rover."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1582,7 +1774,89 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukran-dron-katona-arok-haboru-fegyver-873582.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukran-dron-katona-arok-haboru-fegyver-873582.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Újabb ukrán dróntámadás ért egy orosz olajfinomító környékét, az oroszok több mint ezer drónt semmisítettek meg - Híreink az orosz-ukrán háborúról szombaton",
+        "url": "https://www.portfolio.hu/global/20261128/ujabb-ukran-drontamadas-ert-egy-orosz-olajfinomito-kornyeket-az-oroszok-tobb-mint-ezer-dront-semmisitettek-meg-hireink-az-orosz-ukran-haborurol-szombaton-879830",
+        "published": "Sat, 28 Nov 2026 18:30:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukran-dron-katona-arok-haboru-fegyver-873582.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/global/osszefoglalo/ujabb-ukran-drontamadas-ert-egy-orosz-olajfinomito-kornyeket-az-oroszok-tobb-mint-ezer-dront-semmisitettek-meg-hireink-az-orosz-ukran-haborurol-szombaton-879830",
+          "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/",
+          "https://www.portfolio.hu/global/20261128/kesz-a-megallapodas-csucstechnologias-radarrendszereket-kap-ukrajna-879888",
+          "https://www.portfolio.hu/global/20261128/kijev-melletti-telepulest-tamadtak-az-oroszok-879858",
+          "https://www.portfolio.hu/global/20261128/hatalmas-drontamadas-erte-oroszorszagot-megbenult-a-legikozlekedes-az-orosz-fovarosban-879852",
+          "https://kyivindependent.com/ukraine-reportedly-launches-massive-attack-on-moscow-oblast-with-460-drones/",
+          "https://www.portfolio.hu/global/20261128/beismerte-zelenszkij-a-szovetsegesei-tudta-nelkul-csaptak-le-az-oroszokra-egy-harmadik-orszagban-879846",
+          "https://www.portfolio.hu/global/20261128/ejszakai-dronzapor-ukrajnaban-tobb-mint-szaz-legi-eszkozt-semmisitettek-meg-879840",
+          "https://kyivindependent.com/russian-attacks-kill-10-injure-55-across-ukraine-over-past-day-as-deadly-strike-hits-chernihiv-oblast-businesses/",
+          "https://www.portfolio.hu/percrol-percre/879830/tobb-mint-ezer-ukran-dron-megsemmisiteserol-szamolt-be-az-orosz-vedelmi-tarca-1068562",
+          "https://www.portfolio.hu/percrol-percre/879830/ujabb-ukran-drontamadas-a-novosahtyinszki-olajfinomito-kornyeket-erte-talalat-szombatra-virradora-1068558",
+          "https://www.portfolio.hu/percrol-percre/879830/ujabb-ukran-drontamadas-erte-rosztov-kornyeket-szombatra-virradora-1068556",
+          "https://www.portfolio.hu/global/20261128/Élesen%20bírálta Donald Trumpot Volodimir Zelenszkij: az ukrán elnök egy pénteken sugárzott BBC-interjúban ahhoz hasonlította az amerikai elnök Putyinhoz fűződő barátságát, mintha valaki a második világháború idején Adolf Hitlert nevezte volna barátjának. Zelenszkij a Patriot-rakéták késlekedő szállítását és a Starshield műholdrendszer korlátozásait is kifogásolta, amelyek szerinte gyengítik Ukrajna légvédelmét. Az ukrán légierő közlése szerint Oroszország péntekre virradóra 155 drónt indított, ezekből 110-et fogtak el; több városból sebesültekről és civil épületekben keletkezett károkról érkeztek jelentések.",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/vlagyimir putyin",
+          "https://www.portfolio.hu/cimke/oroszország",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/volodimir zelenszkij",
+          "https://www.portfolio.hu/cimke/légvédelem",
+          "https://www.portfolio.hu/cimke/fekete-tenger",
+          "https://www.portfolio.hu/cimke/dróntámadás",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/cimke/robert brovdi",
+          "https://www.portfolio.hu/global/20261128/tortenelmi-fordulat-elott-europa-egyik-ellovasa-karnyujtasnyira-a-hatalomtol-a-szelsojobboldal-osszeomolhat-a-baloldali-bastya-879872",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261128/evtizedek-ota-nem-latott-folyamat-indult-be-dramai-sebesseggel-apadnak-a-fold-vizrendszerei-879876",
+          "https://www.portfolio.hu/global/20261128/ket-reszre-szakad-az-idojaras-magyarorszagon-879884",
+          "https://www.portfolio.hu/uzlet/20261128/durvan-tulszarnyalta-a-tavalyit-az-online-forgalom-a-black-friday-alatt-879880",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/gazdasag/20261128/kozbeszerzesek-megkeruleset-gyanitja-az-allami-szamvevoszek-a-kecskemeti-egyetemi-alapitvanynal-879882",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261128/olyan-attorest-erhetett-el-a-mesterseges-intelligencia-ami-miatt-a-teljes-penzugyi-rendszer-veszelybe-kerulhet-879868",
+          "https://www.portfolio.hu/uzlet/20261128/konnyitest-jelentett-be-az-autogyartok-szamara-az-europai-bizottsag-879878",
+          "https://www.portfolio.hu/unios-forrasok/20261128/orban-viktor-es-a-fidesz-hangos-kritikusa-volt-brusszelnek-de-hivatalosan-alig-problemaztak-von-der-leyen-dontesein-879376",
+          "https://www.portfolio.hu/unios-forrasok",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261128/varatlan-fordulat-a-feszult-tersegben-hatat-forditott-az-azsiai-szuperhatalomnak-a-paranyi-szigetorszag-879392",
+          "https://www.portfolio.hu/gazdasag/20261128/tisza-kormany-teriteken-a-vizmegtartas-haderofejlesztesi-forrasok-es-koltsegvetesi-megtakaritasok-879832",
+          "https://www.portfolio.hu/gazdasag/20261128/beszakadt-az-aszfalt-egy-busz-alatt-budapesten-879892",
+          "https://www.portfolio.hu/global/20261128/tamadas-erte-az-egyesult-kiralysag-egyik-miniszteriumat-nagy-eroket-vetettek-be-a-hackerek-ellen-879890",
+          "https://www.portfolio.hu/global/20261128/ujabb-ukran-drontamadas-ert-egy-orosz-olajfinomito-kornyeket-az-oroszok-tobb-mint-ezer-dront-semmisitettek-meg-hireink-az-orosz-ukran-haborurol-szombaton-879830",
+          "https://www.portfolio.hu/gazdasag/20261128/megindultak-a-hokotrok-magyarorszagon-kiderult-melyik-orszagreszben-milyen-a-hohelyzet-879886",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261121/megjott-a-legfontosabb-tablazat-a-2027-es-minimalberrol-ennyi-lesz-a-brutto-es-netto-minimalber-877878",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3038",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "cc1fbd41330e09288afd7a2f2f1eb6c1efa4d53c78b0d814c53f0cfbc399e142",
+        "variants": {
+          "original": {
+            "body": "Novosahtyinszk városában dróntámadás érte a novosahtyinszki olajfinomítót november 28-ára virradó éjjel, amelyet kevesebb mint egy héten belül másodszor vettek célba az ukrán erők. A csapás következtében felcsaptak a lángok a létesítmény közelében, amelynek üzemanyagtároló tartályai találatot kaptak az OSINT elemzés szerint. Az évi 7,5 millió tonna kőolaj feldolgozására képes üzemet Novosahtyinszk térségében az ukrán katonai akciók részeként érték el. A helyszínen a Külföld rovat híreihez kapcsolódóan az orosz-ukrán háború nemzetközi energetikai és ipari létesítményeit érintő dróncsapások sorozata zajlott."
+          },
+          "tolkien": {
+            "title": "A tüzes hollók árnyéka a novosahtyinszki bérceken",
+            "body": "Az éj sötét leple alatt égi szárnyasok csaptak le Novosahtyinszk kőolajban gazdag vidékére, hol a novosahtyinszki olajfinomító bástusai merednek az ég felé. Az acélmadarak tüzes csókja lángra lobbantotta a föld mélyéből nyert fekete kincset tároló edényeket, miközben a rosztovi védelem íjászai próbálták megfékezni az éji seregletet. E harc az orosz-ukrán háború fémmezőin zajlik, hol a Külföld rovat krónikái szerint a fémből formált pusztítás lángoláson és romláson keresztül formálja a birodalmak sorsát."
+          },
+          "reito": {
+            "title": "Olajos balhé a déli végeken: újra tüzelnek a drónok",
+            "body": "Nem kellett sok idő a szomszédoknak, hogy megint tiszteletüket tegyék a novosahtyinszki olajfinomító környékén, amelyet november 28-ára virradó éjjel, kevesebb mint egy héten belül máris másodszor találtak telibe. A helyiek legnagyobb ámulatára a novosahtyinszki üzemanyagtároló tartályok hirtelen fényárban úsztak a potyautas drónok rajtaütése után, miközben a helyi hatóságok épp a légvédelmi számlálást végezték. Az orosz-ukrán háború ezen fejezete a Külföld rovat asztalára gurult, ahol a fém- és olajtartályok sorsa igencsak forrónak bizonyul."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1593,7 +1867,78 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1490993088-ukran-hadsereg-ukran-fegyveres-erok-ukrajna-ukran-katona-orosz-ukran-ha-862908.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1490993088-ukran-hadsereg-ukran-fegyveres-erok-ukrajna-ukran-katona-orosz-ukran-ha-862908.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kész a megállapodás: csúcstechnológiás radarrendszereket kap Ukrajna",
+        "url": "https://www.portfolio.hu/global/20261128/kesz-a-megallapodas-csucstechnologias-radarrendszereket-kap-ukrajna-879888",
+        "published": "Sat, 28 Nov 2026 18:30:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1490993088-ukran-hadsereg-ukran-fegyveres-erok-ukrajna-ukran-katona-orosz-ukran-ha-862908.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/global/20261128/varatlan-fordulat-a-feszult-tersegben-hatat-forditott-az-azsiai-szuperhatalomnak-a-paranyi-szigetorszag-879392",
+          "https://www.portfolio.hu/global/20261128/tamadas-erte-az-egyesult-kiralysag-egyik-miniszteriumat-nagy-eroket-vetettek-be-a-hackerek-ellen-879890",
+          "https://www.portfolio.hu/global/20261128/ujabb-ukran-drontamadas-ert-egy-orosz-olajfinomito-kornyeket-az-oroszok-tobb-mint-ezer-dront-semmisitettek-meg-hireink-az-orosz-ukran-haborurol-szombaton-879830",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/radar",
+          "https://www.portfolio.hu/cimke/negyedéves gyorsjelentés",
+          "https://www.portfolio.hu/cimke/fegyverkezés",
+          "https://www.portfolio.hu/cimke/gripen",
+          "https://www.portfolio.hu/cimke/hadiipar",
+          "https://www.portfolio.hu/cimke/saab",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/cimke/ukrán haderő",
+          "https://www.portfolio.hu/cimke/vadászrepülőgép",
+          "https://www.portfolio.hu/global/20261128/tortenelmi-fordulat-elott-europa-egyik-ellovasa-karnyujtasnyira-a-hatalomtol-a-szelsojobboldal-osszeomolhat-a-baloldali-bastya-879872",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261128/evtizedek-ota-nem-latott-folyamat-indult-be-dramai-sebesseggel-apadnak-a-fold-vizrendszerei-879876",
+          "https://www.portfolio.hu/global/20261128/ket-reszre-szakad-az-idojaras-magyarorszagon-879884",
+          "https://www.portfolio.hu/uzlet/20261128/durvan-tulszarnyalta-a-tavalyit-az-online-forgalom-a-black-friday-alatt-879880",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/gazdasag/20261128/kozbeszerzesek-megkeruleset-gyanitja-az-allami-szamvevoszek-a-kecskemeti-egyetemi-alapitvanynal-879882",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261128/olyan-attorest-erhetett-el-a-mesterseges-intelligencia-ami-miatt-a-teljes-penzugyi-rendszer-veszelybe-kerulhet-879868",
+          "https://www.portfolio.hu/uzlet/20261128/konnyitest-jelentett-be-az-autogyartok-szamara-az-europai-bizottsag-879878",
+          "https://www.portfolio.hu/unios-forrasok/20261128/orban-viktor-es-a-fidesz-hangos-kritikusa-volt-brusszelnek-de-hivatalosan-alig-problemaztak-von-der-leyen-dontesein-879376",
+          "https://www.portfolio.hu/unios-forrasok",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261128/tisza-kormany-teriteken-a-vizmegtartas-haderofejlesztesi-forrasok-es-koltsegvetesi-megtakaritasok-879832",
+          "https://www.portfolio.hu/gazdasag/20261128/beszakadt-az-aszfalt-egy-busz-alatt-budapesten-879892",
+          "https://www.portfolio.hu/global/20261128/kesz-a-megallapodas-csucstechnologias-radarrendszereket-kap-ukrajna-879888",
+          "https://www.portfolio.hu/gazdasag/20261128/megindultak-a-hokotrok-magyarorszagon-kiderult-melyik-orszagreszben-milyen-a-hohelyzet-879886",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261121/megjott-a-legfontosabb-tablazat-a-2027-es-minimalberrol-ennyi-lesz-a-brutto-es-netto-minimalber-877878",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3038",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "de97cd39e9cfb9bf1a9867966a1f44e9273e590ab8ce721071b1f7b563da8c19",
+        "variants": {
+          "original": {
+            "body": "Új megállapodás született arról, hogy a svéd Saab csúcstechnológiás radarrendszereket, pontosabban mobil, háromdimenziós Giraffe 1X felderítő eszközöket szállít az ukrán haderőnek. Ez a külföldi fegyverbeszerzés szorosan illeszkedik a két fél korábbi, júniusi szerződéséhez, amelynek keretében 16 darab Gripen E típusú vadászrepülőgépet is átadnak 2029 és 2030 között, 24,6 milliárd svéd koronáért. A külföldi védelmi kiadások megugrása és az ukrajnai orosz invázió nyomán fellendülő kereslet a gyártó pénzügyi eredményein is megmutatkozott, mivel a harmadik negyedéves üzemi eredménye 1,95 milliárd svéd koronára emelkedett. Az európai hadiipari megrendelések bővülése így közvetlenül átformálja a svéd vállalat és az ukrán fegyveres erők együttműködését."
+          },
+          "tolkien": {
+            "title": "A északi fegyverkovácsok és az ukrán végeken acéllal vívott szövetség krónikája",
+            "body": "Megköttetett a frigy, melyben a svéd kovácsok műhelyéből kiinduló, mobil és háromdimenziós Giraffe 1X felderítő radarrendszerek érkeznek az ukrán haderő bástyáinak védelmére. E birodalmi szövetség égisze alatt korábban már harci szekerekről is határoztak, így 2029 és 2030 között tizenhat darab Gripen E típusú vadászrepülőgép szállíttatik át, mintegy 24,6 milliárd svéd korona ércszínű gazdagságáért. Az európai földrészt elborító viharos időkben és az orosz hadak dúlása közepette a fegyverek éhsége megnőtt, így a gyártó kincstárában a harmadik negyedév gyümölcse 1,95 milliárd svéd koronára hágott. E küldetés fémjelzi a külföldi hadszínterek fegyverkezési hullámát, mely messze földön kiterjeszti a svéd fegyverkovácsok hatalmát."
+          },
+          "reito": {
+            "title": "A zsiráf, a Gripenek meg a svéd kassza dicsőséges menete",
+            "body": "Megszületett a nagydíjas pecsét a papíron: a svéd Saab vadonatúj, mobil és háromdimenziós Giraffe 1X radarrendszerekkel szereli fel az ukrán haderőt. Nem ez az első eset, hogy a felek üzletet kötnek, hiszen júniusban már nyélbe ütöttek egy 16 darab Gripen E vadászrepülőgépről szóló, 24,6 milliárd svéd koronás pakkot is, amelynek átadását 2029 és 2030 közé lőtték be. Az európai fegyverkezési láz melegében a hadiipari cég nem kis örömére a harmadik negyedéves üzemi eredmény máris 1,95 milliárd svéd koronára hágott. Ez a külföldi megrendelési hullám látványosan megmutatja, hogyan lehet zsebre tenni a világ fegyveréhségét."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1640,7 +1985,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/11/reMhI12X5ZLnHmkICPGNn5BzJifbksycVOrBwNT1EV8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOC85Yjc3ZmM1NWQyODE1ZDZhZGFlOGQyYWRiODcxMGIyYjgxOTg1Y2VmZGU0ZjhlNTk2ODMwMWUwNzA1MWEyYTc4.jpg"
+      "image": "https://cdn.origo.hu/2026/11/reMhI12X5ZLnHmkICPGNn5BzJifbksycVOrBwNT1EV8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOC85Yjc3ZmM1NWQyODE1ZDZhZGFlOGQyYWRiODcxMGIyYjgxOTg1Y2VmZGU0ZjhlNTk2ODMwMWUwNzA1MWEyYTc4.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Orbán Viktor: Hajrá, Bence!",
+        "url": "https://www.origo.hu/belpol/2026/11/orban-viktor-hajra-bence",
+        "published": "Sat, 28 Nov 2026 17:32:22 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/11/reMhI12X5ZLnHmkICPGNn5BzJifbksycVOrBwNT1EV8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOC85Yjc3ZmM1NWQyODE1ZDZhZGFlOGQyYWRiODcxMGIyYjgxOTg1Y2VmZGU0ZjhlNTk2ODMwMWUwNzA1MWEyYTc4.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/orban-viktor-6"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1a963078732faeceacd2f6d3f1988e087db3f66bc2e12c8c62bca25fc3575f6e",
+        "variants": {
+          "original": {
+            "body": "Új elnököt választott a KDNP, miután Rétvári Bence egyedüli jelöltként a párt élére került, míg a posztról 23 év után leköszönő Semjén Zsolt új feladatot kapott a belföldi politikai életben tevékenykedő szervezetben. A tisztújítás során megválasztották az új tisztségviselőket is, így Latorcai Csaba ügyvezető alelnök maradt, Mészáros József az országos választmány elnöke és a Barankovics Alapítvány kuratóriumi elnöke lett, Vejkey Imre pedig pártügyész maradt. A küldöttek alelnöknek választották Hölvényi Györgyöt, Halmay Gábort, Molnár Pétert, Korbeák Györgyöt, Bálint Józsefet és Juhász Hajnalkát is. A belföldi politikai élet jelenlegi eseményeihez kapcsolódóan Rétvári Bence kiemelte, hogy a KDNP történelmi párt, amely eddig is részese volt a rendszerváltásnak és a szuverén Magyarország megteremtésének, és a jövőben is a közösség alázatos szolgálatára törekszik."
+          },
+          "tolkien": {
+            "title": "A Kereszténydemokrata Néppárt Ősi Trónjának Öröksége",
+            "body": "A belföldi politika birodalmában új vezért választott a KDNP, mikor Rétvári Bence lépett elő magányos jelöltként a pártelnöki székbe, míg a tisztséget huszonhárom hosszú esztendőn át viselő Semjén Zsolt új feladatok bástyájára hágott. A nemzet országútján a tisztaság és rend őrzéseként Latorcai Csaba maradt az ügyvezető alelnök, Mészáros József az országos választmány és a Barankovics Alapítvány élére került, Vejkey Imre pedig ismét a pártügyész pallosát ragadta magához. A belföldi hatalom bástyáit erősítve Hölvényi György, Halmay Gábor, Molnár Péter, Korbeák György, Bálint József és Juhász Hajnalka emelkedett alelnöki rangra a küldöttek akaratából. Az új fejedelem szavai szerint a párt nem múló délibáb, hanem a történelem viharait átvészelt szikla, amely a második világháború romjaitól a szuverén Magyarország megteremtéséig hűen szolgálja a hazai föld népét."
+          },
+          "reito": {
+            "title": "A KDNP-nél zökkenőmentesen cserélődtek a kulcsok",
+            "body": "A belföldi közélet forgatagában új elnököt avatott a KDNP, miután Rétvári Bence egyetlen futóként érkezett meg a pártelnöki célvonalhoz, míg a posztot huszonhárom évig birtokló Semjén Zsolt új feladatot kapott a sorokban. A hazai politikai asztalnál Latorcai Csaba maradt az ügyvezető alelnök, Mészáros József vette át az országos választmány és a Barankovics Alapítvány vezetését, Vejkey Imre pedig visszatért a pártügyészi íróasztalhoz. A belföldi színpadon Hölvényi György, Halmay Gábor, Molnár Péter, Korbeák György, Bálint József és Juhász Hajnalka személyében alelnökök is sorakoznak a küldöttek szavazatai nyomán. Rétvári Bence a belföldi események kereszttüzében kijelentette, hogy a párt nem egy ideiglenes divathullám, hanem túlélte a világháborút, a rendszerváltást és a szuverén Magyarország megteremtését is, az elnökséget pedig nem jutalomnak, hanem szolgálatnak tekinti."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -1660,7 +2035,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/11/jfQJ1TH_cj5_yta2mW6LkoYt9pzCt3SCJlFEidQHN-c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOC9hMzU3MmE4NGYwNTJhYmI2ZGExODliZjIyMzFhNWVjYWZjNTQ2YzFiZWFlZTQzMDU1M2NiNDQxZjNhMzI0NGNi.jpg"
+      "image": "https://cdn.origo.hu/2026/11/jfQJ1TH_cj5_yta2mW6LkoYt9pzCt3SCJlFEidQHN-c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOC9hMzU3MmE4NGYwNTJhYmI2ZGExODliZjIyMzFhNWVjYWZjNTQ2YzFiZWFlZTQzMDU1M2NiNDQxZjNhMzI0NGNi.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Üzent a Fidesz a kormánynak: „A magyar embereket kell szolgálni és nem Brüsszelt!”",
+        "url": "https://www.origo.hu/belpol/2026/11/fidesz-uzenet-kormany",
+        "published": "Sat, 28 Nov 2026 17:23:25 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/11/jfQJ1TH_cj5_yta2mW6LkoYt9pzCt3SCJlFEidQHN-c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOC9hMzU3MmE4NGYwNTJhYmI2ZGExODliZjIyMzFhNWVjYWZjNTQ2YzFiZWFlZTQzMDU1M2NiNDQxZjNhMzI0NGNi.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/kormany-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "7929d9aac45940ce4b4e6aba958f5f6018ccb3c49e8cc0934d0b73328c3978b5",
+        "variants": {
+          "original": {
+            "body": "Az Európai Bizottság kedden Strasbourgban jelentette be a Magyarországgal és Bulgáriával szembeni túlzottdeficit-eljárás szigorításának javaslatát, amit a Fidesz és a Pénzügyminisztérium is érintő hazai gazdasági viták kísérnek. A miniszterelnök vezette kormány által tervezett költségvetés és a huszonhat tervezett adóemelés miatt a Fidesz felszólította a kabinetet, hogy a brüsszeli elvárások helyett a magyar embereket szolgálja, és adócsökkentéssel védje meg a munkahelyeket. Ezzel szemben a Pénzügyminisztérium közleménye szerint a nehéz költségvetési örökség – az előző kormány által 2025-re és 2026-ra elfogadott megalapozatlan költségvetések – okozta az uniós előírások megsértését, ám a kabinet nyári átvilágítása nyomán a hiányt a GDP 8,3 százalékáról 7,5 százalékára sikerült mérsékelni. Valdis Dombrovskis gazdaságért felelős uniós biztos Strasbourgban közölte, hogy a két tagállam válaszai elégtelenek, és különösen súlyos esetnek minősülnek, ezért a bizottság már a folyó évben az eljárás szigorítását javasolja."
+          },
+          "tolkien": {
+            "title": "A brüsszeli bürokrácia árnyéka vetül a magyar rögökre",
+            "body": "Az Európai Bizottság strasbourgi trónusáról kiáltva Valdis Dombrovskis gazdasági biztos kedden Magyarország és Bulgária elleni szigorúbb ostromot, a túlzottdeficit-eljárás kíméletlen súlyosbítását hirdette meg a megroggyant fiskális falak miatt. A hazai tájakon a Fidesz viharos szózatban intette rendre a miniszterelnököt és a kormányt, követelve, hogy ne Brüsszel idegen parancsait kövessék, hanem a magyar nép szolgálatára lépjenek, és a gazdaságot megfékező adók emelése helyett adócsökkentéssel védjék a föld népének munkahelyeit. A Pénzügyminisztérium védekező pajzsként emelte fel közleményét, amely szerint a baj gyökere a mélyből fakadó nehéz örökség, hiszen az előző idők megalapozatlan költségvetései rombolták le az uniós szabályok bástyáit. Ám a hűséges minisztériumi krónika szerint az új kormány nyári átvilágítása fegyverrel – a hiány GDP 8,3 százalékáról 7,5 százalékára való mérséklésével – már megkezdte a visszavonulást a büntető szorításból."
+          },
+          "reito": {
+            "title": "Brüsszeli feketerovás és hazai adócsata",
+            "body": "Valdis Dombrovskis uniós biztos kedden a strasbourgi plenárison elintézte a nap poénját azzal, hogy Magyarország és Bulgária túlzottdeficit-eljárásának vaskos szigorítását javasolta, mivel a két ország válaszai nála a kifejezetten gyenge kategóriába estek. A hazai pályán a Fidesz azonnal betalált a kormánynak és a miniszterelnöknek, kijelentve, hogy a kabinet a brüsszeli kegyek keresése helyett végre a magyar embereket szolgálhatná ahelyett, hogy huszonhat új adóemelést szabadítana a vállalkozásokra. A Pénzügyminisztérium eközben gyorsan áttolta a forró krumplit az előző garnitúrára, megállapítva, hogy a büntetés a korábbi, megalapozatlan költségvetési örökség számlájára írható. A tárca mentegetőzése szerint a kormány nyári átvilágítása legalább szépített a statisztikán, és a hiányt a GDP 8,3 százalékáról 7,5 százalékra faragta le az elmúlt hónapok műveletei során."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
