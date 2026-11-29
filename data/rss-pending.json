@@ -246,7 +246,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Telex",
@@ -290,7 +294,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Telex",
@@ -379,7 +387,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "HVG",
@@ -439,7 +451,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "HVG",
@@ -509,7 +525,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -548,7 +568,17 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Petrovskiy_football_stadium_in_SPB.jpg/960px-Petrovskiy_football_stadium_in_SPB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Petrovskiy_football_stadium_in_SPB.jpg",
+        "author": "Alex 'Florstein' Fedorov",
+        "credit": "Own work",
+        "title": "Petrovskiy football stadium in SPB.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -559,7 +589,45 @@
       "categories": [
         "arsenal"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/dVwW0e-Yfv2dC7seOIao3r0mQDYKD5tkd31MuIjiKt4/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzY2NGEyMmZiNjZmYjQwNTc4MTM1MzNhNjA0NmM4M2Q3.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/dVwW0e-Yfv2dC7seOIao3r0mQDYKD5tkd31MuIjiKt4/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzY2NGEyMmZiNjZmYjQwNTc4MTM1MzNhNjA0NmM4M2Q3.webp",
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Soccer_Stadium_bleachers%2C_Syracuse_University.jpg/960px-Soccer_Stadium_bleachers%2C_Syracuse_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Soccer_Stadium_bleachers,_Syracuse_University.jpg",
+        "author": "Kiran891",
+        "credit": "Own work",
+        "title": "Soccer Stadium bleachers, Syracuse University.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 4
+      },
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Haaland góljára Havertz válaszolt – Arsenal– Man. City 1–1",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2026/11/premier-league-arsenal-manchester-city-4",
+        "published": "Sun, 29 Nov 2026 17:10:00 +0000",
+        "categories": [
+          "arsenal"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/dVwW0e-Yfv2dC7seOIao3r0mQDYKD5tkd31MuIjiKt4/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzY2NGEyMmZiNjZmYjQwNTc4MTM1MzNhNjA0NmM4M2Q3.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "6f7bbb243f1f0826de18950a2a523fc5476903fad8828f84c098692b58b0057e",
+        "variants": {
+          "original": {
+            "body": "Az angol Premier League 12. fordulójában az Arsenal és a Manchester City 1–1-es döntetlent játszott a londoni Emirates Stadionban, ahol az Arsenal rovat eseményeként a hazai csapatot Mikel Arteta irányította, és a gólszerzők közé Havertz, valamint Haaland került. A mérkőzés gyakorlati következménye az lett, hogy a felek igazságos osztozkodással végül egy-egy pontot szereztek a találkozón. A találkozót Brooks vezette, a kezdőcsapatokban pedig az Arsenal oldalán többek között Raya, J."
+          },
+          "tolkien": {
+            "title": "A londoni bástya és a kék vihar összecsapása",
+            "body": "Az angol Premier League tizenkettedik nagy viadalán, az Arsenal és a Manchester City fegyverforgatói mérkőztek meg az Emirates Stadion küszöbén, ahol Mikel Arteta hadanépe végül 1–1-es döntetlent aratott az Arsenal rovat krónikája szerint. E fegyverropogás és harci cselekmény nyomán mindkét nemzetség beérte a megosztott zsákmánnyal a csatatéren. A seregek sorát Brooks felügyelte, míg a hazaiak pajzsát Raya, J. Timber, Konsa, Gabriel, Calafiori, Bruno Guimares, Merino, Madueke, Ödegaard, Colisz és Havertz védte, a vendégeket pedig Donnarumma, M."
+          },
+          "reito": {
+            "title": "Gólváltás a gyepen, avagy békés osztozkodás Londonban",
+            "body": "Az angol Premier League 12. fordulójában az Arsenal és a Manchester City hozott össze egy 1–1-es döntetlent az Emirates Stadion zöld gyepén, ahol az Arsenal rovat krónikájához híven Mikel Arteta csapata sem bírt a vendégekkel. A pontos osztozkodás gyakorlati eredményeként mindkét fél elégedetten vagy éppen morogva, de egyetlen ropogós ponttal zárta a délutánt. A bírói füttyöt Brooks fújta, miközben a hazai mezőnyben Raya, J."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -649,7 +717,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -730,7 +802,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "444.hu",
@@ -830,7 +906,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -923,7 +1003,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1002,7 +1086,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Origo.hu",
@@ -1064,7 +1152,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Origo.hu",
@@ -1248,7 +1340,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261129/1795957325-temp-im440t89rnlpdlgngco_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261129/1795957325-temp-im440t89rnlpdlgngco_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Minden kijevi tudja, hogy van-e készleten elfogórakéta. Élő egyenesben derül ki, itt ilyen az orosz rulett",
+        "url": "https://telex.hu/kulfold/2026/11/29/orosz-ukran-haboru-ukrajna-kozelito-tel-lakossag-felkeszules-legvedelem-raketa-dron",
+        "published": "Sun, 29 Nov 2026 18:15:44 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261129/1795957325-temp-im440t89rnlpdlgngco_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/nyilas-gergely",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "7f75d20f3f9de87d86239f370f3c3c8b265621c7c8b1314f62a0d3d7d69f330e",
+        "variants": {
+          "original": {
+            "body": "Ukrajnában az ötödik háborús tél kezdetén a civilek – köztük kijevi lakosok és szakértők – a fronttól távolabb is rutinosan készülnek az orosz drón- és rakétatámadások okozta energiakrízisre, miközben a fővárost átszelő Dnyeper hidai és a szennyvízhálózat is rendszeres célpontokká váltak. A legégetőbb problémát a nehezebben kivédhető ballisztikus rakéták jelentik, amelyekkel szemben Kijev leginkább a nyugati szállítmányoktól függ, ám az Egyesült Államok saját készleteinek megcsappanása miatt az ígért 500 Patriot-rakéta legfeljebb 2030-ra érkezhet meg, a licenszátadás pedig november végéig nem született meg. A lakosok felkészülését inverterek beszerzése, kb. 730 ezer forintos áron, víztárazás, valamint menekülőbőröndök – iratokkal, ezer dollárral, meleg ruhával – segíthetik, míg az iskolák egy része már óvóhellyé alakított alagsorokban tart jelenléti oktatást."
+          },
+          "tolkien": {
+            "title": "A tél árnyai és az acél szárnyasai Kijev kapuinál",
+            "body": "Az ötödik fagyos évszak közeledtével az ukrajnai földek népe és Kijev lakói az égboltról lecsapó tüzes sárkányok, a drónok és rakéták viharában keresnek menedéket, miközben a Dnyeper feletti ősi átjárók is a pusztítás árnyékába borultak. A legfélelmetesebb rontás ellen, a gyorsan lecsapó ballisztikus csapások ellen a védelem falai törékenyek, mert a távoli nyugati birodalom ígért fegyverei, az ötszáz óriási Patriot-rakéta csak messze, legfeljebb 2030-ra érhetnek célba, a titkok átadása pedig késlekedik. A tornyok lakói otthonaikban inverterek tüzes szikráival, felhalmozott vizekkel és meleg ruhákat rejtő vándorbőröndökkel dacolnak a sötétséggel, miközben az iskolák mély alagsorai váltak a tudás utolsó bástyáivá a bombák éjszakájában. Az ellenállás lángja mégis erősebben ég a félelemnél, mert a nép tudja: a puszta megadás biztos halált hozna, így inkább a fegyveres dac útját járják végig a győzelemig."
+          },
+          "reito": {
+            "title": "Orosz rulett Kijevben: ha esik a rakéta, a hűtő még bírja egy napig",
+            "body": "Az ötödik háborús télet taposó Ukrajnában a kijevi civilek már olyan profizmussal készülnek az orosz drónokra, mint más a vasárnapi piacra: négy feltöltött power bank, ezer dollár a menekülőbőröndben, és ha kilövik az áramot, az 730 ezer forintos inverter még a hűtőt is életben tartja egy darabig. A feszültséget csak fokozza, hogy az amerikaiak által beígért 500 darab, darabonként kétmillió dolláros Patriot-rakéta legközelebb 2030-ra futhat be európai kasszából, a gyártási licenc átadása pedig november végéig csúszott, így a lakosoknak marad az élő egyenesben zajló orosz rulett, ahol a becsapódó vagy megsemmisülő ballisztikus rakéták számából rögtön kiderül, van-e éppen készleten elfogórakéta. Amíg a Dnyeper hidait és a szennyvízhálózatot lövik, a gyerekek a szovjet időkből maradt lövészgyakorlati óvóhelyek padjaiban tanulnak tovább, a lakásukat vesztettek pedig gyorsan digitalizált kártérítésekből próbálnak új otthont találni a megcsappant árak mellett."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1259,7 +1382,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261129/1795972309-temp-mb1a1v1nf79jbeifmhc_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261129/1795972309-temp-mb1a1v1nf79jbeifmhc_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Kármán András: Ekkora nettó minimálbér-emelésre még nem volt példa Magyarországon",
+        "url": "https://telex.hu/gazdasag/2026/11/29/minimalber-emeles-karman-andras-penzugyminiszterium",
+        "published": "Sun, 29 Nov 2026 18:12:53 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261129/1795972309-temp-mb1a1v1nf79jbeifmhc_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/csurgo-denes",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1fbab69e9430bd9b1b187286f1286851bbce8629faac0f9a1b9a6629f7f38f54",
+        "variants": {
+          "original": {
+            "body": "Kármán András pénzügyminiszter bejelentése szerint Magyarországon a belföldi minimálbér csaknem 37 ezer forinttal emelkedik jövőre, ami a minimálbéren dolgozókat, a részmunkaidőben foglalkoztatottakat és mintegy 2,5 millió munkavállalót érint a kormány, a munkáltatók és munkavállalók november 26-i megállapodása alapján. Január 1-jétől a nettó kereset 214 662 forintról 251 575 forintra nő, a havi többletjövedelmet pedig több mint 16 ezer forint munkáltatói béremelés és csaknem 21 ezer forint adócsökkentés biztosítja. A bruttó minimálbér 347 000 forintra, a garantált bérminimum pedig 396 000 forintra emelkedik a háromoldalú megegyezés értelmében. A megállapodás szerint a személyi jövedelemadó általános kulcsa 15 százalék marad, de az adójóváírás révén a minimálbéreseket 9 százalékos szja terheli, ami havonta 20 820 forint adómegtakarítást jelent."
+          },
+          "tolkien": {
+            "title": "A bérharc krónikája: Út a gyarapodás napjaihoz",
+            "body": "A belföldi hazai földeken Kármán András pénzügyminiszter hírül adta, hogy a bérfizetés történetében soha nem látott mértékű, csaknem 37 ezer ezüstforintot számláló nettó minimálbér-emelés érkezik a munkát végző nép számára. Az új esztendő első napjától e változás a minimálbéren lévőket, a részmunkaidősöket és mintegy 2,5 millió embert érint, kiknek erszénye a munkáltatók adománya és az adóterhek enyhülése révén gyarapszik. A nettó kereset 214 662 forintról 251 575 forintra duzzad, míg a bruttó minimálbér 347 000, a garantált bérminimum pedig 396 000 forintos bérhatárra hág. Az adócsökkentés pajzsa alatt a minimálbéreseket terhelő adó 9 százalékra olvad, így havonta 20 820 forint marad a munkások markában, megteremtve a bérek érdemi növekedésének és a vállalatok teherbíró képességének egyensúlyát."
+          },
+          "reito": {
+            "title": "Bérrobbanás a kanyarban: 37 ezernél is szebb a jövő",
+            "body": "Kármán András pénzügyminiszter videójából kiderült, hogy a belföldi minimálbér-emelés olyan szédületes magasságokba tör, amilyenre eddig még nem volt példa az országban. A kormány, a munkáltatók és a munkavállalók november 26-i megállapodása nyomán a minimálbéreseket, részmunkaidősöket és úgy általában 2,5 millió embert érintő változás értelmében január 1-jétől a nettó kereset 214 662 forintról 251 575 forintra ugrik. A havi többletből több mint 16 ezer forintot a cégek fizetnek, csaknem 21 ezer forintot meg az állam enged el az adójóváírás révén, ami a 15 százalékos általános szja mellett havi 20 820 forint megspórolt adót hoz a konyhára. Eközben a bruttó minimálbér 347 000 forintra, a garantált bérminimum pedig 396 000 forintra hízik, bizonyságot téve arról, hogy a bérek emelése és a vállalatok teherbíró képessége végre békésen megfér egymás mellett."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1279,7 +1433,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261129/1795970345-temp-fbvqhq6lhmv12mpkofi_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261129/1795970345-temp-fbvqhq6lhmv12mpkofi_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Megszavazták a svájciak, hogy az ország a jövőben könnyebben exportálhasson fegyvereket",
+        "url": "https://telex.hu/kulfold/2026/11/29/svajc-fegyverexport-szebalyok-enyhitese-nepszavazas",
+        "published": "Sun, 29 Nov 2026 17:40:01 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261129/1795970345-temp-fbvqhq6lhmv12mpkofi_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/weiler-vilmos",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9782e0a86b76544d5f476b00a84df6114f4196197ac2ec29c8c5f96b172f9b2c",
+        "variants": {
+          "original": {
+            "body": "A svájci szövetségi statisztikai hivatal közlése szerint a hétvégi népszavazáson a résztvevők 54,3 százaléka megszavazta az országban gyártott fegyverek exportkorlátozásainak enyhítését Svájcban. A döntés következtében 36 partnerországgal szemben enyhítik a védelmi ipari termékek továbbadásához szükséges svájci hozzájárulás megszerzésére vonatkozó kötelezettséget, miközben Ukrajnának a háborúba keveredett más országoknak történő közvetlen szállítás tilalma miatt továbbra sem adnak majd fegyvereket. A szigorú megkötések miatt korábban Németország nem adhatta tovább a Gepard légvédelmi harckocsihoz szükséges lőszereket Ukrajnának, Dánia pedig nem szállíthathatta le a Svájcban vásárolt Piranha harcjárműveket, míg az Amnesty International jogvédő szervezet arra figyelmeztetett, hogy a fegyverek háborús bűncselekményeket elkövető államokhoz is eljuthatnak."
+          },
+          "tolkien": {
+            "title": "A semlegesség páncéljának megrendülése a kantonok földjén",
+            "body": "A svájci szövetségi statisztikai hivatal hírnökei szerint a hétvégi népszavazáson a népesség 54,3 százaléka emelte pajzsát az ország vasműveiben kovácsolt fegyverek exportkorlátozásainak enyhítésére Svájcban. E végzetes határozat nyomán harminchat távoli birodalommal szemben lágyulnak meg a védelmi ipari portékák továbbadásának évezredes láncai, jóllehet Ukrajna és a háború örvényébe sodort más hadakozók felé a közvetlen fegyveráramlás kapui továbbra is zárva maradnak. A régi szigor miatt a németek nem küldhették tovább a Gepard vasvadkanok tüzes magvait, a dánok pedig fogva tartották a Svájcban vásárolt Piranha harci szekereket, míg az Amnesty International őrhelyén állói attól intettek, hogy e fegyverek bűnös kezekbe és véráztatta földekre vándorolhatnak."
+          },
+          "reito": {
+            "title": "A svájci fegyverexport esete a bürokratikus láncokkal és a nadrágszíj-lazítással",
+            "body": "A svájci szövetségi statisztikai hivatal jelentése szerint a hétvégi népszavazáson a szavazók 54,3 százaléka rábólintott a hazai gyártású fegyverek exportkorlátozásainak lazítására Svájcban, ami kapóra jön azoknak, akik eddig a bürokratikus papírok miatt ragadtak be. A friss szigor-ritkítás harminchat partnerországnál enyhíti a védelmi ipari termékek továbbadásához eddig megkövetelt svájci áldást, ám Ukrajna és a többi háborúzó fél továbbra sem kap közvetlen fegyverszállítmányokat az Alpok alól. Korábban Németország nem passzolhatta át a Gepard lőszereket, Dánia pedig a Piranha harcjárműveket a harctérre, miközben az Amnesty International arra tette a tétet, hogy a laza gyeplő miatt a fegyverek végül rossz arcokhoz is eljuthatnak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -1372,7 +1557,36 @@
         "parliament",
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Magyarországra látogat az osztrák gazdasági miniszter, hogy Kapitány Istvánnal tárgyaljon",
+        "url": "https://444.hu/2026/11/29/magyarorszagra-latogat-az-osztrak-gazdasagi-miniszter-hogy-kapitany-istvannal-targyaljon?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Sun, 29 Nov 2026 17:59:51 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "885d4ceb0cbfa3d9fc056d7abbe6e797e175a67b2816e5ffabbffaa400ba5729",
+        "variants": {
+          "original": {
+            "body": "Kedden Magyarországra látogat Wolfgang Hattmannsdorfer osztrák gazdasági miniszter és Martha Schultz, az Osztrák Gazdasági Kamara (WKÖ) elnöke, akik Kapitány István gazdasági és energetikai miniszterrel tárgyalnak majd. A delegáció 26 osztrák cég – köztük az Erste Bank, Gebrüder Weiss, OMV, Österreichische Post, Porr, RBI, Siemens Healthineers, Spar és a Vienna Insurance Group – képviselőivel december 1-jén érkezik, hogy új exportlehetőségeket és üzleti kapcsolatokat keressen. A tárgyalások eredményeként az osztrák vállalatok új piaci területekhez juthatnak az infrastruktúra, a közlekedés, az energia- és környezetvédelmi technológiák, az egészségügy, valamint a digitalizáció területén. A megbeszélések hátterében az áll, hogy Magyarország várakozása szerint az EU felszabadítja az eddig befagyasztott több mint 16 milliárd eurós – ebből mintegy 10 milliárd eurós helyreállítási alaptámogatást, valamint kohéziós, védelmi és biztonsági – uniós forrást, ami Bécs várakozása szerint tovább élénkítheti a már 7 milliárd eurót meghaladó kétoldalú exportvolument."
+          },
+          "tolkien": {
+            "title": "Az osztrák nagykövetek hada Bécs tornyaiból Magyarország mezőire lép",
+            "body": "Íme, a keddi napon Wolfgang Hattmannsdorfer osztrák gazdasági miniszter és Martha Schultz, a WKÖ méltóságos elnöke küldöttsége élén a magyar fővárosba érkezik, hogy Kapitány István gazdasági és energetikai miniszter tanácstermében egybegyűlve új kereskedelmi utakat keressenek. Huszonhat büszke osztrák nemzetség – így az Erste Bank, a Gebrüder Weiss, az OMV, az Österreichische Post, a Porr, az RBI, a Siemens Healthineers, a Spar és a Vienna Insurance Group – bajnokai kelnek útra december 1-jén, hogy e találkozón kikovácsolják a jövő gazdasági szövetségeit. E szövetség gyümölcseként az osztrák gazdaság seregei új kapukra lelhetnek az infrastruktúra, a közlekedés, az energia- és környezetvédelmi technológiák, az egészségügy, valamint a digitalizáció mezején. Mindezt az égre kelt reménység készíti elő, hogy az Unió kapui kinyílnak, és több mint 16 milliárd eurónyi – ebből 10 milliárd eurónyi helyreállítási, valamint kohéziós, védelmi és biztonsági – kincs szabadul fel Magyarország földjén, táplálva a már most is hétezer mérföldes magasságot súroló, 7 milliárd eurós exportfolyamot, mely a két országot összefonja."
+          },
+          "reito": {
+            "title": "A bécsi büfékocsik roncsaiból a magyar főváros felé robog a gazdasági nagyküldöttség",
+            "body": "Kedden ront be Magyarországra Wolfgang Hattmannsdorfer osztrák gazdasági miniszter és Martha Schultz, az Osztrák Gazdasági Kamara (WKÖ) elnöke, hogy Kapitány István gazdasági és energetikai miniszterrel egy asztalhoz ülve új üzleti vadászmezőket fedezzen fel. A huszonhat fős gazdasági kommandó – soraiban olyan nehézsúlyú céges óriásokkal, mint az Erste Bank, a Gebrüder Weiss, az OMV, az Österreichische Post, a Porr, RBI, a Siemens Healthineers, a Spar és a Vienna Insurance Group – december 1-jén veszi célba Budapestet, hogy utat törjön a portékáinak. A tárgyalások nyomán a cégek az infrastruktúra, a közlekedés, az energia- és környezetvédelmi technológiák, az egészségügy, valamint a digitalizáció frontvonalán csaphatnak le az új üzletekre. Az akciót az a pénzügyi manőver fűti, hogy Magyarország várakozása szerint az EU leemeli a lakatot a több mint 16 milliárd eurós – abból mintegy 10 milliárd eurós helyreállítási, valamint kohéziós, védelmi és biztonsági – uniós kasszán, megnyitva a pénzcsapokat az 1400 ottani leányvállalatnak és a 70 ezer dolgozónak otthont adó piac előtt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1383,7 +1597,99 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/_/m/d-mti20260729001-1-873382.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/_/m/d-mti20260729001-1-873382.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Hiába hagytuk magunk mögött a nyári krízist, a Paksi Atomerőmű azóta sem tért teljesen magához",
+        "url": "https://www.portfolio.hu/gazdasag/20261129/hiaba-hagytuk-magunk-mogott-a-nyari-krizist-a-paksi-atomeromu-azota-sem-tert-teljesen-magahoz-878546",
+        "published": "Sun, 29 Nov 2026 18:00:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/_/m/d-mti20260729001-1-873382.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/major-andras",
+          "https://www.portfolio.hu/gazdasag/osszefoglalo/hiaba-hagytuk-magunk-mogott-a-nyari-krizist-a-paksi-atomeromu-azota-sem-tert-teljesen-magahoz-878546",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/202608262_uzemiesemeny",
+          "https://www.portfolio.hu/gazdasag/20261129/nagy-pofonba-szaladhat-bele-az-ai-szektor-ha-nem-sikerul-elharitani-egy-kulcsfontossagu-akadalyt-879124",
+          "https://www.portfolio.hu/gazdasag/20261129/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/gazdasag/20261129/fordulat-az-idojarasban-kemeny-ejszakai-fagyok-es-hoszallingozas-kiseri-vegig-a-hetet-magyarorszagon-879968",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20260518_leterh",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261103_Uzemiesemeny",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20260917_uzemiesemeny",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20260920_uzemiesemeny",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20260921_uzemiesemeny",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261015_uzemiesemeny",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261021_Uzemoesemeny",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261021_Uzemiesemeny",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261037_fojav",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261101_nevleges",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261107_Uzemiesemeny",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261107_1_Uzemiesemeny",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261110_Uzemiesemeny",
+          "https://mavir.hu/web/mavir/energia-mix-eromuvi-term-prim-forr-szerinti-megoszlasa-netto",
+          "https://mavir.hu/documents/10258/358387102/Brutt%C3%B3+Energia+Termel%C3%A9s+Primer+forr%C3%A1s+szerint_2008_20260930-ig_v1_HU.pdf/42fa90e8-5d88-909e-9d8b-81a15d9b2155",
+          "https://ember-energy.org/data/electricity-data-explorer/",
+          "https://www.portfolio.hu/gazdasag/20261111/rendkivuli-dolog-tortenik-a-naperomuvekkel-magyarorszagon-875730",
+          "https://www.portfolio.hu/gazdasag/20261019/szomjazik-a-villamos-energiara-a-regio-kozel-keteves-csucson-a-magyar-aramar-870708",
+          "https://labs.hupx.hu/view/DAM_Aggregated_Trading_Data_15min_v1",
+          "https://www.portfolio.hu/gazdasag/20261112/jon-a-nagy-fordulat-a-hazai-vizek-megtartasaban-azonnali-intezkedeseket-hoztak-a-kiados-esok-utan-876026",
+          "https://www.portfolio.hu/gazdasag/20261028/kedd-ejjel-egy-lepessel-kozelebb-kerult-magyarorszag-az-amerikai-nuklearis-kepessegekhez-872454",
+          "https://www.portfolio.hu/gazdasag/20261027/megszolalt-a-roszatom-vezetoje-a-csuszasok-ellenere-folytatjak-a-paksi-beruhazas-munkalatait-872380",
+          "https://www.portfolio.hu/cimke/zöld világ",
+          "https://www.portfolio.hu/cimke/energia",
+          "https://www.portfolio.hu/cimke/atomenergia",
+          "https://www.portfolio.hu/cimke/időjárás",
+          "https://www.portfolio.hu/cimke/mavir",
+          "https://www.portfolio.hu/cimke/duna vízállás",
+          "https://www.portfolio.hu/cimke/paksi atomerőmű",
+          "https://www.portfolio.hu/cimke/áramár",
+          "https://www.portfolio.hu/cimke/atomerőmű",
+          "https://www.portfolio.hu/cimke/áramtermelés",
+          "https://www.portfolio.hu/cimke/energiapiac",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261129/komoly-targyalasok-varnak-kapitany-istvanra-magyarorszagra-latogat-az-osztrak-gazdasagi-miniszter-csucsvezetok-serege-is-elkiseri-879964",
+          "https://www.portfolio.hu/krtk/20261129/ujabb-szennyezesre-derult-feny-az-egyik-hazai-akkugyarban-ki-viseli-a-szektor-sulyos-koltsegeit-879252",
+          "https://www.portfolio.hu/krtk",
+          "https://www.portfolio.hu/global/20261129/teljes-atszervezes-jon-az-irani-hirszerzesenel-879962",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/baleset-parizsban-hidnak-utkozott-es-majdnem-elsullyedt-egy-teherhajo-879958",
+          "https://www.portfolio.hu/global/20261129/magas-reszvetel-mellett-zajlik-a-spanyol-valasztas-879954",
+          "https://www.portfolio.hu/gazdasag/20261129/bjorn-lomborg-a-klimacsucs-kudarca-valojaban-jo-hirt-jelent-a-bolygonk-szamara-879108",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261129/hiaba-hagytuk-magunk-mogott-a-nyari-krizist-a-paksi-atomeromu-azota-sem-tert-teljesen-magahoz-878546",
+          "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
+          "https://www.portfolio.hu/gazdasag/20261129/megkonnyitik-az-ingazok-eletet-surubb-menetrend-es-uj-vonatok-jonnek-az-osztrak-hatarnal-879960",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3038",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1a0a1fda1caca3992e69817c854d290529d66f721a31e0e1c46c5282c5d85ff4",
+        "variants": {
+          "original": {
+            "body": "A Paksi Atomerőmű négy blokkja augusztus 26-án éri el ismét a 2000 megawattos névleges teljesítményét, miután a nyári dunai alacsony vízállás és az azóta történt karbantartások, főjavítások, valamint üzemzavari és menetrendesített leterhelések miatt a termelés folyamatosan ingadozott. A szeptember 18-án indult 4. blokkos főjavítás, az október 16-án kezdődött 2. blokkos karbantartás, valamint az 1."
+          },
+          "tolkien": {
+            "title": "A Nagy Kohó Árnyéka – Miként Hallgatott el Félúton a Paksi Küklopsz",
+            "body": "A Paksi Atomerőmű négy ércoszlopa augusztus huszonhatodikán hágott ismét a kétezer megawattos csúcsra, miután a Duna apadó ereje és a belső gépezetek sebei mélyen visszavetették az energia áradatát. Szeptember tizennyolcadikától kezdve a negyedik blokk mély álomba merült a főjavítás szent idejében, míg október tizenhatodikán a második bástya is megroggyant a karbantartás súlya alatt, az első egység pedig október huszonegyedikén egy viharos pillanatban vesztette el acélos leheletét. Ezen idők viharaiban a nukleáris tűz ereje elhervadt, s az októberi holdfényben a havi termelés ezer gigawattóra alá süllyedt a sötét mélybe. E sötét fogyatkozás átka, hogy a régió piaca megrendült, s a magyar tőzsde zsákjaiban ötszáz euró fölötti magasságba szökött az áram ára, jelezve, hogy a fémből vert kohók sem csalhatnak örök békét."
+          },
+          "reito": {
+            "title": "Atomreaktorok a kengyelen: amikor Paks úgy táncol, ahogy a Duna és a főjavítás fütyül",
+            "body": "A Paksi Atomerőmű négy blokkja augusztus 26-án még büszkén feszített a 2000 megawattos csúcson, ám a Duna apadása és a sorozatos belső gépromok hamarosan alaposan lehűtötték a kedélyeket. A szeptember 18-án induló 4. blokkos főjavítás, az október 16-i 2. blokkos karbantartás, meg az 1."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
