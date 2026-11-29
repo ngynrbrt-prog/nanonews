@@ -4029,10 +4029,37 @@
         "nba"
       ],
       "image": "",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 4
-      }
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Houston Rockets – Philadelphia 76ers élő",
+        "url": "https://nbanews.hu/houston-rockets-philadelphia-76ers-elo/",
+        "published": "Sun, 29 Nov 2026 01:00:00 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/philadelphia-76ers-houston-rockets-c7qwl28b3gu/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "573d57a17f4bda2b45f1ff6efcb36521173a593275a7feb4bbbbba47c27db8eb",
+        "variants": {
+          "original": {
+            "body": "A houstoni Toyota Centerben megrendezett NBA-mérkőzésen a Houston Rockets a félidőben 62–50-re vezeti a Philadelphia 76ers csapatát, miután az első negyedet is 36–26-ra nyerték a hazaiak. A gyakorlati következmény az, hogy a Philadelphia a második félidőnek tizenkét pontos hátrányból fut neki a korábbi felzárkózási kísérletei ellenére. A találkozó adatai szerint a Rockets az egymás elleni örökmérlegben 3–1-re vezet, és legutóbb, 2026. április 10-én is 113–102-re győzött a Philadelphia ellen."
+          },
+          "tolkien": {
+            "title": "A Rakéták és a Harcosok Csatája a Toyota Csarnok Szent Kövérein",
+            "body": "A houstoni Toyota Center szent csarnokában a Houston Rockets serege tizenkét pontos, 62–50-es előnyt kovácsolt a Philadelphia 76ers ellen a félidő harcainak végén. E fegyverropogás és kosarak viharában a hazaiak már az első játékrészben 36–26-os diadalt arattak, míg a lánglelkű Durant önmagában tizennégy dicső pontot gyűjtött. Ezen a fegyveres porondon a Rockets immár 3–1-re domborodik ellenfele fölött, idézve a 2026. április 10-i dicső napot, mikor szintén ők tiporták el a philadelphiaiakat 113–102 arányban."
+          },
+          "reito": {
+            "title": "Tizenkét pontos fejtörő a Toyota Center parkettáján",
+            "body": "A houstoni Toyota Center parkettáján a Houston Rockets 62–50-es félidei vezetéssel zárta a Philadelphia 76ers elleni NBA-randevút, miután az első negyedet 36–26-ra behúzták a hazaiak. A gyakorlati csavar az, hogy a Philadelphia hiába kapaszkodott többször is öt pontra, a nagyszünetre mégis tizenkét pontos hátrányból kell újraterveznie a taktikát. A statisztikák könyve szerint a Rockets 3–1-re vezeti az örökmérleget, ráadásul 2026. április 10-én már kóstolgatták egymást egy 113–102-es houstoni sikerrel."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4043,7 +4070,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Kivágta Tua Tagovailoát az Atlanta Falcons",
+        "url": "https://fuzovelkifele.com/2026/11/kivagta-tua-tagovailoat-az-atlanta-falcons/?utm_source=rss&utm_medium=rss&utm_campaign=kivagta-tua-tagovailoat-az-atlanta-falcons",
+        "published": "Sun, 29 Nov 2026 02:20:41 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/atlanta-falcons/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b07f770dff76ed1fe6d84dddb767eecdce7f66e31c176921489db1036f008619",
+        "variants": {
+          "original": {
+            "body": "Nyolc hónappal a szerződtetése után az Atlanta Falcons szombaton bejelentette, hogy megvált Tua Tagovailoától, így az NFL waiverére került irányítóért bármelyik liga beli csapat bejelentkezhet. A szerződés felbontása következtében a játékos nagyjából csak 500 ezer dollárba kerülne az érdeklődőknek, ami miatt a GM Ian Cunningham közlése szerint a felek közösen jutottak erre a legjobb megoldásra. A helyzet rosszul fest a játékos szempontjából, mivel a kezdő Michael Penix csapnivaló teljesítménye ellenére sincs reális esélye a kiszorítására, miközben a QB-hiányos Cardinals, Steelers, Colts és Patriots is szóba jöhet új állomáshelyként. Tagovailoa végig példamutatóan és méltósággal viselkedett az NFL-csapatnál, a korábbi első körös irányítótól azonban túl sokra eddig sem kellett számítani."
+          },
+          "tolkien": {
+            "title": "A holt fegyverzet árnyéka – Végzetes szakítás Atlantában",
+            "body": "Nyolc holdtölte múltán az Atlanta Falcons serege elűzte sorai közül Tua Tagovailoát az NFL mezőnyéből, akit a szombati napon bocsátottak útjára a waiver viharos mezején. A törés nyomán a vándor irányító mindössze ötszázezer ezüsttallérnyi teherrel lehelhet életet új otthonba, míg Ian Cunningham hadvezér szerint a békés egyezség szolgáltatta a legbölcsebb utat mindkét félnek. Sötét fellegek borulnak e sorsra, mert bár Michael Penix harcos gyengélkedik, a trónfosztás reménye mégsem éledhet újjá, miközben a Cardinals, Steelers, Colts és Patriots kapui nyitva állnak a dicsőségét vesztett, egykor első körös ifjú előtt. Tagovailoa méltósággal viselte a próbákat az NFL bástyái között, ám a fegyverforgatótól a jövőben sem várhatnak csodás tetteket a krónikák."
+          },
+          "reito": {
+            "title": "Olcsó portékák a cserepiacon – Félmillióért kapható Tua",
+            "body": "Nyolc hónap frigy után az Atlanta Falcons szombaton lapátra tette Tua Tagovailoát az NFL porondján, így az irányító a waiver piacra kikerülve bárki számára elérhetővé vált. A kasszánál mindössze ötszázezer dolláros cédula lóg a nyakán, ami Ian Cunningham GM szerint a felek békés osztozkodásának gyümölcse, miután átbeszélték a jövőt. A buli húsbavágóan komor Tua számára, mert Michael Penix csapnivaló formája ellenére sem adja át a stafétát, miközben a Cardinals, a Steelers, a Colts és a Patriots is távcsővel figyeli a zsákmányt. A korábbi első körös passzoló hiába viselkedett makulátlanul az NFL-ben, a jövőbeli csodák terén nem érdemes túl nagy tétet tenni rá."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4054,7 +4118,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Pályafutása legrosszabb szezonját futja Bo Nix",
+        "url": "https://fuzovelkifele.com/2026/11/palyafutasa-legrosszabb-szezonjat-futja-bo-nix/?utm_source=rss&utm_medium=rss&utm_campaign=palyafutasa-legrosszabb-szezonjat-futja-bo-nix",
+        "published": "Sun, 29 Nov 2026 02:15:21 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/denver-broncos/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "e4b74a29680e6c820aa801d58d2b2a830badd35399a3553e859ace4c25e419be",
+        "variants": {
+          "original": {
+            "body": "Harmadik NFL-szezonjában pályafutása legrosszabb teljesítményét nyújtja a Denver Broncos irányítója, a korábbi első körös Bo Nix, mivel mutatói folyamatosan romlanak az újonc éve óta. A romló statisztikák miatt egyre kevésbé valószínű, hogy a jövőben lehet rá építeni, és teljesítménye a 8-3-as mérleggel az AFC Westet vezető Broncos számára a rájátszásban is komoly problémát jelenthet. A passer ratingje újonckénti 93,3-ról idénybeli 79,0-ra esett vissza, passzkísérletenkénti yardjai 6,7-ről 5,9-re csökkentek, passzpontossága pedig 66,3 százalékról 59,4 százalékra romlott. A touchdownpasszok aránya 5,1 százalékról 3,3 százalékra apadt, a mérkőzésenkénti passzolt yardok átlaga 193,1 lett, míg futójátéka során futásonkénti yardjai 4,7-ről 2,9-re estek, és csupán 12 first downt ért el."
+          },
+          "tolkien": {
+            "title": "A Broncos irányítójának sötétbe vesző krónikája az NFL meződjén",
+            "body": "Harmadik NFL-szezonjának országútján a korábbi első körös Bo Nix, a Denver Broncos irányítója immár pályafutása legsötétebb és legmélyebb völgyét tapossa, miközben mutatói hajnal óta folyamatosan hanyatlanak. E megállíthatatlan zuhanás súlyos árnyékot vet a jövőre, és komoly viharokat hozhat a 8-3-as mérleggel az AFC West trónján ülő csapat rájátszásbeli küzdelmeire. A passer rating szikrája 93,3-ról 79,0-ra halványult, a passzkísérletenkénti yardok zsákmánya 6,7-ről 5,9-re apadt, a passzok pontossága pedig 66,3 százalékról 59,4 százalékra homályosult el. A touchdownok aránya 5,1 százalékról 3,3 százalékra olvadt, a meccsenkénti passzolt yardok áradata 193,1-re apadt, míg a futások ereje 4,7 yardról csupán 2,9 yardra törött, mindössze 12 elért first down örökségét hagyva hátra."
+          },
+          "reito": {
+            "title": "Bo Nix zuhanórepülése: az NFL-irányító, akinek a statisztikái lefelé lőnek",
+            "body": "Harmadik NFL-szezonjában a korábbi első körös Bo Nix, a Denver Broncos irányítója eddigi legpocsékabb formáját hozza, mivel az újonc kora óta megkezdett lejtmenet idén is zavartalanul folytatódik. A mentőövként ható 8-3-as mérleg és az AFC West első helye ellenére a Broncos a rájátszásban komoly viharokra számíthat, és a jövőben is egyre kevesebb ok marad a játékosra bízni a kormányt. A passer ratingje a magasan indult 93,3-ról idénre 79,0-ra esett be, a passzkísérletenkénti yardok száma 6,7-ről 5,9-re soványodott, a passzpontosság pedig 66,3 százalékról 59,4 százalékra olvadva zsugorodott. A touchdown-arány 5,1 százalékról 3,3 százalékra apadt, a meccsenkénti passzolt yardok átlaga 193,1-re süllyedt, míg a futásai során az egykori 4,7 yardos átlag 2,9 yardra fogyott, és csupán 12 first down futotta be a szezont."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4065,7 +4166,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Másodszor is sérültlistára került A.J. Brown",
+        "url": "https://fuzovelkifele.com/2026/11/masodszor-is-serultlistara-kerult-a-j-brown/?utm_source=rss&utm_medium=rss&utm_campaign=masodszor-is-serultlistara-kerult-a-j-brown",
+        "published": "Sun, 29 Nov 2026 02:11:43 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/new-england-patriots/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d42eaa858159a15895b7ce8edce1f7399bfb13eea315c35486916c6b99401a0f",
+        "variants": {
+          "original": {
+            "body": "A New England Patriots elkapóját, A.J. Brownt az idei szezonban másodszor is sérültlistára tették, amiért a 10. héten szerzett combhajlítóizom-sérülése nem javult a bye week alatt, így legkevesebb 4 mérkőzést ki kell hagynia. Ez a fejlemény súlyosbítja a játékos első New England-i idényét, amely során a szezonnyitó bokasérülése és egy későbbi térdsérülése után eddig mindössze 11 elkapásból 128 yardot termelt a csapat támadósorában."
+          },
+          "tolkien": {
+            "title": "A fekete pech árnyéka a sasok és a hazafiak viadalán",
+            "body": "A New England Patriots nemzetét és az amerikai futball mezsgyéjét súlyos csapás érte, mikor A.J. Brown elkapó az idei szezonban másodszor is a harcképtelenek listájára kényszerült a tizedik héten tépődött combhajlítóizom-sérülése miatt, és a pihenő napjai alatt sem lelt gyógyulásra, így még legalább négy ütközetet mulasztania kell. E ro덥 viadalban ez a harcos már bokatöréssel és térdfájdalommal is viaskodott, s e terhek súlya alatt csupán tizenegy elkapást és százhuszonnyolc yardot tudott felmutatni a bajnokság gyepén. E dicső rovat porondján a csapat mégis reménykedhet a távoli, kétezer-huszonnyolcas év sorsvetésében, hol az Eaglesnek adott első körös zálogért cserébe a balsikerű esztendő gyümölcseit arathatják le a drafton, ám a drágán mért vitéz eddigi teljesítménye makacsul túlfizetésnek bizonyul."
+          },
+          "reito": {
+            "title": "A négymeccses csendre ítélt drága szerzemény esete a sérültlistával",
+            "body": "Másodszor is a sérültlisták mélyvizébe süllyedt az idei szezonban a New England Patriots sztárelkapója, A.J. Brown, miután a tizedik héten beszedett combhajlítóizom-sérülése a pihenőhét alatt sem méltóztatott meggyógyulni, így legalább négy meccsre lehúzza a rolót. Ez a pechsorozat kísértetiesen kíséri az első New England-i évét, ahol a szezonnyitós boka- és a későbbi térdsérülések után eddig csupán 11 elkapással és 128 yarddal büszkélkedhet az amerikai futball ezen pályáján. A klub olyannyira nem járt jól a 2028-as első körös draftjogért az Eaglesnek átengedett játékossal, hogy bár a pocsék szezon után a drafton majd a Patriots profitálhat, a vételár eddig masszív túlfizetésnek tűnik a gyepre letett sovány teljesítmény mellett."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4076,7 +4214,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Hihetetlen, ami Ramsszel történik",
+        "url": "https://fuzovelkifele.com/2026/11/hihetetlen-ami-ramsszel-tortenik/?utm_source=rss&utm_medium=rss&utm_campaign=hihetetlen-ami-ramsszel-tortenik",
+        "published": "Sun, 29 Nov 2026 02:07:02 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/los-angeles-rams/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "6fd272b0eaf326c1a470503501f722777b560257b334a942a03055a0f5dc4c2e",
+        "variants": {
+          "original": {
+            "body": "A Los Angeles Rams amerikaifutball-csapatát és keretét újabb sérülések sújtották, ami tovább nehezíti Sean McVay vezetőedző dolgát az NFL-ben. A guard Bill Murray Achilles-ín-szakadást szenvedett, így számára véget ért az idény; a tight end Davis Allen bokasérülés miatt a sérültlistára került és legalább négy mérkőzést kihagy; poszttársa, Tyler Higbee mellkasi sérülése miatt kérdésessé vált a játéka a Kansas City Chiefs ellen; a top elkapó Davante Adams pedig a combhajlító-sérülése miatt még edzésbe sem tudott állni, így akár több hét kihagyás is várhat rá. A gyakorlati következmény az, hogy a Rams jelentős hiányzókkal kénytelen kiállni a következő mérkőzéseire, mivel kulcsfontosságú játékosok dőltek ki a támadóból és a kezdőcsapatból. Ezzel a keret mélysége komoly próbafeladat elé kerül az NFL aktuális küzdelmeiben, miközben az edzői stáb kénytelen kényszermegoldásokat találni a kiesők pótlására."
+          },
+          "tolkien": {
+            "title": "A Sors árnyéka a Rams mezsgyéjén",
+            "body": "A Los Angeles Rams táborára fekete fellegek borultak az NFL viharos mezején, miközben Sean McVay vezetőedző szomorú krónikát hirdetett a harcosok állapotáról. Bill Murray guard testét súlyos csapás érte, miután Achilles-ina elszakadt, így sorsa pecsétje megköttetett, és számára ezen évad csatái örökre véget értek. Davis Allen tight end bokájának sebével a magányos sérültek listájára vettetett, s legalább négy holdtöltéken át távol marad a küzdőtéren. Tyler Higbee mellkasát a Packers elleni ütközet sebei égetik, így árnyék vetült a Kansas City Chiefs elleni viadalra szóló jövőjére, míg Davante Adams legfőbb elkapó combjának fájdalmától még a fegyverforgatás gyakorlatához sem térhet vissza, és sötét idők várnak rá."
+          },
+          "reito": {
+            "title": "Sérüléshullám a Ramsnél: McVay feje főhet",
+            "body": "A Los Angeles Rams háza táján kitört a baj, miután az NFL-ben vitézkedő csapat sérültlistája tovább hízott Sean McVay legnagyobb bánatára. Bill Murray guardnak egy Achilles-ín-szakadás pecsételte meg a sorsát, így ő már csak a lelátóról nézheti a szezon hátralévő részét. Davis Allen bokasérülés miatt hivatalosan is parkolópályára került a sérültlistán, ami minimum négy kihagyott meccset jelent a számára, miközben Tyler Higbee mellkasa a Packers ellen kapott lángra, így a Chiefs elleni játéka maga a megtestesült kérdőjel. Davante Adams top elkapó pedig annyira nem tud edzésbe állni a combhajlítója miatt, hogy akár többhetes pihenő is kinéz neki a pályán kívül."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4087,7 +4262,47 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Bo Nix a pick-sixéről: Láttam, hogy ott van Jalen Ramsey",
+        "url": "https://fuzovelkifele.com/2026/11/bo-nix-a-pick-sixerol-lattam-hogy-ott-van-jalen-ramsey/?utm_source=rss&utm_medium=rss&utm_campaign=bo-nix-a-pick-sixerol-lattam-hogy-ott-van-jalen-ramsey",
+        "published": "Sun, 29 Nov 2026 02:03:19 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://t.co/wPvoYpXhox",
+          "https://t.co/xLZ5vpwwLK",
+          "https://x.com/SMHighlights1/status/2126425227160691129",
+          "https://fuzovelkifele.com/tag/denver-broncos/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ca535d6b6aced9b3d5c7f2569d0b6a54ffcacfbef818fa0b9b9b79ed23172cb5",
+        "variants": {
+          "original": {
+            "body": "A Denver Broncos Pittsburgh Steelers elleni súlyos veresége során Bo Nix irányító borzalmasan játszott, miközben a mérkőzés a National Football League (NFL) küzdelmeit gazdagította. A találkozón Nix előbb a saját célterületén veszítette el a labdát, amit T.J. Watt szerzett meg, majd később Jalen Ramsey-nek dobott egy pick-sixet. Az utóbbi jelenet azért volt különösen érthetetlen, mert az irányító egyenesen a cornerback kezébe dobta a játékszert, és egyetlen denveri elkapó sem tartózkodott a közvetlen közelében."
+          },
+          "tolkien": {
+            "title": "A hálózat árnyéka és a gyászos veszedelem mezője",
+            "body": "A sorsfordító NFL csatatéren, a Denver Broncos és a Pittsburgh Steelers összecsapásán Bo Nix irányító sötét napot virrasztott át súlyos vereség közepette. A nemzetek viadalán a hős először saját szentélyének árnyékában veszítette el a labdát, melyet T.J. Watt ragadott magához, majd Jalen Ramsey markába ejtett egy végzetes pick-sixet. Az utolsó vészterhes pillanatban a bőr egyenesen az ellenfél kezébe vándorolt, miközben narancsba öltözött társ nem volt sehol a közelben."
+          },
+          "reito": {
+            "title": "Ahol a labda saját utat tör, csak épp rossz irányba",
+            "body": "Az NFL porondján a Denver Broncos és a Pittsburgh Steelers találkozóján Bo Nix irányító olyan mélyrepülést mutatott be, amiről még regélni fognak. A bajnokság ezen állomásán Nix előbb a saját célterületén adta át a labdát a T.J. Watt vezette jótevőknek, majd Jalen Ramsey-nek is lekombinált egy díszes pick-sixet. Ez utóbbi akció annyira felesleges volt, hogy az irányító egyenesen Ramsey tenyerébe pöckölte a játékszert, miközben narancssárga mezben sehol sem szaladgált segítőtárs."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4098,7 +4313,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Az Atlanta Falcons lehet Daniel Jones következő állomása",
+        "url": "https://fuzovelkifele.com/2026/11/az-atlanta-falcons-lehet-daniel-jones-kovetkezo-allomasa/?utm_source=rss&utm_medium=rss&utm_campaign=az-atlanta-falcons-lehet-daniel-jones-kovetkezo-allomasa",
+        "published": "Sun, 29 Nov 2026 01:55:57 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/atlanta-falcons/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ff99a4bcdaf5184eec1863eaec0e84936c91e737b925780a4af6e0b3af3b9e3f",
+        "variants": {
+          "original": {
+            "body": "Mike Florio értesülései szerint az Atlanta Falcons lehet Daniel Jones következő csapata, miután az Indianapolis Colts november 20-án megvált az irányítótól, a Falcons pedig szombaton kivágta Tua Tagovailoát. A szerződés gyakorlatilag többhetes próbaidőszakot jelenthetne a játékos számára, aki megfelelő teljesítmény esetén a szezon végén új szerződést kaphatna, és 2027-ben hosszabb távon is számolhatnának vele, miközben a lehetséges célállomások között az Arizona Cardinals és a New York Jets is felmerült. Jones akár már hétfőn aláírhat az új csapatához, ahol a szezon hátralévő részében csatlakozhat a franchise-hoz, és jövőre akár a kezdő irányító posztjáért is versenybe szállhatna. A National Football League bajnokságában szereplő Atlanta Falcons háza táján így komoly változások jöhetnek az irányítóposzton, mivel Michael Penix helye nem betonbiztos."
+          },
+          "tolkien": {
+            "title": "A vándorló irányító útja az atlanta-i trónus felé",
+            "body": "Az Indianapolis Colts népézettől november 20-án elszakadt, majd a szombaton Tua Tagovailoától megfosztott Atlanta Falcons táborában Daniel Jones lehet az új vándor, aki akár már hétfőn odatelepedhet a sereghöz. E frigy révén a játékos többhetes próbát állhat ki az északi és keleti végeken is emlegetett birodalmak – az Arizona Cardinals és a New York Jets – árnyékában, hogy a szezon viharai után 2027-ben hosszabb távon is számoljanak vele. A National Football League csataterein ez a megállapodás új esélyt adhat a hősnek, hogy a szezon végén új pecsétet kapjon, és jövőre a fővezéri posztért szálljon harcra. A seregek fegyverkovácsai azonban tudják, hogy Michael Penix trónja sem betonba öntött, így a gigászok ligájában minden küzdelem sorsfordító lehet."
+          },
+          "reito": {
+            "title": "Fűzővel kifelé: Jones újabb megállói a National Football League vad terepén",
+            "body": "Miután az Indianapolis Colts november 20-án lapátra tette Daniel Jonest, az Atlanta Falcons pedig szombaton kitette a szűrét Tua Tagovailoának, az irányító akár már hétfőn lepecsételheti a sorsát az új állomáshelyén. A Nemzeti Futball Liga ezen fordulatos sakktábláján – ahol az Arizona Cardinals és a New York Jets is a jelöltek kalapjában kavarog – egy ilyen szerződés gyakorlatilag többhetes próbaidőszakot jelent, amely jövőre akár a kezdő posztért való harcot is meghozhatja. A játékos a szezon hátralévő részében egy olyan franchise-hoz csatlakozhat, amely 2027-ben hosszabb távon is számolhat vele, ha a teljesítménye ezt igazolja. A Falcons háza táján ráadásul Michael Penix helye sem betonbiztos, így a Giants és a Colts után útnak indult irányító még nagyot robbanhat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4109,7 +4361,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Megúszta a súlyosabb sérülést a Bears TE-je",
+        "url": "https://fuzovelkifele.com/2026/11/meguszta-a-sulyosabb-serulest-a-bears-te-je/?utm_source=rss&utm_medium=rss&utm_campaign=meguszta-a-sulyosabb-serulest-a-bears-te-je",
+        "published": "Sun, 29 Nov 2026 01:53:38 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/chicago-bears/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "15f145dec3bcc372a0da48187dd13e2cb7202ccc3c57bf1622f5c90c050e8126",
+        "variants": {
+          "original": {
+            "body": "A Chicago Bears tight endje, Colston Loveland térdsérülést szenvedett, ami miatt több hét kihagyás vár rá, de Adam Schefter jelentése alapján a vizsgálatok után nem kell sérültlistára (IR) tenni. A gyakorlati következmény az, hogy a poszton vékony kerettel rendelkező csapatban a hiányában Sam Roush lesz a legjobb opció, akinek eddig 11 mérkőzésen 11 elkapásból 106 yardja van touchdown nélkül. Az NFL-ben szereplő, 2025-ös draft 1/10-es választottjaként kitűnően teljesítő játékos az idei szezonban 11 meccsen 41 elkapásból 397 yardot és 3 TD-t gyűjtött, amivel Luther Burden és Rome Odunze mögött a harmadik legeredményesebb skill játékos volt a levegőben. A szurkolók megnyugodhatnak, hogy a sérülés nem olyan súlyos, mint amilyennek elsőre látszott."
+          },
+          "tolkien": {
+            "title": "A Medve Csarnokának Sebei és a Földre Hullott Nyilak Krónikája",
+            "body": "A Chicago Bears csapata megkönnyebbüléssel adhat hálát, miután Colston Loveland tight end térdsérülése nem bizonyult oly végzetesnek, mint azt a kezdeti sötét árnyak sugallták. Bár a harcosra még így is több hét magányos száműzetés és kihagyás vár, Adam Schefter jelezve a vizsgálatok gyümölcsét, elkerülhetővé vált a legsúlyosabb sérültlistára való taszítás. Az NFL bajnokságának mezőnyében a 2025-ös draft tizedik drágaköveként csillogó ifjú eddig 11 csatában 41 elkapásból 397 yardot és 3 touchdownt aratott, Luther Burden és Rome Odunze nyomdokain haladva a levegő ura. A rohamok viharában most Sam Roush emelkedik pajzsra a poszton, hogy 11 mérkőzésen szerzett 11 elkapásával és 106 yardjával őrizze a tűzet, míg a sebesült hős visszatér a csatamezőre."
+          },
+          "reito": {
+            "title": "A Medve nem játék, de a térd most megússza a törést",
+            "body": "A Chicago Bears hívhatja a szerelőket, mert a tight end Colston Loveland térdsérülést szenvedett, de a vizsgálatok után Adam Schefter jó hírére alapozva mégsem kell a sérültlistára száműzni. A gyakorlatban ez azt jelenti, hogy a csapat vékony posztos tartalékai között most Sam Roush veszi át a stafétát, akinek eddigi 11 mérkőzésen elért 11 elkapása és 106 yardja (touchdown nélkül) kell, hogy csodát tegyen. Az NFL porondján a 2025-ös draft 1/10-es büszkesége idén 11 meccsen 41 elkapással, 397 yarddal és 3 TD-vel Luther Burden és Rome Odunze mögött a csapat harmadik legeredményesebb légiutasa volt. A több hetes pihenő ellenére a szurkolók legalább felsóhajthatnak, hogy a sérülés nem nyelte el végleg a kulcsjátékost."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4120,7 +4409,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Jerry Jones kitart Brian Schottenheimer mellett",
+        "url": "https://fuzovelkifele.com/2026/11/jerry-jones-kitart-brian-schottenheimer-mellett/?utm_source=rss&utm_medium=rss&utm_campaign=jerry-jones-kitart-brian-schottenheimer-mellett",
+        "published": "Sun, 29 Nov 2026 01:48:46 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/dallas-cowboys/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f79bd28c5ceffac71acdb82a8df8e0136b3fdd4b3802d629c4b0396a7e3da54b",
+        "variants": {
+          "original": {
+            "body": "A Dallas Cowboys tulajdonosa és general managere, Jerry Jones a Philadelphia Eagles elleni 39-38-as vereség ellenére sem tervez változtatást az edzői stábban, és kitart Brian Schottenheimer vezetőedző mellett az NFL-ben. A gyakorlati következmény az, hogy a csapat edzőváltás nélkül próbálja javítani az esélyeit a következő mérkőzéseken, miközben a Cowboys a harmadik negyedbeli 31-10-es előny eltérepése után a harmadik helyre csúszott a csoportjában, és csökkent a rájátszási esélye. Jones nyilatkozatában rendkívül súlyos kudarcnak nevezte a vereséget, mivel a meccs bizonyos szakaszában a kezükben volt a győzelem lehetősége, de ellenfelük egy csereirányítóval fordított a találkozó hátralévő részében."
+          },
+          "tolkien": {
+            "title": "A harmadik negyed árnyéka és a megrendült trónus",
+            "body": "A Philadelphia Eagles elleni harcmezőn elbukott, 39-38-as vereség sötét árnyéka vetül a Dallas Cowboys sasfészkére az NFL viadalán, mégsem mozdul a vezérlő kéz. Jerry Jones, a birodalom ura és fővezére határozott, hogy edzőváltás nélkül, hűséggel tart ki Brian Schottenheimer fővezér mellett a következő csatákban. E döntés nyomán a harcosoknak ezen a vezetésen keresztül kell megfordítaniuk sorsukat, miközben a harmadik negyedben még 31-10-re ébren tartott győzelmi álom füstté vált a csereirányítóval rohamozó ellenség ellen. A csapat így a csoport harmadik fokára süllyedt, s a rájátszás fényes kapuja egyre távolabb homályosul el a kudarcok viharában."
+          },
+          "reito": {
+            "title": "Harmincegy-tízből a gödör aljára: Jones és a hűség ára",
+            "body": "A Dallas Cowboys tulajdonosa és general managere, Jerry Jones az NFL porondján bemutatott, Philadelphia Eagles elleni 39-38-as blamázs után sem rúgja ki Brian Schottenheimer vezetőedzőt. A pimasz valóság az, hogy a csapat mindenféle edzőcsere nélkül próbálja megúszni a szezont, miközben egy csereirányítóval felálló ellenfél fordította meg a meccset a harmadik negyedben még 31-10-re vezetett Cowboys ellen. Ez a bravúros összeomlás a csoport harmadik helyére repítette a társaságot, ahol a rájátszás reménye már csak egy halvány délibáb. Jones szerint bár a győzelem a kezükben volt, ez egy rendkívül súlyos kudarc volt, de ő azért rendületlenül hisz a stábban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
