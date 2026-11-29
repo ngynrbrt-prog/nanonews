@@ -69,7 +69,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -178,7 +182,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Origo.hu",
@@ -207,7 +215,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261129/1795969113-temp-hdfp5lbrf5l31hmlalg_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261129/1795969113-temp-hdfp5lbrf5l31hmlalg_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Az ukrán dróntámadások után üzemanyaghiány van Oroszországban",
+        "url": "https://telex.hu/gazdasag/2026/11/29/oroszorszag-uzemanyaghiany-energia",
+        "published": "Sun, 29 Nov 2026 17:19:29 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261129/1795969113-temp-hdfp5lbrf5l31hmlalg_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/csurgo-denes",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "11078afdf9f0c13e9c3af1718f072cbadefc7d6106d1f6c58beecd94190a05a8",
+        "variants": {
+          "original": {
+            "body": "Üzemanyaghiány alakult ki Oroszországban, amely az orosz sajtónak nyilatkozó Alekszandr Novak miniszterelnök-helyettes vasárnapi bejelentése szerint a fogyasztókat még nem érinti. A belföldi piaci ellátás javítása érdekében a kormány a külföldi beszerzések növelésével és a belföldi termelés bővítésével próbál védekezni. A hiányt az orosz olajfinomítók elleni ukrán dróntámadások okozták, amelyek során november 23-án hajnalban a Rosztovi területen lévő novosahtyinszki olajfinomító és a tatárföldi almetyevszki kőolaj-szivattyúállomás is lángba borult. Az orosz védelmi minisztérium közlése alapján vasárnap az orosz légvédelem több mint ezer ukrán drónt semmisített meg több mint tíz régióban, miközben a kormánya pótlólagos szállításokkal és a karbantartási ütemtervek módosításával kompenzálja a veszteségeket."
+          },
+          "tolkien": {
+            "title": "A szürke lángok árnyéka vetül az északi kútakra",
+            "body": "Üzemanyaghiány sötétlik Oroszország földjén, jóllehet a békés nép és a fogyasztók e terhet még nem viselik; ezt hirdette a vasárnapi napon Alekszandr Novak miniszterelnök-helyettes a krónikák szerint. Az uralkodó hatalom idegen vidékekről hozott kincsekkel és a belföldi kohók izzásának fokozásával igyekszik begyógyítani a sebeket, miközben az ukrán égboltról záporozó tüzes drónok csapásai érik az olajfinomítókat. November huszonharmadikának hajnalán gyújtó láng emésztette fel a Rosztovi földön fekvő novosahtyinszki finomítót és a tatárföldi Almetyevszk kőolaj-szivattyúállomását, miközben a birodalom tíz tartományában több mint ezer égi madarat lőtt le a védvonal. E csapások láncolata Moszkva kincstárának megcsapolására és a fegyveres táborok éltető nedűjének elapasztására tör, ám a birodalom mesterei eddig pótlólagos szállításokkal és a lángoló kutak pihentetési ütemének átszabásával fojtják el a veszélyt."
+          },
+          "reito": {
+            "title": "Ahol a drónok robbannak, ott a tankok tátoghatnak",
+            "body": "Hiányzik az üzemanyag Oroszországban, de a fogyasztók szerencsére ebből még semmit sem látnak, legalábbis ezt adta hírül vasárnap Alekszandr Novak miniszterelnök-helyettes. A kormány a külföldi bevásárlások felpörgetésével és a hazai gyárak füstjének sűrítésével próbálja befoltozni a lyukakat, miután az ukrán drónok pontatlanul célzottnak éppen nem mondható csapásai kicsit átrendezték a hazai olajipart. November 23-án hajnalban ugyanis pirotechnikai bemutatót tartott egy olajfinomító a rosztovi Novosahtyinszkban és egy kőolaj-szivattyúállomás a tatárföldi Almetyevszkben. Az orosz védelmi minisztérium vasárnapi jelentése szerint aznap több mint ezer drónt szedtek le a levegőből tíz régiónál is több területén, miközben a kormány pótszállításokkal és a karbantartási naptár gyors átszabásával próbálja megfékezni a bajt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -219,7 +258,39 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261129/1795967071-temp-kc32b8icgpkp6chkicb_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261129/1795967071-temp-kc32b8icgpkp6chkicb_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Új üzleti lehetőségekről tárgyal jövő héten az osztrák és magyar gazdasági miniszter",
+        "url": "https://telex.hu/gazdasag/2026/11/29/ausztria-magyarorszag-wolfgang-hattmannsdorfer-kapitany-istvan-gazdasagi-miniszter-targyalas",
+        "published": "Sun, 29 Nov 2026 16:47:05 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261129/1795967071-temp-kc32b8icgpkp6chkicb_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/csurgo-denes",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "35862cc6cfe4541ea7c85f503c54e9cce294f7c76a315c8cd04fcf8ceaffcc32",
+        "variants": {
+          "original": {
+            "body": "Kedden Magyarországra látogat Wolfgang Hattmannsdorfer osztrák gazdasági miniszter és Martha Schultz, az Osztrák Gazdasági Kamara elnöke, akik Kapitány István gazdasági és energetikai miniszterrel tárgyalnak új üzleti lehetőségekről és exportlehetőségekről. A találkozó alapvető gyakorlati következménye, hogy a tárgyalások során 26 osztrák cég – köztük az Erste Bank, a Gebrüder Weiss, az OMV, az Österreichische Post, a Porr, az RBI, a Siemens Healthineers, a Spar és a Vienna Insurance Group képviselői – keres új üzleti lehetőségeket, míg a megbeszélések középpontjában a tisztességes versenyfeltételek és a kétoldalú gazdasági kapcsolatok elmélyítése áll. A felek egyeztetéseit az osztrák gazdasági minisztérium közleménye szerint az is motiválja, hogy az EU korábban blokkolt, több mint 16 milliárd euró összegű uniós forrást szabadít fel Magyarország számára, ami új távlatokat nyithat az osztrák gazdaságnak az infrastruktúra, a közlekedés, az energia- és környezetvédelmi technológiák, az egészségügy, valamint a digitalizáció területén. Az esemény szorosan kapcsolódik a két ország parlamentjeinek és kormányainak gazdasági döntéshozói szintjéhez, tekintve, hogy Magyarország Ausztria hetedik legfőbb exportpiaca a több mint 7 milliárd eurós exportvolumennel, Ausztria pedig Németország után a második legnagyobb közvetlen befektető, ahol jelenleg mintegy 1400 osztrák leányvállalat működik"
+          },
+          "tolkien": {
+            "title": "A bécsi küldöttek menete a magyar határok felé",
+            "body": "Íme, a keddi napon Wolfgang Hattmannsdorfer osztrák gazdasági miniszter és Martha Schultz, a Gazdasági Kamara elnöke lép a magyar földre, hogy Kapitány István gazdasági és energetikai miniszterrel találkozzanak új exportutak megnyitásának reményében. A vizit nyomán huszonhat osztrák céghajó – az Erste Bank, a Gebrüder Weiss, az OMV, az Österreichische Post, a Porr, az RBI, a Siemens Healthineers, a Spar és a Vienna Insurance Group zászlaja alatt – hajózik e tájra, hogy a tisztességes verseny ösvényeit járva mélyítse el a szövetséget. Az osztrák tárca krónikája szerint e találkozót az teszi kivételessé, hogy az EU kamráiból több mint 16 milliárd eurónyi zárolt kincs szabadul fel Magyarország számára, új kapukat tárva az osztrák kereskedők elé az infrastruktúra, az energia, az egészségügy és a digitalizáció tartományaiban. E magas szintű politikai egyeztetések színtere mélyen érinti a belföldi parlamentek és államok sorsát, hiszen Magyarország a maga több mint 7 milliárd eurós exportjával a hetedik legfőbb piaca a birodalomnak, míg Ausztria Németország után a második legfőbb kincstári befektető, hol ezerégyszáz meg négyszáz leányvállalat ad munkát hetvenezer léleknek."
+          },
+          "reito": {
+            "title": "Diplomáciai futószalag: Osztrák nagytakarítás és milliárdos csomag Budapesten",
+            "body": "Kedden beállít Magyarországra Wolfgang Hattmannsdorfer osztrák gazdasági miniszter meg Martha Schultz kamarai elnök asszony, hogy Kapitány István gazdasági és energetikai miniszterrel közösen pörgessék fel az exportot. A megbeszélés puszta tényekbe öltözött következményeként huszonhat osztrák vállalat – köztük az Erste Bank, az OMV, a Spar és a Siemens Healthineers sereg – küldi el embereit, hogy a tisztességes verseny szabályai szerint nézzenek új üzleti fogások után. Az osztrák minisztérium számításai szerint az egész hadműveletet felgyorsítja, hogy Brüsszelben az eddig befagyasztott, több mint 16 milliárd eurós uniós forrást szabadítanak fel Magyarország számára, ami az osztrák gazdaságnak is zöld utat ad az infrastruktúrától a digitalizációig. A tárgyalások nemcsak a belföldi parlamentek és kormányok asztalát terítik meg, hanem a hideg valóságot is mutatják: Magyarország több mint 7 milliárd eurós exportjával Ausztria hetedik legfőbb piaca, míg a szomszéd állam Németország után a második legnagyobb közvetlen befektető, ahol 1400 leányvállalat pörög épp 70 ezer dolgozóval."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -248,7 +319,67 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/23d0bd45-8427-4636-b4cd-aa411a45573a.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/23d0bd45-8427-4636-b4cd-aa411a45573a.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Pedro Sanchez: a vörös Orbántól az utolsó szocialista mohikánig",
+        "url": "https://hvg.hu/360/20261129_pedro-sanchez-a-voros-orbantol-az-utolso-szocialista-mohikanig",
+        "published": "Sun, 29 Nov 2026 16:15:00 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/23d0bd45-8427-4636-b4cd-aa411a45573a.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20251127_hvg-francisco-franco-tabornok-1892-1975-diktatura-spanyolorszag",
+          "https://hvg.hu/360/20260731_cueta-menekultek-spanyolorszag-marokko-eu-valsag-ebx",
+          "https://hvg.hu/vilag/20260731_olaszorszag-schengeni-egyezmeny-spanyolorszag-felfuggesztes",
+          "https://hvg.hu/eurologus/20260804_ceuta-migracio-belugyminiszterek",
+          "https://hvg.hu/360/20241010_hvg-orban-viktor-mbh-meszaros-lorinc-europai-szelsojobb-patriotak-partfinanszirozas",
+          "https://euobserver.com/207480/major-emissions-trading-fight-looms-at-eu-summit/",
+          "https://hvg.hu/vilag/20260303_iran-izrael-tamadas-donald-trump-keir-starmer-olajar-novekves-spanyolorszag",
+          "https://hvg.hu/vilag/20260806_voros-orban-spanyol-miniszterelnok-perdo-sanchez-henrik-dahl-ep-kepviselo",
+          "https://hvg.hu/eurologus/20261128_kriziskeszultseg-europaban-harom-napra-eleg-tartalekot-javasol-az-eu-az-irek-kihagytak-a-72-orat-az-utmutatojukbol",
+          "https://hvg.hu/eurologus/20261122_propagandahaboru-orosz-dezinformacio-eu-bovites",
+          "https://hvg.hu/eurologus/20261120_okosszemuveg-mesterseges-intelligencia-pulse",
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/360/20261129_hvg-yandex-ukran-tamadas",
+          "https://hvg.hu/360/20261129_pedro-sanchez-a-voros-orbantol-az-utolso-szocialista-mohikanig",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/gazdasag/20261129_es-akkor-sport-ado-vagyonosodas-torvenyek-szponzor-ai-tozsde-klimacsucs",
+          "https://hvg.hu/tudomany/20261129_alteo-eltex-felvasarlas-tiborcz-istvan",
+          "https://hvg.hu/itthon/20261129_gyor-helyi-nepszavazas-kepviselo-testulet-ido-elotti-visszahivhatosag-fidesz-kdnp-frakcio",
+          "https://hvg.hu/elet/20261129_operahaz-ev-sportoloja-gala-testnevelesi-egyetem-koltsegvetes-magyar-sportujsagirok-szovetsege",
+          "https://hvg.hu/elet/20261129_mi-generalt-magyar-peter-csokjelenetre-orjongott-a-tomeg-krubi-mvm-dome-koncertjen",
+          "https://pulzus.hvg.hu/pszichologia/20261129_alvas-szorongas-orthosomnia-okos-eszkozok",
+          "https://hvg.hu/360/20261129_salman-ahmed-fidelity-international-magyarorszag-euro-usa-iran-haboru-izrael-energia-franciaorszag-inflacio",
+          "https://hvg.hu/360/20261129_202648-harmas-csucs-sencsenben-putyin-napja-europai-dilemmak-lab-azajtoban",
+          "https://hvg.hu/360/20261129_neue-zurcher-zeitung-lapszemle-demokracia-orban-viktor-donald-trump",
+          "https://hvg.hu/vilag/20261129_netanjahu-ejzenkot-izrael-kormanyalakitas",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "8609df17f9c457705eed9ef1e8eed9e7ccc3adbcd303ab1b28d75a9d871cd319",
+        "variants": {
+          "original": {
+            "body": "A spanyol kormány 2026 januárjában bejelentette, hogy rendezi a körülbelül félmillió, huzamosabb ideje illegálisan Spanyolországban tartózkodó ember jogi státuszát, ami éles európai vitákat váltott ki. Az intézkedés gyakorlati következménye az lett, hogy a migrációs politika és a ceutai határválság kezelése miatt összecsaptak az európai vezetők, míg az olasz miniszterelnök vezetésével Spanyolország schengeni tagságának felfüggesztését kezdeményezték, az uniós belügyminiszterek augusztusban köszönetet mondtak a gyors kríziskezelésért. Pedro Sánchez emellett elutasította a NATO-kiadások GDP 5 százalékára emelését, kiállt a közös európai hadsereg mellett, és megromlott a viszonya Donald Trump amerikai elnökkel is, miután Spanyolország nem engedte az Irán elleni támadásokhoz az amerikai gépek bázishasználatát. A különutas politika miatt Henrik Dahl dán európai parlamenti képviselő „vörös Orbánnak” nevezte a spanyol kormányfőt, akinek a megítélése a migrációs és védelmi intézkedések miatt rendkívül ellentmondásossá vált."
+          },
+          "tolkien": {
+            "title": "A vörös vajda és a déli kapuk vihara",
+            "body": "Amikor a spanyol föld urai 2026 januárjában nyitottak a félmillió dokumentum nélküli vándor felé, vad fergeteg rázta meg az öreg kontinens határait. A déli bástkáknál, Ceuta kapuinál július végén és augusztus elején ezer meg ezer ember zúdult át kaotikus özönnel, ötvenhét utazó vesztette életét a morajló hullámokban, és a spanyol kormány a királyi hadakat is mozgósította a romok megfékezésére. Az északi fejedelmek – Giorgia Meloni és az osztrák őrök vezetésével – a schengeni pajzs felfüggesztését követelték a vándorlás vihara miatt, míg a dán hírnök a „vörös Orbán” nevet aggatta a különutas vezérre. Sánchez a NATO öt százalékra rúgó kincstári követelését is elutasította a szociális jólét védelmében, mire az tengerentúli nagyúr is megszakította a kereskedelmi frigyet, mert a spanyol bázisok zárva maradtak az Irán felé tartó sasok elől."
+          },
+          "reito": {
+            "title": "Félmillió papírtalan vándor és a spanyol rulett",
+            "body": "Amikor 2026 januárjában a spanyol kormány egy tollvonással rendezte félmillió illegális migráns sorsát, Európa bürokratái úgy hördültek fel, mintha kávé helyett mérget kaptak volna. Az északi fronton azonnal beindult a cirkusz: július végén Ceutában olyan népvándorlás tört ki, hogy az ellátórendszer összecsuklott, 57 ember életét vesztette, mire Olaszország és barátei hirtelen Spanyolország schengeni tagságának bedarabolását követelték. Sánchez azonban nem jött zavartba, a hadsereggel rendet vágott, mire az augusztusi miniszteri találkozón már mindenki hálásan lapogatta a vállát. A NATO-kasszához sem volt kegyesebb, mert a GDP 5 százalékos védelmi sarcát éppen annyira elutasította, mint Donald Trump bázishasználati kérelmét az Irán elleni akciókhoz, mire a Fehér Ház hirtelen lekapcsolta a spanyol kereskedelmi csapokat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -259,7 +390,56 @@
       "categories": [
         "premier"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f0d7d0d7-845e-4d42-8682-5bdeef4ada7a.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f0d7d0d7-845e-4d42-8682-5bdeef4ada7a.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Szoboszlai gólja nem volt elég, pontot vesztett a Liverpool",
+        "url": "https://hvg.hu/sport/20261129_szoboszlai-dominik-gol-pontvesztes-liverpool-everton-premier-league",
+        "published": "Sun, 29 Nov 2026 16:13:11 Z",
+        "categories": [
+          "premier"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f0d7d0d7-845e-4d42-8682-5bdeef4ada7a.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/360/20261129_hvg-yandex-ukran-tamadas",
+          "https://hvg.hu/360/20261129_pedro-sanchez-a-voros-orbantol-az-utolso-szocialista-mohikanig",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/gazdasag/20261129_es-akkor-sport-ado-vagyonosodas-torvenyek-szponzor-ai-tozsde-klimacsucs",
+          "https://hvg.hu/tudomany/20261129_alteo-eltex-felvasarlas-tiborcz-istvan",
+          "https://hvg.hu/itthon/20261129_gyor-helyi-nepszavazas-kepviselo-testulet-ido-elotti-visszahivhatosag-fidesz-kdnp-frakcio",
+          "https://hvg.hu/elet/20261129_operahaz-ev-sportoloja-gala-testnevelesi-egyetem-koltsegvetes-magyar-sportujsagirok-szovetsege",
+          "https://hvg.hu/elet/20261129_mi-generalt-magyar-peter-csokjelenetre-orjongott-a-tomeg-krubi-mvm-dome-koncertjen",
+          "https://pulzus.hvg.hu/pszichologia/20261129_alvas-szorongas-orthosomnia-okos-eszkozok",
+          "https://hvg.hu/360/20261129_salman-ahmed-fidelity-international-magyarorszag-euro-usa-iran-haboru-izrael-energia-franciaorszag-inflacio",
+          "https://hvg.hu/360/20261129_202648-harmas-csucs-sencsenben-putyin-napja-europai-dilemmak-lab-azajtoban",
+          "https://hvg.hu/360/20261129_neue-zurcher-zeitung-lapszemle-demokracia-orban-viktor-donald-trump",
+          "https://hvg.hu/vilag/20261129_netanjahu-ejzenkot-izrael-kormanyalakitas",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b30b8128f2951354ac25eda0dde98c4924c87d49f5b55fa2cb3964f4030acc93",
+        "variants": {
+          "original": {
+            "body": "Az angol labdarúgó-bajnokság 12. fordulójában a Liverpool Szoboszlai Dominik góljával 1-1-es döntetlent játszott az Everton otthonában a 249. Merseyside-i derbin. A vendégek vezetést szereztek az ötödik percben, amikor Florian Wirtz átadása után Szoboszlai 16 méterről a jobb alsó sarokba lőtt, ezzel a magyar válogatott csapatkapitánya 18."
+          },
+          "tolkien": {
+            "title": "A tizenhatodik méter tüze és a Merseyside-i krónika",
+            "body": "Az angol labdarúgó-bajnokság tizenkettedik viadalán Szoboszlai Dominik és a Liverpool serege az Everton otthonában lépett pályára a kétszáznegyvenkilencedik Merseyside-i derbin, ahol a harc 1-1-es döntetlennel zárult. Az ötödik perc hajnalán Florian Wirtz ajándékából Szoboszlai tizenhat méterről, kapásból lőtt a jobb alsó sarok kapujába, ezzel tizennyolcadik gólját aratva egyedüli magyar csillaggá emelkedve a Premier League krónikájában Gera Zoltánt maga mögött hagyva. A dicső csatában a hazaiak Jeremie Frimpong öngóljával törték meg a Vörösök vezetését, így a felek osztozkodni kényszerültek a pontokon. A mezőnyt végigküzdötte Szoboszlai Dominik és Kerkez Milos is, míg a tabellán a Vörösök a negyedik, a rivális Everton pedig a nyolcadik helyet őrzi."
+          },
+          "reito": {
+            "title": "Tizenhat méter a dicsőségért, avagy így veszett el a liverpooli előny",
+            "body": "Az angol labdarúgó-bajnokság 12. fordulójában a Liverpool és az Everton találkozóján 1-1-es döntetlen született a 249. Merseyside-i derbin, miután a vendégek nem bírtak ellenfelükkel. Már az ötödik percben meghozta gyümölcsét a nyomás, amikor Florian Wirtz passzából Szoboszlai Dominik 16 méterről kapásból a jobb alsó sarokba vágta a labdát, ezzel a Premier League-ben megszerzett 18."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -279,7 +459,57 @@
       "categories": [
         "technology"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/57b9e391-2419-404b-8022-bc72c72d68e5.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/57b9e391-2419-404b-8022-bc72c72d68e5.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Új éttermek, újranyitó régi kedvencek – 7 étterem, amit érdemes felfedezni Budapesten",
+        "url": "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+        "published": "Sun, 29 Nov 2026 15:15:00 Z",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/57b9e391-2419-404b-8022-bc72c72d68e5.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20260206_lestyan-gasztro-toth-jozsef-azsi-miskolc",
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/360/20261129_hvg-yandex-ukran-tamadas",
+          "https://hvg.hu/360/20261129_pedro-sanchez-a-voros-orbantol-az-utolso-szocialista-mohikanig",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/gazdasag/20261129_es-akkor-sport-ado-vagyonosodas-torvenyek-szponzor-ai-tozsde-klimacsucs",
+          "https://hvg.hu/tudomany/20261129_alteo-eltex-felvasarlas-tiborcz-istvan",
+          "https://hvg.hu/itthon/20261129_gyor-helyi-nepszavazas-kepviselo-testulet-ido-elotti-visszahivhatosag-fidesz-kdnp-frakcio",
+          "https://hvg.hu/elet/20261129_operahaz-ev-sportoloja-gala-testnevelesi-egyetem-koltsegvetes-magyar-sportujsagirok-szovetsege",
+          "https://hvg.hu/elet/20261129_mi-generalt-magyar-peter-csokjelenetre-orjongott-a-tomeg-krubi-mvm-dome-koncertjen",
+          "https://pulzus.hvg.hu/pszichologia/20261129_alvas-szorongas-orthosomnia-okos-eszkozok",
+          "https://hvg.hu/360/20261129_salman-ahmed-fidelity-international-magyarorszag-euro-usa-iran-haboru-izrael-energia-franciaorszag-inflacio",
+          "https://hvg.hu/360/20261129_202648-harmas-csucs-sencsenben-putyin-napja-europai-dilemmak-lab-azajtoban",
+          "https://hvg.hu/360/20261129_neue-zurcher-zeitung-lapszemle-demokracia-orban-viktor-donald-trump",
+          "https://hvg.hu/vilag/20261129_netanjahu-ejzenkot-izrael-kormanyalakitas",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "36b75617fc70cc077b4b873b32ff0a969015336f062a8aab5d503f862cf3eac1",
+        "variants": {
+          "original": {
+            "body": "A VIII. kerületi Horváth Mihály tér 14. alatt megnyílt a Koho nevű új étterem, amely a technológia és fejlesztések területén nyújt újdonságot a párizsi és bécsi fine bisztró stílusú, szezonális magyar alapanyagokra épülő konyhájával. A Mark Blazek és Nagyistók Ágnes tulajdonosok által életre hívott, Ferenczfy-Kovács Attila által tervezett helyen Tóth József „Azsi” séf irányítja a konyhát, ahol a technikaorientált gasztronómia és a francia alapok határozzák meg a kínálatot."
+          },
+          "tolkien": {
+            "title": "A nyolcadik kapu belső csarnokai és a lángoló földek",
+            "body": "Íme, a VIII. kerület mélyén, a Horváth Mihály tér 14. szám alatt feltámadt a Koho nevű új csarnok, melynek falait fa, kő, fém és a brutalista formák szigorú egysége formálta a technológia és fejlesztések jegyében. Mark Blazek és Nagyistók Ágnes őrizték a lángot, míg Tóth József „Azsi” keze alatt a francia alapok és a sűrű szószok alkémiája éledt újjá a szezonális magyar föld terményeiből."
+          },
+          "reito": {
+            "title": "Ahol a kápia paprika parázson táncol és a számlát sem nyelik el a törpék",
+            "body": "A VIII. kerületi Horváth Mihály tér 14. szám alatt megnyitott a Koho nevű új vendéglátóhely, ahol Mark Blazek és Nagyistók Ágnes hívására a fa, a kő, a fém meg a brutalista formák találkoznak a technológia és fejlesztések világával. A konyhán a húszas éveiben járó Tóth József „Azsi” kavarja a szószokat és a homár bisque-et, miközben a tányéron a párizsi-bécsi fine bisztró stílus keveredik a magyar alapanyagokkal."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -290,7 +520,35 @@
       "categories": [
         "premier"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/4TfKebu_5DlOND20KiJka-pBaMdX2ilIg7rPcswfKBM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2M0ZmZlY2VmNzVjOTQ0YmM5OThiN2Q5YjU2ZjU3MzBm.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/4TfKebu_5DlOND20KiJka-pBaMdX2ilIg7rPcswfKBM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2M0ZmZlY2VmNzVjOTQ0YmM5OThiN2Q5YjU2ZjU3MzBm.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Maddison-show Sunderlandben: szögletből is betalált a Tottenham középpályása",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2026/11/maddison-show-sunderlandben-szogletbol-is-betalalt-a-tottenham-kozeppalyasa",
+        "published": "Sun, 29 Nov 2026 16:29:16 +0000",
+        "categories": [
+          "premier"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/4TfKebu_5DlOND20KiJka-pBaMdX2ilIg7rPcswfKBM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2M0ZmZlY2VmNzVjOTQ0YmM5OThiN2Q5YjU2ZjU3MzBm.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "da8f1b524f5dd1a8d87d799b6f41f56466c5277934a8e04c5a6cf81572915a07",
+        "variants": {
+          "original": {
+            "body": "Az angol Premier League 12. fordulójának vasárnapi mérkőzésén a Tottenham Hotspur 2–0-ra győzött a Sunderland otthonában, miután James Maddison a 35. és a 70. percben is betalált a hazaiak kapujába."
+          },
+          "tolkien": {
+            "title": "A északi földút vitéze és a szögletből szőtt vihar",
+            "body": "Az angol Premier League 12. fordulójának vasárnapi csatájában a Tottenham Hotspur serege diadalt aratott, miután 2–0-ra győzött a Sunderland otthonában, és James Maddison a 35. és a 70. percben megpecsételte a hazaiak sorsát a Premier League mezőnyében."
+          },
+          "reito": {
+            "title": "Maddison kettőse és a szöglet, ami utat tévesztett a kapuba",
+            "body": "Az angol Premier League 12. fordulójának vasárnapi meccsén a Tottenham Hotspur 2–0-ra győzött a Sunderland vendégeként, és James Maddison a 35., valamint a 70. percben mattolta a hazaiakat a Premier League porondján. A londoniak így három ponttal húztak haza északról ebben a Premier League-fordulóban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -303,7 +561,47 @@
         "man-city",
         "premier"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/3GxnIfyoKZsP8aMm6YUMRbCoF08_tjXxaCEhIG1h3Ro/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2U2YzliZDExYmUyZjRmN2NiNDJlNTMwMzE4ZjNlM2Vh.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/3GxnIfyoKZsP8aMm6YUMRbCoF08_tjXxaCEhIG1h3Ro/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2U2YzliZDExYmUyZjRmN2NiNDJlNTMwMzE4ZjNlM2Vh.webp",
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Petrovskiy_football_stadium_in_SPB.jpg/960px-Petrovskiy_football_stadium_in_SPB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Petrovskiy_football_stadium_in_SPB.jpg",
+        "author": "Alex 'Florstein' Fedorov",
+        "credit": "Own work",
+        "title": "Petrovskiy football stadium in SPB.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 4
+      },
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Premier League: Arsenal–Manchester City",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2026/11/premier-league-arsenal-manchester-city-4",
+        "published": "Sun, 29 Nov 2026 16:22:50 +0000",
+        "categories": [
+          "arsenal",
+          "man-city",
+          "premier"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/3GxnIfyoKZsP8aMm6YUMRbCoF08_tjXxaCEhIG1h3Ro/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2U2YzliZDExYmUyZjRmN2NiNDJlNTMwMzE4ZjNlM2Vh.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "44dea6bb45ce96a0f708291ef8b50085e8aaa4ec43875aa2ca7974a66ec0d066",
+        "variants": {
+          "original": {
+            "body": "Az angol Premier League 12. fordulójában az Arsenal és a Manchester City csap össze a londoni Emirates Stadionban 17:30-kor, a mérkőzést a Spíler 1 TV közvetíti, a játékvezető pedig Brooks. A találkozó következtében a két csapat egymás ellen küzd a bajnoki pontokért a kiírt időpontban. Az Arsenal kezdőcsapatát Raya, J."
+          },
+          "tolkien": {
+            "title": "Az Emirates csarnokának vihara: Arsenal és Manchester City összecsapása",
+            "body": "Az angol Premier League tizenkettedik nagy napján az Arsenal és a Manchester City seregei feszülnek egymásnak London szent ligetében, az Emirates Stadion küzdőterén, a tizenhetedik óra harmincadik percében, miközben a Spíler 1 TV látcsövei és Brooks bíró szigorú tekintete őrzi a csatát. Ez a harc eldönti, melyik birodalom kerekedik felül a zöld mezők birodalmi küzdelmében. Mikel Arteta hadvezér seregében Raya, J. Timber, Konsa, Gabriel, Calafiori, Bruno Guimares, Merino, Madueke, Ödegaard, Colisz és Havertz indul rohamra."
+          },
+          "reito": {
+            "title": "Ágyúsok a kék özönnel szemben: Arsenal–Manchester City a porondon",
+            "body": "A Premier League tizenkettedik felvonásában az Arsenal és a Manchester City ütközik meg a londoni Emirates Stadion porában pontban 17:30-kor, amit a Spíler 1 TV lencsevégre is kap Brooks bíró árgus szemei kíséretében. Az összecsapás után legfeljebb az öltözői masszőröknek lesz igazán nehéz dolga a kifáradt harcosokkal. Mikel Arteta mester alakulata Raya, J. Timber, Konsa, Gabriel, Calafiori, Bruno Guimares, Merino, Madueke, Ödegaard, Colisz és Havertz összeállításban veti magát a csatába."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -350,7 +648,11 @@
       "categories": [
         "f1"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/BoSLk75v6UWGdUTaYeZqeoCkvVPeJaACaIPcyQgnakM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzRhOTFhZjE3YmJmNTRmNGZiYzRmNDQ1MjEwYTY5YzRj.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/BoSLk75v6UWGdUTaYeZqeoCkvVPeJaACaIPcyQgnakM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzRhOTFhZjE3YmJmNTRmNGZiYzRmNDQ1MjEwYTY5YzRj.webp",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -361,7 +663,35 @@
       "categories": [
         "cycling"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/Kzs970fnZihG1wD_mJtWej-zTyCglyQhxzFQChx3NHw/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzExODQ5NmYzNGQxOTQxZmU4ODA3MzZjZDRiMGNhYzYy.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/Kzs970fnZihG1wD_mJtWej-zTyCglyQhxzFQChx3NHw/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzExODQ5NmYzNGQxOTQxZmU4ODA3MzZjZDRiMGNhYzYy.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Terepkerékpár-vk: Vas Blanka Táborban is a legjobb tízben zárt",
+        "url": "https://nemzetisport.hu/kerekpar/2026/11/terepkerekpar-vk-vas-blanka-taborban-is-a-legjobb-tizben-zart",
+        "published": "Sun, 29 Nov 2026 15:40:05 +0000",
+        "categories": [
+          "cycling"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/Kzs970fnZihG1wD_mJtWej-zTyCglyQhxzFQChx3NHw/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzExODQ5NmYzNGQxOTQxZmU4ODA3MzZjZDRiMGNhYzYy.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "ebafc6ff33c13f303dcf1281e9dbede5a6d556caf7358f2d2c2f5ef068aa006c",
+        "variants": {
+          "original": {
+            "body": "A terepkerékpár-világkupán Táborban az Európa-bajnoki ezüst- és bronzérmes Vas Blanka a Lidl-Trek színeiben 1 perc 11 másodperces lemaradással a tizedik helyen zárt két nappal az ostravai nyitó vk-viadalon elért nyolcadik helyezése után. A magyar bajnok Bruchner Regina a procyclingstats adatai alapján a 74 indulóból a 37. helyet szerette meg négyperces hátránnyal a versenyen, amelyet az olasz Sara Casasola nyert meg a luxemburgi Marie Schreiber és a brit Zoe Bäckstedt előtt. Ezzel egy időben a szabadstílusú BMX-esek japán szakaiban rendezett flatland vk-sorozatán Mondics Anna bronzérmet nyert, míg Kádár Veronika a harmadik helyen zárta a vk-összetettet a magyar szövetség tájékoztatása szerint."
+          },
+          "tolkien": {
+            "title": "A mezők hősei: Tábor pora és Szakai csarnokai",
+            "body": "A sár és hideg viadalán, Tábor mezsgyéjén Vas Blanka, a Lidl-Trek bajnoka vágtatott át a célvonalon, megőrizve helyét a legjobbak tízes körében, mindössze egy perc tizenegy másodperccel lemaradva az élen járóktól. Ezen a megmérettetésen az olasz Sara Casasola aratott diadalt Marie Schreiber és Zoe Bäckstedt előtt, míg Bruchner Regina magyar bajnok a hetvennégy indulóból a harminchetedik helyet vívta ki négyperces hátránnyal. Távol eső földeken, Szakai falai között a szabadstílusú BMX-esek viadalán Mondics Anna ragyogott fel egy bronzérem fényével, Kádár Veronika pedig a dicsőséges harmadik helyen zárta a teljes vk-összetettet. E fegyvertények nyomán a magyar kerékpárosok neve felíródott a nemzetközi krónikák lapjaira, hirdetve kitartásukat a nehéz terepeken."
+          },
+          "reito": {
+            "title": "Két keréken a sárban és a távol-keleti aszfalton",
+            "body": "Tábor fagyos porában Vas Blanka hozta a papírformát, és a Lidl-Trek mezében egy perc tizenegy másodperces lemaradással behúzta a top tízes helyet az ostravai nyolcadik helye után. A terepkerékpár-világkupa élén az olasz Sara Casasola végzett az élen Marie Schreiber és Zoe Bäckstedt előtt, miközben a magyar bajnok Bruchner Regina a hetvennégy indulóból négyperces hátránnyal a harminchetedik helyen gurult be. Nem maradt szégyenben a japán Szakaiban küzdő szabadstílusú BMX-es különítmény sem, ahol Mondics Anna egy bronzéremmel gazdagodott, Kádár Veronika pedig a harmadik helyen zárta a vk-összetettet. Ezzel a bravúrral mindkét szakág magyar képviselői letették a névjegyüket a nemzetközi porondon, bebizonyítva, hogy a lemaradások és a kilométerek csak arra valók, hogy legyősszék őket."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -399,7 +729,50 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Egyre nehezebb helyzetbe kerül a sérülésektől sújtott Minnesota",
+        "url": "https://nbanews.hu/minnesota-timberwolves-serulesek-lamelo-ball-anthony-edwards-rudy-gobert/",
+        "published": "Sun, 29 Nov 2026 15:33:30 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/player/edwards-anthony-skcw1mi7us/",
+          "https://nbanews.hu/basketball/team/minnesota-timberwolves-382f8synr/",
+          "https://nbanews.hu/basketball/player/lamelo-ball-skash5a2cx/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://www.youtube.com/watch",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_02_45AM.pdf",
+          "https://nbanews.hu/basketball/player/jaylen-clark-usferg5oov/",
+          "https://nbanews.hu/basketball/player/gobert-rudy-lcu2shr382/",
+          "https://www.startribune.com/minnesota-timberwolves-sacramento-kings-wolves-nba-free-throw-percentage-rudy-gobert-stats-2026-27/601926966",
+          "https://nbanews.hu/basketball/game/minnesota-timberwolves-sacramento-kings-c7qwukf281i/",
+          "https://nbanews.hu/kelel-ware-karriercsucs-milwaukee-bucks-oklahoma-city-thunder/",
+          "https://nbanews.hu/szerzo/takacs-marcell/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0c23b34ede2bd181a62bcfa69d0c53d1cf153f0f0071fe2ecd2d733382cb5d43",
+        "variants": {
+          "original": {
+            "body": "Súlyos sérüléshullám és a liga legrosszabb büntetőzési mutatója nehezíti a Minnesota Timberwolves szereplését az NBA-ben, amely pénteken az NBA-kupából is kiesett. A Sacramento Kings elleni, magyar idő szerint hétfőn hajnali 3 órakor kezdődő találkozó előtt Anthony Edwards, LaMelo Ball, Donte DiVincenzo és Jaylen Clark sem léphet pályára, emellett Rudy Gobert játéka is kérdéses. Chris Finch vezetőedző tanítványaira a sacramentoi mérkőzés mellett portlandi és Los Angeles Clippers elleni idegenbeli találkozók is várnak a három mérkőzésből álló túra során. A csapat támadásai a kulcsemberek hiánya miatt akadoznak, ráadásul a 69,2 százalékos büntetőzési hatékonyságuk tovább nehezíti a szoros összecsapások megnyerését."
+          },
+          "tolkien": {
+            "title": "A farkasok birodalmának árnyai és a sérülések vihara az északi ligában",
+            "body": "A Minnesota Timberwolves bástyáit újabb csapások rengették meg az NBA porondján, miközben a csapat pénteken elbukott az NBA-kupa küzdelmeiben is. Chris Finch vezérlő csapata elől elapadtak a lehetőségek forrásai, hiszen Anthony Edwards, LaMelo Ball, Donte DiVincenzo és Jaylen Clark sem öltheti magára a mezét a Sacramento Kings elleni, magyar idő szerint hétfőn hajnali 3 órakor esedékes harcban, sőt Rudy Gobert részvétele is a bizonytalanság ködébe veszett. E súlyos hiányzások közepette a sereg három állomásos idegenbeli vándorútra indul Portland és a Los Angeles Clippers felé, hogy megmérettessék magukat a fagyos idegenben. A harcmezőn a pontatlan kezek és a mindössze 69,2 százalékos büntetőzési hatékonyság súlyos terhként nehezednek a bukásra ítéltnek tűnő próbálkozásokra."
+          },
+          "reito": {
+            "title": "Kórházból a parkettre: a Minnesota túlélőtúrája az NBA-ben",
+            "body": "A Minnesota Timberwolves alig heverte ki Anthony Edwards hiányát az NBA-ben, amikor a csapathoz csatlakozott a LaMelo Ball okozta bokasérülés és a pénteki búcsú az NBA-kupától. Chris Finch vezetőedzőnek igazi bűvészmutatványra lesz szüksége a Sacramento Kings ellen magyar idő szerint hétfőn hajnali 3 órakor kezdődő összecsapáson, mivel Edwards, Ball, Donte DiVincenzo és Jaylen Clark biztosan a lelátóra kényszerül, és Rudy Gobert is kérdőjeles. A magatehetetlennek tűnő brigád ráadásul egy háromállomásos idegenbeli túrára indul Sacramento, Portland és a Los Angeles Clippers csarnokaiba úgy, hogy a keret a liga leggyengébb, 69,2 százalékos büntetőzési mutatójával próbálja megváltani a világot."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -420,7 +793,86 @@
         "technology",
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/a/d/a/adatkozpont-epites-873350.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/a/d/a/adatkozpont-epites-873350.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Nagy pofonba szaladhat bele az AI-szektor, ha nem sikerül elhárítani egy kulcsfontosságú akadályt",
+        "url": "https://www.portfolio.hu/gazdasag/20261129/nagy-pofonba-szaladhat-bele-az-ai-szektor-ha-nem-sikerul-elharitani-egy-kulcsfontossagu-akadalyt-879124",
+        "published": "Sun, 29 Nov 2026 17:00:00 +0100",
+        "categories": [
+          "technology",
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/a/d/a/adatkozpont-epites-873350.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/major-andras",
+          "https://www.portfolio.hu/gazdasag/osszefoglalo/nagy-pofonba-szaladhat-bele-az-ai-szektor-ha-nem-sikerul-elharitani-egy-kulcsfontossagu-akadalyt-879124",
+          "https://www.iea.org/reports/world-energy-outlook-2026",
+          "https://portfolio.hu/rendezvenyek/konferencia-it/ai-in-business-2027/2176",
+          "https://www.portfolio.hu/gazdasag/20261129/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/gazdasag/20261129/fordulat-az-idojarasban-kemeny-ejszakai-fagyok-es-hoszallingozas-kiseri-vegig-a-hetet-magyarorszagon-879968",
+          "https://www.portfolio.hu/gazdasag/20261129/komoly-targyalasok-varnak-kapitany-istvanra-magyarorszagra-latogat-az-osztrak-gazdasagi-miniszter-csucsvezetok-serege-is-elkiseri-879964",
+          "https://www.portfolio.hu/gazdasag/20261019/evtizedek-ota-igerik-most-az-ai-hozhatja-el-az-attorest-es-a-fuzios-energia-korszakat-870502",
+          "https://www.portfolio.hu/uzlet/20261125/sajat-fejlesztoik-is-aggodnak-az-uj-ai-modellek-miatt-mit-bizonyitanak-az-adatok-878962",
+          "https://www.portfolio.hu/uzlet/20261124/nem-uszhatjak-meg-a-szigoru-szabalyozast-az-onalloan-cselekvo-ai-ugynokok-lepeseket-tesznek-londonban-878774",
+          "https://www.portfolio.hu/global/20261124/soha-nem-lattunk-ilyen-sulyos-energiasokkot-de-megis-van-orom-az-uromben-878450",
+          "https://www.portfolio.hu/global/20261119/nyiltan-kimondta-az-iea-ez-a-valsag-most-minden-korabbinal-sulyosabb-az-egesz-vilag-at-fog-alakulni-877592",
+          "https://www.portfolio.hu/global/20261118/kimondta-az-iea-vezetoje-soha-tobbe-nem-lesz-olyan-a-vilag-olajpiaca-mint-a-haboru-elott-877408",
+          "https://www.portfolio.hu/cimke/zöld világ",
+          "https://www.portfolio.hu/cimke/energia",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/földgáz",
+          "https://www.portfolio.hu/cimke/energiatárolás",
+          "https://www.portfolio.hu/cimke/megújuló energia",
+          "https://www.portfolio.hu/cimke/iea",
+          "https://www.portfolio.hu/cimke/villamos energia",
+          "https://www.portfolio.hu/cimke/energiaellátás",
+          "https://www.portfolio.hu/cimke/adatközpont",
+          "https://www.portfolio.hu/cimke/smr",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/krtk/20261129/ujabb-szennyezesre-derult-feny-az-egyik-hazai-akkugyarban-ki-viseli-a-szektor-sulyos-koltsegeit-879252",
+          "https://www.portfolio.hu/krtk",
+          "https://www.portfolio.hu/global/20261129/teljes-atszervezes-jon-az-irani-hirszerzesenel-879962",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/baleset-parizsban-hidnak-utkozott-es-majdnem-elsullyedt-egy-teherhajo-879958",
+          "https://www.portfolio.hu/global/20261129/magas-reszvetel-mellett-zajlik-a-spanyol-valasztas-879954",
+          "https://www.portfolio.hu/gazdasag/20261129/bjorn-lomborg-a-klimacsucs-kudarca-valojaban-jo-hirt-jelent-a-bolygonk-szamara-879108",
+          "https://www.portfolio.hu/global/20261129/sikertelenul-zarult-a-koalicios-targyalas-izraelben-879952",
+          "https://www.portfolio.hu/global/20261129/ez-volt-az-ev-legnehezebb-hetvegeje-migransok-ezrei-ozonlottek-el-az-europai-szigetet-879950",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261129/nagy-pofonba-szaladhat-bele-az-ai-szektor-ha-nem-sikerul-elharitani-egy-kulcsfontossagu-akadalyt-879124",
+          "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
+          "https://www.portfolio.hu/gazdasag/20261129/megkonnyitik-az-ingazok-eletet-surubb-menetrend-es-uj-vonatok-jonnek-az-osztrak-hatarnal-879960",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3038",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ad8505e6b3f1b6e2c4f025fce5dbe68ac259c75828fa2602d2291b4978a38392",
+        "variants": {
+          "original": {
+            "body": "A Nemzetközi Energiaügynökség World Energy Outlook 2026 című jelentése szerint az AI-feladatokat kiszolgáló gyorsított szerverek állománya 2020 óta a tizennyolcszorosára nőtt, a 93 vizsgált AI-adatközpont kapacitása pedig az elkészülésük után elérheti az 50 gigawattot. A technológiai fejlődést és a kapacitások bővülését azonban az elektromos hálózatok korlátai, az években mérhető hálózati csatlakozási várakozási idők, valamint a transzformátorok és gázturbinák ellátási láncainak nehézségei lassítják. Az adatközpontok energiaigényének fedezésére a földgáz és a megújuló energiaforrások mellett új technológiákat is bevonnak, miközben a kibocsátások emelkedése és a helyi ellenállás miatt a szabályozók új reformokat és forgatókönyveket, például az ARC-t és az LHC-t is kidolgoztak. A külföldi piacokon, így az Egyesült Államokban és Délkelet-Ázsiában is növekvő kereslet és hálózati terhelés globális kihívások elé állítja a technológiai és energiaszektort."
+          },
+          "tolkien": {
+            "title": "A szilícium birodalom villámfényű árnyai és a hálózatok vasrácsai",
+            "body": "A mesterséges intelligencia tüzes csarnokait tápláló, gyorsított szerverek serege a 2020-as esztendő óta a tizennyolcszorosára duzzadt, és a kilencvenhárom titkos adatközpont ligete együtt akár az ötven gigawatt hatalmas erejét is magához ragadhatja. Ám e hatalmas technológiai építkezés útján vaskos korlátok állnak: a villamos hálózatok roskadozó tartományai, a transzformátorok és gázturbinák késlekedő karavánjai, valamint a várakozás évei mind fékezik a birodalom terjeszkedését. A külföldi tájakon – Dánia, Finnország, Észak-Virginia és Texas szélfútta vidékeitől egészen a távol-keleti határokig – új szabályok kardja szab rendet, míg a gáz és a megújuló vizek ereje mellett a jövő sötét forgatókönyvei rajzolják újjá a világ térképét. A technológia viharos szárnyalása így nemcsak áldást, hanem súlyos próbákat is mér a földkerekség energiájának törékeny hálójára."
+          },
+          "reito": {
+            "title": "Gigawattok rohamoznak, de a transzformátorok még a raktárban kávéznak",
+            "body": "Az AI-korszak gyorsított szerverei 2020 óta olyan tempóban szaporodtak el, mint a gomba eső után, a tizennyolcszorosukra dagasztva az állományt, míg a 93 vizsgált adatközpont terveiben már az 50 gigawattos cél lebeg. A technológiai bumm azonban beleütközött a valóság betonfalába: a hálózatok csatlakozási sorai éveken át kínozzák a türelmetlen üzemeltetőket, a gázturbinák és transzformátorok pedig olyan lomhán érkeznek, hogy sok gázerőmű üzembe helyezése csak a harmincas években várható. Nem csoda, hogy a külföldi piacon – legyen szó Texasról, Dániáról vagy a csendes-óceáni térségről – a döntéshozók hirtelen szigorú szabályokat és új energetikai forgatókönyveket kezdtek gyártani, hogy megfékezzék a hálózatok olvadását. Így miközben a techvilág a megújulókból és kis reaktorokból építene birodalmat, a dugóban veszteglő alkatrészek miatt a jövő áramszámlái és energiatartalékai még komoly fejtörést okoznak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -431,7 +883,89 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/b/o/dbogi20261127009-873614.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/b/o/dbogi20261127009-873614.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Tisza-kormány: Bóna Szabolcs visszautasítja a vádakat, osztrák delegáció fogadására készül Kapitány István",
+        "url": "https://www.portfolio.hu/gazdasag/20261129/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+        "published": "Sun, 29 Nov 2026 17:00:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/b/o/dbogi20261127009-873614.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/rendezvenyek/konferencia-agrar/agrarszektor-konferencia-2026/1990/program",
+          "https://www.portfolio.hu/percrol-percre/879910/gajdos-laszlo-megkezdodott-a-bodrogzug-vizpotlasa-1068630",
+          "https://www.portfolio.hu/gazdasag/20261129/komoly-targyalasok-varnak-kapitany-istvanra-magyarorszagra-latogat-az-osztrak-gazdasagi-miniszter-csucsvezetok-serege-is-elkiseri-879964",
+          "https://www.portfolio.hu/krtk/20261129/ujabb-szennyezesre-derult-feny-az-egyik-hazai-akkugyarban-ki-viseli-a-szektor-sulyos-koltsegeit-879252",
+          "https://www.portfolio.hu/percrol-percre/879910/kelenfold-es-ferencvaros-kozott-ket-napig-nem-jarnak-a-vonatok-1068620",
+          "https://www.portfolio.hu/gazdasag/20261129/felszamolna-a-kormany-a-budapest-kornyeki-autosok-egyik-remalmat-879934",
+          "https://www.facebook.com/vitezydavid/posts/pfbid04DD3dh6atkMGMN8bNwhDfYhpThvHpHy3FojeWUYYzXH3cByfSmCcNCu7BkHtJwQ6l",
+          "https://www.portfolio.hu/gazdasag/20261129/megszolalt-bona-szabolcs-visszautasitja-a-vadakat-jogi-lepeseket-tesz-a-valotlan-allitasok-miatt-879924",
+          "https://www.facebook.com/bonaszabolcstisza/posts/pfbid038JxUVgziw2ohhqQZsgocLKmLVDAiMNiV7nGfJj4QEhUkUNA8ryzt9mNjgSPNrSdfl",
+          "https://www.portfolio.hu/percrol-percre/879910/ez-tortent-tegnap-1068602",
+          "https://www.portfolio.hu/gazdasag/20261128/szigoritana-az-eu-a-magyarorszaggal-szembeni-tulzottdeficit-eljarast-reagalt-a-penzugyminiszterium-879860",
+          "https://www.portfolio.hu/gazdasag/20261128/az-idei-kukoricatermes-a-hazai-igeny-felet-sem-fedezi-ukran-import-is-szoba-johet-879862",
+          "https://www.portfolio.hu/gazdasag/20261128/lannert-judit-elmondta-miert-szuntetik-meg-a-nemzeti-pedagogus-kart-879870",
+          "https://www.portfolio.hu/gazdasag/20261128/kozbeszerzesek-megkeruleset-gyanitja-az-allami-szamvevoszek-a-kecskemeti-egyetemi-alapitvanynal-879882",
+          "https://www.portfolio.hu/gazdasag/20261128/ujabb-videoreszletek-jelentek-meg-a-sesztak-ugyben-kiasott-milliardokrol-igy-talaltak-meg-a-penzt-a-nyomozok-879898",
+          "https://www.portfolio.hu/gazdasag/20261128/tisza-kormany-teriteken-a-vizmegtartas-haderofejlesztesi-forrasok-es-koltsegvetesi-megtakaritasok-879832",
+          "https://www.portfolio.hu/cimke/kormány",
+          "https://www.portfolio.hu/cimke/Magyar Péter",
+          "https://www.portfolio.hu/cimke/orbán viktor",
+          "https://www.portfolio.hu/cimke/brüsszel",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/magyar kormány",
+          "https://www.portfolio.hu/cimke/Tisza Party",
+          "https://www.portfolio.hu/cimke/tisza párt",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/cimke/Seszták Miklós",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/krtk",
+          "https://www.portfolio.hu/global/20261129/teljes-atszervezes-jon-az-irani-hirszerzesenel-879962",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/baleset-parizsban-hidnak-utkozott-es-majdnem-elsullyedt-egy-teherhajo-879958",
+          "https://www.portfolio.hu/global/20261129/magas-reszvetel-mellett-zajlik-a-spanyol-valasztas-879954",
+          "https://www.portfolio.hu/gazdasag/20261129/bjorn-lomborg-a-klimacsucs-kudarca-valojaban-jo-hirt-jelent-a-bolygonk-szamara-879108",
+          "https://www.portfolio.hu/global/20261129/sikertelenul-zarult-a-koalicios-targyalas-izraelben-879952",
+          "https://www.portfolio.hu/global/20261129/ez-volt-az-ev-legnehezebb-hetvegeje-migransok-ezrei-ozonlottek-el-az-europai-szigetet-879950",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261129/nagy-pofonba-szaladhat-bele-az-ai-szektor-ha-nem-sikerul-elharitani-egy-kulcsfontossagu-akadalyt-879124",
+          "https://www.portfolio.hu/gazdasag/20261129/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/gazdasag/20261129/fordulat-az-idojarasban-kemeny-ejszakai-fagyok-es-hoszallingozas-kiseri-vegig-a-hetet-magyarorszagon-879968",
+          "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
+          "https://www.portfolio.hu/gazdasag/20261129/megkonnyitik-az-ingazok-eletet-surubb-menetrend-es-uj-vonatok-jonnek-az-osztrak-hatarnal-879960",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3038",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "7e2d3d54f91470219e5e16f3de4b1a6d670c30d70a029a4682ce74e12814bf94",
+        "variants": {
+          "original": {
+            "body": "A belföldi rovat hírei szerint határozottan visszautasította a Cserpes Sajtműhely tulajdonosváltásával és beszállítói döntéseivel kapcsolatos érintettségét, valamint jogi lépéseket helyezett kilátásba Bóna Szabolcs agrár- és élelmiszergazdaságért felelős miniszter egy Facebook-bejegyzésben. A közlemény szerint a tárcavezető minden alapot nélkülözőnek nevezte a felmerült állításokat, amelyek az élelmiszeripari vállalkozás ügyeit firtatják. Az érintett miniszter gyors jogi fellépést ígért a személyét és munkáját érintő kijelentések tisztázására."
+          },
+          "tolkien": {
+            "title": "A Sajtműhely árnyai és a miniszter kardja",
+            "body": "A belföldi rovat krónikája szerint sötét vádak fellege gomolygott a Cserpes Sajtműhely tornyai körül, mire Bóna Szabolcs agrár- és élelmiszergazdaságért felelős miniszter egy Facebook-bejegyzésben hallatta hangját. A hatalmas ura vasvesszővel utasította vissza a tulajdonosváltás és a beszállítói utak sötét ösvényeihez kötött részvételét, mint baljós rágalmat. Esküt tett arra, hogy törvényes fegyverekkel és igazságos perrel torolja meg a hírnevén esett csorbát, hogy a becsülete tisztán ragyogjon."
+          },
+          "reito": {
+            "title": "Sajtcsata a Facebook hullámain: Bóna Szabolcs nem kér a pletykákból",
+            "body": "A belföldi rovat jelentése szerint hatalmas vihar kavarodott a Cserpes Sajtműhely körül, mire Bóna Szabolcs agrár- és élelmiszergazdaságért felelős miniszter egy Facebook-bejegyzésben rácsapott az asztalra. A tárcavezető olyan határozottan rázta le magáról a tulajdonosváltás és a beszállítói döntések kínos puttonyát, hogy azonnal jogi pofont is kilátásba helyezett a lusta vádaskodóknak. Ezzel aztán egyetlen csapásra világossá tette: a konyha körüli titkokért mostantól nem ő, hanem a bíróság fog főzni."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -442,7 +976,75 @@
       "categories": [
         "environment"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/z/o/l/zold-vilag-idojaras-idojaras-elorejelzes-fagy-hideg-idojaras-ho-kod-december-hideg-id-873668.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/z/o/l/zold-vilag-idojaras-idojaras-elorejelzes-fagy-hideg-idojaras-ho-kod-december-hideg-id-873668.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Fordulat az időjárásban: kemény éjszakai fagyok és hószállingózás kíséri végig a hetet Magyarországon",
+        "url": "https://www.portfolio.hu/gazdasag/20261129/fordulat-az-idojarasban-kemeny-ejszakai-fagyok-es-hoszallingozas-kiseri-vegig-a-hetet-magyarorszagon-879968",
+        "published": "Sun, 29 Nov 2026 16:43:00 +0100",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/z/o/l/zold-vilag-idojaras-idojaras-elorejelzes-fagy-hideg-idojaras-ho-kod-december-hideg-id-873668.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/gazdasag/20261129/nagy-pofonba-szaladhat-bele-az-ai-szektor-ha-nem-sikerul-elharitani-egy-kulcsfontossagu-akadalyt-879124",
+          "https://www.portfolio.hu/gazdasag/20261129/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/gazdasag/20261129/komoly-targyalasok-varnak-kapitany-istvanra-magyarorszagra-latogat-az-osztrak-gazdasagi-miniszter-csucsvezetok-serege-is-elkiseri-879964",
+          "https://www.portfolio.hu/cimke/zöld világ",
+          "https://www.portfolio.hu/cimke/időjárás",
+          "https://www.portfolio.hu/cimke/időjárás előrejelzés",
+          "https://www.portfolio.hu/cimke/fagy",
+          "https://www.portfolio.hu/cimke/hideg időjárás",
+          "https://www.portfolio.hu/cimke/hó",
+          "https://www.portfolio.hu/cimke/köd",
+          "https://www.portfolio.hu/cimke/december",
+          "https://www.portfolio.hu/cimke/hideg",
+          "https://www.portfolio.hu/cimke/időjárás magyarországon",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/krtk/20261129/ujabb-szennyezesre-derult-feny-az-egyik-hazai-akkugyarban-ki-viseli-a-szektor-sulyos-koltsegeit-879252",
+          "https://www.portfolio.hu/krtk",
+          "https://www.portfolio.hu/global/20261129/teljes-atszervezes-jon-az-irani-hirszerzesenel-879962",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/baleset-parizsban-hidnak-utkozott-es-majdnem-elsullyedt-egy-teherhajo-879958",
+          "https://www.portfolio.hu/global/20261129/magas-reszvetel-mellett-zajlik-a-spanyol-valasztas-879954",
+          "https://www.portfolio.hu/gazdasag/20261129/bjorn-lomborg-a-klimacsucs-kudarca-valojaban-jo-hirt-jelent-a-bolygonk-szamara-879108",
+          "https://www.portfolio.hu/global/20261129/sikertelenul-zarult-a-koalicios-targyalas-izraelben-879952",
+          "https://www.portfolio.hu/global/20261129/ez-volt-az-ev-legnehezebb-hetvegeje-migransok-ezrei-ozonlottek-el-az-europai-szigetet-879950",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261129/fordulat-az-idojarasban-kemeny-ejszakai-fagyok-es-hoszallingozas-kiseri-vegig-a-hetet-magyarorszagon-879968",
+          "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
+          "https://www.portfolio.hu/gazdasag/20261129/megkonnyitik-az-ingazok-eletet-surubb-menetrend-es-uj-vonatok-jonnek-az-osztrak-hatarnal-879960",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3038",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "70ad4b70f17eb3f7f76358f180b8b37653da4a6863a52c709934e926159ab086",
+        "variants": {
+          "original": {
+            "body": "A Portfolio.hu által közölt időjárási adatok szerint kemény éjszakai fagyok és hószállingózás kíséri végig a hetet Magyarországon, ami közvetlenül érinti az ország lakosságát és a Környezetvédelem rovat időjárási megfigyeléseit. Ennek a meteorológiai helyzetnek a legfontosabb gyakorlati következménye, hogy a heti hőmérséklet napközben is többnyire mínusz fokok körül alakul, míg éjszaka a leghidegebb helyeken a mínusz 10 fokot is meghaladhatja a fagy. A hétfőtől vasárnapig tartó időszakban országszerte előfordulhat borult, páradús, ködös idő, valamint ónos szitálás és hószállingózás is. A nappali maximumok minusz 4 és plusz 3 fok között mozognak, míg a minimumok zömmel mínusz 8 és mínusz 2 fok alakulnak."
+          },
+          "tolkien": {
+            "title": "A Köd Birodalma és a Fagy Fekete Lándzsái",
+            "body": "Magyarország földjén kemény éjszakai fagyok és hószállingózás kíséri végig a hetet, melynek komor fuvallata a Környezetvédelem rovat viharos évkönyveibe is beíródik. A fagy birodalmának terjeszkedése nyomán a nappalok fémként csillogó hidegben törnek elő, míg az éjszakai leplek alatt a hőmérséklet a mínusz tíz fok mély árnyai alá süllyed. A csupasz tájakat borító párás köd és az ónos szitálás jéggel vonja be a tájat, miközben a fellegek nehéz pajzsként borulnak a vidékre. A mínusz nyolc fokos éjszakai fagyok és a fagyos nappalok szorításában a természet végleg a tél birodalmának adja át magát."
+          },
+          "reito": {
+            "title": "Ahol a mínuszok viszik a prímet: téli revü egész héten",
+            "body": "Magyarországon kemény éjszakai fagyok és hószállingózás kíséri végig a hetet, ami a Környezetvédelem rovat meteorológiai jelentései szerint alaposan feladja a leckét mindenkinek. A móka hátulütője, hogy a hőmérséklet éjszaka stabilan mínusz 8 és mínusz 2 fok között mozog, de a hóval borított tájakon még a mínusz 10 fokot is alulról szagolhatjuk. Hétfőtől vasárnapig a borult, párás és ködös napok váltogatják egymást, némi ónos szitálással és hószállingózással fűszerezve. Napközben sem dőlhetünk hátra kényelmesen, hiszen a maximumok legfeljebb plusz 1-3 fokig kúsznak fel, miközben a szelek is időnként megélénkülnek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -472,7 +1074,39 @@
         "technology",
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/11/gFVcLOQxkU94eUGDdFHyMVT_GnNguLpwzr8hcEN2mqc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS9hMDM3NjJjODNiZmRkOWU1ZTc5MjU3YmJjMmM5ODVjYjBmY2NkMDUxM2E5YjQzMTJkNWVmZjYyNWNlZTI3ZGE0.jpg"
+      "image": "https://cdn.origo.hu/2026/11/gFVcLOQxkU94eUGDdFHyMVT_GnNguLpwzr8hcEN2mqc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS9hMDM3NjJjODNiZmRkOWU1ZTc5MjU3YmJjMmM5ODVjYjBmY2NkMDUxM2E5YjQzMTJkNWVmZjYyNWNlZTI3ZGE0.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Hongkongban folytatódik Krausz Ferenc kutatása, miután a Tisza-kormány drasztikusan csökkentette a hazai támogatását",
+        "url": "https://www.origo.hu/belpol/2026/11/krausz-ferenc-kutatas-tisza-kormany-tamogatas-megvonas",
+        "published": "Sun, 29 Nov 2026 16:10:00 +0000",
+        "categories": [
+          "technology",
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/11/gFVcLOQxkU94eUGDdFHyMVT_GnNguLpwzr8hcEN2mqc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS9hMDM3NjJjODNiZmRkOWU1ZTc5MjU3YmJjMmM5ODVjYjBmY2NkMDUxM2E5YjQzMTJkNWVmZjYyNWNlZTI3ZGE0.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/krausz-ferenc",
+          "https://www.origo.hu/belpol/2026/11/komment-szabalyzat-facebook-tisza-kormany"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f516b81fc01ffe1b699102ebb24b88c01ef5799dd72a68d074314a9fa103c98b",
+        "variants": {
+          "original": {
+            "body": "Hongkongban folytatódik Krausz Ferenc kutatása, miután a Tisza-kormány és Magyar Péter döntése nyomán drasztikusan csökkentették a hazai támogatását, felbontották a 2031-ig szóló, 261,7 milliárd forintos finanszírozási szerződést, és visszakérték a már kiutalt 22 milliárd forintot is. A technológiai fejlesztések és a finanszírozási változások következtében a hazai mintagyűjtést átmenetileg szüneteltették, a lézertechnológiai fejlesztések 2027-től elsősorban Németországban folytatódnak, a hazai kutatóközpont idei közel 27 milliárd forintos támogatása helyett pedig jövőre mindössze 4 milliárd forintos közvetlen állami finanszírozással számol a minisztérium. A Krausz Ferenc vezetésével elindult, 15 ezer ember bevonásával tervezett hongkongi kutatási program célja, hogy a daganatos és más súlyos betegségeket akár évekkel a tünetek megjelenése előtt felismerhessék, amelybe a magyar kutatóközpont is bekapcsolódik a hazai tudományos élet belföldi nehézségei és a májusi, Magyar Péternek címzett nyílt levél ellenére. Deák Dániel politikai elemző szerint a finanszírozás átalakulása a magyar tudomány azon időszakait idézi, amikor a tehetségek külföldön kamatoztatták tudásukat, és nyitott kérdés marad, biztosítható-e a kutatások itthoni végzése."
+          },
+          "tolkien": {
+            "title": "A fény vándorlása: Krausz Ferenc és a messze földre sodort magyar tudomány krónikája",
+            "body": "Hongkongban folytatódik Krausz Ferenc kutatása, miután a Tisza-kormány szele elűzte a hazai támogatást, felbontva a 2031-ig szóló, 261,7 milliárd forintos egyezményt, és visszakövetelve a már kiutalt 22 milliárd forintot is. E komor változások árnyékában a hazai mintagyűjtés elcsendesedett, a lézertechnológiai fejlesztések pedig 2027-től a messze északi német földeken élednek újjá, miközben az otthoni kincstár a korábbi közel 27 milliárd helyett csupán 4 milliárd ezüsttel segíti a hazai kutatóközpontot. A tengerentúli, 15 ezer halandó bevonásával épülő hongkongi szövetség arra törekszik, hogy a daganatos és más súlyos bajok sötét árnyékát még a tünetek felragyogása előtt felismerjék. Deák Dániel krónikás szerint e sorsfordító idők a régi korok vándorló elméit idézik, amikor a legfényesebb tehetségek idegen birodalmakban kerestek otthont, míg a hazai föld kérdőjelek hálójában maradt."
+          },
+          "reito": {
+            "title": "Nobel-díj exportra: Hongkongba költözik a magyar lézerforradalom",
+            "body": "Hongkongban folytatódik Krausz Ferenc kutatása, miután a Tisza-kormány egy tollvonással kihúzta a lábat a hazai tudomány alól, felbontva a 2031-ig szóló, 261,7 milliárdos szerződést és visszakérve a már elköltött 22 milliárdot is. A pénzcsapok elzárása azonnali hatást váltott ki: a hazai mintagyűjtést leállították, a lézertechnológiai fejlesztések 2027-től Németországba csomagolnak, a belföldi kutatóközpont pedig az idei közel 27 milliárd forint helyett jövőre mindössze 4 milliárdos állami aprópénzből gazdálkodhat. A 15 ezer alanyra tervezett hongkongi program célja, hogy a daganatos és egyéb súlyos betegségeket évekkel a tünetek felbukkanása előtt elkapják, amiben a magyar központ is részt vesz a belföldi pénzhiány és a Magyar Péternek küldött májusi nyílt levél dacára. Deák Dániel elemző szerint ez a fordulat kísértetiesen emlékeztet arra, amikor a magyar tehetségek jobban szerettek külföldön csodákat tenni, mert otthon éppen elfogyott a mozgástér."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -546,7 +1180,53 @@
       "categories": [
         "cycling"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "BringaSport",
+        "title": "Újabb top tíz Vas Blankától a Világkupában",
+        "url": "https://bringasport.hu/2026/11/29/ujabb-top-tiz-vas-blankatol-a-vilagkupaban/",
+        "published": "Sun, 29 Nov 2026 16:08:29 +0000",
+        "categories": [
+          "cycling"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://bringasport.hu/tema/kerekparsport-hirek/cyclo-cross/",
+          "https://www.procyclingstats.com/race/gp-tabor-2027-gp-tabor-we",
+          "https://bringasport.hu/cimke/berencsi-benedek/",
+          "https://bringasport.hu/cimke/bruchner-regina/",
+          "https://bringasport.hu/cimke/fazekas-levente/",
+          "https://bringasport.hu/cimke/hegedus-helena/",
+          "https://bringasport.hu/cimke/kiss-benedek/",
+          "https://bringasport.hu/cimke/laczko-oliver/",
+          "https://bringasport.hu/cimke/vas-barnabas/",
+          "https://bringasport.hu/cimke/vas-blanka/",
+          "https://bringasport.hu/cimke/zsembery-boldizsar/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://www.linkedin.com/shareArticle",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://bringasport.hu/2026/11/29/ujabb-top-tiz-vas-blankatol-a-vilagkupaban/"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "2fcd78e8b7e843babf2c79681bb3d1ee019eaf12f56a65b50a3bf4e406b748b8",
+        "variants": {
+          "original": {
+            "body": "Vas Blanka a kilencedik helyen zárta a Lidl-Trek csapatát képviselve a Csehországban, Táborban megrendezett Cyclo-Cross Világkupa második fordulóját 2026. november 29-én. A terepkerékpáros versenyen az újabb top tízes helyezését 1 perc 11 másodperces lemaradással szerezte meg, míg a magyar bajnok Bruchner Regina 37. lett négyperces hátránnyal a 74 indulóból."
+          },
+          "tolkien": {
+            "title": "A tábori mező sarában harcoló bajnokok viadala",
+            "body": "Vas Blanka a kilencedik helyen ért célba a csehországi Tábor várának közelében vívott Cyclo-Cross Világkupa második fordulójában, miközben a Lidl-Trek lobogóját hordozta ezen a nehéz napon. A terepkerékpáros hős 1 perc 11 másodperces lemaradással ragadta meg az újabb top tízes dicsőséget a 2026. november 29-i megmérettetésen. A bajnokok viadalán Bruchner Regina a harmincstettedik helyet érdemelte ki négyperces hátránnyal, míg az élen az olasz Sara Casasola diadalmaskodott az ezüstös Marie Schreiber és Zoe Bäckstedt előtt."
+          },
+          "reito": {
+            "title": "Sáros pedálok és csehországi kilométerek a világkupában",
+            "body": "Vas Blanka a kilencedik helyen gurult be a csehországi Táborban rendezett Cyclo-Cross Világkupa második fordulójában, pontosan 1 perc 11 másodperces lemaradással szállítva az újabb top tízes eredményt a Lidl-Treknek 2026. november 29-én. A 74 induló közül Bruchner Regina négyperces hátránnyal a harmincstettedik lett, míg a dobogó legfelső fokát az olasz Sara Casasola bitorolta el Marie Schreiber és Zoe Bäckstedt előtt. Az elit férfiak mezőnye ugyan magyar nélkül maradt, de az utánpótlásból hét kerékpáros is sikeresen teljesítette a viadalt a nehéz terepen."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "BringaSport",
@@ -557,7 +1237,49 @@
       "categories": [
         "cycling"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "BringaSport",
+        "title": "Dupla-bronzérem a BMX Freestyle Világkupában!",
+        "url": "https://bringasport.hu/2026/11/29/dupla-bronzerem-a-bmx-freestyle-vilagkupaban/",
+        "published": "Sun, 29 Nov 2026 15:59:13 +0000",
+        "categories": [
+          "cycling"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://bringasport.hu/tema/kerekparsport-hirek/bmx-freestyle/",
+          "https://bringasport.hu/cimke/bordas-akos/",
+          "https://bringasport.hu/cimke/kadar-veronika/",
+          "https://bringasport.hu/cimke/krausz-kristof/",
+          "https://bringasport.hu/cimke/molnar-noemi/",
+          "https://bringasport.hu/cimke/mondics-anna/",
+          "https://bringasport.hu/cimke/ujvary-zoltan/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://www.linkedin.com/shareArticle",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://bringasport.hu/2026/11/29/dupla-bronzerem-a-bmx-freestyle-vilagkupaban/"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "71f7415eac904955ee06f7352cff27bf54b780f71c2e066b670afa00f3a3112e",
+        "variants": {
+          "original": {
+            "body": "A Sakai városában rendezett BMX Freestyle Világkupa negyedik, zárófordulójában a kerékpársport szakág magyar indulói közül Mondics Anna a 3. helyen végzett a Flatland számban, Kádár Veronika pedig az összetettben szerzett bronzérmet a 2026. november 27-29. közötti eseményen."
+          },
+          "tolkien": {
+            "title": "A kerékpár szárnyas lovagjai a szakai csatatéren",
+            "body": "A szakai porond viadalán a kerékpársport magyar bajnokai és bajnoknői feszültek fémparipáik nyergébe a BMX Freestyle Világkupa zárófutamán, ahol hat bátor rider indult harcba a dicsőségért. Mondics Anna a Flatland szám harmadik helyét hódította el bátor küzdelemmel, Kádár Veronika pedig a viadalok viadalának összetett bronzpajzsát érdemelte ki. E fémparipás hadjárat végén a magyar válogatott három nemes éremmel és egy összetett dobogóval zárta a 2026-os esztendőt, miközben Ujváry Zoltán neve messzire zúgott, maga mögé utasítva neves ellenfeleket is. A fagyos tél és a fedett csarnokok hiánya súlyos terhként nehezedett a Park szám hőseire, ám a harc nem alél el, mert az olimpiai kvótákért való küzdelem új hajnala virrad."
+          },
+          "reito": {
+            "title": "Két keréken, betonon és porban: bronzeső Szakaiból",
+            "body": "A kerékpársport szakai cirkuszában a magyar küldöttség hat tagja gurult rajthoz a BMX Freestyle Világkupa 2026. november 27-29.i fináléjában, ahol Mondics Anna a Flatland szám harmadik fokára küzdötte fel magát, Kádár Veronika pedig térdsérüléssel a háta mögött is behúzta az összetett bronzot. Ujváry Zoltán olyannyira belejött a gurulásba a férfi Park számban, hogy a 14. helyen olyan neveket hagyott le a porban, mint a korábbi világbajnoki ezüstérmes Daniel Sandoval vagy Lars Kindermann."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
