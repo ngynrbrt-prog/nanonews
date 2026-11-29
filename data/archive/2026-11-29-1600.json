@@ -984,9 +984,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ad7a0056-2970-40af-815b-a8b0cb6b8ba3.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "09ea44048572d1a6731b9cce3f45d9e13fe0a2571fb76b25bd4bb7287047d20b",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Claude mesterséges intelligenciájáról ismert Anthropicnál dolgozó matematikus, Levent Alpöge az AI-platform segítségével megoldotta a matematika legnehezebben bizonyítható sejtései közé tartozó Riemann-sejtést, valamint annak erősebb változatát, az általánosított Riemann-sejtést. A gyakorlati következmény az, hogy a bizonyítás nem töri fel a titkosításokat és nem dönti be a bankrendszert, mivel a modern kriptográfia a hatalmas számok prímtényezőkre bontásának nehézségén alapul. A számelméletben eddig több száz olyan tétel és algoritmus létezett, amelyet csak feltételesen fogadtak el, így a technológia ezen áttörése szilárd betonalapot ad ezeknek a már rég felépült tételeknek. A technológiai és fejlesztési területen eddig számítógépekkel több mint 12 billió értékponton tesztelték a sejtést egyetlen ellenpélda nélkül, mielőtt a mesterséges intelligencia támogatásával megszületett a véglegesnek mondott bizonyítás."
+        },
+        "tolkien": {
+          "title": "A számok rejtett ösvényén: Az AI fénye a prímek sötétjén",
+          "body": "A végtelenbe vesző számok birodalmában, hol a prímek ritkuló serege őrzi az idők titkait, Levent Alpöge, az Anthropic bűvös műhelyéből, a mesterséges intelligencia tüzes szárnyain kelve hódította meg a matematika legmagasabb bérvét. A szigorú Riemann-sejtés és annak hatalmas testvére, az általánosított sejtés most fejet hajtott, szalagkorlátot vonva a vaduló sivatagok és hirtelen aranybányák örök vándorlása köré. E dicső fejtörés nem rombolja le a titkos kapukat, és nem dönti romba a bankok kincseskamráit, mert a titkosítás acélpáncélja továbbra is sértetlen marad a hatalmas számok láncain. Mint mikor gigászi épületek alá vernek kikezdhetetlen szikla alapot, ez a diadal a számelmélet évszázados, eddig csak bizonytalan hitre épült tornyainak ad végre örök és rendíthetetlen betonalapot."
+        },
+        "reito": {
+          "title": "Prímszámok a gulyáságyúban: Amikor az AI megunja a számolgatást",
+          "body": "Az Anthropicnál dolgozó Levent Alpöge a Claude nevű mesterséges intelligencia segítségével végre pontot tett a matematika egyik legmakacsabb nyitott kérdése, a Riemann-sejtés és az általánosított Riemann-sejtés végére, amit eddig számítógépekkel több mint 12 billió ponton is csak hiába teszteltek. A fejlesztések ezen mérföldköve ellenére a bankrendszer és az internet biztonsága nyugodtan aludhat, mert a titkosítások nem dőlnek be attól, hogy hirtelen pontosabb képet kapunk a prímek eloszlásáról. A technológiai bravúr valójában olyan, mintha végre hivatalos pecsétet ütnének több száz olyan számelméleti tétel alá, amelyeket eddig csak vakon, a sejtésben bízva húztak fel a mérnökök. Így aztán a tizenkét billió tesztelt pont után a matematika rovatában felépült épületek kaptak egy stabil betonalapot, miközben a banki brókerek és a salgótarjáni fagyos mínuszok is megkönnyebbülhetnek."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -998,8 +1011,8 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/11/NbXf_jY_dJ8qt4Xy6K__Ue6y73SQbVpd4DEkPDl7vz0/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzkwODNiZDJlNjBmYjQzMmU4ZjAwMGJjYjYyZDNhMjE0.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "bc238e4b62e543560d2967ffbe46e6eb0e771225e4a9bfb7acd0a2512b343206",
       "relatedStories": [
         {
           "source": "Nemzeti Sport",
@@ -1082,7 +1095,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Davis-kupa 2027-es világdöntő-selejtezőjének vasárnapi sorsolásán eldőlt, hogy a 14. kiemelt Magyarország férfi teniszválogatottja a japán csapattal mérkőzik meg az első fordulóban. A Bardóczky Kornél által irányított magyar együttes idegenben lép pályára a sorsolás döntése értelmében, mivel az 1970 előtti korábbi budapesti, Margitszigeten lejátszott mérkőzések nem számítanak be a pályaválasztásba. A két fordulóból álló, 26 csapatot felvonultató selejtezősorozat győztesei a világ legjobb nyolc nemzete közé jutásért küzdhetnek, és a mieink ágra kerülték az első kiemelt Spanyolországot is."
+        },
+        "tolkien": {
+          "title": "A Fellegvár Sorsvetése és a Távoli Kelet Küzdelme",
+          "body": "A Davis-kupa küzdelmeinek asztalán vasárnap elvétetett a sors vetése, amely a 14. helyen jegyzett magyar tenisznemzetet a szigetország fiai, Japán csapata ellen szólítja harcba a 2027-es világdöntő első rohamában. A viadal hosszan kígyózó ágán a fenséges Spanyolország birodalma várja a túlélőket, míg a Bardóczky Kornél vezette csapat idegen földre kényszerül utazni a sors keze által, hiszen az idő homokjában rég eltemetett, 1970 előtti budapesti ütközetek már nem bírnak súllyal a pályaválasztás mérlegén. A magyar hadtest Luxemburg falai alól 4–0-s diadallal érkezett e szintre, míg a japán seregek Új-Zéland mezősein győzedelmeskedtek 3–1 arányban."
+        },
+        "reito": {
+          "title": "Japán túra a teniszpályán: Spanyolország felé vezet a magyar útiterv",
+          "body": "A Davis-kupa 2027-es világdöntő-selejtezőjének vasárnapi sorsolásán hivatalossá vált, hogy a 14. kiemelt magyar teniszválogatott Japán ellen kezdi meg szereplését az első fordulóban. A sorsolás kegyéből idegenbe szólító párosítás pont nem törődik azzal, hogy 1930-ban és 1933-ban még a Margitszigeten ütötték egymást a felek, mert az 1970 előtti meccsek a szabályok szerint nem számítanak a pályaválasztásba, így Bardóczky Kornél csapata utazik. A luxemburgi 4–0-s söpréssel idejutott magyarok ágára ráadásul bekerült az első kiemelt Spanyolország is, akiket a továbbjutás után érhetnek el a mieink."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -1094,9 +1120,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/11/A7_N5jc5wUQOy6MR7JyTcnsWi2HakICx2bN3pywX7eI/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzE3N2Y2M2E4NTZkMDQ5NzdhYWRlMGNjNTkwOWM5YjVj.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "2b0fc8484fb1b745f88da91c56932e043b12acbb7a1e232ec81482a9713d47fb",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Premier League-ben szereplő Liverpool labdarúgócsapatában játszó Szoboszlai Dominik az Everton elleni városi rangadón Florian Wirtz lekészítéséből, a tizenhatos vonaláról jobb külsővel a jobb alsó sarokba lőtte a labdát, így megszerezte a vezetést a csapatnak, és ez volt a 18. találata az angol élvonalban. Ezzel a parádés lövéssel Szoboszlai Dominik immár egyedüliként áll a Premier League-ben gólt szerző magyar labdarúgók ranglistájának élén. A találat egyben a Liverpool kereken 300."
+        },
+        "tolkien": {
+          "title": "A Fényes Lövés Krónikája: Szoboszlai Magányos Csúcsa",
+          "body": "Az Anfield zöld mezőin, az Everton elleni kíméletlen városi viadal hajnalán Szoboszlai Dominik, a magyar seregek kapitánya ismét villámgyorsan juttatta vezetéshez a Liverpool csapatát. Florian Wirtz nemes átadása után a tizenhatos szentélyének határáról, jobb lábának külső élével tűpontosan csavarta a labdát a jobb alsó sarok mélyébe. Ezzel az égi pontosságú tizennyolcadik találattal a magyar ifjú egyedüli uralkodóként lépett fel a Premier League-ben gólokat szerző honfitársai dicsőségcsarnokának legmagasabb fokára. E diadalmas pillanat pecsételte meg a Liverpool és az Everton ősi harcának kereken háromszázadik élvonalbeli találatát, beleértve a múlt idők sötét csatáit a Football Division One kapui előtt is."
+        },
+        "reito": {
+          "title": "A jobb külső csodája: Szoboszlai egyedül ül a Premier League trónján",
+          "body": "Az Everton elleni liverpooli városi rangadón Szoboszlai Dominik pontosan ott folytatta, ahol egy héttel ezelőtt a Manchester United ellen abbahagyta: hamar vezetéshez juttatta a Liverpoolt. Florian Wirtz készítette elő a labdát, Szoboszlai pedig a tizenhatos vonaláról egy elegáns jobb külsővel elegánsan surrantotta a játékszert a jobb alsó sarokba. Ezzel a találattal a magyar középpályás átlépte a rubicont, hiszen ez volt a 18. gólja az angol élvonalban, amivel egyedüli csúcstartó lett a Premier League-ben gólt szerző magyar játékosok között."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -1108,8 +1147,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/af81790a-6ba4-4e0e-ae37-e39891a39b44.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "a5ac2e6d9c42abf0fffb95634b1ea3bd8e0b52ea2d1b1b7fe3f135df32965a2d",
       "relatedStories": [
         {
           "source": "Telex",
@@ -1121,8 +1160,21 @@
           ],
           "image": "https://assets.telex.hu/images/20261129/1795943060-temp-6aehv0ns1fro7pflhbe_cimlap-normal.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "bb12bf286de470dd21b4ffe0568c1284de18a9a484e3361cfda30258cbc9e152",
+          "variants": {
+            "original": {
+              "body": "Ötös erősségű földrengés rázta meg Los Angelest szombaton helyi idő szerint délelőtt fél tíz körül, amely közvetlenül érintette a várost és a Manhattan Beach óceánpartjától több mint öt kilométernyire lévő epicentrum környékét, valamint a Los Angeles-i nemzetközi repülőteret (LAX) is, ahol ablaktáblák törtek ki és egy leszállást átstartolással meg kellett szakítani. A természeti katasztrófa nyomán a város tűzoltósága földrengés üzemmódba kapcsolt a károk ellenőrzésére, és bár nagy károk vagy sérülések nem történtek, a rengést több mint nyolcvan utórengés – köztük nagyjából negyven szokatlanul sok, illetve két négyes erősségű – követte, kisebb rémületet keltve a lakosokban. Utoljára 2014-ben, egy 5,1-es erősségű rengés idején tapasztaltak ehhez hasonlóan erős földrengést a térségben."
+            },
+            "tolkien": {
+              "title": "A föld gyomrának rezdülése Los Angeles kapuinál",
+              "body": "Ötös erősségű földrengés rázta meg Los Angelest szombaton délelőtt fél tíz tájban, miközben Manhattan Beach óceánpartjától több mint öt kilométernyire, a mélyből feltörő erő épp a várost és a repülőtér üvegmezőit ostromolta, kitörve a táblákat és a leszálló ezüstmadár útját megakasztva. A mélyből felsejlő veszedelem nyomán a tűzoltók hada azonnal harci rendre kelt, ám emberéletben és épületek vázában kár nem esett, noha a rengést több mint nyolcvan utórengés – köztük negyven szokatlanul sűrű hullám és két őserejű, négyes fokozatú csapás – kísérte, melyek félelmet ébresztettek a lakók szívében. Ez a rezdülés mélyen megrengette a vidéket, amelyhez hasonló utoljára a napok homályába vesző 2014-es esztendőben, egy 5,1-es erősségű földindulás idején sújtotta a várost."
+            },
+            "reito": {
+              "title": "Amikor a kaliforniai aszfalt is táncra perdült",
+              "body": "Ötös erősségű földrengés rázta meg Los Angelest szombaton délelőtt fél tízkor, amikor a Manhattan Beach nyugati partjaitól alig több mint öt kilométerre eső epicentrum megmozgatta a várost, a tűzoltók pedig azonnal földrengés üzemmódra váltva indultak kárt menteni. A váratlan földalatti revü komolyabb sérüléseket vagy rombolást ugyan nem hozott, de az LAX repülőtéren kitört ablakokat és egy kényszerűen átstartoló utasszállítót azért maga után hagyott, miközben a lakosok legnagyobb meglepetésére több mint nyolcvan utórengés – köztük negyven darab szokatlanul makacs és két darab négyes erejű tétel – rázta át a környéket. Ilyen erős földrengésre legutóbb a békésnek semmiképpen nem mondható 2014-es év óta nem volt példa a vidéken, amikor egy 5,1-es rengés adott hasonló leckét a helyieknek."
+            }
+          }
         },
         {
           "source": "444.hu",
@@ -1134,10 +1186,36 @@
           ],
           "image": "",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "2395115baded154aa60eb583487af0f28d4a66508e6656abac8127e9e18cb90f",
+          "variants": {
+            "original": {
+              "body": "Szombat reggel egy ötös magnitúdójú földrengés rázta meg a kaliforniai Manhattan Beach térségét és Los Angelest, amelyet a földtani intézet adatai szerint több mint negyven utórengés követett, veszélyeztetve a helyi épületeket és infrastruktúrát. A városi tűzoltóság azonnal földrengési készültséget rendelt el és egységeket küldött ki a károk felmérésére, miközben a repülőtéren ablakok törtek be, vízvezetékek rongálódtak meg, egy utasszállító gép pedig átstartolásra kényszerült. A hatóságok tájékoztatása szerint cunamiveszély nem állt fenn, az elkövetkező napokban és hetekben további utórengésekre kell számítani, de súlyosabb személyi sérülésről vagy jelentős szerkezeti kárról nem érkezett jelentés. A környezetet és az épített infrastruktúrát közvetlenül fenyegető természeti csapás nyomán a tűzoltóság nem sokkal később feloldotta a készültséget, mert a helyszíni ellenőrzések nem tártak fel súlyosabb rombolást."
+            },
+            "tolkien": {
+              "title": "A Föld mélyének rezdülése a kaliforniai partvidéken",
+              "body": "Szombat reggel az elemek haragja rázta meg a kaliforniai Manhattan Beach földjét, miközben egy ötös erősségű rengés és annak negyvennél is több utódja remegtette meg Los Angeles városát. A tűz harcosai száznál is több állomásról özönlöttek ki, hogy szembenézzenek a természeti csapás nyomával, amely a repülőtéren ablakokat tört zúzalékká, és a magasból érkező vasmadarat is új körre kényszerítette. A mélyből feltörő veszedelem ellenére cunamiveszély árnyéka nem borult a vidékre, ám a bölcsek és a szeizmológusok figyelmeztetése szerint az eljövendő napok és hetek még tartogathatnak hasonló megpróbáltatásokat. Végül a környezetet és az épített világot sújtó vihar elültével a készültséget feloldották, mert a lakóhelyeket romba döntő, súlyos pusztításról nem érkezett hír."
+            },
+            "reito": {
+              "title": "Ötös erősségű földrengés Manhattan Beach és Los Angeles térségében",
+              "body": "Szombat reggel egy pont ötös erősségű földrengés rázta meg Manhattan Beach környékét, hogy aztán negyvennél is több utórengés táncoltassa meg egész Los Angelest a környező épületek és az infrastruktúra legnagyobb örömére. A tűzoltóság 106 állomásról vezényelt ki egységeket kárfelmérésre, miközben a nemzetközi repülőtéren három ablak bedőlt, egy vízvezeték megadta magát, a Delta egyik gépe pedig a földrengés miatt elegánsan átstartolt. Cunamiveszély ugyan nem alakult ki, de a szakértők szerint a következő napokban és hetekben sem érdemes unalomra számítani az utórengések miatt. Miután súlyosabb személyi sérülés vagy jelentős szerkezeti kár híján a tűzoltóság is lefújta a riadót, a földmozgás békésen lecsengett."
+            }
+          }
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Helyi idő szerint szombat reggel egy ötös erősségű földrengés rázta meg Los Angelest és a Manhattan Beach partjainál lévő epicentrum környékét, ami közvetlenül érintette a helyi repülőteret, a Delta Airlines egyik leszállást megszakító gépét, valamint a Chevron dél-kaliforniai olajfinomítóját. A fő rengést és a sorozatos utórengéseket – amelyek során a repülőtéren mennyezeti panel szakadt le és ablakok törtek be, az olajfinomítóban pedig ellenőrzött fáklyázás indult – a Los Angeles-i Tűzoltóság földrengés-üzemmódba kapcsolva, több mint 100 tűzoltóállomás bevonásával vizsgálta. A környezetvédelem területéhez kapcsolódóan a Chevron olajfinomítója a földrengés hatására azonnal automatikus fáklyázásba kezdett a rendszer esetleges veszélyeinek elhárítására, míg a szakaszos lángok és füst ellenőrzött folyamatként nem jelentettek kockázatot. Személyi sérülés vagy nagyobb kár a hatóságok jelentése szerint nem történt, ám a szakértők megjegyezték, hogy a kaliforniai tektonikus lemezek találkozásánál bekövetkezett, az elmúlt időszak egyik legerősebb lökéshulláma felidézte a korábbi, súlyos és történelmi regionális földrengéseket."
+        },
+        "tolkien": {
+          "title": "A mélyből feltörő lángok krónikája",
+          "body": "Helyi idő szerint szombat reggel az elemek haragja rázta meg Los Angeles földjét egy ötös erejű földrengéssel, amely a Manhattan Beach hullámaitól a repülőtéren épp földet érni készülő Delta Airlines magányos madaráig mindent megrengett. A rengések pusztító árnyékában a Chevron dél-kaliforniai olajfinomítója is megremegett, s a mélyből jövő intő jelre fekete füsttel és lángokkal teli, ellenőrzött fáklyázásba kezdett a rendszer védelméért a környezetvédelem nevében. Miközben a Los Angeles-i Tűzoltóság több mint száz bázisa indult harcba a veszedelem felmérésére, a föld gyomrából felszabaduló erők még a repülőtér mennyezetét is szétszaggatták. A vihar végül nem követelt emberéletet, de a mély tektonikus lemezek találkozása emlékeztetett az idősebb korok és az 1994-es Northridge, valamint az 1906-os San Francisco írta sötét napok rettegett örökségére."
+        },
+        "reito": {
+          "title": "Földrengés a kifutópályán, avagy hogyan fáklyázik a Chevron szombat reggelre",
+          "body": "Szombat reggel egy ötös erősségű földrengés rázta meg Los Angelest, miután a Manhattan Beach partjainál lévő epicentrum úgy döntött, ideje felrázni a várost, megakasztva a Delta Airlines leszállni készülő gépét is a repülőtéren. A természeti csapás békés egyetértésben mozgatta meg a környezetvédelem helyi szálait is, hiszen a Chevron dél-kaliforniai olajfinomítója nyomban automatikus fáklyázásba kezdett, biztosítva, hogy a lángok és a füst szabályozott mederben, mindenféle kockázat nélkül lobogjanak. A Los Angeles-i Tűzoltóság azonnal földrengés-üzemmódra váltott, több mint száz állomásnyi légi, szárazföldi és vízi csapata indulva vizsgálódni a lehullott mennyezeti panelek és betört ablakok után. A helyszínen személyi sérülés vagy nagyobb kár végül nem történt, így a tizennyolc milliós lakosság megúszta a kaliforniai lemezek legújabb, emlékezetes táncát."
+        }
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -1149,8 +1227,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "3e4b73120d3cb940c337b7826be628e6c222784951975a68915eff6f281e35d7",
       "relatedStories": [
         {
           "source": "Nemzeti Sport",
@@ -1162,8 +1240,8 @@
           ],
           "image": "https://cdn.nemzetisport.hu/2026/11/b5Slfi_zll0fk9lqcugwjK3nI1x2zHk6qDmBs_0kVck/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2E5OGNjYTZiMmU0YjRhZTI4MGYxYzlhMDRiMmYwZTli.webp",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "contentBasis": "article",
+          "sourceHash": "e3b5eb5c9508404fde147335c14ad93d4b6b5095acb9cd702eab32f9dd079bc3",
           "commonsPhoto": {
             "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Public_basketball_court_in_Melbourne_VIC_Australia.jpg/960px-Public_basketball_court_in_Melbourne_VIC_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
             "page": "https://commons.wikimedia.org/wiki/File:Public_basketball_court_in_Melbourne_VIC_Australia.jpg",
@@ -1173,6 +1251,19 @@
             "license": "CC BY-SA 4.0",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "version": 4
+          },
+          "variants": {
+            "original": {
+              "body": "A férfi kosárlabda-válogatottunk az extrém időjárási viszonyok és a bécsi kényszerpihenő miatt edzés nélkül, Stockholmba érkezve 88–81-re vereséget szenvedett a svédektől a világbajnoki selejtezőben. A mieinknek a kvóta kiharcolásához a jelenlegi számítások szerint a hátralévő mindhárom mérkőzésüket meg kell nyerniük, kezdetben hétfőn itthon a szlovénok ellen. A L-csoport további mérkőzésein Franciaország 81–73-ra győzött Észtországban és kijutott a katari tornára, míg Finnország idegenben 107–92-re verte Szlovéniát. A magyar csapat az L-csoportban az 5."
+            },
+            "tolkien": {
+              "title": "A viharvert seregek mélyéről felizzó küzdelem tüze",
+              "body": "A északi fagyok és Bécs falai között hányatott magyar férfi kosárlabda-válogatott Stockholm küzdőterén, edzés nélkül viaskodva 88–81-es vereséget szenvedett a svéd seregtől a világbajnoki selejtező viadalán. E fájdalmas ütközet után a dicső harcosoknak minden hátralévő viadalon – legközelebb a hétfői napon Szlovénia otthoni legyőzésével – diadalmaskodniuk kell a sorsfordító kvalifikáció eléréséhez. Eközben az L-csoport hatalmas mezőnyében a franciák Tallinn falai alatt 81–73-ra győzedelmeskedtek, míg a finnek Celje mezőjén 107–92-re letiprták a szlovénokat. A magyar csapat az ötödik helyen áll tizenhárom pont birtokában, három sorsdöntő csatával a viadal vége előtt."
+            },
+            "reito": {
+              "title": "Bécsi kitérővel a svéd katlanba: győzelmi kényszerben a kosarasok",
+              "body": "A magyar férfi kosárlabda-válogatott extrém időjárás és egy bécsi éjszakázás után edzés nélkül beesve 88–81-re kikapott a svédektől Stockholmban a világbajnoki selejtezőben. A 13 pontos, ötödik helyen álló válogatottunkat ez győzelmi kényszerbe kényszerítette, így a kvalifikációhoz a jelenlegi állás szerint a hátralévő összes, három mérkőzését meg kell nyernie, elsőként hétfőn itthon a szlovénok ellen. Az L-csoport többi csatájában a franciák 81–73-mal elintézték az észteket és már ki is jutottak a katari tornára, míg a finnek idegenben győzték le 107–92-re a szlovénokat."
+            }
           }
         },
         {
@@ -1253,7 +1344,20 @@
           ],
           "archiveDate": "2026. 11. 22."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Washington Wizards vezetősége az Orlando Magic elleni 116–91-es hazai vereség után menesztette Brian Keefe vezetőedzőt, akinek helyét az idény hátralévő részére az eddigi segédedző, Adam Caporn veszi át. A szakember magyar idő szerint kedden hajnali 1 órakor, a Charlotte Hornets otthonában mutatkozik be a csapattal. A döntésre az elmaradó előrelépések és a megnövekedett elvárások miatt került sor, miután a klub Anthony Davis, Trae Young és AJ Dybantsa megszerzésével már a rájátszásért folyó küzdelembe kívánt bekapcsolódni. Keefe 50 győzelemmel és 173 vereséggel zárta washingtoni vezetőedzői időszakát, míg a történelmi kinevezést kapó Caporn előtt az a feladat áll, hogy a tapasztalt játékosok mellett a fiatal tehetségek fejlődését is biztosítsa."
+        },
+        "tolkien": {
+          "title": "A fővárosi hadvezér bukása és az új kormányzó ébredése",
+          "body": "Az Orlando Magic ellen elszenvedett 116–91-es, mély sebeket ejtő vereség éjszakáján a Washington Wizards fejedelemsége menesztette Brian Keefe vezetőedzőt, ki 50 győzelem és 173 vereség keserű mérlegével hagyja el posztját. A sötét órák után a trónra az eddigi hűséges segéd, Adam Caporn lép, kire az idény viharos áramlatai várnak, és ki első ausztrálként vezeti majd az NBA harcosait. Az új idők szelében, hol Anthony Davis és Trae Young ereje hivatott a dicsőséget meghódítani, a csapatnak magyar idő szerint kedden hajnali 1 órakor a Charlotte Hornets otthonában kell megvívnia első csatáját. A vezérkar nem tűrte tovább a süllyedő hajó bizonytalanságát, így a tapasztaltak és az ifjak – köztük AJ Dybantsa és Alex Sarr – egyetlen lángoló közösséggé kovácsolása vár az új kormányzóra."
+        },
+        "reito": {
+          "title": "Hajrá, Washington: huszonnégy óra alatt egy edző, egy harmincas pofon meg egy történelmi bemutatkozás",
+          "body": "A Washington Wizards vezérkara az Orlando Magic elleni 116–91-es pofon után gyorsan megelégelte a vergődést, és menesztette Brian Keefe vezetőedzőt, aki 50 győzelemmel és 173 vereséggel a háta mögött csomagolhatott. A kispadra azonnal beültették a segédedzőt, Adam Caport, aki történetesen az első ausztrál főnök az NBA asztalánál, és máris ott találja magát a tűzben. Capornnak magyar idő szerint kedden hajnali 1 órakor, a Charlotte Hornets otthonában kell csodát tennie Anthony Davis, Trae Young és a fiatal zsetonok, köztük AJ Dybantsa terelgetésével. Az elvárások az egekben, a rájátszás pedig nem vár, úgyhogy az új vezérnek gyorsan össze kell drótoznia a washingtoni gépezetet, mielőtt még a bajnokság végleg elrobog mellettük."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1265,8 +1369,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/i/p/a/ipari-termeles-gyar-gyarbezaras-gyartas-acelipar-vasmu-gyar-ipar-acel-gyartas-te-830186.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "be94467a941cb87d40438fbcbcaf9f45e62b0345748d751eedef184ef741dcb9",
       "relatedStories": [
         {
           "source": "HVG",
@@ -1299,7 +1403,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az augusztusban kezdődött, Dnyipropetrovszk és Zaporizzsja megyei acélipari létesítményeket célzó, legalább tizenkét támadásból álló orosz hadjárat következtében a szovjet idők vége óta először teljesen leállt az ukrán acélgyártás, a csapásokban pedig huszonhárom munkás vesztette életét. Az érintett vállalatok közül az ArcelorMittal október elején bejelentette krivij rih-i üzemének tartós állagmegóvását, amely során a decemberig tartó folyamat végén a tizenegyezer aktív dolgozóból csupán ezerötszáz emberre lesz szükség a fenntartási munkákhoz, miközben a hazaküldött dolgozók alapbérük kétharmadát kapják meg. A Külföld rovat híreként az ukrán nehézipar összeomlása és az ArcelorMittal leállása nemcsak a hazai acéltermelést és a félmilliós Krivij Rih városi költségvetését érinti súlyosan, hanem a fegyveres konfliktus és a szállítási nehézségek közepette a külföldi befektetők működését, valamint a térség regionális stabilitását is megkérdőjelezi. A nehézipari központok leállása a külföldi piacon is érezteti hatását, mivel a teljes gyártási ciklust magában foglaló komplexumok kiesése átalakítja a nemzetközi acélellátást és a határokon átnyúló gazdasági kapcsolatokat."
+        },
+        "tolkien": {
+          "title": "A Vas Szívének Kihűlése és a Krivij Rih-i Bérc Várának Bukása",
+          "body": "A sötétség orkjai által indított félelmetes hadjárat tüzeiben, Dnyipropetrovszk és Zaporizzsja földjén huszonhárom bátor munkás vesztette el életét, miközben a szovjet idők óta nem látott csapások sújtották az ukrán acélgyártás ősi várát. Az ArcelorMittal hatalmas, hetvenkét négyzetkilométeren elterülő krivij rih-i birodalmában tizenkilenc ballisztikus nyílvessző találta el a nagyolvasztók szívét, így a királyok és kovácsok munkája végleg megkövült a fagyos téli szelek hátán. E sötét Külföld határain túl húzódó, idegen földrészeket is megrázó rombolás következtében a birodalom acélbányái és ércmezői elnémultak, a földönfutóvá lett tizenegyezer munkásból pedig csupán ezerötszáz maradt őrködni a rozsdásodó láncok és fagyos csövek felett. A heteken át tartó hűtés és a nitrogénnel átfújt vasútak fémereje mély gyászt hagyott a félmilliós város tornyai között, ahol a megcsonkított kohók füstje immár a háború végtelen éjszakáját siratja."
+        },
+        "reito": {
+          "title": "Acélcsapda Krivij Rihben: amikor a nagyolvasztók is téli álomra hajtják a fejüket",
+          "body": "Az augusztus óta tartó orosz rakétavihar pontot tett az ukrán acélgyártás végére, hiszen a szovjet idők óta nem látott offenzíva huszonhárom munkás életét követelve teljesen nullára redukálta a szektor teljesítményét. Az ArcelorMittal október elején úgy döntött, hogy nem várja meg, amíg a Volodimir Zelenszkij szülővárosában található, hetvenkét négyzetkilométeres üzem utolsó csavarja is elolvad, így a decemberig tartó procedúra keretében nitrogénnel fúvatják át a csöveket, a tizenegyezer fős seregből pedig csupán ezerötszáz embert hagynak meg a fenntartási munkákra. A Külföld rovat küldötteként a helyszínen ragadt nehézipar most a fagyos téli kenőanyagok és az alapbér kétharmadáért otthon ülő dolgozók békéjével vigasztalódik, miközben a helyi vezetők azon vitatkoznak, hogy a halálos légitámadások vagy a pusztító gazdasági veszteségek húzták-e le legelőbb a rolót."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1311,9 +1428,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/o/o/google-alphabet-technologia-techceg-irodahaz-informacios-technologia-multinacionalis-vallala-873650.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "f579f30460900a124b362b56754f98198ad4f4bff697f1e8bf0f4900e698372c",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Google az elmúlt hónapokban négy új változatot – Argon, Carbon, Hydrogen és Neon – adott ki a Gemini nagy nyelvi modellből, amelyek a rekurzív önfejlesztés révén önmagukat tökéletesítve a piacon az iparági rangsorok élén megszorongatják az Anthropic modelljeit. A minőségi ugrást hozó fejlesztések és a legsikeresebbnek bizonyuló, október eleje óta napi használati rekordokat döntő Neon modell bevezetése a felhasználók visszacsábítását és a bevételek növekedését szolgálják a keresőüzletág piaci kihívásai közepette. Az augusztusi vezetői átalakítások után Demis Hassabis hátrébb lépett, a helyét átvevő Kavukcuoglu pedig szorosan együttműködik Sergey Brinnel az MI-fejlesztésekben, miközben a biztonság érdekében a cég soha nem iktatja ki teljesen az emberi felügyeletet."
+        },
+        "tolkien": {
+          "title": "A szilícium kovácsolói és a rekurzív lángok ébredése",
+          "body": "A technológiai birodalom kohóiból négy új alakzat – az Argon, a Carbon, a Hydrogen és a Neon névre hallgató Gemini nagy nyelvi modell – lépett elő, hogy hatalmas fejlődési ugrással megszorongassa a riválisokat a rangsorok csúcsán. Az öntökéletesítő rekurzív rítusok égi szikrája élesítette ezeket a rendszereket, amelyek közül az október eleje óta száguldó Neon már rekordokat dönt az Antigravity és a lakossági Gemini céhtermeiben is. Ezen a technológiai mezőn a vezetői székek is átrendeződtek: Demis Hassabis hátrébb lépett a napi csatáktól, miközben Kavukcuoglu a visszatérő Sergey Brinnel vállvetve munkálkodik a birodalom jövőjén. A halhatatlan óvatosság törvénye szerint azonban a gépek lángját az emberi kéz felügyelete soha nem engedi teljesen szabadjára, hogy megvédje a birodalom kincseit."
+        },
+        "reito": {
+          "title": "Neonfény és tőkebukfenc: így élesíti magát a Google",
+          "body": "A Google négy új Gemini-variánssal – az Argonnal, a Carbonnal, a Hydrogennel és a Neonnal – rántotta vissza magát az élvonalba, miután a rekurzív önfejlesztés boszorkánykonyhájában maguktól is okosodó rendszereket hoztak létre. A fejlesztések mögött álló technológiai bravúr alaposan megszorongatja az Anthropicot, sőt, a zsebesebb felhasználók visszacsábítását is célozza azután, hogy az Alphabet piaci értéke szeptemberben egyetlen nap alatt 500 milliárd dollárral zuhant be az AI-költségek miatt. A nyári cserepad-szervezésben Demis Hassabis hátrébb húzódott, így most Kavukcuoglu és a visszatérő Sergey Brin közös osztagvezetésével dübörög a gépezet, amelynek legfrissebb büszkesége, a Neon október eleje óta a napi rekordokat is megdönti az Antigravityben és a lakossági Geminiben. Az emberi felügyeletet persze nem iktatják ki teljesen, szóval a gépek egyelőre csak felügyelt szabadsággal váltják meg a világot."
+        }
+      }
     },
     {
       "source": "Origo.hu",
