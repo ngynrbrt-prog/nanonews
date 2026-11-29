@@ -361,7 +361,7 @@
     },
     {
       "source": "Portfolio.hu",
-      "published": "Sun, 29 Nov 2026 09:58:00 +0100",
+      "published": "Sun, 29 Nov 2026 11:37:00 +0100",
       "observed": "2026-11-29T08:44:10.021340+01:00",
       "title": "Két ukrán nagyvárost ért orosz csapás az éjjel, Kijev 450 millió euróért erősíti a légvédelmét – Híreink az orosz-ukrán háborúról vasárnap",
       "link": "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
@@ -1142,8 +1142,234 @@
       "link": "https://www.origo.hu/itthon/2026/11/gesztenyefa-nepi-hiedelem",
       "categories": [],
       "image": "https://cdn.origo.hu/2026/11/sVdcgcDenPNdrrFYZ2EYo12V4ekUrvofIOLX7hu5d48/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNi81ZDhmOWUyMTNhZjVlYThkM2NmNmRhMGFkNDdmZWYyNzczMmI1N2RkYTg2ZjgzZjg5YmI4ODVhOWE2MTliMTEw.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Sun, 29 Nov 2026 11:56:47 +0100",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Kordos Szabolcs: Egy város bűnös titkai (részlet)",
+      "link": "https://telex.hu/karakter/konyvespolc/2026/11/29/kordos-szabolcs-egy-varos-bunos-titkai-reszlet",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261126/1795703385-temp-r1sumarvtc8s8cehjbe_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Sun, 29 Nov 2026 11:33:01 +0100",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "A legmagasabb civileknek járó bátorsági kitüntetést kapja a sydney-i lövöldözőt lefegyverző férfi",
+      "link": "https://telex.hu/kulfold/2026/11/29/sydney-antiszemita-tamadas-hos-kituntetes",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261129/1795948203-temp-b3f6oftkj4l97ihhlcj_cimlap-normal.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sun, 29 Nov 2026 11:00:00 Z",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Ez történt: Kiderült az eritrit valódi hatása",
+      "link": "https://hvg.hu/tudomany/20261129_openai-anthropic-eritrit-windows-gyorsitas-neptunusz-bolygo-nasa-mars",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7932a259-97e1-4511-974d-d498d4a705d9.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sun, 29 Nov 2026 10:51:36 Z",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Este kapcsolják fel az adventi díszvilágítást Budapesten",
+      "link": "https://hvg.hu/itthon/20261129_karacsony-adventi-diszvilagitas-budapest",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2f499df3-01db-4520-b0e7-898db915bb56.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sun, 29 Nov 2026 10:50:00 Z",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Trump szétveri a jogállamot, hogy megvédje saját magát és az új istenként imádott techtitánokat – nemzetközi lapszemle",
+      "link": "https://hvg.hu/360/20261129_nemzetkozi-lapszemle-populizmus-ai-trump-zelenszkij",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ee4866a8-d22b-428a-b1af-b1151c08508c.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sun, 29 Nov 2026 10:38:24 Z",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Bóka János szerint a kormány már december elején megszünteti az árrésstopot",
+      "link": "https://hvg.hu/itthon/20261129_boka-janos-arresstop-kivezetese-karacsonyi-ajandek-a-multiknak",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7c748e4e-96da-41fc-9bef-2070171dcc89.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sun, 29 Nov 2026 10:30:00 Z",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Putyint maga mellé emelte Trump és Hszi Csin-ping",
+      "link": "https://hvg.hu/360/20261129_202648-harmas-csucs-sencsenben-putyin-napja-europai-dilemmak-lab-azajtoban",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b5ca5247-c457-4602-bdc9-568e60a93ecb.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sun, 29 Nov 2026 10:53:24 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "A vitorlázó Érdi Mária győzelemmel hangolt a kvótaszerző világbajnokságra",
+      "link": "https://nemzetisport.hu/egyeb-egyeni/2026/11/a-vitorlazo-erdi-maria-gyozelemmel-hangolt-a-kvotaszerzo-vilagbajnoksagra",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/11/bjNXbOnXTGzHv9v_0-POKh6-I1pF009tNUTnXNk1aPU/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzVlYTA1ZTNhNTkxNTRhMTRiYzUxOTU5MWU5MTczMGZm.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sun, 29 Nov 2026 10:45:56 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Csak a brazilok: a Palmeiras nyerte a Libertadores-kupát",
+      "link": "https://nemzetisport.hu/minden-mas-foci/2026/11/csak-a-brazilok-a-palmeiras-nyerte-a-libertadores-kupat",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/11/3mepqoWhdxxi6ZKFMOQLZHT_lTtOgYlA44u9P9-9KtA/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzQ0ZGQ0NWZjOWRlOTRkMDk5ZWE5ZjMyYzJkMTMwM2Fl.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sun, 29 Nov 2026 10:35:16 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "NHL: az anaheimi Cutter Gauthier ligacsúcsot állított be",
+      "link": "https://nemzetisport.hu/amerikai-sportok/2026/11/nhl-az-anaheimi-cutter-gauthier-ligacsucsot-allitott-be",
+      "categories": [
+        "winter-sports"
+      ],
+      "image": "https://cdn.nemzetisport.hu/2026/11/8CeY8zhM56xoUQZe7kZibLLQSezDfUZztPUEDqifMtc/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2QwN2M0ZmQ5N2UwYjRmNjI4YWQwZGY3ODI2ODRhMWQ1.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sun, 29 Nov 2026 10:21:19 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Az egyéni csúcs ellenére is csalódottan fejezte be a backyard-vb-t",
+      "link": "https://nemzetisport.hu/csupasport/2026/11/az-egyeni-csucs-ellenere-is-csalodottan-fejezte-be-a-backyard-vb-t",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/11/6_egeaWnUduycJKw0L4G3I6zfWKfBeDE-IbYRTFnz8M/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzAzZGI3N2ExYjA0YjQ1ODFiNDYzZmQ5ZjA0YmE4ZmQx.webp"
+    },
+    {
+      "source": "444.hu",
+      "published": "Sun, 29 Nov 2026 11:55:02 +0100",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Magyarország, 2026: az IKEA pénzeszsákos reklámjáról minden második kommentelőnek Seszták Miklós jut eszébe",
+      "link": "https://444.hu/2026/11/29/magyarorszag-2026-az-ikea-penzeszsakos-reklamjarol-minden-masodik-kommentelonek-sesztak-miklos-jut-eszebe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [],
+      "image": ""
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Sun, 29 Nov 2026 12:00:00 +0100",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "The Economist: Miért kellene fokozatosan megszüntetni az EU kohéziós alapjait?",
+      "link": "https://www.portfolio.hu/unios-forrasok/20261129/the-economist-miert-kellene-fokozatosan-megszuntetni-az-eu-kohezios-alapjait-879908",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/u/t/_/ut-kozut-kozlekedes-hegyvidek-utazas-infrastruktura-termeszet-autozas-felho-egbolt-zsa-873612.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Sun, 29 Nov 2026 12:00:00 +0100",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Feje tetejére áll az időjárás Európában: melegebb lehet az északi szigeteken, mint a mediterrán fővárosban",
+      "link": "https://www.portfolio.hu/global/20261129/feje-tetejere-all-az-idojaras-europaban-melegebb-lehet-az-eszaki-szigeteken-mint-a-mediterran-fovarosban-879942",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/z/o/l/zold-vilag-felmelegedes-idojaras-idojaras-elorejelzes-meteorologia-homerseklet-balka-873652.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Sun, 29 Nov 2026 11:59:00 +0100",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Eddig a határidőig érdemes beadatni az influenza elleni védőoltást Magyarországon",
+      "link": "https://www.portfolio.hu/gazdasag/20261129/eddig-a-hataridoig-erdemes-beadatni-az-influenza-elleni-vedooltast-magyarorszagon-879940",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/v/e/s/veszettseg-betegseg-vakcina-oltas-oltoanyag-vedooltas-gyogyszer-egeszsegugy-koronavirus-854296.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Sun, 29 Nov 2026 11:37:00 +0100",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "A szovjet idők óta nem történt ilyen Ukrajnában: teljesen leállt a stratégiai ágazat az orosz csapások után",
+      "link": "https://www.portfolio.hu/global/20261129/a-szovjet-idok-ota-nem-tortent-ilyen-ukrajnaban-teljesen-leallt-a-strategiai-agazat-az-orosz-csapasok-utan-879938",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/i/p/a/ipari-termeles-gyar-gyarbezaras-gyartas-acelipar-vasmu-gyar-ipar-acel-gyartas-te-830186.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Sun, 29 Nov 2026 11:27:00 +0100",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Itt a nagy fordulat: önmagát fejlesztő mesterséges intelligenciával tér vissza az élvonalvba a Google",
+      "link": "https://www.portfolio.hu/global/20261129/itt-a-nagy-fordulat-onmagat-fejleszto-mesterseges-intelligenciaval-ter-vissza-az-elvonalvba-a-google-879936",
+      "categories": [
+        "technology"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/g/o/o/google-alphabet-technologia-techceg-irodahaz-informacios-technologia-multinacionalis-vallala-873650.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sun, 29 Nov 2026 11:05:00 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "„Jingle bells” – dalba kezdett, majd keményen nekiment Ursula von der Leyennek az olasz politikus Ukrajna miatt",
+      "link": "https://www.origo.hu/kulpol/2026/11/ukrajna-15-milliard-hitel-von-der-leyen",
+      "categories": [
+        "parliament",
+        "belfold",
+        "foreign"
+      ],
+      "image": "https://cdn.origo.hu/2026/11/Aw82uiZlygu9aK1ZLrHvz0-MjI7uAcMDGpJyLDF7X1c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS8xZThlMTg5YmI5MTQyYjI4MzA1OTQ4ODBiNjNjZjc2OWNiMDE3MDU4ZGY4MjBkMjIyZDE1ZDFjYjI3YTAwMTBi.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sun, 29 Nov 2026 11:00:00 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Vitézy Dávidnak üzent Dopeman a mezőkövesdi vonatbaleset kapcsán: Nem kertelt a rapper",
+      "link": "https://www.origo.hu/teve/2026/11/mezokovesdi-vonatbaleset-dopeman-velemeny",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/11/uWULLeoA7FffCOlF_HNsMWabIpWha4hmHPQs0gwqp0I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS9jOGE4NTE1ZjdiMjQ5OWRkZWIwZGNmZDNkZjE5NjJlZjE5YWRlZDYzZjU1NDYzNWNhYTJiZTgzZTdlMmQ5ZDM3.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sun, 29 Nov 2026 10:52:11 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Andoni Iraola véget vetett a Szoboszlai Dominikkal kapcsolatos találgatásoknak",
+      "link": "https://www.origo.hu/sport/sport-futball/2026/11/everton-liverpool-kezdocsapatok",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/11/_ulcsugJJwIzdkndcyZd0kLVJRJ0XTwcmnMEmkQ63f0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yMC80M2E0NDc4ZjI0YTYzNTY5ZWJlNmM0NmJiMGJkZjM1MDg2MjgxN2UxNzMwODA2Y2M4ZjU2YTA3Y2FmYWY2ZGU4.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sun, 29 Nov 2026 10:35:00 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Videón a Liverpool magyar labdarúgójának győztes gólja az Everton ellen",
+      "link": "https://www.origo.hu/sport/sport-futball/2026/11/farkas-erik-gol-liverpool-everton",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/11/rrWypdBSt5sOuNixMqMU120jQ-kESVH6DPEOBpv4Bxg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS85ZTllY2Y1YTFhYTEwMmMzNGQ2ZDQ5OGMwMDJmMGQ3YWQ4MDNjYjFjZmZkZjMyMTAyODVhYzY2MGM4OTBjMmQ2.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sun, 29 Nov 2026 10:30:00 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "A futballvilág legsötétebb éjszakája: tíz éve zuhant le a brazil focicsapat repülőgépe",
+      "link": "https://www.origo.hu/sport/sport-futball/2026/11/repulogep-baleset-chapecoense-tragedia-tiz-ev",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/11/wF1Qq3hBT4IzAiqNxoQFdWNnva-Lqn_bDXjBEg-Sv8o/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNy81ODAwMmM2ODQ5NjQzY2VjMWNhMzhkNzE3OTFjMmMzMTQxMzAyOTdiMzk1MmEwOWM4ZDFlMDJlZDBkOGFmOTVl.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sun, 29 Nov 2026 10:25:00 +0000",
+      "observed": "2026-11-29T12:09:36.370326+01:00",
+      "title": "Külföldön turnézik a pénzosztási botrány közepette Nagy Ervin",
+      "link": "https://www.origo.hu/belpol/2026/11/nagy-ervin-harommilliard-tamogatas-fellepes-svajc",
+      "categories": [
+        "parliament",
+        "belfold"
+      ],
+      "image": "https://cdn.origo.hu/2026/11/xUFaXR9kZyV8oPaV7tOwYrM_BQV3oaQNShTPpI9FzZk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS83Y2U4MGJjYjA5ZjYyNzQ5ZWU4M2E3YTJmM2ZiYTE3MzY5ZTNiZDQ2MDFiMmE5MzgyZGM5MjU5MWM2NjllNzMx.jpg"
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
-  "lastRssCollection": "2026-11-29T11:19:14.938701+01:00"
+  "lastRssCollection": "2026-11-29T12:09:36.370326+01:00"
 }
