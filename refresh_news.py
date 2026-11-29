@@ -935,6 +935,14 @@ if collect_only:
     print(f"RSS collection complete; {len(inbox)} stored articles.", flush=True)
     raise SystemExit(0)
 
+photo_updates = {}
+if background and previous_edition and not previous_edition.get("testEdition"):
+    records = list({record["url"]: record for story in previous_edition.get("stories", [])
+                    for record in all_story_records(story)
+                    if record.get("url") and not record.get("archiveDate")}.values())
+    photo_deadline = min(work_deadline, time.monotonic() + 20)
+    photo_updates = enrich_photos(records, lambda: time.monotonic() + 4 < photo_deadline)
+
 if background:
     photo_candidates = []
     pending_by_url = {}
@@ -1153,15 +1161,6 @@ if api_key and not publish_only and (not manual or pending_current) and pending_
     with ThreadPoolExecutor(max_workers=GEMINI_WORKERS) as backfill_pool:
         backfill_results = list(backfill_pool.map(backfill_group, stories_by_article.values()))
     pending_updated = any(backfill_results)
-
-
-photo_updates = {}
-if background and previous_edition and not previous_edition.get("testEdition"):
-    records = list({record["url"]: record for story in previous_edition.get("stories", [])
-                    for record in all_story_records(story)
-                    if record.get("url") and not record.get("archiveDate")}.values())
-    photo_updates = enrich_photos(records,
-                                  lambda: time.monotonic() + 4 < work_deadline)
 
 
 def sync_pending_archive():
