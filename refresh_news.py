@@ -295,8 +295,67 @@ def winter_weather_day(story):
     return published.date() if published else None
 
 
+EARTHQUAKE_HEADLINE = re.compile(r"\b(?:földrengés|földmozgás)\w*", re.IGNORECASE)
+EARTHQUAKE_PLACE_WORD = (
+    r"(?!(?i:földrengés\w*|földmozgás\w*|szombaton|vasárnap|hétfőn|kedden|"
+    r"szerdán|csütörtökön|pénteken|ma|tegnap)\b)[A-ZÁÉÍÓÖŐÚÜŰ][\w-]*"
+)
+EARTHQUAKE_PLACE_NAME = rf"{EARTHQUAKE_PLACE_WORD}(?:[ -]{EARTHQUAKE_PLACE_WORD}){{0,2}}"
+EARTHQUAKE_NEAR_PLACE = re.compile(
+    rf"\b({EARTHQUAKE_PLACE_NAME})\s+(?i:környékén|közelében|térségében|partjainál|mellett)\b"
+)
+EARTHQUAKE_IN_PLACE = re.compile(
+    rf"\b({EARTHQUAKE_PLACE_NAME}?)(?:-?(?:ban|ben|nál|nél))\b"
+)
+EARTHQUAKE_HIT_PLACE = re.compile(
+    rf"\b(?i:rázta meg|rázták meg|sújtotta|sújtották)\s+(?:(?i:az?)\s+)?"
+    rf"({EARTHQUAKE_PLACE_NAME}?)(?:ot|et|öt|at|t)\b"
+)
+EARTHQUAKE_NUMBERS = dict(zip(
+    ("egyes", "kettes", "hármas", "négyes", "ötös", "hatos", "hetes", "nyolcas", "kilences"),
+    range(1, 10),
+))
+EARTHQUAKE_MAGNITUDE = re.compile(
+    r"\b(\d(?:[.,]\d+)?)(?:[-–](?:as|es|is|os|ös))?\s+(?:erősségű|magnitúdójú)\s+(?:föld)?rengés"
+    rf"|\b({'|'.join(EARTHQUAKE_NUMBERS)})\s+(?:erősségű|magnitúdójú)\s+(?:föld)?rengés",
+    re.IGNORECASE,
+)
+
+
+def earthquake_details(story):
+    title = story.get("title", "")
+    if not EARTHQUAKE_HEADLINE.search(title):
+        return None
+    places = set()
+    for pattern in (EARTHQUAKE_NEAR_PLACE, EARTHQUAKE_IN_PLACE, EARTHQUAKE_HIT_PLACE):
+        for match in pattern.finditer(title):
+            place = unicodedata.normalize("NFKD", match[1].casefold())
+            places.add("".join(char for char in place if not unicodedata.combining(char)))
+    magnitude = EARTHQUAKE_MAGNITUDE.search(title)
+    strength = None
+    if magnitude:
+        strength = float(magnitude[1].replace(",", ".")) if magnitude[1] else EARTHQUAKE_NUMBERS[magnitude[2].casefold()]
+    return places, parse_published(story.get("published")), strength
+
+
 def stories_are_similar(left,right,allow_same_source=False):
     if not left.get("source") or not right.get("source"):
+        return False
+    left_quake = earthquake_details(left)
+    right_quake = earthquake_details(right)
+    if left_quake is not None or right_quake is not None:
+        if left_quake is None or right_quake is None:
+            return False
+        if not allow_same_source and left["source"] == right["source"]:
+            return False
+        left_places, left_at, left_strength = left_quake
+        right_places, right_at, right_strength = right_quake
+        if not left_at or not right_at or not left_places.intersection(right_places):
+            return False
+        if left_strength is not None and right_strength is not None:
+            return left_strength == right_strength and abs(left_at - right_at) <= timedelta(hours=24)
+        if left_strength is not None or right_strength is not None:
+            return abs(left_at - right_at) <= timedelta(hours=12)
         return False
     left_weather_day = winter_weather_day(left)
     right_weather_day = winter_weather_day(right)
