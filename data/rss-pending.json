@@ -3706,7 +3706,11 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 4
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -3972,7 +3976,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Csőd, megszorítás, törlés – Bobory Balázs publicisztikája",
+        "url": "https://nemzetisport.hu/kezilabda/2026/11/csod-megszoritas-torles-bobory-balazs-publicisztikaja",
+        "published": "Sat, 28 Nov 2026 23:35:36 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "ae5e132d6262935b92a9e4e66e12e713128804e35fb0f1565d87ef16c7b535cc",
+        "variants": {
+          "original": {
+            "body": "A magyar kézilabdát és a sportklubokat súlyos pénzügyi válság, csődök és megszorítások érintik a megváltozott gazdasági környezet, a visszalépő szponzorok és a kivonuló állami vállalatok miatt. A Győri ETO-t önkormányzati támogatással, gyűjtésekkel és lehetséges arab befektetővel próbálják menteni, Szegeden el kellett küldeni az edzőt és ésszerűsíteni kell, míg a Dunaújvárosi Kohász Kézilabda Akadémiát és az utánpótlás-együtteseket a Magyar Kézilabda-szövetség törölte a nyilvántartásból. A bizonytalanság, a csökkenő büdzsék és a támogatások elapadása miatt a szakmának, a klubvezetőknek és a játékosoknak is újra kell tervezniük a karrierjüket és a működésüket. A válaszokat a december második felében kezdődő időszak hozhatja meg a magyar sport számára."
+          },
+          "tolkien": {
+            "title": "A holt seregek árnyéka és a kézilabda birodalmának alkonya",
+            "body": "Íme, eljött a bizonytalanság sötét kora, mely a magyar kézilabda szentélyeit és nemes klubjait sújtja, miközben a szponzorok aranya porrá vált és a királyi támogatások elapadtak. A Győri ETO falai alatt százmillió ezüstpénzzel és gyűjtésekkel kísérik a mentést, míg Szegeden a fővezérnek távoznia kellett a megszorítások fagyos szelében. A dunaújvárosi leányok vára és ifjú serege elveszett a végtelen mélységben, miután a Magyar Kézilabda-szövetség törölte őket a tekercsekből, s a Dunaújvárosi Kohász Kézilabda Akadémia úgy süllyedt el, mint Jack az óceán habjaiban. December fagyos napjai adnak majd feleletet arra, vajon a harcosok lelke törik-e meg e válságban, vagy új utakra lép a hazai sport sorsa."
+          },
+          "reito": {
+            "title": "Kézilabdás kasszafúrás: amikor a mentőöv is léket kap",
+            "body": "A magyar kézilabda gazdasági vidámparkjában a szponzorok hirtelen felszívódtak, így most a kluboknak nemcsak a gólszerzéssel, hanem a számlák kifizetésével is birkózniuk kell. Győrben százmillió forintos önkormányzati mentőmellénnyel és szurkolói gyűjtésekkel próbálják a felszínen tartani a győztes gépezetet, Szegeden pedig az edző menesztésével és egyéb ésszerűsítésekkel szorítjákj meg a nadrágszíjat. A Magyar Kézilabda-szövetség közben széttárt karokkal nézi a cégként működő csapatok sorsát, sőt, a Dunaújvárosi Kohász Kézilabda Akadémiát és az utánpótlást egy tollvonással törölte a nyilvántartásból, így a dunaújvárosiak úgy süllyedtek el, mint Jack a Titanic katasztrófája után. December második felében talán az is kiderül, hogy a bizonytalanságban vergődő játékosok és szakemberek vajon külföldre menekülnek-e a szűkülő kassza elől."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
