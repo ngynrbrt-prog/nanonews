@@ -585,14 +585,15 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/11/4TfKebu_5DlOND20KiJka-pBaMdX2ilIg7rPcswfKBM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2M0ZmZlY2VmNzVjOTQ0YmM5OThiN2Q5YjU2ZjU3MzBm.webp",
       "commonsPhoto": {
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Petrovskiy_football_stadium_in_SPB.jpg/960px-Petrovskiy_football_stadium_in_SPB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Petrovskiy_football_stadium_in_SPB.jpg",
-        "author": "Alex 'Florstein' Fedorov",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Percy_House%2C_Tottenham_Hotspur.jpg/960px-Percy_House%2C_Tottenham_Hotspur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Percy_House,_Tottenham_Hotspur.jpg",
+        "author": "Hzh",
         "credit": "Own work",
-        "title": "Petrovskiy football stadium in SPB.jpg",
+        "title": "Percy House, Tottenham Hotspur.jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "version": 4
+        "version": 5,
+        "queryKey": "eb5db7da7ec8216a"
       },
       "prepared": {
         "source": "Nemzeti Sport",
@@ -3166,7 +3167,39 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261129/1795989019-temp-8t0i0ru99l5c8dilejm_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261129/1795989019-temp-8t0i0ru99l5c8dilejm_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Spanyol előrehozott választás: a néppárt vezet, de a többséghez a szélsőjobboldali Voxra is szükségük lesz",
+        "url": "https://telex.hu/kulfold/2026/11/29/spanyolorszag-elorehozott-valasztas-eredmenyek-sanchez-feijoo-abascal-szocialistak-neppart-vox",
+        "published": "Sun, 29 Nov 2026 20:58:42 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261129/1795989019-temp-8t0i0ru99l5c8dilejm_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/szanto-nagy-balint",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a972a9c46f3915bdb94340fd0bcfb3d6a928ca8286087054e50534b25ad37154",
+        "variants": {
+          "original": {
+            "body": "A spanyol előrehozott választáson a konzervatív Néppárt (PP) szerezte a legtöbb mandátumot, de a kormányzáshoz a szélsőjobboldali Vox támogatására is szükségük lesz. A szavazatok 90 százalékos feldolgozottsága mellett a néppártnak 132, a szocialistáknak 116, a Voxnak pedig 52 képviselői helye van a 350 fős képviselőházban, ahol az abszolút többséghez 176 mandátum szükséges. A történelmi jelentőségű, 68 százalékos rekord részvételt hozó választást követően a jobboldali erők összesen 184 mandátummal rendelkeznek, ami azt jelenti, hogy 50 évvel Francisco Franco diktatúrájának bukása után először kerülhet kormányra a szélsőjobboldal Spanyolországban. A hír a belföldi parlament és a belföldi közélet szintjén is élénk nemzetközi visszhangot váltott ki: Magyar Péter és Orbán Viktor is gratulált a győzteseknek, míg a belföldi események gyökereként a spanyolországi lakhatási válság és a szeptemberi kilakoltatások nyomán kiírt előrehozott választás vezetett Pedro Sánchez kormányfő lépéséhez."
+          },
+          "tolkien": {
+            "title": "A déli birodalom válaszútja: A sasok árnyéka és a vasércből font szövetség",
+            "body": "A napfényes spanyol földek rögös mezőin lezajlott az előrehozott választás vihara, hol a konzervatív Néppárt serege aratta a legtöbb babért, ám a trón megültetéséhez a szélsőjobboldali Vox acéljára is szükségük tétetik. A 90 százalékos számlálás órájában a néppárti zászlók alatt 132 mandátum gyűlt össze, míg a szocialisták 116, a Vox pedig 52 helyet birtokol a 350 fős törvényhozás csarnokában, ahol a teljes hatalomhoz 176 követség kívántatik. E történelmi időkben a nép gigantikus seregeként a választók 68 százaléka járult az urnákhoz, hogy végül a jobboldali erők 184 fős pajzsfalával fél évszázad után kaput nyissanak a szélsőjobb kormányzásának. E belföldi parlamentet és belföld egész birodalmát átható sorsfordító órában Magyar Péter és Orbán Viktor is követeket menesztett az ünneplőkhöz, míg e politikai vihar magvát az országot perzselő lakhatási válság és a népet lábbal tipró kilakoltatások keserű magvai vetették el."
+          },
+          "reito": {
+            "title": "Mandátumvadászat Ibériában: Mikor a néppárt összebútorozik a Voxszal",
+            "body": "Spanyolországban megvolt az előrehozott választás, ahol a konzervatív Néppárt vitte el a pálmát, de a kormányzáshoz kénytelenek lesznek a szélsőjobboldali Vox támogatását is kérni. A voksok 90 százalékos összeszámlálásánál a néppárt 132, a szocialisták 116, a Vox pedig 52 mandátumot mondhat magáénak a 350 fős parlamentben, ahol a szent 176-os többség hozza a megváltást. A belföldi közélet füstös színpadán a nép rekordszámú, 68 százalékos részvétellel robbantott, így a jobboldal most 184 fős gárdával készül lezárni a Pedro Sánchez-féle korszakot, Francisco Franco diktatúrájának bukása óta példátlan módon a szélsőjobbot is a kormánypolcokra emelve. Míg a belföldi parlament és a határok túloldaláról Magyar Péter meg a spanyol belügyeket távolról sasoló Orbán Viktor is üzenetekkel bombázta a győzteseket, a balhé az egész országot rázta meg a lakhatási válság és az őszi kilakoltatások miatt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -3712,7 +3745,35 @@
       "categories": [
         "como"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/KQtLaIJ0a-k9-TIYGfQcFK6eXWDzjKQkYscBey7TcOM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2MyN2Q4NmY4ZjZiODQ4NTA5NWY2NTg3MzllN2ExMGQz.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/KQtLaIJ0a-k9-TIYGfQcFK6eXWDzjKQkYscBey7TcOM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2MyN2Q4NmY4ZjZiODQ4NTA5NWY2NTg3MzllN2ExMGQz.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Simán megverte a Como a korán emberhátrányba kerülő Juvét",
+        "url": "https://nemzetisport.hu/olasz-labdarugas/2026/11/como-juventus",
+        "published": "Sun, 29 Nov 2026 21:43:02 +0000",
+        "categories": [
+          "como"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/KQtLaIJ0a-k9-TIYGfQcFK6eXWDzjKQkYscBey7TcOM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2MyN2Q4NmY4ZjZiODQ4NTA5NWY2NTg3MzllN2ExMGQz.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "3c70283dde492086f87ec6d3663eb87a9fd634f8381e6cf89e07d6b4c6ddbb1f",
+        "variants": {
+          "original": {
+            "body": "A Como labdarúgócsapata a Serie A 13. fordulójában, a vasárnapi Como–Juventus mérkőzésen 3–0-ra győzte le a Juventus együttesét, amelyben Randal Kolo Muanit az 5. percben kiállították. A mérkőzésen Nico Paz az első félidő hosszabbításában, míg Anasztasziosz Duvikasz a 63."
+          },
+          "tolkien": {
+            "title": "A rózsaszín pajzsok törése a Comói-tó partján",
+            "body": "A sors könyvébe feketén beírt napon a Como viharos serege ütközött meg a Juventus gyászos sorsú, rózsaszín mezbe öltözött hadával a Serie A küzdőterén. Alig hogy felvirradt az ötödik perc, Randal Kolo Muani máris a kiűzetetés sötét sorsára jutott egy eltévedt könyökmozdulat miatt, magára hagyva megfogyatkozott társait. A hazaiak fejedelmi harcosa, Nico Paz az első félidő legvégén nyitotta meg a gólok kapuját, majd Anasztasziosz Duvikasz kétszer is halálos csapást mért a tehetetlen ellenfélre. E dicsőséges összecsapás végén a Como 3–0 arányú diadallal pecsételte meg a zebrák sorsát."
+          },
+          "reito": {
+            "title": "Hogyan húsz perc alatt elintézni egy meccset, ha a rivális önként ad egy embert?",
+            "body": "A Como és a Juventus vasárnapi összecsapásán Randal Kolo Muani már az 5. percben eldöntötte, hogy ma korán lezuhanyozik, miután sportszerűtlenül lekönyökölte ellenfelét. A rózsaszínbe öltözött zebrák így emberhátrányból próbálták megállítani a liga legjobb labdabirtokló csapatát, mérsékelt sikerrel. Az első félidő hosszabbításában Nico Paz szabadrúgása lepte meg a kapust, majd Anasztasziosz Duvikasz a 63."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
