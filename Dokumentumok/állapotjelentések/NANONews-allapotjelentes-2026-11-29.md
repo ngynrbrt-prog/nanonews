@@ -1150,58 +1150,23 @@ A következő hivatalos kiadás tervezett ideje **2026-11-30 05:00**. A mentés 
 
 ## 21:00
 
-Mérési időszak 2026-11-29 16:42:41–2026-11-29 21:00. Mentés indítása 21:00:10. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/da94aadc66e275b917c6e3530bbfb163db191bec) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/da94aadc66e275b917c6e3530bbfb163db191bec/data/latest.json)
+A mérési időszak budapesti idő szerint 2026-11-29 16:42:41 és 2026-11-29 21:00 között tartott. A következő kiadás tervezett ideje 2026-11-30 05:00.
 
-| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Telex | 15 | 7 | 1 | 7 | 7 | 7 | 7 | 100,0% | 0 |
-| HVG | 17 | 5 | 1 | 4 | 4 | 4 | 4 | 80,0% | 0 |
-| Nemzeti Sport | 23 | 5 | 1 | 5 | 5 | 5 | 5 | 100,0% | 0 |
-| NBAnews.hu | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 100,0% | 0 |
-| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
-| 444.hu | 6 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 0 |
-| Portfolio.hu | 9 | 8 | 0 | 7 | 7 | 7 | 7 | 87,5% | 0 |
-| Origo.hu | 31 | 5 | 0 | 5 | 5 | 5 | 5 | 100,0% | 0 |
-| Mafab | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
-| A Hetedik Sor Közepe | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
-| BringaSport | 2 | 2 | 0 | 2 | 2 | 2 | 2 | 100,0% | 0 |
-| Összesen | 104 | 36 | 3 | 34 | 34 | 34 | 34 | 94,4% | 0 |
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 15 | 7 | 7 | 7 | 7 | 7 | 100,0% | 0 |
+| HVG | 17 | 5 | 4 | 4 | 4 | 4 | 80,0% | 0 |
+| Nemzeti Sport | 23 | 5 | 5 | 5 | 5 | 5 | 100,0% | 0 |
+| NBAnews.hu | 1 | 1 | 1 | 1 | 1 | 1 | 100,0% | 0 |
+| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| 444.hu | 6 | 3 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| Portfolio.hu | 9 | 8 | 7 | 7 | 7 | 7 | 87,5% | 0 |
+| Origo.hu | 31 | 5 | 5 | 5 | 5 | 5 | 100,0% | 0 |
+| Mafab | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| A Hetedik Sor Közepe | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| BringaSport | 2 | 2 | 2 | 2 | 2 | 2 | 100,0% | 0 |
+| Összesen | 104 | 36 | 34 | 34 | 34 | 34 | 94,4% | 0 |
 
-Az éles oszlop az adott szám saját cikkrekordjait és az azokhoz tartozó kapcsolódó cikkeket vizsgálja. A határig el nem mentett feldolgozás állapota ismeretlen. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 rovatba sorolható jelöltnél.
+Az RSS-adatok utolsó elérhető mentése 2026-11-29 20:41:08. Az ezután esetleg begyűjtött vagy elkészült, még nem rögzített adatok ismeretlenek. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 témába illő rekordnál fordult elő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/da94aadc66e275b917c6e3530bbfb163db191bec) · [Kiadás állapota](https://github.com/ngynrbrt-prog/nanonews/commit/da94aadc66e275b917c6e3530bbfb163db191bec)
 
-### A következő kiadás adatállapota
-
-A következő hivatalos kiadás tervezett ideje **2026-11-30 05:00**. A mentés előzetes állapota **36 rovatba illő cikk**, közülük **34** mindhárom stílussal és **3** Commons-képpel. A kiadásig frissebb mentés érkezhet. Az utolsó RSS-gyűjtés **2026-11-29 20:40:19**, az RSS-forráscommit ideje **2026-11-29 20:41:08**, a gyűjtés kora **19 perc 40 másodperc**.
-
-### Rovatok a következő kiadáshoz
-
-| Rovat | Besorolt cikkek |
-|---|---:|
-| Arsenal | 2 |
-| Manchester City | 1 |
-| Bayern München | 0 |
-| Manchester United | 0 |
-| Como | 0 |
-| Premier League | 2 |
-| Bajnokok ligája | 0 |
-| F1 | 4 |
-| NBA | 1 |
-| NFL | 0 |
-| Seattle Seahawks | 0 |
-| Kerékpár | 2 |
-| Darts | 0 |
-| Sportgazdaság | 0 |
-| Téli sportok | 0 |
-| Környezetvédelem | 2 |
-| Filmek | 2 |
-| Ingatlan | 0 |
-| Technológia / Fejlesztések | 4 |
-| Tenisz | 0 |
-| Belföldi parlament | 6 |
-| Belföld | 10 |
-| Külföld | 13 |
-| Belföldi tőzsde | 0 |
-| Külföldi tőzsde | 0 |
-| Tőzsde | 0 |
-
-**Összesen 36 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
+Mentés indítása budapesti idő szerint 2026-11-29 21:40:51.
