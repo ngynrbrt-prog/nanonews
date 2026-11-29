@@ -482,8 +482,15 @@
       },
       "preparedVividStyles": true,
       "commonsPhoto": {
-        "unavailable": true,
-        "version": 4
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Dominik_Szoboszlai_in_2020.jpg/960px-Dominik_Szoboszlai_in_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Dominik_Szoboszlai_in_2020.jpg",
+        "author": "Werner100359",
+        "credit": "Own work",
+        "title": "Dominik Szoboszlai in 2020.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "85cbbd611d1c90cc"
       }
     },
     {
@@ -2313,7 +2320,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -2394,7 +2406,61 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9f322c49-93c2-4c9f-8aac-21c40c70388b.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9f322c49-93c2-4c9f-8aac-21c40c70388b.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Rekordrészvételt mértek az előrehozott spanyol választáson",
+        "url": "https://hvg.hu/vilag/20261129_rekordreszvetelt-mertek-az-elorehozott-valasztasokon-spanyolorszagban",
+        "published": "Sun, 29 Nov 2026 18:42:09 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9f322c49-93c2-4c9f-8aac-21c40c70388b.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20261128_hvg-spanyol-valasztas-kormanyvaltas-pedro-sanchez-psoe-pp-vox-inflacio-korrupcio",
+          "https://hvg.hu/360/20261129_thuroczy-szabolcs-hvg-portre",
+          "https://hvg.hu/itthon/20261129_lomtalanitas-szemet-mohu-budapest",
+          "https://hvg.hu/360/20261129_le-pain-quotidien-budapest-belgium-franchise-kenyer",
+          "https://hvg.hu/gazdasag/20261129_minimalber-garantalt-berminimum-emeles-karman-andras-penzugyminiszter",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/vilag/20261129_konzervativ-neppart-gyozelem-spanyolorszag-elorehozott-valasztas-kozvelemeny-kutatas",
+          "https://hvg.hu/360/20261129_pedro-sanchez-a-voros-orbantol-az-utolso-szocialista-mohikanig",
+          "https://hvg.hu/cimke/az-en-hetem",
+          "https://hvg.hu/360/20261129_az-en-hetem-karafiath-orsolya",
+          "https://pulzus.hvg.hu/cimke/eletmod",
+          "https://pulzus.hvg.hu/pszichologia/20261129_alvas-szorongas-orthosomnia-okos-eszkozok",
+          "https://hvg.hu/elet/20261129_mi-generalt-magyar-peter-csokjelenetre-orjongott-a-tomeg-krubi-mvm-dome-koncertjen",
+          "https://hvg.hu/elet/20261129_fradi-szurkolok-nagy-ervinnek-probaljuk-meg-messengeren",
+          "https://hvg.hu/tudomany/20261129_nutricook-revolution-air-fryer-sutes-fozes-velemeny-teszt",
+          "https://hvg.hu/360/20261129_202648-harmas-csucs-sencsenben-putyin-napja-europai-dilemmak-lab-azajtoban",
+          "https://hvg.hu/360/20261129_hvg-yandex-ukran-tamadas",
+          "https://hvg.hu/elet/20261129_operahaz-ev-sportoloja-gala-testnevelesi-egyetem-koltsegvetes-magyar-sportujsagirok-szovetsege",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "901d43687dac9da4bd803dafb3be7ffea2dec00b3c224c187cc6958a22e4578d",
+        "variants": {
+          "original": {
+            "body": "A spanyol belügyminisztérium tájékoztatása szerint az előrehozott parlamenti választásokon délután hat óráig a választásra jogosultak 68,1 százaléka, nagyjából 22,5 millió ember adta le a voksát, ami minden eddiginél magasabb részvételt jelent a spanyol demokrácia történetében. Ez a szám 15 százalékkal több, mint a legutóbbi parlamenti választásokon, mivel 2023-ban ugyanezen idő alatt 18,6 millióan szavaztak, a részvételi arány pedig 51,3 százalékos volt. A korábbi, 1996 márciusi részidős részvételi rekordot, amely 63,45 százalék volt, ezzel a spanyolországi adatok felülmúlták. A külföldi helyszínen zajló események kapcsán a belügyminisztérium közlése kiterjed arra is, hogy a közzétett eredmények nem tartalmazzák a levélszavazatokat és a külképviseleteken leadott voksokat."
+          },
+          "tolkien": {
+            "title": "A voksok özöne árasztotta el a spanyol földet",
+            "body": "A spanyol belügyminisztérium krónikája szerint az előrehozott parlamenti választásokon délután hat óráig a választásra jogosultak 68,1 százaléka, megközelítőleg 22,5 millió ember járult az urnákhoz, amilyen magas részidős arányra még nem volt példa a spanyol demokrácia történetében. Ez a hatalmas tömeg 15 százalékkal szárnyalta túl a korábbi parlamenti választások ütemét, hiszen 2023-ban ugyanezen órákban még csak 18,6 millióan, azaz 51,3 százaléknyian adták le voksukat, míg az 1996 márciusi, 63,45 százalékos korábbi rekord is feledésbe merült. A nemzetközi vizekkel határos spanyol föld ezen eseményeiben a belügyminisztérium által közölt eredmények nem foglalják magukban a levélszavazatokat és a külképviseleteken leadott pecséteket."
+          },
+          "reito": {
+            "title": "Tömegek rohanták le a spanyol szavazóurnákat délutánra",
+            "body": "A spanyol belügyminisztérium adatai alapján az előrehozott parlamenti választásokon délután hat óráig a választásra jogosultak 68,1 százaléka, kerekítve 22,5 millió ember nyomta le a gombot vagy húzta be az ikszet, ami rekordot döntött a spanyol demokrácia történetében. Ez a tempó 15 százalékkal túltett a legutóbbi parlamenti választásokon, amikor 2023-ban ugyanebben az időben még csak 18,6 millióan – a jogosultak 51,3 százaléka – szavaztak, átlépve az 1996 márciusi 63,45 százalékos korábbi részidős csúcsot is. A határokon átnyúló ügyek sorában a belügyminisztérium pontosan rögzítette, hogy a közzétett eredmények halmazából kifejezetten hiányoznak a levélszavazatok és a külképviseleteken leadott voksok."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2679,7 +2745,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2693,11 +2764,78 @@
         "foreign"
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2307167734-873686.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kijöttek az exit pollok: tarolhat a jobboldal Spanyolországban",
+        "url": "https://www.portfolio.hu/global/20261129/kijottek-az-exit-pollok-tarolhat-a-jobboldal-spanyolorszagban-879978",
+        "published": "Sun, 29 Nov 2026 20:32:00 +0100",
+        "categories": [
+          "parliament",
+          "belfold",
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2307167734-873686.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://edition.cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
+          "https://www.portfolio.hu/global/20261129/tagadja-a-vadakat-a-milliardos-vallalata-allitolag-az-amerikai-erok-ellen-forditottak-a-halozatukat-879980",
+          "https://www.portfolio.hu/global/20261129/hat-ez-ennyi-volt-nem-tudott-megallapodni-az-opec-879974",
+          "https://www.portfolio.hu/global/20261129/ez-a-rekordok-eve-jonnek-az-adatok-a-spanyol-valasztasokrol-879972",
+          "https://www.portfolio.hu/global/20261129/magas-reszvetel-mellett-zajlik-a-spanyol-valasztas-879954",
+          "https://www.portfolio.hu/gazdasag/20261129/jobboldali-fordulat-johet-megkezdodott-a-valasztas-spanyolorszagban-879922",
+          "https://www.portfolio.hu/cimke/közvélemény-kutatás",
+          "https://www.portfolio.hu/cimke/spanyolország",
+          "https://www.portfolio.hu/cimke/választások",
+          "https://www.portfolio.hu/cimke/részvételi arány",
+          "https://www.portfolio.hu/cimke/mandátum",
+          "https://www.portfolio.hu/cimke/exit poll",
+          "https://www.portfolio.hu/cimke/parlamenti választás",
+          "https://www.portfolio.hu/cimke/néppárt",
+          "https://www.portfolio.hu/cimke/pedro sanchez",
+          "https://www.portfolio.hu/cimke/szocialisták",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261129/oriasi-lehetoseg-az-ai-panik-arnyekaban-ket-reszvenyt-mutatunk-amivel-akar-masfelszerezheted-a-penzed-879016",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261129/karman-andras-rekord-lesz-a-minimalber-emelkedese-879970",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261129/hiaba-hagytuk-magunk-mogott-a-nyari-krizist-a-paksi-atomeromu-azota-sem-tert-teljesen-magahoz-878546",
+          "https://www.portfolio.hu/gazdasag/20261129/nagy-pofonba-szaladhat-bele-az-ai-szektor-ha-nem-sikerul-elharitani-egy-kulcsfontossagu-akadalyt-879124",
+          "https://www.portfolio.hu/gazdasag/20261129/fordulat-az-idojarasban-kemeny-ejszakai-fagyok-es-hoszallingozas-kiseri-vegig-a-hetet-magyarorszagon-879968",
+          "https://www.portfolio.hu/gazdasag/20261129/komoly-targyalasok-varnak-kapitany-istvanra-magyarorszagra-latogat-az-osztrak-gazdasagi-miniszter-csucsvezetok-serege-is-elkiseri-879964",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261129/meggyujtottak-a-fenyeket-az-orszag-karacsonyfajan-879982",
+          "https://www.portfolio.hu/global/20261129/kijottek-az-exit-pollok-tarolhat-a-jobboldal-spanyolorszagban-879978",
+          "https://www.portfolio.hu/gazdasag/20261129/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3038",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "dd8af80123e61fdbeaa111b95c604383a53cc83abae3111be98f28d2471b04a0",
+        "variants": {
+          "original": {
+            "body": "Az RTVE megbízásából, 19 500 fő megkérdezésével készült exit poll felmérés szerint Spanyolországban a parlamenti választásokon a Néppárt 131–136, a Vox pedig 44–48 mandátumra számíthat, míg a Pedro Sánchez miniszterelnök vezette Spanyol Szocialista Munkáspárt (PSOE) 119–124 helyet kaphat. A 350 fős alsóházban az abszolút többséghez szükséges 176 mandátumot a két jobboldali párt együttesen elérheti a 175–184 megszerezhető helyével. A külföldi országban megrendezett választáson több mint 38 millió állampolgár volt jogosult szavazni, és a felmérés alapján a Néppárt a voksok 32,2 százalékát, a szocialisták a 28,8 százalékát, a Vox pedig 16,2 százalékát szerezte meg. Ez a külföldi politikai változás és erőviszony-alakulás a spanyol törvényhozásban közvetlenül meghatározza a kormányzóképes többség sorsát a hivatalos adatok szerint."
+          },
+          "tolkien": {
+            "title": "A déli birodalom válaszútja és a pecsétet tevő urnák sorsa",
+            "body": "Az RTVE parancsára, tizenkilencezer-ötszáz lélek tanúvallomásával hívták életre azt a próféciát, mely szerint a spanyol parlament falai között a Néppárt százharmincegy és százharminchat, a Vox pedig negyvennégy és negyvennyolc dárdahely közé emelkedhet. A háromszázötven fős tanácsteremben a trónhoz százhetvenhat rúnára van szükség, ám a két jobboldali sereg együttesen százhetvenöt és száznyolcvannégy babérkoszorút ragadhat magához. A Pedro Sánchez kormánya által uralott Spanyol Szocialista Munkáspárt eközben száztizenkilenc és százhuszonnégy magányos helyet mondhat magáénak a kivetítések krónikája szerint. Ezen a hatalmas, harmincnyolcmillió választásra jogosult polgárt számláló birodalmi mezőn a Néppárt a voksok harminckét egész két tized százalékát, míg a szocialisták huszonnyolc egész nyolc tized százalékát szerezték meg az urnák bezárásának órájában."
+          },
+          "reito": {
+            "title": "Exit poll póker Spanyolországban: a jobblévők teli zsákkal indulnak",
+            "body": "Az RTVE háza táján megkérdezett tizenhatezervalaházas, pontosan tizenötezer fős sereg – vagyis izé, tizenkilencezer-ötszáz alany – adatai szerint Spanyolországban a Néppárt 131–136, a Vox pedig 44–48 helyre gyúrhat rá a parlamentben. A 350 fős alsóházban a bűvös határ 176 mandátum, és a két jobboldali pajtás együtt akár 175–184 hellyel is vigyoroghat, míg a nyolc éve kormányzó Pedro Sánchez csapata, a PSOE 119–124 hellyel vigasztalódhat. A spanyol választási asztalnál több mint 38 millió szavazásra jogosult polgár pakolta le a zsetonokat, amiből a Néppárt 32,2 százalékot, a szocialisták 28,8 százalékot, a Vox pedig 16,2 százalékot zsákolt be. Így aztán a spanyol parlamenti osztozkodás végén kiderül, ki ül a kormánypúpra."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2974,7 +3112,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261127/1795794820-temp-ibh159ni1u4h6bfdjdk_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261127/1795794820-temp-ibh159ni1u4h6bfdjdk_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Egy új tanulmány mutatja, miért nem volt könnyű új vezérigazgatót találni az Nvidia élére",
+        "url": "https://telex.hu/defacto/2026/11/29/nvidia-uj-vezerigazgato-kutatas",
+        "published": "Sun, 29 Nov 2026 21:17:35 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261127/1795794820-temp-ibh159ni1u4h6bfdjdk_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/cziraki-peter",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "60a87042215060eebfe1fe9c97e4f7c22d80c0d4ae8583e4c8708b34919a6198",
+        "variants": {
+          "original": {
+            "body": "Egy friss tanulmány szerint a legnagyobb 500 amerikai vállalatot tömörítő S&P 500 indexben szereplő cégek meglepően szűk körből, túlnyomórészt korábban már a vállalathoz kötődő személyek közül választanak új vezérigazgatót. A november 12-én lemondott Jensen Huang november 23-i visszatérése az Nvidia élére jól mutatja, hogy a vállalatok életében kulcsfontosságú a cég alapos ismerete. Az adatok alapján az új vezetők 72 százaléka cégen belüli előléptetés, 8,4 százalékuk pedig korábbi felsővezető vagy igazgatótanácsi tag, míg a külsősök 54 százaléka is ismerte már a tanács valamelyik tagját. Ennek következtében a vezérigazgatók több mint 90 százaléka bennfentes vagy az igazgatótanács volt munkatársa, és csupán 3,2 százalékuk érkezik közvetlenül más cég vezérigazgatói székéből."
+          },
+          "tolkien": {
+            "title": "A trónok örökösai: Miért zárul be a hatalom kapuja a külsősök előtt?",
+            "body": "A birodalmak sorsát irányító óriások, az S&P 500 tőzsdeindex keretei között éldegélő legnagyobb amerikai cégek birodalma nem engedi át a vándorokat a belső szentély küszöbén. Amikor november 12-én Jensen Huang, az Nvidia fejedelme letette a jogarát, majd november 23-án véres küzdelem és árfolyamviharok után visszatért a trónra, az egész világ láthatta, milyen nehéz méltó utódot találni a birodalom élére. Az ősi krónikák és a friss tanulmányok tanúsága szerint az új vezérek hetvenkét százaléka a belső udvarból, hűséges céges szolgaként emelkedik fel, míg a külső földekről érkezők alig harmincötöd része érkezik csupán idegen trónról. Így a hatalom csúcsára hágók több mint kilencven százaléka eleve a belső körhöz tartozik, mert a birodalom mélyének ismerete nélkül senki sem őrizheti meg a lángot."
+          },
+          "reito": {
+            "title": "A trónfosztott vezér esete: Házon belül maradt a korona",
+            "body": "Az amerikai tőzsdeóriások klubjában nem pazarolják a golyót idegenekre, hiszen a friss elemzés szerint a cégek inkább választják a saját kávéfőzőjüket ismerő belsős embereket, mint egy csillogó szemű külsőest. Amikor az Nvidia élén november 12-én lemondott Jensen Huang, majd november 23-án hirtelen mégis visszaült a székbe, hirtelen mindenkinek világossá vált, miért nem találtak könnyen új kapitányt a hajóra. A számok makacs dolgok: az új vezérek 72 százaléka céges előléptetés, további 8,4 százalékuk pedig a háttérből előbukkanó, félig bennfentes figura, miközben csupán a vezetőktől elhagyott posztok 3,2 százalékára érkezik valaki egyenesen egy másik cég főnöki székéből. A külsősök alig tízszázalékos morzsái is csak azért kapnak esélyt, mert a tanács tagjai már rég kávéztak velük korábban, bizonyítva, hogy a washingtoni pénzügyminiszter, Scott Bessent hiába javasolt külső embert az Nvidia élére, a hatalom végül mindig hazatalál."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -2985,7 +3154,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261129/1795984032-temp-dhva54en1gi32hcmcff_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261129/1795984032-temp-dhva54en1gi32hcmcff_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Spanyol előrehozott választás: a friss mérések szerint a néppárt és a szélsőjobboldali Vox közösen többséget szerezhet",
+        "url": "https://telex.hu/kulfold/2026/11/29/spanyolorszag-elorehozott-valasztas-eredmenyek-sanchez-feijoo-abascal-szocialistak-neppart-vox",
+        "published": "Sun, 29 Nov 2026 20:58:42 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261129/1795984032-temp-dhva54en1gi32hcmcff_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/szanto-nagy-balint",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "3c4253e0200e1e9f20a09e9b7ea67c7a648d2a0d795753087d1b1962bf222038",
+        "variants": {
+          "original": {
+            "body": "A spanyol előrehozott választáson a friss mérések és az első részeredmények alapján a konzervatív Néppárt (PP) szerzi a legtöbb mandátumot, de a kormányzáshoz a szélsőjobboldali Vox támogatására is szükségük lehet. A szavazás történelmi részvételi rekordot hozott, hiszen már 18 órakor a választásra jogosultak 68 százaléka adta le voksát. A 350 fős képviselőházban az abszolút többséghez 176 hely szükséges, míg a részeredmények és az előrejelzések szerint a Néppárt és a Vox közösen 173–182 mandátumot szerezhet. A választást a lakhatási válság, a ceutai-válság, valamint a kormányt sújtó vonatbaleset és korrupciós ügyek árnyékában írták ki."
+          },
+          "tolkien": {
+            "title": "A dicső birodalom válaszútja: árnyak és trónusok vihara ibériában",
+            "body": "Az ibériai földkerekség utolsó időkig feszülő, rekordokat döntő szavazási napján a konzervatív Néppárt serege aratta a legtöbb babért, ám a trón megszerzéséhez a szélsőjobboldali Vox kardjára is támaszkodniuk kell. Az ércből formált 350 fős palotában 176 szent hely kell az egyeduralomhoz, míg e két tábor egyesült erői 173 és 182 közötti mandátum súlyával bírhatnak. Fél évszázad sötét korszaka, Franco diktatúrájának bukása óta ez az első alkalom, hogy a szélsőség árnyéka vetülhet a birodalom legfőbb kormányzó székére. A nép tengerként áradt a szavazóurnák felé, hogy sorsáról határozzon a lakhatási válság és a viharos idők közepette."
+          },
+          "reito": {
+            "title": "Változó szelek Madridban: amikor a néppárt és a vox összefogásával indul a spanyol kaszinó",
+            "body": "Spanyolországban annyira belelendültek a szavazásba, hogy a részvétel már délután hatkor átütötte a plafont, a nép pedig a rekorddöntés után a konzervatív Néppártot hozta ki a futam élére. A 350 fős parlamentben a bűvös 176-os többséghez a PP-nek és a szélsőjobboldali Voxnak össze kell adnia a puskaporát, amivel máris 173 és 182 mandátum közé lövik be a közös erejüket. Franco diktatúrájának fél évszázados évfordulójára időzítve így könnyen olyan koalíció születhet, amely még Pedro Sánchez miniszterelnök székét is alaposan megrengeti. A lakhatási válság, a vonatbalesetek és a korrupciós botrányok után most kiderül, mire megy a jobboldal a gyakorlatban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -3006,7 +3206,62 @@
         "technology",
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/14097739-321a-45d1-b4f7-9bf9e4bdbb58.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/14097739-321a-45d1-b4f7-9bf9e4bdbb58.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A konzervatív Néppárt győzelmét jósolja az első közvélemény-kutatás",
+        "url": "https://hvg.hu/vilag/20261129_konzervativ-neppart-gyozelem-spanyolorszag-elorehozott-valasztas-kozvelemeny-kutatas",
+        "published": "Sun, 29 Nov 2026 20:13:36 Z",
+        "categories": [
+          "technology",
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/14097739-321a-45d1-b4f7-9bf9e4bdbb58.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20261129_pedro-sanchez-a-voros-orbantol-az-utolso-szocialista-mohikanig",
+          "https://hvg.hu/360/20261128_hvg-spanyol-valasztas-kormanyvaltas-pedro-sanchez-psoe-pp-vox-inflacio-korrupcio",
+          "https://hvg.hu/360/20261129_thuroczy-szabolcs-hvg-portre",
+          "https://hvg.hu/itthon/20261129_lomtalanitas-szemet-mohu-budapest",
+          "https://hvg.hu/360/20261129_le-pain-quotidien-budapest-belgium-franchise-kenyer",
+          "https://hvg.hu/gazdasag/20261129_minimalber-garantalt-berminimum-emeles-karman-andras-penzugyminiszter",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/vilag/20261129_konzervativ-neppart-gyozelem-spanyolorszag-elorehozott-valasztas-kozvelemeny-kutatas",
+          "https://hvg.hu/cimke/az-en-hetem",
+          "https://hvg.hu/360/20261129_az-en-hetem-karafiath-orsolya",
+          "https://pulzus.hvg.hu/cimke/eletmod",
+          "https://pulzus.hvg.hu/pszichologia/20261129_alvas-szorongas-orthosomnia-okos-eszkozok",
+          "https://hvg.hu/elet/20261129_mi-generalt-magyar-peter-csokjelenetre-orjongott-a-tomeg-krubi-mvm-dome-koncertjen",
+          "https://hvg.hu/elet/20261129_fradi-szurkolok-nagy-ervinnek-probaljuk-meg-messengeren",
+          "https://hvg.hu/tudomany/20261129_nutricook-revolution-air-fryer-sutes-fozes-velemeny-teszt",
+          "https://hvg.hu/360/20261129_202648-harmas-csucs-sencsenben-putyin-napja-europai-dilemmak-lab-azajtoban",
+          "https://hvg.hu/360/20261129_hvg-yandex-ukran-tamadas",
+          "https://hvg.hu/elet/20261129_operahaz-ev-sportoloja-gala-testnevelesi-egyetem-koltsegvetes-magyar-sportujsagirok-szovetsege",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "6ec0f8a65db35d90e55c081aa47927e0d63af33efe9916a3b4afae4b75151cf8",
+        "variants": {
+          "original": {
+            "body": "A spanyol előrehozott parlamenti választáson a szavazás befejezése után közölt első, a Sigma Dos által a FORTA megrendelésére november 13. és 28. között 19 ezer telefonos interjúval készített közvélemény-kutatás a konzervatív Néppárt (PP) győzelmét jósolja 129-134 mandátummal és 32,2 százalékkal, míg egy másik, az SW Demoscopia által november 26. és 28."
+          },
+          "tolkien": {
+            "title": "A félsziget árnyai és a törvényhozás kárpitja",
+            "body": "Az Ibériai-félsziget szavazóhelyiségeinek kapui bezárultak a nap végén, miközben a spanyol előrehozott parlamenti választás sorsáról szóló első közvélemény-kutatások megjelentek a tévéképernyőkön, érintve a spanyol konzervatív Néppártot (PP), a Spanyol Szocialista Munkáspártot (PSOE), a Vox pártot és a Frente Amplio tömörülést. A Sigma Dos intézet november 13. és 28. között végzett, 19 ezer telefonos interjún alapuló, a FORTA által megrendelt vizsgálata szerint a PP 129-134 mandátumot (32,2%) szerezhet, míg a PSOE 119-124 helyet (28,8%), a Vox 44-48 mandátumot (16,2%), a Frente Amplio pedig 10-11 helyet (5,7%) kaphat, ezzel a jobboldali erők többségbe kerülhetnek a 350 fős palotában."
+          },
+          "reito": {
+            "title": "Szavazólapok nélkül a napfényes délen",
+            "body": "A spanyol előrehozott parlamenti választáson a szavazás lezárulta után azonnal előkerültek a közvélemény-kutatások, alaposan megmozgatva a spanyol konzervatív Néppártot (PP), a Spanyol Szocialista Munkáspártot (PSOE), a Voxot és a Frente Ampliót. A Sigma Dos november 13. és 28. között lefolytatott, 19 ezer telefonos híváson alapuló, a FORTA által rendelt felmérése szerint a PP 129-134 mandátummal (32,2%) vezet, a PSOE 119-124 helyet (28,8%), a Vox 44-48 mandátumot (16,2%), a Frente Amplio pedig 10-11 mandátumot (5,7%) csíphet meg, míg a külföldön is emlegetett, nyolc éve regnáló miniszterelnök, Pedro Sanchez legnagyobb bánatára a jobboldal mindössze egy hajszállal a 350 fős többség kapujába érhet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -3026,7 +3281,35 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/KSpTHIxSMj8I8vQqLLXONxZWzIHqUhPniPFYsbQPa2U/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzI1NjBkMjg1NzdjMzRlMjhiOGFmNDk2M2JhYzZhNWEy.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/KSpTHIxSMj8I8vQqLLXONxZWzIHqUhPniPFYsbQPa2U/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzI1NjBkMjg1NzdjMzRlMjhiOGFmNDk2M2JhYzZhNWEy.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Tíz gólt ütve gálázott az FTC; Grazben kikapott a Fehérvár az osztrák jégkorongligában",
+        "url": "https://nemzetisport.hu/jegkorong/2026/11/tiz-golt-utve-galazott-az-ftc-grazben-kikapott-a-fehervar-az-osztrak-jegkorongligaban",
+        "published": "Sun, 29 Nov 2026 20:15:43 +0000",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/KSpTHIxSMj8I8vQqLLXONxZWzIHqUhPniPFYsbQPa2U/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzI1NjBkMjg1NzdjMzRlMjhiOGFmNDk2M2JhYzZhNWEy.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "414f8c1bdec57a269c32e30428ca1c8987217bbd698f43bff5a48e8a510b4170",
+        "variants": {
+          "original": {
+            "body": "Az osztrák jégkorongligában az FTC-Telekom hazai pályán, a Tüskecsarnokban 10–1-re győzte le a TWK Innsbruck csapatát, míg a Hydro Fehérvár AV19 idegenben 3–2-re kikapott a Graz 99ers együttesétől. A 1414 néző előtt lejátszott budapesti mérkőzésen a ferencvárosiaknál Aku Kestilä, David Silye, Mihalik András és Rasmus Heljanko is betalált, így a rivális agresszív játéka ellenére magabiztos győzelmet arattak. Ezzel szemben a 2911 néző előtt zajló grazi összecsapáson a fehérváriak a hősies küzdelem ellenére – a záró harmadban elért egyenlítés után – végül egygólos vereséget szenvedtek. A téli sportok kedvelői számára a jégkorongliga további eredményei is alakultak: a VSV Villach 3–1-re verte az EC KAC-ot, a Vienna Capitals 4–1-re múlta felül az RB Salzburgot, a Milano HC hosszabbításban 5–4-re kapott ki a Black Wings Linztől, a Pioneers Vorarlberg 4–3-ra alulmaradt az Olimpija Ljubljana ellen, a Pustertal Wölfe pedig 6–1-re diadalmaskodott a HCB Südtirol Alperia felett."
+          },
+          "tolkien": {
+            "title": "A Tüskecsarnok csarnokában gázoló zöld-fehér seregek és a grazi jégmezők harca",
+            "body": "Az osztrák jégkorongliga küzdelmeiben az FTC-Telekom serege tíz gólos viharként söpprött végig a Tüskecsarnok jégmezején, 10–1-es vereséget mérve a TWK Innsbruck alakulatára 1414 szemlélő tekintetétől kísérve. Aku Kestilä és társai kard gyanánt forgatott dárdatussal nyitották a gólzáporos viadalt, míg a tiroliak hiába próbálkoztak sötét, durva szabálytalanságokkal megállítani a diadalmas rohamot. Ezzel egy időben a távoli Graz jégvermein a Hydro Fehérvár AV19 hősies fegyverzetben küzdött a 2911 krónikás által jegyzett csatában, ám a harmadik harmadbeli egyenlítés dacára végül 3–2 arányban alulmaradt a Graz 99ers ellen. A téli sportok és jeges viadalok krónikája szerint a ligában további ütközetek is dőltek el: Villach csapata 3–1-re verte az EC KAC-ot, a Vienna Capitals 4–1-re győzte le a Salzburgot, a milánói jégmezőn hosszabbításban 5–4-re diadalmaskodott a Linz, a Vorarlberg 4–3-ra vesztett Ljubljana ellen, Pustertal pedig 6–1-re gázolt át Südtirolon."
+          },
+          "reito": {
+            "title": "Tízgólos pofon a Tüskecsarnokban és szűk kudarc a graziak jégcsarnokában",
+            "body": "Az osztrák jégkorongliga porondján az FTC-Telekom 10–1-es kiütéses győzelmet aratott a TWK Innsbruck felett a Tüskecsarnok jégén, 1414 néző legnagyobb ámulatára. A tiroliak ugyan aljas aprítással próbálták menteni a menthetőt, de cserébe csak egy hatalmas pofont és egy tízsereges vereséget kaptak az Aku Kestilä és David Silye vezette ferencvárosiaktól. Miközben Budapesten potyogtak a korongok, a Hydro Fehérvár AV19 2911 szemfüles szurkoló előtt Grazban küzdött, ahol a harmadik harmadi egyenlítés után végül 3–2-re kikapott a Graz 99ers együttesétől. A téli sportok ezen játéknapján a többi pálya is szállította a drámát: a Villach 3–1-re gyűrte le az EC KAC-ot, a Vienna Capitals 4–1-re nyert a Salzburg ellen, a Milano HC hosszabbításos thrillerben 5–4-re esett el a Linz ellenében, a Vorarlberg 4–3-ra kapott ki Ljubljanától, a Pustertal pedig 6–1-re küldte haza a Südtirolt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -3056,7 +3339,75 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/_/h/d-hr20251130012-873688.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/_/h/d-hr20251130012-873688.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Meggyújtották a fényeket az ország karácsonyfáján",
+        "url": "https://www.portfolio.hu/gazdasag/20261129/meggyujtottak-a-fenyeket-az-orszag-karacsonyfajan-879982",
+        "published": "Sun, 29 Nov 2026 21:10:00 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/_/h/d-hr20251130012-873688.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/gazdasag/20261129/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/gazdasag/20261129/karman-andras-rekord-lesz-a-minimalber-emelkedese-879970",
+          "https://www.portfolio.hu/gazdasag/20261129/hiaba-hagytuk-magunk-mogott-a-nyari-krizist-a-paksi-atomeromu-azota-sem-tert-teljesen-magahoz-878546",
+          "https://www.portfolio.hu/cimke/budapest",
+          "https://www.portfolio.hu/cimke/Országgyűlés",
+          "https://www.portfolio.hu/cimke/magyar honvédség",
+          "https://www.portfolio.hu/cimke/Magyar Péter",
+          "https://www.portfolio.hu/cimke/karácsony",
+          "https://www.portfolio.hu/cimke/ünnep",
+          "https://www.portfolio.hu/cimke/fenyőfa",
+          "https://www.portfolio.hu/cimke/karácsonyfa",
+          "https://www.portfolio.hu/cimke/tűzoltó",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/global/20261129/hat-ez-ennyi-volt-nem-tudott-megallapodni-az-opec-879974",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/ez-a-rekordok-eve-jonnek-az-adatok-a-spanyol-valasztasokrol-879972",
+          "https://www.portfolio.hu/befektetes/20261129/oriasi-lehetoseg-az-ai-panik-arnyekaban-ket-reszvenyt-mutatunk-amivel-akar-masfelszerezheted-a-penzed-879016",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261129/nagy-pofonba-szaladhat-bele-az-ai-szektor-ha-nem-sikerul-elharitani-egy-kulcsfontossagu-akadalyt-879124",
+          "https://www.portfolio.hu/gazdasag/20261129/fordulat-az-idojarasban-kemeny-ejszakai-fagyok-es-hoszallingozas-kiseri-vegig-a-hetet-magyarorszagon-879968",
+          "https://www.portfolio.hu/gazdasag/20261129/komoly-targyalasok-varnak-kapitany-istvanra-magyarorszagra-latogat-az-osztrak-gazdasagi-miniszter-csucsvezetok-serege-is-elkiseri-879964",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261129/meggyujtottak-a-fenyeket-az-orszag-karacsonyfajan-879982",
+          "https://www.portfolio.hu/global/20261129/tagadja-a-vadakat-a-milliardos-vallalata-allitolag-az-amerikai-erok-ellen-forditottak-a-halozatukat-879980",
+          "https://www.portfolio.hu/global/20261129/kijottek-az-exit-pollok-tarolhat-a-jobboldal-spanyolorszagban-879978",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3038",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "633bc87e9ab5c414ddff6bbf83ce7ce08aba50e3641ae5b1a309493caed49973",
+        "variants": {
+          "original": {
+            "body": "Meggyújtották a fényeket az ország karácsonyfáján, amelyet a péceli Varmuzsa Péter és családja ajánlott fel: a 24 éves, 16 méter magas, mintegy hat méter alsó ágátmérőjű jegenyefenyőt 24 éve kapták a fiuktól, és az Országgyűlés Hivatala idíz tíz felajánlás közül választotta ki. A belföldi parlament által is vizsgált folyamat részeként a fát november 22-én a fővárosi hivatásos tűzoltók vágták ki, szállításáról pedig a Magyar Honvédség gondoskodott. A gyakorlati következmény az, hogy a belföldi esemény keretében felkapcsolták az ünnepi fényeket az ország fáján, miközben vasárnap a budapesti Szent István-bazilikánál is meggyújtották az első adventi gyertyát."
+          },
+          "tolkien": {
+            "title": "Az Ország Fájának Szent Gyújtása és a Varmuzsa Nemzetség Ajándéka",
+            "body": "Meggyújtották az ünnepi fényeket az ország karácsonyfáján, amelyet a belföldi parlament oltárához méltó módon a péceli Varmuzsa Péter és családja ajándékozott a hazának. Ezen huszonnégy esztendős, tizenhat méter magas, alsó ágainál hat méter szélességű jegenyefenyőn – amelyet a fiuktól kaptak egykor – megpihent a tekintet, miután az Országgyűlés Hivatala tíz várományos közül kiválasztotta azt. A belföldi földek vitézei, a fővárosi hivatásos tűzoltók november 22-én döntötték le a törzset, melynek elhozataláról a Magyar Honvédség hatalmas serege gondoskodott. Ennek szent gyümölcseként a fénylő árak fellobbantak, míg a budapesti Szent István-bazilika szentélyénél vasárnap meggyújtották az első adventi gyertyát is."
+          },
+          "reito": {
+            "title": "Tűzoltók, Honvédség és a 16 méteres jegenye: Így gyulladt ki az ország fája",
+            "body": "Meggyújtották a fényeket az ország karácsonyfáján, amelyet a péceli Varmuzsa Péter és családja ajánlott fel a belföldi parlamentnek: a portáról egy 24 éves, 16 méter magas és alul hat méter átmérőjű jegenyefenyő indult útnak, amit a fiuktól kaptak egykor. Az Országgyűlés Hivatala ezt a fát szemelte ki a tíz befutó közül, majd november 22-én a fővárosi hivatásos tűzoltók segítségével kivágták, a szállítást pedig a Magyar Honvédség intézte. A gyakorlatban ez azt jelenti, hogy a belföldi látványosság végre kigyulladt a díszfényektől, miközben vasárnap a budapesti Szent István-bazilikánál is fellobbant az első adventi gyertya."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -3077,7 +3428,38 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/11/Rn4I5OsOCZNxM9rDeeZZuqgVCf5BboA2CV9NTjXBusQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8wNi8xMTUzNzZmZWI4MGU4YmRjNDY3NzI0OWIzYzA5Yzc0OTEzYjQ4OGRkZDQ2MjY2OTU0NjBmMzYzMzczN2EwOTYw.jpg"
+      "image": "https://cdn.origo.hu/2026/11/Rn4I5OsOCZNxM9rDeeZZuqgVCf5BboA2CV9NTjXBusQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8wNi8xMTUzNzZmZWI4MGU4YmRjNDY3NzI0OWIzYzA5Yzc0OTEzYjQ4OGRkZDQ2MjY2OTU0NjBmMzYzMzczN2EwOTYw.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Balázs Lázár Tihamér szerezte a legtöbb szavazatot Heves időközi önkormányzati képviselő-választásán",
+        "url": "https://www.origo.hu/belpol/2026/11/valasztas-balazs-lazar-tihamer-heves-idokozi",
+        "published": "Sun, 29 Nov 2026 20:25:00 +0000",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/11/Rn4I5OsOCZNxM9rDeeZZuqgVCf5BboA2CV9NTjXBusQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8wNi8xMTUzNzZmZWI4MGU4YmRjNDY3NzI0OWIzYzA5Yzc0OTEzYjQ4OGRkZDQ2MjY2OTU0NjBmMzYzMzczN2EwOTYw.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/valasztas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "dd0b1c686d4ed16725f6f7aa1bb011c6f01d9f58d563123ce59c1e3c33355f6f",
+        "variants": {
+          "original": {
+            "body": "A 2026. november 29-én megtartott hevesi időközi egyéni választókerületi képviselő-választáson, amelyen a belföldi parlamenti és önkormányzati ügyekhez kapcsolódóan Hevesen a szavazópolgárok 20,28 százaléka járult az urnákhoz, a 26 éves, sportolói múlttal rendelkező független jelölt, Balázs Lázár Tihamér szerezte a legtöbb szavazatot. Balázs Lázár Tihamér 105 szavazattal, azaz 51,22 százalékkal megnyerte a választást, miután a Fidesz–KDNP 2024-ben megválasztott képviselője, Kozma Tamás augusztus 31-i hatállyal, megváltozott egészségügyi állapotára tekintettel lemondott mandátumáról. A megméretésen a szintén függetlenként induló, a Tisza hevesi önkéntes csapata által támogatott Háger László lett a második 71 szavazattal (34,63 százalék), míg a Mi Hazánk jelöltje, Fehér Ilona a harmadik helyen végzett 29 szavazattal (14,15 százalék)."
+          },
+          "tolkien": {
+            "title": "A hevesi urnák árnyékában dőlt el a székek sorsa",
+            "body": "Heves földjén, a belföldi parlament és a hazai közösségek életét hálózó időközi választás viharában a 26 esztendős, ifjú ésszel és sportolói edzettséggel bíró Balázs Lázár Tihamér aratott diadalt a szavazatok tengerében. Miután Kozma Tamás, a Fidesz–KDNP korábbi bajnoka augusztus utolsó napján megváltozott egészségüpe miatt lemondott mandátumáról, a helyi polgárok 20,28 százaléka járult az urnák elé ezen a napon. A függetlenként induló Balázs Lázár Tihamér 105 szavazattal, a voksok 51,22 százalékát birtokolva ragadta magához a győzelmet a megméretésen. A porondon Háger László független vitéz 71 szavazattal (34,63%) a második, míg a Mi Hazánk hölgye, Fehér Ilona 29 pecséttel (14,15%) a harmadik helyre szorult a Nemzeti Választási Iroda teljes pecsétes krónikája szerint."
+          },
+          "reito": {
+            "title": "Szavazócédulák vihara Hevesen: független befutó a kanyarban",
+            "body": "Heves füstös és izgalmas utcáin, a belföldi politikát és a helyi közéletet felkavaró időközi egyéni választáson a mindössze 26 éves, sportolói múlttal felszerelkezett független Balázs Lázár Tihamér húzta be a legtöbb voksot. A helycserére azért volt szükség, mert Kozma Tamás, a Fidesz–KDNP embere augusztus végén egészségügyi okokra hivatkozva visszaadta a mandátumát, így a Nemzeti Választási Iroda adatai szerint a választók 20,28 százaléka ment el szavazni. Az új ember végül 105 szavazattal, vagyis 51,22 százalékkal kiütötte a mezőnyt, maga mögött hagyva a Tisza hevesi önkéntesei által támogatott Háger Lászlót 71 vokssal (34,63%) és a Mi Hazánk jelöltjét, Fehér Ilonát 29 szavazattal (14,15%). A nap pedig nem is lévén eseménytelen, kölcsei és nyírmadai választási hírekkel is kiegészült a hazai közélet naptárában."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
