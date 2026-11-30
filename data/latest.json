@@ -1126,7 +1126,8 @@
       },
       "commonsPhoto": {
         "unavailable": true,
-        "version": 4
+        "version": 5,
+        "queryKey": "a7af88e269a2eeb3"
       }
     },
     {
@@ -1156,8 +1157,15 @@
         }
       },
       "commonsPhoto": {
-        "unavailable": true,
-        "version": 4
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Route_132%2C_Riviere-a-Claude_-_03.jpg/960px-Route_132%2C_Riviere-a-Claude_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Route_132,_Riviere-a-Claude_-_03.jpg",
+        "author": "Jeangagnon",
+        "credit": "Own work",
+        "title": "Route 132, Riviere-a-Claude - 03.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "82dcb9c601755a6b"
       }
     },
     {

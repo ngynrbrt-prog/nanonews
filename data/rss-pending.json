@@ -793,8 +793,15 @@
       },
       "preparedVividStyles": true,
       "commonsPhoto": {
-        "unavailable": true,
-        "version": 4
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/2024_AGR_finish_-_Blanka_Vas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:2024_AGR_finish_-_Blanka_Vas.jpg",
+        "author": "Hoebele",
+        "credit": "Own work",
+        "title": "2024 AGR finish - Blanka Vas.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "29d57c2844ebf8a3"
       }
     },
     {
@@ -2107,7 +2114,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2118,7 +2130,39 @@
       "categories": [
         "technology"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/a/i/_/ai-mesterseges-intelligencia-mesterseges-intelligencia-tozsde-reszvenypiac-grafikon-arfolyam-b-873508.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/a/i/_/ai-mesterseges-intelligencia-mesterseges-intelligencia-tozsde-reszvenypiac-grafikon-arfolyam-b-873508.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Óriási lehetőség az AI-pánik árnyékában – Két részvényt mutatunk, amivel akár másfélszerezheted a pénzed",
+        "url": "https://www.portfolio.hu/befektetes/20261129/oriasi-lehetoseg-az-ai-panik-arnyekaban-ket-reszvenyt-mutatunk-amivel-akar-masfelszerezheted-a-penzed-879016",
+        "published": "Sun, 29 Nov 2026 19:00:00 +0100",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/a/i/_/ai-mesterseges-intelligencia-mesterseges-intelligencia-tozsde-reszvenypiac-grafikon-arfolyam-b-873508.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/mohos-kristof",
+          "https://portfolio.hu/rendezvenyek/konferencia-it/ai-in-business-2027/2176",
+          "https://profil.portfolio.hu/portfolio-signature/csomagok"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "da482b47723665b66b47d57cc99a2f0c5e90d23eda2f1bb5f293d7c6b29b29a6",
+        "variants": {
+          "original": {
+            "body": "A Portfolio.hu technológiai és fejlesztések rovatához kapcsolódóan jelent meg egy hír, amely az AI-forradalom két, eddig kevésbé reflektorfényben lévő nyertesének részvényeit és értékeltségeit érinti, amelyeknek árfolyama akkora zuhanást szenvedett el, hogy rendkívül olcsón lehet hozzájutni a papírokhoz. A befektetők tömeges menekülése ellenére a célárak 45-65 százalék közötti ralit vetítenek előre, és a két vállalatnál a következő években valóságos profitrobbanás jöhet, miközben a cikk a Portfolio Signature PRO szolgáltatást is bemutatja, amelynek havi díja 2 990 forint, az egyéves hozzáférésé pedig 29 845 forint, utóbbi esetben 10 havi díjért cserébe 12 havi szolgáltatást kapnak az olvasók. Ennek a technológiai piaci folyamatnak és a fejlődési kilátásoknak a részletei csak Portfolio Signature előfizetéssel olvashatók tovább. A technológiai szektor ezen rejtett szereplőinek piaci helyzete így a fejlesztések rovat keretében mutatja be az AI-sztori kevésbé ismert befektetési lehetőségeit."
+          },
+          "tolkien": {
+            "title": "A mesterséges értelem árnyéka vetül a rejtett kincsekre",
+            "body": "A Portfolio.hu technológiai és fejlesztések rovatának krónikája szerint az AI-forradalom két, eddig sötétben bujkáló nyertesének részvényei és értékeltségei oly mélyre zuhantak a mélybe, mint elfeledett bányák kincsei, amelyekhez most rendkívüli olcsóságban lehet hozzáférni. E cudar időkben, miközben a befektetők seregnyi tömege menekült el a papírok elől, a célárak fénylő csillagként 45 és 65 százalék közötti ralit jeleznek előre, és e két vállalat birodalmában a következő esztendőkben valóságos profitrobbanás képe rajzolódik ki. E mesterséges értelem vezérelte technológiai csodák és fejlesztési titkok mélyebb megismeréséhez a Portfolio Signature PRO szolgáltatás kapuja tárul fel, amelynek havi sarka 2 990 forintot kóstál, míg az egyéves vándorút ára 29 845 forint, így tíz holdtölte áráért tizenkét havi bölcsességhez juthatnak az utazók. A szöveg további sorsa és e technológiai rejtélyek kibontakozása csak a Signature előfizetők szentélyében érhető el."
+          },
+          "reito": {
+            "title": "Olcsó részvények a technológia viharában",
+            "body": "A Portfolio.hu technológiai és fejlesztések rovatának jelentése szerint az AI-forradalom két eddig csendes szereplőjének papírjai olyan hatalmasat estek, hogy most potom pénzért szerezhetők meg, miközben a befektetők hirtelen hátat fordítottak nekik. A gigászi zuhanás után a célárak máris 45-65 százalékos emelkedéssel fenyegetnek, és a két cégnél hamarosan komoly pénzügyi robbanás várható a fejlesztések világában. Aki részletesebben is kíváncsi ezekre a mesterséges intelligenciát érintő technológiai kulisszatitkokra, annak a Portfolio Signature PRO szolgáltatás nyújt utat, havi 2 990 forintos áron, vagy az éves csomaggal, ami 29 845 forintért cserébe tíz hónap áráért ad tizenkét havi hozzáférést. A teljes leírás azonban szigorúan a fizetős Signature határok mögött rejtőzik."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -4057,7 +4101,35 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/KSpTHIxSMj8I8vQqLLXONxZWzIHqUhPniPFYsbQPa2U/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzI1NjBkMjg1NzdjMzRlMjhiOGFmNDk2M2JhYzZhNWEy.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/KSpTHIxSMj8I8vQqLLXONxZWzIHqUhPniPFYsbQPa2U/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzI1NjBkMjg1NzdjMzRlMjhiOGFmNDk2M2JhYzZhNWEy.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Tíz gólt ütve gálázott az FTC; Grazban kikapott a Fehérvár az osztrák jégkorongligában",
+        "url": "https://nemzetisport.hu/jegkorong/2026/11/tiz-golt-utve-galazott-az-ftc-grazban-kikapott-a-fehervar-az-osztrak-jegkorongligaban",
+        "published": "Sun, 29 Nov 2026 20:15:43 +0000",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/KSpTHIxSMj8I8vQqLLXONxZWzIHqUhPniPFYsbQPa2U/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzI1NjBkMjg1NzdjMzRlMjhiOGFmNDk2M2JhYzZhNWEy.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "018ec986717221fe7b928cd490e93b4248779c5df15d56bb3e69ee689103d2ef",
+        "variants": {
+          "original": {
+            "body": "Az osztrák jégkorongligában a Téli sportok keretében az FTC-Telekom hazai pályán, a Tüskecsarnokban 10–1-re győzte le a TWK Innsbruck csapatát 1414 néző előtt, míg a Hydro Fehérvár AV19 idegenben, Grazban kapott ki 3–2-re 2911 néző előtt. A ferencvárosi mérkőzésen az első harmadban Aku Kestilä, David Silye, Mihalik András és Rasmus Heljanko is betalált, míg a mérkőzés végéig a hazaiak oldaláról Savoie és Rönni is gólt szerzett. A Fehérvár mérkőzésén a záró harmadban egyenlített a vendégcsapat Stipsicz és Gerlach góljaival, de a Graz végül 3–2-re nyert. Ez a játéknap a fővárosiak számára kiütéses győzelmet, míg a fehérváriaknak szoros idegenbeli vereséget hozott az osztrák jégkorongligában."
+          },
+          "tolkien": {
+            "title": "A Tüskecsarnok csarnokában dörrenő fegyverek és Graz jégmezőinek harca",
+            "body": "A Téli sportok csarnokában, az FTC-Telekom és a TWK Innsbruck összecsapásán tíz ízben rezdült meg a háló a zöld-fehér harcosok rohamaitól, a Tüskecsarnok jégén 1414 szemlélő előtt aratva 10–1-es diadalt. Aku Kestilä, David Silye, Mihalik András, Rasmus Heljanko, Savoie és Rönni pengéi nyomán áttörhetetlennek bizonyult a tiroliak védelme, akik csupán alattomos csapásokkal próbálták megállítani a diadalmas áradatot. Ezzel párhuzamosan Graz fagyos mezőin, 2911 lélek tekintetétől kísérve a Hydro Fehérvár AV19 bátor serege hősiesen küzdött, ám a záró harmadban elért egyenlítés dacára 3–2 arányban alulmaradt a hazaiakkal szemben. Az osztrák jégkorongliga e napján a fővárosiak vihara elsöpörte ellenfelét, míg a fehérváriak büszke, de vesztes harcot vívtak a távoli jégen."
+          },
+          "reito": {
+            "title": "Tízgólos pofon a Tüskecsarnokban, szűk garasos vereség Grazban",
+            "body": "A Téli sportok színterén, az osztrák jégkorongligában az FTC-Telekom 10–1-es gólzáporral küldte haza a TWK Innsbruck csapatát a Tüskecsarnokból 1414 néző örömére, miután Kestilä, Silye, Mihalik, Heljanko, Savoie és Rönni is beköszönt. A frusztrált osztrákok a vereség árnyékában durvaságokkal próbálkoztak, de ez csak arra volt jó, hogy a Fradi emberelőnyből is aprítson. Eközben Grazban a Hydro Fehérvár AV19 2911 néző előtt küzdött, mint malac a jégen: a záró harmadban még egyenlítettek is Stipsiczék, de a végén a hazaiak vittek el mindent a 3–2-es győzelemmel. A hazai hokirajongók hátra dőlhettek a tíz gólt látva, míg a fehérváriaknak maradt a szorgos pontgyűjtés reménye."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4068,7 +4140,46 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Két hét múlva debütálhat Brandon Aiyuk a Commandersben",
+        "url": "https://fuzovelkifele.com/2026/11/ket-het-mulva-debutalhat-brandon-aiyuk-a-commandersben/?utm_source=rss&utm_medium=rss&utm_campaign=ket-het-mulva-debutalhat-brandon-aiyuk-a-commandersben",
+        "published": "Sun, 29 Nov 2026 23:38:07 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://t.co/GrLCfWdRH1",
+          "https://x.com/UnderdogNFL/status/2127025865229996533",
+          "https://fuzovelkifele.com/tag/washington-commanders/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "753d529b47fc0481427aac18b820d892a3136b67add0f178099c0c79a57be513",
+        "variants": {
+          "original": {
+            "body": "Brandon Aiyuk visszatérését a Washington Commanders december 13-i, Houston Texans elleni mérkőzésére célozta meg az NFL-ben, így két hét múlva újra pályára léphet a korábbi All-Pro elkapó. A csapat nem zárja ki a jövő heti, Tennessee Titans elleni játékot sem, de a több mint két éve – a 2024 októberi, Kansas City Chiefs elleni találkozó óta, térdsérülés és műtét miatt – nem játszó, 28 éves játékos erőnlétének visszanyerése érdekében nem akarja elsietni a döntést. A múlt héten a gyakorlócsapatba szerződtetett Aiyuk már edz, és amint készen áll, az aktív, 53 fős keretbe kerül. A vezetőség hosszabb távú együttműködésben bízik a próbák után kellemesen meglepő, de még kissé rozsdás elkapóval."
+          },
+          "tolkien": {
+            "title": "A holtak mezőjéről visszatérő bajnok krónikája",
+            "body": "Brandon Aiyuk, a korábbi All-Pro elkapó a Washington Commanders színeiben az NFL porondján, a december 13-i, Houston Texans elleni ütközetet jelölte meg dicsőséges visszatérésének órájaként, így két hét múlva ismét harcba szállhat. A csapat még a Tennessee Titans elleni, jövő heti viadalt sem vetette meg teljesen, ám a több mint két éve – a 2024 októberi, Kansas City Chiefs elleni végzetes térdsérülés óta – fegyvert viselni nem tudó, 28 éves hős esetében nem kívánják elkapkodni a diadalmas bevonulást. A múlt héten a tábor soraiba fogadott, edzéseken már izzó elkapó akkor lép át a kiválasztottak ötvenhárom fős aktív seregébe, mikor ereje teljesen visszatér. A washingtoni urak bíznak abban, hogy a próbák tüzes kohójában megrázkódtatott, de eddig lenyűgöző vitéz nem csupán egyetlen csatára kötelezi el magát."
+          },
+          "reito": {
+            "title": "Két hét és a rozsda lemorzsolódik: Aiyuk bevetésre kész",
+            "body": "Brandon Aiyuk, a korábbi All-Pro elkapó a Washington Commanders színeiben az NFL-ben a december 13-i, Houston Texans elleni összecsapást vette célkeresztbe, így két hét múlva akár újra tétmeccsen is villoghat. A csapat persze a jövő heti, Tennessee Titans elleni ugrást sem vette le a tábláról, de a 28 éves játékos esetében – aki a 2024 októberi, Kansas City Chiefs elleni meccs óta, egy súlyos térdműtét miatt több mint két éve nem látott füves pályát – nem akarják elkapkodni a gépezet beindítását. A múlt héten a gyakorlócsapatba ejtőernyőztetett elkapó már izzad az edzéseken, és amint lekopik róla a két év rozsdája, a klub fel is rántja az aktív, 53 fős keretbe. A washingtoni vezetőség pedig mélyen reméli, hogy ez a próbaidőszak nemcsak egy gyors körhintakaland lesz, hanem tartós partnerség."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4079,7 +4190,45 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "20 éve nem volt ilyen jó a Bears",
+        "url": "https://fuzovelkifele.com/2026/11/20-eve-nem-volt-ilyen-jo-a-bears/?utm_source=rss&utm_medium=rss&utm_campaign=20-eve-nem-volt-ilyen-jo-a-bears",
+        "published": "Sun, 29 Nov 2026 23:38:05 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/BrendanSugrue/status/2126068539287126259",
+          "https://fuzovelkifele.com/tag/chicago-bears/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "98317d398915004d0f5ee64761c5b04a7dd9150f2668df3d6312d092328e7402",
+        "variants": {
+          "original": {
+            "body": "A Ben Johnson vezetőedző által irányított Chicago Bears amerikaifutball-csapat a hálaadásnapi győzelmével 9–2-es mérlegre tett szert, amellyel hat fordulóval az alapszakasz vége előtt biztosította pozitív mérlegű idényét a 2026-os NFL-szezonban. Ezzel a teljesítménnyel a klub a 2005-ös és 2006-os idény óta először produkál egymást követő két pozitív mérlegű szezont. A gyakorlatban ez azt jelenti, hogy a 2025-ös kinevezése óta Johnson csapata a tavalyi 11–6-os év után idén is nyerő mérleggel zár, így még hat hátra lévő mérkőzésével tovább javíthat pozícióján a csoportelsőségért és a rájátszásbeli kiemelésért folyó NFL-versenyfutásban. A Bears eddigi eredményei jól mutatják, hogy a vezetőedző irányításával a klub húsz év után először tudja tartósan a győztes úton stabilizálni a teljesítményét az amerikaifutball-bajnokságban."
+          },
+          "tolkien": {
+            "title": "A szeles észak krónikája: Új hajnal virrad a Medvék csarnokára",
+            "body": "Ben Johnson vezetésével a Chicago Bears fiai hálaadásnapi diadala után kilenc győzelemmel és két vereséggel állnak, s a 2026-os NFL-alapszakaszból még hat viadal hátra van, mire a tél teljesen átveszi a hatalmat. E szent győzelem pecsétje tüstént megmásíthatatlanul elhozta a pozitív idényt a csapatnak, amire Lovie Smith napjai, vagyis a kétezer-ötödik és kétezer-hatodik esztendők óta nem volt példa a birodalomban. A harcosok hordserege így ezen a bajnoki földön a tavalyi tizenegy győzedelmes összecsapás után újra dicsőséges utat jár, s az előttük álló hat csatában még a csoport trónusáért és a megdicsőült rájátszási kiemelésért is kardot ránthatnak. Két esztendő elegendő volt az új fővezérnek, hogy a húsz esztendőn át alvó oroszlánt, a Medvék seregét ismét az északi mezők legyőzhetetlen bajnokává kovácsolja."
+          },
+          "reito": {
+            "title": "Hálaadás extrákkal: Húsz év után újra kinyílt a győzelmi kincsesláda Chicagóban",
+            "body": "Ben Johnson fővezér érkezése óta a Chicago Bears csapata olyan szériát fut az NFL-ben, amire a 2005–2006-os idények óta nem volt példa: a hálaadásnapi diadal után 9–2-es mérleggel és még hat hátra lévő alapszakasz-fordulóval már most bebiztosították a pozitív mérleget a 2026-os szezonban. A gyakorlati haszon sem maradt el, hiszen a tavalyi 11–6-os év után Johnson magabiztosan hozza a kötelezőt, míg a klub a csoportelsőségért és a rájátszási kiemelésért harcol a hátralévő NFL-mérkőzéseken. A csapat ezzel a huszonéves átokból kilépve, két év alatt ott tart, hogy a győzelem Chicagóban végre nem ritka vendég, hanem állandó bérlő lett."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4090,7 +4239,47 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Nem Rodgers volt az egyetlen Steelers-játékos, akinek elege volt McCarthyból",
+        "url": "https://fuzovelkifele.com/2026/11/nem-rodgers-volt-az-egyetlen-steelers-jatekos-akinek-elege-volt-mccarthybol/?utm_source=rss&utm_medium=rss&utm_campaign=nem-rodgers-volt-az-egyetlen-steelers-jatekos-akinek-elege-volt-mccarthybol",
+        "published": "Sun, 29 Nov 2026 23:37:42 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/2026/11/aaron-rodgers-kiteregette-a-szennyest-ki-is-vagtak/",
+          "https://t.co/MuCpoJroKC",
+          "https://x.com/Schultz_Report/status/2127062347877355599",
+          "https://fuzovelkifele.com/tag/pittsburgh-steelers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "cbaa2e9651ada0143e6c5e50a23fa2ebc87c2f300640312af73ea7c6bd7190d5",
+        "variants": {
+          "original": {
+            "body": "A Steelersnél kirobbant belső konfliktus során Aaron Rodgers irányító és több támadójátékos szembehelyezkedett Mike McCarthy vezetőedzővel a játékhívások, valamint a megbeszélési és edzésszokások miatt. Az NFL-csapatnál kialakult feszültségben Rodgers ultimátumot adott a trénernek, majd az ESPN és Jordan Schultz beszámolói szerint a nyilvánosság elé tárta a sérelmeket, ami végül a kirúgásához vezetett. A háttérben több játékos is támogatta Rodgerst a csapat véleményének képviseletében, miközben McCarthy elismerte a védőjátékosokkal kapcsolatos hiányosságait is. A gyakorlati következmény az lett, hogy a belső viták és az ultimátum nyomán kiterepelt ügy miatt a klub menesztette az irányítót, míg a vitatott játékhívási jogok és a felkészülési módszerek ügye megosztotta a feleket."
+          },
+          "tolkien": {
+            "title": "A Hadak Útja és a Tanács Végzete a Steelers Hadjárata Alatt",
+            "body": "A Steelers táborában súlyos vihar kerekedett, mikor Aaron Rodgers és a támadók serege nyíltan szembehelyezkedett Mike McCarthy fővezérrel a játékhívás és az edzések rendje miatt az NFL bajnokság rögös mezején. A feszültség heteken át izzott a sorok között, mígnem Rodgers ultimátumot szabott, majd a nyílt színen kiteregette a sérelmeket a Bengals és az Eagles elleni csaták után, amiért a vezetőség azonnal száműzte őt a csapatból. A harcosok gyűlésén több testvér is őt bízta meg a panaszok tolmácsolásával, mivel a vezér elhanyagolta a védők őrzését, és a felek összecsapása végül a törzs szétválásához és a fővezér hajthatatlanságához vezetett."
+          },
+          "reito": {
+            "title": "A táblás játék vége: amikor a fővezér elaludt a műszakban",
+            "body": "A Steelers házatáján, az NFL porondján éppen azon ment a vita, hogy vajon Mike McCarthy főedző vagy Aaron Rodgers irányító érti-e jobban a játékhívást, miközben a tréner elméletileg az edzéseken is el-elaludt. Rodgers hetekig lobbizott, hogy Tom Arth vegye át a stafétát a Bengals és az Eagles elleni meccsek után, majd egy szép napon ultimátumot adott McCarthynak, aki erre csak annyit felelt: „Hajrá!”. A gyakorlati eredmény az lett, hogy a balhé kikerült a nyilvánosság elé, az irányítót kirúgták a csapattól, a többiek meg a sarokból asszisztáltak az egészhez, miközben még a főnök is elismerte, hogy a védőkkel alig foglalkozott."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4101,7 +4290,46 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Aaron Rodgers nem kell senkinek",
+        "url": "https://fuzovelkifele.com/2026/11/aaron-rodgers-nem-kell-senkinek/?utm_source=rss&utm_medium=rss&utm_campaign=aaron-rodgers-nem-kell-senkinek",
+        "published": "Sun, 29 Nov 2026 23:36:19 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://t.co/7yX1J7TOlS",
+          "https://x.com/TomPelissero/status/2126681193592561939",
+          "https://fuzovelkifele.com/tag/pittsburgh-steelers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5b2589d852ef176515d8ccf843b6d99db9e26a8048505b5d088c16945415b333",
+        "variants": {
+          "original": {
+            "body": "A négyszeres MVP irányító, Aaron Rodgers szabadügynökké vált a Pittsburgh Steelers mezének utolsó, egy héttel ezelőtti felhúzása után, és a 31 másik NFL-csapat egyikénél sem merült fel komoly jelöltként, ráadásul az ESPN szerint egyetlen egyértelmű kérője sincs a 43. születésnapjához közeledő játékosnak. A gyakorlatban ez azt jelenti, hogy a visszavonulását tervező sportoló pályafutása véget érhet, hacsak egy sérülés miatt bajba jutott, rájátszásért küzdő csapat nem szerződteti vészhelyzetben. A liga forrásai a csütörtöki waivers (waiver listára kerülés) lejárta után sem láttak azonnali jelentkezőt, és sérülések hiányában nem számítanak arra, hogy Rodgers újra pályára lépne az általa utolsónak nevezett szezonban."
+          },
+          "tolkien": {
+            "title": "A Bajnok, kinek fegyverét elnémította a csend",
+            "body": "A négyszeres MVP irányító, Aaron Rodgers szabadügynökké vált a Pittsburgh Steelers mezének utolsó, egy héttel ezelőtti felhúzása után, miközben a harcmezők 31 másik NFL-csapata közül egyetlen egyértelmű kérő sem siet a 43. születésnapjához közeledő vándor nyomába. E sötét órában a gyakorlati következmény az, hogy a dicső múltú vezér sorsa a homályba vész, és csak egy váratlan, vérzuhanyt hozó sérülés vagy vészhelyzet nyithatja meg ismét a kaput a pályára lépéshez. Tom Pelissero híradása szerint a csütörtöki waiver-időszak lezárulta után sem akadt tábor, amely befogadná őt ezen a végsőnek hirdetett úton."
+          },
+          "reito": {
+            "title": "Szőnyegre terítve: a senki földjén rekedt MVP",
+            "body": "A négyszeres MVP irányító, Aaron Rodgers szabadügynökké vált a Pittsburgh Steelers mezének utolsó, egy héttel ezelőtti felhúzása után, ám a 31 másik NFL-csapat igencsak nagy ívben elkerüli a 43. születésnapjához közeledő veteránt. Ennek az az azonnali gyakorlati szépsége, hogy a ligában egyetlen árva kérő sem akad utána, így a visszavonulását hirdető irányító jelenleg maximum a kanapéról nézheti a meccseket, hacsak valahol ki nem dől a kezdő ember egy sérülés miatt. Tom Pelissero jelentése szerint a csütörtöki waivers-kör után sem tolongtak a jelentkezők, ami nem is csoda, hiszen 2025 előtt a Giants és a Raiders sem akarta, a Vikings meg kikosarazta."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -4112,7 +4340,89 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/b/o/dbogi20261127009-873614.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/b/o/dbogi20261127009-873614.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Tisza-kormány: Bóna Szabolcs visszautasítja a vádakat, osztrák delegáció fogadására készül Kapitány István",
+        "url": "https://www.portfolio.hu/gazdasag/20261130/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+        "published": "Mon, 30 Nov 2026 00:34:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/b/o/dbogi20261127009-873614.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/rendezvenyek/konferencia-agrar/agrarszektor-konferencia-2026/1990/program",
+          "https://www.portfolio.hu/percrol-percre/879910/magyar-peter-gratulalt-1068638",
+          "https://www.portfolio.hu/gazdasag/20261129/a-neppart-nyerte-a-spanyol-valasztasokat-879988",
+          "https://www.portfolio.hu/gazdasag/20261129/meggyujtottak-a-fenyeket-az-orszag-karacsonyfajan-879982",
+          "https://www.portfolio.hu/gazdasag/20261129/karman-andras-rekord-lesz-a-minimalber-emelkedese-879970",
+          "https://www.portfolio.hu/percrol-percre/879910/gajdos-laszlo-megkezdodott-a-bodrogzug-vizpotlasa-1068630",
+          "https://www.portfolio.hu/gazdasag/20261129/komoly-targyalasok-varnak-kapitany-istvanra-magyarorszagra-latogat-az-osztrak-gazdasagi-miniszter-csucsvezetok-serege-is-elkiseri-879964",
+          "https://www.portfolio.hu/krtk/20261129/ujabb-szennyezesre-derult-feny-az-egyik-hazai-akkugyarban-ki-viseli-a-szektor-sulyos-koltsegeit-879252",
+          "https://www.portfolio.hu/percrol-percre/879910/kelenfold-es-ferencvaros-kozott-ket-napig-nem-jarnak-a-vonatok-1068620",
+          "https://www.portfolio.hu/gazdasag/20261129/felszamolna-a-kormany-a-budapest-kornyeki-autosok-egyik-remalmat-879934",
+          "https://www.facebook.com/vitezydavid/posts/pfbid04DD3dh6atkMGMN8bNwhDfYhpThvHpHy3FojeWUYYzXH3cByfSmCcNCu7BkHtJwQ6l",
+          "https://www.portfolio.hu/gazdasag/20261129/megszolalt-bona-szabolcs-visszautasitja-a-vadakat-jogi-lepeseket-tesz-a-valotlan-allitasok-miatt-879924",
+          "https://www.facebook.com/bonaszabolcstisza/posts/pfbid038JxUVgziw2ohhqQZsgocLKmLVDAiMNiV7nGfJj4QEhUkUNA8ryzt9mNjgSPNrSdfl",
+          "https://www.portfolio.hu/percrol-percre/879910/ez-tortent-tegnap-1068602",
+          "https://www.portfolio.hu/gazdasag/20261128/szigoritana-az-eu-a-magyarorszaggal-szembeni-tulzottdeficit-eljarast-reagalt-a-penzugyminiszterium-879860",
+          "https://www.portfolio.hu/gazdasag/20261128/az-idei-kukoricatermes-a-hazai-igeny-felet-sem-fedezi-ukran-import-is-szoba-johet-879862",
+          "https://www.portfolio.hu/gazdasag/20261128/lannert-judit-elmondta-miert-szuntetik-meg-a-nemzeti-pedagogus-kart-879870",
+          "https://www.portfolio.hu/gazdasag/20261128/kozbeszerzesek-megkeruleset-gyanitja-az-allami-szamvevoszek-a-kecskemeti-egyetemi-alapitvanynal-879882",
+          "https://www.portfolio.hu/gazdasag/20261128/ujabb-videoreszletek-jelentek-meg-a-sesztak-ugyben-kiasott-milliardokrol-igy-talaltak-meg-a-penzt-a-nyomozok-879898",
+          "https://www.portfolio.hu/gazdasag/20261128/tisza-kormany-teriteken-a-vizmegtartas-haderofejlesztesi-forrasok-es-koltsegvetesi-megtakaritasok-879832",
+          "https://www.portfolio.hu/cimke/kormány",
+          "https://www.portfolio.hu/cimke/Magyar Péter",
+          "https://www.portfolio.hu/cimke/orbán viktor",
+          "https://www.portfolio.hu/cimke/brüsszel",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/magyar kormány",
+          "https://www.portfolio.hu/cimke/Tisza Party",
+          "https://www.portfolio.hu/cimke/tisza párt",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/cimke/Seszták Miklós",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261129/tagadja-a-vadakat-a-milliardos-vallalata-allitolag-az-amerikai-erok-ellen-forditottak-a-halozatukat-879980",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/kijottek-az-exit-pollok-tarolhat-a-jobboldal-spanyolorszagban-879978",
+          "https://www.portfolio.hu/global/20261129/hat-ez-ennyi-volt-nem-tudott-megallapodni-az-opec-879974",
+          "https://www.portfolio.hu/global/20261129/ez-a-rekordok-eve-jonnek-az-adatok-a-spanyol-valasztasokrol-879972",
+          "https://www.portfolio.hu/befektetes/20261129/oriasi-lehetoseg-az-ai-panik-arnyekaban-ket-reszvenyt-mutatunk-amivel-akar-masfelszerezheted-a-penzed-879016",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261130/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "7cd7391f593206e927cbfc0ffd6384dfa47f8c19ea63b4c839879f51f7047742",
+        "variants": {
+          "original": {
+            "body": "Bóna Szabolcs agrár- és élelmiszergazdaságért felelős miniszter határozottan visszautasította a Cserpes Sajtműhely tulajdonosváltásával és beszállítói döntéseivel kapcsolatos érintettségét, valamint jogi lépéseket helyezett kilátásba egy Facebook-bejegyzésben. A miniszter nyilatkozata rögzíti, hogy az érintett ügyekben semmilyen szerepe nincs, és jogi úton védekezik a vádak ellen. Kapitány István gazdasági és energetikai miniszter pedig osztrák delegáció fogadására készül Magyarországra kedden. A tárgyalások során új exportlehetőségeket keresnek majd a hazai gazdaságban."
+          },
+          "tolkien": {
+            "title": "A mezők ura és a déli követek látogatása",
+            "body": "Bóna Szabolcs, az agrárföldek és élelmiszerek őrzője, egy magányos üzenet lángjával hirdette meg alkonyat előtt, hogy határozottan és kérlelhetetlenül visszautasítja a Cserpes Sajtműhely birtokváltozásának terhét és a sötét beszállítói döntések vádját, sőt, jogi pallosát is kilátásba helyezte. E haragos szóváltás árnyékában Kapitány István, a gazdaság és az ércből font energiák ura, készülődik, hogy kedden fogadja a messzi északi-nyugati hegyekből érkező osztrák küldötteket. E fenséges találkozón új kereskedelmi utakat és rejtett kincseket kutatnak fel e haza földjén, hogy gyarapítsák birodalmuk kincstárát."
+          },
+          "reito": {
+            "title": "Sajtreszelő kontra osztrák titkosügynökök",
+            "body": "Bóna Szabolcs agrárminiszter annyira határozottan visszautasította a Cserpes Sajtműhely körüli tulajdonosi cirkuszt és a beszállítói pletykákat, hogy még a jogi lépések kártyáját is bevetette a Facebookon. Ha ez nem lenne elég a délutáni kávéhoz, Kapitány István gazdasági miniszter már vasárnap ráhangolódott az osztrák delegáció keddi fogadására. Wolfgang Hattmannsdorfer gazdasági miniszter és Martha Schultz kamaraelnök ugyanis azért érkeznek, hogy új exportlehetőségeket túrjanak elő a magyar ugaron. Így legalább a sajtügyek vihara után a tárgyalóasztalnál dől el, ki kivel üzletel a következő kanyarban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
