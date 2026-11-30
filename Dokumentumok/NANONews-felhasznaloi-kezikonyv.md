@@ -27,7 +27,9 @@ A hivatalos reggeli és délutáni lapszám a **05:00–05:59** és **16:00–16
 
 A cikk címére kattintva megnyílik a részletes nézet a kivonattal, a forrás nevével, a megjelenési idővel és a forráslinkkel. A cikklistához a megnyitott nézet bezárásával térhetsz vissza.
 
-A **Hasonló hírek** csoport ugyanarról vagy hasonló eseményről szóló friss cikkeket fog össze. A csoport tagjai önálló cikkek, saját kivonattal és forráslinkkel. Ha a rendszer kapcsolódó archív hírt talál, azt a megnyitott cikk összehasonlító részében mutatja.
+A **Hasonló hírek** csoport ugyanarról vagy hasonló eseményről szóló friss cikkeket fog össze. A csoport tagjai önálló cikkek, saját kivonattal és forráslinkkel. Ha a rendszer kapcsolódó archív hírt talál, azt a megnyitott cikk összehasonlító részében mutatja. Földrengéseknél a lap a helyszínt, a cikkek megjelenési idejét és a címben megadott erősséget is figyelembe veszi.
+
+Ha elérhető megfelelő licencű Wikimedia Commons-kép, a lap feltünteti a kép szerzőjét és forrását.
 
 ## 4. Stílusok és éjszakai mód
 
