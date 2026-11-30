@@ -42,7 +42,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg/960px-Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg",
+        "author": "B. Molnár Béla",
+        "credit": "www.facebook.com/b.molnar.bela/photos",
+        "title": "Magyar Péter 2024. április-án.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "a0f748bd974d94a7"
+      }
     },
     {
       "source": "HVG",
@@ -110,7 +121,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -163,7 +179,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "9377b456f97f0f87"
+      }
     },
     {
       "source": "Origo.hu",
@@ -203,7 +224,60 @@
         "belfold",
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/836fe6d2-ca53-4e7b-953c-4a904bfa3fa0.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/836fe6d2-ca53-4e7b-953c-4a904bfa3fa0.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Újabb látványos Hyundai érkezett, de van vele egy komoly probléma",
+        "url": "https://hvg.hu/cegauto/20261130_latvanyos-hyundai-mercury-villanyauto",
+        "published": "Mon, 30 Nov 2026 05:41:00 Z",
+        "categories": [
+          "parliament",
+          "belfold",
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/836fe6d2-ca53-4e7b-953c-4a904bfa3fa0.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/cimke/hyundai",
+          "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001311",
+          "https://pulzus.hvg.hu/egeszseg/20261130_gyerek-fogszabalyozas-allami-rendszer-varolistak-millios-kiadas-hvg",
+          "https://hvg.hu/vilag/20261130_spanyolorszag-elorehozott-parlamenti-valasztasok-neppart-jobboldali-gyozelem",
+          "https://hvg.hu/360/20261129_le-pain-quotidien-budapest-belgium-franchise-kenyer",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://pulzus.hvg.hu/egeszseg/20261130_agynemu-bor-egeszseg-mosas",
+          "https://hvg.hu/gazdasag/20261130_roszatom-paks-ii-szerzodes-atomstroyexport-jsc-paksi-bovites",
+          "https://hvg.hu/gazdasag/20261129_minimalber-garantalt-berminimum-emeles-karman-andras-penzugyminiszter",
+          "https://hvg.hu/360/20261129_thuroczy-szabolcs-hvg-portre",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/vilag/20261129_konzervativ-neppart-gyozelem-spanyolorszag-elorehozott-valasztas-kozvelemeny-kutatas",
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/itthon/20261129_lomtalanitas-szemet-mohu-budapest",
+          "https://hvg.hu/itthon/20261129_megszolalt-a-15-eves-fiu-akinek-baratja-tiz-emeletet-zuhant",
+          "https://hvg.hu/kkv/20261129_kubatov-gabor-ferencvaros-sportallamtitkar-allami-tamogatas",
+          "https://hvg.hu/tudomany/20261129_nutricook-revolution-air-fryer-sutes-fozes-velemeny-teszt",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "83286c39e736edc7cc65beb6ac73ae2427fe8bb1af8a9d2d5eb00ecbf68c63f3",
+        "variants": {
+          "original": {
+            "body": "A Hyundai a Kantoni Autószalonon mutatta be a Mercury nevű, Citrine Neon fényezésű, vékony lámpatestekkel, egyedi visszapillantókkal, süllyesztett kilincsekkel és jókora kerekekkel rendelkező kompakt szabadidő-autó koncepciót, amely a belföldi parlament által nem érintett kínai piacon lesz kapható. A sorozatgyártásba küldendő végleges változat, a várhatóan Ioniq M néven debütáló elektromos modell jövőre mutatkozik be, ami a magyarországi és belföldi vásárlók számára azt a gyakorlati következményt hozza, hogy az újdonság egyáltalán nem lesz elérhető számunkra. Az ismeretlen specifikációjú jármű kizárólag a külföldi, azon belül is a kínai piacot érinti, így a magyar belföld területén élők nem vásárolhatják meg a kocsit."
+          },
+          "tolkien": {
+            "title": "A Kínai Birodalom ércbe zárt fényessége",
+            "body": "A Kantoni Autószalon csarnokaiban a Hyundai fellebbentette a leplet a Mercury néven született, Citrine Neon fényezésű, vékony fénysugarakkal és hatalmas kerekekkel ékeskedő kompakt szabadidő-autóról, amely a belföldi parlament határait elkerülve csupán egy távoli birodalomnak adatott meg. E rejtélyes specifikációjú elektromos vasoroszlán végleges változata, mely a feljegyzések szerint Ioniq M néven éri el sorsát, a jövő esztendőben mutatkozik meg a világnak. A magyarországi belföld és a hazai utak népe számára ez keserű sorsot jelent, ugyanis a jármű vaspántjai sosem érintik majd e táj határait. Ez a csodás gépezet kizárólag a külföldi, távoli keleti földek birtokosaiként kel majd életre, örökre elzárva a mi hazai belföldi birtokainktól."
+          },
+          "reito": {
+            "title": "A kínai garázsok üdvöskéje, amiből nekünk csak a füst jut",
+            "body": "A Hyundai a Kantoni Autószalon küzdőterén rántotta le a leplet a Mercury néven futó, Citrine Neon színű, vékony lámpás és süllyesztett kilincses kompakt szabadidő-autó koncepcióról, amely a belföldi parlament törvényhozóit teljesen hidegen hagyva Kínát vette célba. Az ismeretlen belsőségekkel rendelkező elektromos csoda sorozatérett változata jövőre debütál Ioniq M néven, ám a magyar belföld autósainak ez csupán egy távoli délibáb marad. A hazai aszfalton autózók számára az a fekete leves, hogy a kocsi kizárólag a külföldi, pontosabban a kínai piacon gurul majd az utakra. Így aztán a magyar belföldi kínálat békésen nélkülözni fogja ezt a neonfényes óriáskerekű csodát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -214,7 +288,60 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8dc6a011-0eff-4154-a237-22be5ca5ebc9.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8dc6a011-0eff-4154-a237-22be5ca5ebc9.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "„Nem ildomos a gázló közepén lovakat váltani” – a Roszatom szerint a magyar kormánynak nincs jogalapja a Paks II. szerződésének felbontásához",
+        "url": "https://hvg.hu/gazdasag/20261130_roszatom-paks-ii-szerzodes-atomstroyexport-jsc-paksi-bovites",
+        "published": "Mon, 30 Nov 2026 05:22:50 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8dc6a011-0eff-4154-a237-22be5ca5ebc9.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/gazdasag/2026/11/30/roszatom-paks-ii-atomstroyexport-alekandr-merten",
+          "https://hvg.hu/gazdasag/20261022_paksi-bovites-paks-2-roszatom-beszallitok-lecserelese-atomenergia",
+          "https://hvg.hu/kkv/20260907_paks-2-paksi-bovites-ujabb-csuszas-roszatom-utemterv",
+          "https://hvg.hu/gazdasag/20261022_paksi-bovites-roszatom-lecserelese-paks-ii-zrt-reakcio-atomenergia-atomeromu",
+          "https://pulzus.hvg.hu/egeszseg/20261130_gyerek-fogszabalyozas-allami-rendszer-varolistak-millios-kiadas-hvg",
+          "https://hvg.hu/vilag/20261130_spanyolorszag-elorehozott-parlamenti-valasztasok-neppart-jobboldali-gyozelem",
+          "https://hvg.hu/360/20261129_le-pain-quotidien-budapest-belgium-franchise-kenyer",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://pulzus.hvg.hu/egeszseg/20261130_agynemu-bor-egeszseg-mosas",
+          "https://hvg.hu/gazdasag/20261130_roszatom-paks-ii-szerzodes-atomstroyexport-jsc-paksi-bovites",
+          "https://hvg.hu/gazdasag/20261129_minimalber-garantalt-berminimum-emeles-karman-andras-penzugyminiszter",
+          "https://hvg.hu/360/20261129_thuroczy-szabolcs-hvg-portre",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/vilag/20261129_konzervativ-neppart-gyozelem-spanyolorszag-elorehozott-valasztas-kozvelemeny-kutatas",
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/itthon/20261129_lomtalanitas-szemet-mohu-budapest",
+          "https://hvg.hu/itthon/20261129_megszolalt-a-15-eves-fiu-akinek-baratja-tiz-emeletet-zuhant",
+          "https://hvg.hu/kkv/20261129_kubatov-gabor-ferencvaros-sportallamtitkar-allami-tamogatas",
+          "https://hvg.hu/tudomany/20261129_nutricook-revolution-air-fryer-sutes-fozes-velemeny-teszt",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9c7edb6eaa9a3c02a3796384f3cdd2352b8dbb6719aa618a09c70ef9eeb0f7bb",
+        "variants": {
+          "original": {
+            "body": "Alekszandr Merten, az Atomstroyexport JSC nemzetközi üzletfejlesztésért felelős szenior alelnöke kijelentette, hogy a Roszatom szerint a magyar kormánynak nincs jogalapja a Paks II. szerződésének felbontásához. Amennyiben a beruházást leállítanák, a szerződés felmondása miatt több száz magyar vállalat maradna szerződés nélkül és szenvedne veszteségeket, Magyarországnak pedig kártérítést kellene fizetnie a fővállalkozónak, az alvállalkozóknak és a beszállítóknak. A Tisza-kormány által elindított, Ságodi Attila vezetésével zajló felülvizsgálat az év végéig tart, miközben a tervezett 5."
+          },
+          "tolkien": {
+            "title": "A Gázló Végzetes Vizein Túl: A Roszatom Intése a Magyar Bíráknak",
+            "body": "Alekszandr Merten, az Atomstroyexport JSC nemzetközi üzletfejlesztésért felelős szenior alelnöke kijelentette, hogy a Roszatom hatalmas birodalma szerint a magyar kormánynak nincs jogalapja a Paks II. szerződésének felbontásához. Ha a hatalmas építkezést félbeszakítanák, a szerződés sötét vihara több száz magyar vállalatot taszítana veszteségbe és fosztana meg a megállapodásoktól, míg Magyarország nyakába nehéz kártérítés súlya nehezedne. Az év végéig tartó audit viharos szelei fújnak Ságodi Attila vezetésével, ám az 5."
+          },
+          "reito": {
+            "title": "Lovak a gázló közepén: A Roszatom nem kér a folyó közepi nyeregcseréből",
+            "body": "Alekszandr Merten, az Atomstroyexport JSC nemzetközi üzletfejlesztésért felelős szenior alelnöke cseppet sem diplomatikusan kijelentette, hogy a Roszatom szerint a magyar kormánynak nincs jogalapja a Paks II. szerződésének felbontásához. Ha a magyar kormány hirtelen mégis kirántaná a gyújtáskulcsot, több száz magyar alvállalkozó nézhetne üres zsebbe, az állam pedig fizethetné a vaskos kártérítéseket a fővállalkozónak és a beszállítóknak. Ságodi Attila csapata az év végéig pörgeti az átvilágítást, de a gigászi munkálatok az 5."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -234,7 +361,47 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Két szezon alatt még senki nem veszített annyit, mint Cam Ward",
+        "url": "https://fuzovelkifele.com/2026/11/ket-szezon-alatt-meg-senki-nem-veszitett-annyit-mint-cam-ward/?utm_source=rss&utm_medium=rss&utm_campaign=ket-szezon-alatt-meg-senki-nem-veszitett-annyit-mint-cam-ward",
+        "published": "Mon, 30 Nov 2026 05:48:50 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/hashtag/Titans",
+          "https://t.co/DpfkaEIZiM",
+          "https://x.com/MySportsUpdate/status/2127151309824352485",
+          "https://fuzovelkifele.com/tag/tennessee-titans/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "bad71a2bb902446ec2bd19ba2aabd236988310b177498193f3559fe93ea23e4b",
+        "variants": {
+          "original": {
+            "body": "A Tennessee Titans újabb vereségével 1–10-re módosult a mérlege, ami Cam Ward irányító számára NFL-rekordot jelentő 24. vereséget hozta el karrierje első két szezonjában. A vasárnapi kudarccal Ward megelőzte a korábbi, 23 vereséges negatív csúcstartókat, Warren Moont és Steve DeBerget, miközben csapata idényéből még hat mérkőzés hátravan. A fiatal quarterback higgadtan reagált a statisztikára, megjegyezve, hogy azt előbb-utóbb valaki más is megdönti, és ő a kapott lehetőségre törekszik koncentrálni."
+          },
+          "tolkien": {
+            "title": "A sötét mélységek krónikája: Cam Ward nehéz esztendői",
+            "body": "A Tennessee Titans serege újabb vereséget szenvedett el az összecsapások mezején, így mérlegük sötét 1–10-es sorsra jutott, Cam Ward irányító vállára pedig nehezedett az NFL történetének leginkább megterhelő terhe. A vasárnapi kudarccal a hős már a huszonnegyedik vereségét könyvelhette el pályafutása első két viharos esztendejében, túlszárnyalva Warren Moon és Steve DeBerg egykori, 23 vereséges gyászos rekordját. Ezzel a csúffá vált krónikával a bajnok hátrahagyta a múlt árnyait, míg az évadból még hat viharos ütközet maradt hátra, tovább mélyítve a csapat szenvedését. A harcos emelt fővel tekintett a statisztikák viharára, bízva abban, hogy a jövő napjai újból egyensúlyt hoznak a küzdőtérre, bár a jelen súlya könyörtelenül nehezedik az egész Titans táborra."
+          },
+          "reito": {
+            "title": "A vereségek bajnoka: huszonnégy lépés a mélypont felé",
+            "body": "A Tennessee Titans pontot sem kímélő vesszőfutása újabb fejezethez ért, miután a mérlegük 1–10 lett, Cam Ward pedig beírta magát az NFL történelemkönyvébe mint a leggyakrabban pórul járt irányító az első két szezonjában. A vasárnapi csinnadratta után a fiatal játékos már a 24. vereségét ünnepelhette, ezzel letaszítva a trónról a 23-ig jutó Warren Moont és Steve DeBerget. Mivel az alapszakaszból még hátra van hat mérkőzés, ez a gyűjtemény aligha marad ezen a számon, de Ward legalább derűsen kezeli a dolgot: szerinte úgyis megdönti ezt valaki más, és két év múlva már minden tiszta lesz. A Titans szekerét húzó ifjú titán tehát dicséretes nyugalommal viseli, hogy csapata a liga legnehezebb helyzetébe manőverezte őt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -245,7 +412,47 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Történelmi mélyrepülésben a Ravens",
+        "url": "https://fuzovelkifele.com/2026/11/tortenelmi-melyrepulesben-a-ravens/?utm_source=rss&utm_medium=rss&utm_campaign=tortenelmi-melyrepulesben-a-ravens",
+        "published": "Mon, 30 Nov 2026 05:44:59 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/hashtag/Ravens",
+          "https://t.co/tZOWyS7z9m",
+          "https://x.com/MySportsUpdate/status/2127158582793617656",
+          "https://fuzovelkifele.com/tag/chicago-bears/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f68158cc73fefa585bab4dc5e54b1810c4f3a2fa97cfebb774e9aa5b039d7072",
+        "variants": {
+          "original": {
+            "body": "A Baltimore Ravens a Houston Texans elleni, hosszabbításos, 26–23-as vereséggel zsinórban hetedik vereségét szenvedte el az NFL-ben, miután a harmadik negyedben még 20–6-ra vezetett. Ez volt a negyedik egymást követő mérkőzés ebben a szezonban, amelyen a csapat legalább tízpontos előnyt adott le, sőt az idény során már ötödször veszített el kétszámjegyű előnyt, beállítva egy negatív NFL-rekordot. A 4–8-as mérleggel álló Ravens a 13. héten pihen, majd a Tampa Bay Buccaneers ellen tér vissza, az alapszakasz utolsó négy összecsapásán pedig kizárólag csoportellenfelekkel (Steelers, Browns, Bengals, Steelers) találkozik."
+          },
+          "tolkien": {
+            "title": "A hollók fekete zuhanása",
+            "body": "A Baltimore Ravens hadteste a Houston Texans elleni, hosszabbításban elszenvedett 26–23-as kudarccal mélyrepülésbe kezdett az NFL bajnoki küzdelmeiben, elbukva zsinórban hetedik csatáját. A harmadik negyedben még 20–6-os dicső előnyt birtokló csapat a győzelem kapujából zuhant a semmibe, miután idén már negyedszer – sőt, a szezont tekintve ötödször – pazarolt el legalább tízpontos vezetést, beállítva ezzel az észak-amerikai futball ligájának legkeserűbb rekordjait. A bajnoki álmokkal indult, 4–8-as seregtag most a 13. hét csendes pihenőjére tér, hogy aztán a Tampa Bay Buccaneers ellen és a végső, Steelers, Browns, Bengals, valamint ismét Steelers elleni belső háborúk mezőin próbálja megfékezni a végzetet."
+          },
+          "reito": {
+            "title": "Hogyan pazaroljunk el mindent tíz pontból?",
+            "body": "A Baltimore Ravens az NFL-ben a Houston Texans ellen bemutatott, hosszabbításos, 26–23-as vereséggel zsinórban hetedszer is feliratkozott a vesztesek oldalára, miután a harmadik negyedben még kényelmes, 20–6-os vezetést tudott eltékozolni. Ezzel a bravúrral a gárda beállított két olyan kétes értékű NFL-rekordot is, amelyeket eddig csak olyan legendás balsorsú alakulatok mondhattak magukénak, mint az 1986-os és 2000-es San Diego Chargers vagy a 2016-os San Francisco 49ers. A bajnoki reményekkel indult, jelenleg 4–8-as mutatóval poroszkáló csapat a 13. héten pihenőre vonul, hogy aztán a Tampa Bay Buccaneers elleni meccs után a sorsát a Steelers, a Browns és a Bengals elleni csoportrangadókon pecsételje meg."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -257,7 +464,48 @@
         "nfl",
         "seahawks"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Sam Darnold alatt forró a talaj: Macdonald nem erősítette meg a kezdő pozícióját",
+        "url": "https://fuzovelkifele.com/2026/11/sam-darnold-alatt-forro-a-talaj-macdonald-nem-erositette-meg-a-kezdo-poziciojat/?utm_source=rss&utm_medium=rss&utm_campaign=sam-darnold-alatt-forro-a-talaj-macdonald-nem-erositette-meg-a-kezdo-poziciojat",
+        "published": "Mon, 30 Nov 2026 05:35:19 +0000",
+        "categories": [
+          "nfl",
+          "seahawks"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/hashtag/Seahawks",
+          "https://t.co/klgJ6Yzhlu",
+          "https://x.com/MySportsUpdate/status/2127206990539595841",
+          "https://fuzovelkifele.com/tag/seattle-seahawks/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "39495ca0a931227fcf40336d15162b496526fad7df95ee44b54ddb268adf778c",
+        "variants": {
+          "original": {
+            "body": "A Seattle Seahawksnál veszélybe került Sam Darnold kezdő irányító pozíciója, miután Mike Macdonald vezetőedző a San Francisco 49ers elleni 20–17-es vereség után nem zárta ki Drew Lock szerepeltetését a következő, Dallas Cowboys elleni mérkőzésen. A gyakorlati következmény az, hogy a támadósorozatokat érintő kiértékelés nyomán a címvédőnél napirendre került a poszt megváltoztatása, ami ellentétes Macdonald korábbi, Darnold mellett kiálló álláspontjával. Az NFL-ben szereplő Seahawks a 49ers ellen 14 pontos előnyt herdált el, és a 6–5-ös mérlegre visszaesett csapatra a Dallas Cowboys, a New York Giants, a Philadelphia Eagles, a Los Angeles Rams, a Carolina Panthers, valamint ismét a Rams vár a következő hetekben. A találkozón Darnold kilenc sacket nyelt be – amivel beállította a klubrekordot és saját alapszakasz-rekordját –, valamint két interceptiont dobott, míg az idén négyszer becserélt Lock eddigi helyettesítései során négy győzelmet, hét touchdownpasszt és nulla interceptiont tud felmutatni."
+          },
+          "tolkien": {
+            "title": "A holt idők vihara és a Seattle trónjának megrendülése",
+            "body": "A Seattle Seahawks táborában, az NFL küzdőterén súlyos árnyék borult Sam Darnold irányítóra, miután Mike Macdonald vezér a San Francisco 49ers elleni, 20–17 arányú, keserű vereség után már nem zárta ajkát a változás kapuja előtt. E végzetes fordulat nyomán a csatamezőn feltámadhat a kérdés, válik-e Drew Lock a csapat új vezérévé a Dallas Cowboys elleni következő ütközetben. A korábban még sziklaszilárdnak hitt bizalom megmorzsolódott, miközben a bajnokcsapat 6–5-re süllyedt, és a rájátszás jeges ösvényén olyan ellenségek várnak rájuk, mint a New York Giants, a Philadelphia Eagles, a Los Angeles Rams és a Carolina Panthers. A mélybe taszított Darnoldra kilenc bősz sacket mértek a 49ers harcosai, és két végzetes interceptiont hajított a semmibe, míg Lock korábbi hadjáratai során négy diadalból és hét dicső touchdownból szőtte győzelmeit."
+          },
+          "reito": {
+            "title": "Kilenc zsák a nyakban: mikor a Seahawks irányítója eltéved a sivatagban",
+            "body": "A Seattle Seahawks főhadiszállásán Sam Darnold kezdő státusza hirtelen köddé vált az NFL-ben, miután Mike Macdonald vezetőedző a San Francisco 49ers elleni 20–17-es zakó után már nem merte szentírásnak nevezni a posztját a Dallas Cowboys elleni következő bajnoki előtt. A gyakorlatban ez azt jelenti, hogy a 14 pontos előnyt elpuskázó csapatnál az edzői türelem végleg elfogyott, így Drew Lock melegíthet a kispadon. A sorsfordító meccsen Darnold kilenc darab sackkel és két interceptionnel gazdagodott, beállítva ezzel a Seahawks klubrekordját és saját csúcsát is. A 6–5-ös mérlegre esett címvédőre most olyan ellenfelek várnak, mint a New York Giants, a Philadelphia Eagles, a Los Angeles Rams és a Carolina Panthers, míg a korábban becserélt Lock eddig négy győzelemmel és hét passzolt touchdownnal igazolta, hogy a nehéz pillanatokban is van élet a pályán."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -268,7 +516,46 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Súlyos sérülést szenvedett Deshaun Watson, akár a szezonja is véget érhet",
+        "url": "https://fuzovelkifele.com/2026/11/sulyos-serulest-szenvedett-deshaun-watson-akar-a-szezonja-is-veget-erhet/?utm_source=rss&utm_medium=rss&utm_campaign=sulyos-serulest-szenvedett-deshaun-watson-akar-a-szezonja-is-veget-erhet",
+        "published": "Mon, 30 Nov 2026 05:28:30 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://t.co/C7Ab1FQYVe",
+          "https://x.com/UnderdogNFL/status/2127255423430353144",
+          "https://fuzovelkifele.com/tag/cleveland-browns/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "990c865ca017bcab997f8e1b57263d92447f9b5319f424d3aecf9e5cf619bd91",
+        "variants": {
+          "original": {
+            "body": "Súlyos sérülést szenvedett Deshaun Watson, a Cleveland Browns irányítója a Las Vegas Raiders elleni vasárnap esti mérkőzés hajrájában, alig több mint egy perccel a vége előtt. A játékos további vizsgálatokon vesz részt, és a vezetőedző, Todd Monken nyilatkozata alapján hosszabb időre, akár az idény hátralévő részére is kidőlhet. A helyére érkező Shedeur Sanders a hajrában már nem tudta megmenteni a csapatot a 16–13-as vereségtől, és Watson esetleges hosszabb távú hiányzása esetén ő kerülhet a kezdőcsapatba a jövő heti, Cincinnati Bengals elleni találkozón. Az NFL-ben szereplő Cleveland Browns így komoly veszteséggel szembesül a kulcsfontosságú irányító kiválása miatt."
+          },
+          "tolkien": {
+            "title": "A Cleveland címerének megrendülése",
+            "body": "Súlyos csapás sújtotta a Cleveland Browns seregét, mikor Deshaun Watson irányító a Las Vegas Raiders elleni ütközet végóráiban, alig egy perccel a viadal vége előtt földre rogyott egy fejjel érkező becsapódás után. A vezér, Todd Monken szavai szerint a harcos sorsa még homályba veszik a várakozás árnyékában, ám könnyen eljöhet a nap, hogy az idény hátralévő harcait ő már nem vívhatja meg. A pályára lépő ifjú utód, Shedeur Sanders sem tudta elfordítani a sors kezemű vereséget a 16–13-as arányú csatatéren, de a következő hadjáratban, a Cincinnati Bengals ellen már ő állhat a falanx élére az amerikai futball országútján. Az orvosok sátraiból még nem érkezett meg a végzet pecsétje a pontos sebekről, de a veszteség árnyéka máris ránehezedik a Browns táborára."
+          },
+          "reito": {
+            "title": "A hordágy helyett kocsival érkező csend",
+            "body": "Súlyos sérülést szenvedett Deshaun Watson, a Cleveland Browns irányítója a Las Vegas Raiders elleni vasárnap esti összecsapás hajrájában, alig egy perccel a dudaszó előtt. A négyyardos robogás után Taron Johnson védővel találkozó játékost a pályáról kocsival kellett lehordani, Todd Monken vezetőedző pedig nem alaptalanul tart attól, hogy a QB-ra hosszú pihenő vagy akár a teljes szezon kihagyása vár. A helyére beugró Shedeur Sanders a 16–13-as vereség megmentésére már kevés volt, de ha Watson tavasszal is csak a lelátóról nézi a meccseket, a jövő héten a Cincinnati Bengals ellen már ő vezetheti az NFL-csapat támadásait."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -279,7 +566,81 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Simán nyert a Bengals és a Jaguars, alázott a Patriots, Mendoza első győzelmét aratta",
+        "url": "https://fuzovelkifele.com/2026/11/siman-nyert-a-bengals-es-a-jaguars-alazott-a-patriots-mendoza-elso-gyozelmet-aratta/?utm_source=rss&utm_medium=rss&utm_campaign=siman-nyert-a-bengals-es-a-jaguars-alazott-a-patriots-mendoza-elso-gyozelmet-aratta",
+        "published": "Mon, 30 Nov 2026 05:19:30 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://t.co/uoLQhMo3zq",
+          "https://x.com/UnderdogNFL/status/2127233175688745036",
+          "https://x.com/NFLPlus",
+          "https://t.co/XCgHm4tiWi",
+          "https://x.com/NFL/status/2127238146635300909",
+          "https://t.co/C7Ab1FQYVe",
+          "https://x.com/UnderdogNFL/status/2127255423430353144",
+          "https://t.co/1fsw3sWZtc",
+          "https://x.com/NFL/status/2127104372865929577",
+          "https://t.co/ThNHQun0TI",
+          "https://x.com/NFL/status/2127131173055037861",
+          "https://x.com/hashtag/NOvsCIN",
+          "https://t.co/zraj2mzqKY",
+          "https://x.com/Bengals/status/2127104519725076615",
+          "https://t.co/G3EGB2xPfn",
+          "https://x.com/NFL/status/2127137777661968653",
+          "https://x.com/hashtag/Saints",
+          "https://t.co/7DykqVVjM5",
+          "https://x.com/Saints/status/2127145434887958655",
+          "https://t.co/9uYw6LonxG",
+          "https://x.com/NFL/status/2127153876956799460",
+          "https://t.co/XxpLqUK0n8",
+          "https://x.com/NFLonCBS/status/2127158567191134337",
+          "https://t.co/TjXcqaHl2P",
+          "https://x.com/NFL/status/2127159746000208309",
+          "https://t.co/vfnaBKnL5G",
+          "https://x.com/PFF/status/2127167171021422922",
+          "https://t.co/bXVI2KiEOC",
+          "https://x.com/NFL/status/2127174772777955783",
+          "https://fuzovelkifele.com/tag/cincinnati-bengals/",
+          "https://fuzovelkifele.com/tag/cleveland-browns/",
+          "https://fuzovelkifele.com/tag/jacksonville-jaguars/",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://fuzovelkifele.com/tag/las-vegas-raiders/",
+          "https://fuzovelkifele.com/tag/los-angeles-chargers/",
+          "https://fuzovelkifele.com/tag/new-england-patriots/",
+          "https://fuzovelkifele.com/tag/new-orleans-saints/",
+          "https://fuzovelkifele.com/tag/tennessee-titans/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "54bf4c3169ddc6c4ef8aee4e1158cdab1848db11ed84eee7af6dca1fef2355e8",
+        "variants": {
+          "original": {
+            "body": "A Bengals, a Jaguars, a Patriots és Fernando Mendoza csapata is győzelmet aratott a legutóbbi NFL-fordulóban, ahol többek között a Raiders, a Titans, a Saints és a Chargers is érintett volt. A mérkőzések eredményei alapvetően átrajtózták a rájátszási esélyeket, közvetlenül befolyásolva a Wild Card-reményeket és a veszélybe került playoff-helyezéseket. A találkozókon olyan kulcsfontosságú egyéni teljesítmények születtek, mint Rhamondre Stevenson négy touchdowne vagy Chris Rodriguez három egyyardos futása. A forduló során több csapat is komoly árat fizetett a kihagyott negyedik kísérletekért és a vörös zónás hibákért."
+          },
+          "tolkien": {
+            "title": "A holtak földjén túl – Így dőltek el a csaták",
+            "body": "Az NFL harcmezőin a Bengals és a Jaguars megtartotta a váratlan zsákmányt, míg a Patriots hadai elsöprő viharként csaptak le a Chargers megfáradt fiaira, ébren tartva a halványuló remény parazsát. Fernando Mendoza pedig sötét órák után végre elérte az első diadal édes ízét, miközben a vesztesek táborában a kihagyott lehetőségek árnyai borultak a pályára. Rhamondre Stevenson négy alkalommal is áttörte a falakat, mint kiéhezett vad, és csapata ezzel biztos kézzel fojtotta meg az ellenfél utolsó esélyét is. A zuhogó esőben és sárban vívott ütközetek végén a győztesek dicsősége égett bele a krónikák lapjaiba."
+          },
+          "reito": {
+            "title": "Zivatarban bújócskázó labdák és a túlélők klubja",
+            "body": "Az NFL-ben a Bengals és a Jaguars kötelező házi feladata simán lement a lefolyón, míg a Patriots a Chargers áporodott otthonában rendezett kegyetlen gólparádét Rhamondre Stevenson főszereplésével. Fernando Mendoza végre behúzta életének első győzelmét, még akkor is, ha közben hat sacket nyelt le ajándékba a kötelező kávészünet helyett. A Saints és a Titans eközben hiába küldte el a csomagot negyedik kísérletekre, a labda egyszerűen nem akart a vonal túl oldalára esni, így maradt a megszokott, keserű rágógumi. A Chargers pedig az első negyed után valószínűleg már a tévésorozatok új évadát várta, mert a védekezésük pontosan annyi ellenállást tanúsított, mint egy áteresztő szita."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -290,7 +651,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "A Roszatom elkötelezett Paks II. folytatása mellett",
+        "url": "https://444.hu/2026/11/30/a-roszatom-elkotelezett-paks-ii-folytatasa-mellett?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 30 Nov 2026 06:51:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "16996d75ebe20bef9d28f912febd6fc2887ad7103bb8611b8011bd2bb6d363ba",
+        "variants": {
+          "original": {
+            "body": "A Roszatom elkötelezett a Paks II. beruházás folytatása mellett, miközben az új magyar kormány Kapitány István gazdasági és energetikai miniszter nyilatkozata szerint az év végéig tartó felülvizsgálatot végzi Ságodi Attila vezetésével a belföldi energiapolitika részeként. A legfontosabb gyakorlati következmény, hogy a kormány a vizsgálat lezárulta után dönt arról, szükség van-e az új atomerőműre, amelynek építése jelenleg is zajlik. Alekszandr Merten, a fővállalkozó Atomstroyexport JSC szenior alelnöke szerint nincs jogi vagy gazdasági indok a megszakításra, és a beruházás leállítása esetén komoly kártérítést kellene fizetni."
+          },
+          "tolkien": {
+            "title": "A mélyből fakadó atom titka és a gázló lovai",
+            "body": "A Roszatom hatalmas birodalma szilárdan kitart a Paks II. építésének szentelt belföldi vállalkozás mellett, míg az új magyar kormány Kapitány István és a Paks II. élére rendelt Ságodi Attila révén az év végéig vizsgálja a lángoló máglya sorsát. Az ezerarcú felülvizsgálat nyomán dől el az ország sorsa az új atomerőmű tornyairól, miközben a munkák vasszigorral tovább áradnak a mederben."
+          },
+          "reito": {
+            "title": "Nem ildomos a gázló közepén váltani – különösen nem atomreaktorokat",
+            "body": "A Roszatom továbbra is rendíthetetlenül hisz a Paks II. belföldi projektjében, miközben Kapitány István gazdasági és energetikai miniszter irányításával, Ságodi Attila vezetésével az új magyar kormány az év végéig alaposan átforgatja a papírokat. A döntés a vizsgálat végén születik meg arról, hogy kell-e az országcsomagnak az új atomerőmű, miközben az építkezés lábjegyzetként azért folyamatosan zakatol. Alekszandr Merten fővállalkozói alelnök egy laza orosz közmondással – miszerint gázló közepén nem váltunk lovat – tette világossá, hogy szerinte jogi vagy gazdasági alap nincs a leállásra, és a magyar állam csúnya kártérítésbe szaladna bele, ha mégis így határozna."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -321,7 +710,37 @@
         "belfold",
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "A konzervatív Néppárt nyerte az előre hozott parlamenti választásokat Spanyolországban",
+        "url": "https://444.hu/2026/11/30/a-konzervativ-neppart-nyerte-az-elore-hozott-parlamenti-valasztasokat-spanyolorszagban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 30 Nov 2026 06:16:55 +0100",
+        "categories": [
+          "parliament",
+          "belfold",
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "d0103d5b29171746a9298fffff439ca10e25bc0d38278086de902d85c17c6cf1",
+        "variants": {
+          "original": {
+            "body": "A spanyolországi előre hozott parlamenti választásokon a konzervatív Néppárt nyert, az új törvényhozásban a jobboldali pártok kerültek többségbe, a részvételi arány pedig a nem végleges adatok szerint 79,6 százalékos volt. A PP az alsóházban 133 mandátumot szerzett, míg a leköszönő kormánykoalíció nagyobbik pártja, a PSOE 117 képviselői helyhez jutott. A voksok alapján a spanyol parlament felsőházában is a PP érte el a legtöbb, 126 mandátumot, az újonnan alakuló parlament harmadik legnagyobb frakcióját pedig a Vox alakíthatja meg 51 képviselővel. Az új összetételű spanyol parlament várhatóan december 23-án tartja alakuló ülését, amit a spanyol király pártokkal folytatott konzultációs köre követ a kormányalakítási lehetőségekről."
+          },
+          "tolkien": {
+            "title": "A változás vihara Spanyolország földjén: a Néppárt diadala és a királyi tanács várakozása",
+            "body": "Spanyolország roppant birodalmának földjén a konzervatív Néppárt aratott győzelmet a vasárnapi, előre hozott parlamenti választásokon, ahol a nép millióinak voksai formálták át a törvényhozás sorsát. A zord küzdelemben a jobboldali pártok serege került többségbe, míg a felsőház és az alsóház csarnokaiban a Néppárt szerezte a legtöbb, 133, illetve 126 mandátumot, a szocialista PSOE erődje pedig 117 helyre zsugorodott. E félelmetes politikai viharban a Vox 51 képviselővel tünteti ki magát mint harmadik erőt, a megújult törvényhozás pedig a fagyos decemberi napon, december 23-án gyűl össze először a királyi palota árnyékában, hogy a korona urának szavára hallgatva megkezdje a kormányzás útjának egyengetését."
+          },
+          "reito": {
+            "title": "Székek, mandátumok és a spanyol tangó: a Néppárt viszi a pálmát, a király meg tehet egy kört",
+            "body": "Spanyolországban a vasárnapi előre hozott parlamenti választásokon a konzervatív Néppárt kaszált a legnagyobbat, így a jobboldali pártok kényelmes többséggel vették birtokba a törvényhozást. A PP az alsóházban 133, a felsőházban pedig 126 mandátumot zsebelt be, miközben a leköszönő PSOE-nek be kellett érnie 117 hellyel, a Vox pedig 51 küldöttel robbant be a harmadik helyre. Ezzel a felállással a jobboldal összebútorozva akár kormányt is alakíthat, bár a részletek tisztázásához még be kell futniuk a célegyenesbe. A buli december 23-án folytatódik az új parlament alakuló ülésével, ahol a spanyol király nyit egy kötelező kört a pártvezérekkel, hogy kiderüljön, ki üljön a főnöki székbe."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -332,7 +751,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Bűnügyi nyomozás és pártfogó felügyelet lett a 444 közmédiáról szóló videójából",
+        "url": "https://444.hu/2026/11/30/bunugyi-nyomozas-es-partfogo-felugyelet-lett-a-444-kozmediarol-szolo-videojabol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 30 Nov 2026 06:00:04 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "5cc731b8c26d6a415c47f5a1e1fc1ebd02504ce5da0f6e87cc6e1195ca3b0e55",
+        "variants": {
+          "original": {
+            "body": "A 444 közmédiáról szóló, 2019 áprilisában megjelent videója miatt indult büntetőeljárás, amely a lap főszerkesztő-helyettesét érintette, miután az MTVA felvételeinek engedély nélküli felhasználása miatt nagyobb vagyoni hátrány okozásával gyanúsították meg. Az ügy végén a főszerkesztő-helyettes a bírósági tárgyalás helyett a vádhatóság ajánlatát választva 2024 őszén kétéves pártfogó felügyeletet és két és fél millió forintos fizetési kötelezettséget kapott, amely próbaidő 2025 őszén letelt. A belföldi nyilvánosságot és a magyar közmédiát is érintő ügy lezárásaként a hatóságok megállapították az együttműködő magatartást, a rendezett életkörülményeket, miközben a háttérben zajló folyamatok részeként a közmédia új vezetése előtt feladatként áll az archívum rendezése. Ez a hazai közéletet és a belföldi sajtószabadság viszonyait is meghatározó fejlemény a Fidesz volt pártigazgatójának, Várhegyi Attilának a kinevezésével és a magyar médiaszolgáltató elmúlt éveivel összefüggésben vált teljessé."
+          },
+          "tolkien": {
+            "title": "A Fény Képmásai és a Törvény Súlyos Igája",
+            "body": "A 444 idők homályából felhangzó, a magyar közmédia bástzáit feltáró mozgóképe miatt bűnügyi vihar kerekedett, mely a lap főszerkesztő-helyettesét sújtotta, mivel az archívum kincseinek engedély nélküli emelése nagyobb vagyoni kár árnyékát vetette rá. A vádak sötét ösvényén járva a próbatétel útját választotta a bíróság bizonytalan csarnokai helyett, így két esztendőn át a pártfogók szigorú tekintete és a két és fél millió ezüsttel felérő teher kísérte lépteit, míg végül a próbák ideje idén ősszel áldott békével le nem telt. E belföldi krónika lapjain a hatalom árnyai és a nyilvánosság bástyái feszültek egymásnak, ahol a rendeletek hálójában megfáradt vándorok végül tisztázott homlokkal léphettek ki a fényre. A birodalom belső vidékeit megmozgató históriában a múlt kincstárai és a régóta háttérben bábáskodó urak új tisztségei pecsételték meg a sors e viharos fejezetét."
+          },
+          "reito": {
+            "title": "Kétmillió forintos archívumtúra a pártfogó felügyelő asztalánál",
+            "body": "Egy 2019-es közmédiás videóhoz felhasznált, potom két és fél millió forintos archív anyag miatt csapott le a NAV és a bűnügyi gépezet a 444 főszerkesztő-helyettesére, akit hamarosan egyetlen gyanúsítottként emlegettek a belföldi hatóságok. A bírósági csatározás és a biztos elmarasztalás helyett inkább a vádhatóság csomagját választotta: két év pártfogó felügyeletet a Váradi utcai Igazságügyi Főosztályon, ahol a kötelező kávézások és életút-beszámolók után idén ősszel hivatalosan is igazolták rendezett életkörülményeit. A magyar közélet ezen pimasz epizódjában a hivatalos szervek aprólékos pontossággal számolták ki a betétek értékét, míg a történet végére a háttérszálak igazi mestere is megkapta a maga kommunikációs igazgatói posztját. Így zárult le ez a büntetőügy, amelyben a főszerkesztő-helyettes ahelyett, hogy a bíróságon harcolt volna a szélére állított igazságért, inkább letudta a kötelező köröket a pártfogójánál, hogy aztán friss papírral a zsebében folytassa a munkát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -343,7 +790,82 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukran-katona-haboru-lofegyver-frontvonal-harcok-oroszok-873694.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukran-katona-haboru-lofegyver-frontvonal-harcok-oroszok-873694.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kiteszi az orosz katonákat Moszkva volt szövetségese, totális összeomlás egy ukrán szektorban – Háborús híreink hétfőn",
+        "url": "https://www.portfolio.hu/global/20261130/kiteszi-az-orosz-katonakat-moszkva-volt-szovetsegese-totalis-osszeomlas-egy-ukran-szektorban-haborus-hireink-hetfon-879990",
+        "published": "Mon, 30 Nov 2026 06:51:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukran-katona-haboru-lofegyver-frontvonal-harcok-oroszok-873694.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+          "https://www.portfolio.hu/global/20261130/lavrov-figyelmeztetest-kuldott-ez-a-lepes-elhozhatja-a-konfrontaciot-a-nato-val-879994",
+          "https://tass.com/politics/2226739",
+          "https://www.portfolio.hu/global/20261130/kimondta-az-amerikai-elnok-zelenszkij-bejelenteserol-ez-hozhatja-el-az-attorest-ukrajnaban-879992",
+          "https://newsukraine.rbc.ua/news/trump-sees-progress-in-zelenskyy-s-readiness-1795991560.html",
+          "https://www.portfolio.hu/percrol-percre/879990/kiteszi-az-orosz-katonakat-moszkva-volt-szovetsegese-totalis-osszeomlas-egy-ukran-szektorban-haborus-hireink-hetfon-1068640",
+          "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
+          "https://www.portfolio.hu/cimke/vlagyimir putyin",
+          "https://www.portfolio.hu/cimke/orosz hadsereg",
+          "https://www.portfolio.hu/cimke/háború",
+          "https://www.portfolio.hu/cimke/oroszország",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/volodimir zelenszkij",
+          "https://www.portfolio.hu/cimke/frontvonal",
+          "https://www.portfolio.hu/cimke/katonai konfliktus",
+          "https://www.portfolio.hu/cimke/ukrán hadsereg",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/gazdasag/20261129/a-neppart-nyerte-a-spanyol-valasztasokat-879988",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261129/meggyujtottak-a-fenyeket-az-orszag-karacsonyfajan-879982",
+          "https://www.portfolio.hu/global/20261129/tagadja-a-vadakat-a-milliardos-vallalata-allitolag-az-amerikai-erok-ellen-forditottak-a-halozatukat-879980",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/kijottek-az-exit-pollok-tarolhat-a-jobboldal-spanyolorszagban-879978",
+          "https://www.portfolio.hu/global/20261129/hat-ez-ennyi-volt-nem-tudott-megallapodni-az-opec-879974",
+          "https://www.portfolio.hu/global/20261129/ez-a-rekordok-eve-jonnek-az-adatok-a-spanyol-valasztasokrol-879972",
+          "https://www.portfolio.hu/befektetes/20261129/oriasi-lehetoseg-az-ai-panik-arnyekaban-ket-reszvenyt-mutatunk-amivel-akar-masfelszerezheted-a-penzed-879016",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261129/karman-andras-rekord-lesz-a-minimalber-emelkedese-879970",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261130/kiteszi-az-orosz-katonakat-moszkva-volt-szovetsegese-totalis-osszeomlas-egy-ukran-szektorban-haborus-hireink-hetfon-879990",
+          "https://www.portfolio.hu/uzlet/20261130/jelentett-a-cig-lemasolta-a-biztosito-a-tavalyi-evet-de-van-ami-nagyot-valtozott-879996",
+          "https://www.portfolio.hu/gazdasag/20261130/sorsdonto-amerikai-adatok-jonnek-a-heten-a-fed-is-ezekre-figyel-879984",
+          "https://www.portfolio.hu/gazdasag/20261130/ujabb-magyar-varosokban-jelenik-meg-a-kifli-nagy-tervekrol-beszelt-a-ceg-vezetoje-879944",
+          "https://www.portfolio.hu/gazdasag/20261130/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f8b99760550a6a125ddc60b2c53543314426db09649be51e8c775f548690458a",
+        "variants": {
+          "original": {
+            "body": "Szergej Lavrov orosz külügyminiszter a TASZSz tudósítása szerint a NATO-csapatok ukrajnai jelenlétéről beszélt, míg az RBK Ukraine jelentése alapján előrelépésnek nevezte Donald Trump amerikai elnök azon állítását, hogy Volodimir Zelenszkij ukrán államfő hajlandó lenne elfogadni egy tűzszünetet a jelenlegi frontvonalak mentén. A nemzetközi külpolitikát és a fegyveres konfliktus aktualitásait érintő diplomáciai nyilatkozatok közvetlen gyakorlati következménye, hogy a felek álláspontjai a tűzszüneti feltételekről és a katonai jelenlétről továbbra is a nemzetközi hírek fókuszában maradnak a folyamatosan frissülő tudósítások tükrében. A külföldi események hírfolyama a külföldi hadszínterek és nagyhatalmi tárgyalások fejleményeit közvetíti az olvasóknak. Az orosz-ukrán háború fejleményeit rögzítő közlemények alapvetően határozzák meg a globális külpolitikai helyzetértékelést."
+          },
+          "tolkien": {
+            "title": "A birodalmak határán eldördülő szavak árnyéka",
+            "body": "Szergej Lavrov, a messzi Oroszország főembere emelte szavát a TASZSz krónikája szerint a harcmezők földjén megjelent idegen, északi hadak seregéről, míg az RBK Ukraine híradása arról zeng, hogy Donald Trump, az amerikaiak vezére előrelépésnek ítéli Volodimir Zelenszkij ukrán fejedelem hajlandóságát a fegyverek elnémítására a jelenlegi véres határvonalak mentén. E súlyos diplomáciai üzenetek nyomán a háború füstbe borított mezején új esély árnyéka vetül a földre, ahol a fegyvernyugvás küszöbén megtapadhat a lángoló gyűlölet. E külhoni birodalmi ütközetek és szövetségesi manőverek a messzi világok sorsát formáló külföldi csataterek sötét krónikájába vésetnek bele. A hírfolyam lapjai óriások lépteiről és birodalmak összecsapásáról mesélnek e rovat korabeli pergamenjein."
+          },
+          "reito": {
+            "title": "Diplomáciai pókerjátszma a frontvonalak árnyékában",
+            "body": "Szergej Lavrov orosz külügyminiszter a TASZSz mikrofonjai előtt osztotta az észt a NATO ukrajnai csapatairól, miközben az RBK Ukraine jelentése szerint Donald Trump amerikai elnök már nagyvonalúan előrelépésnek könyvelte el, hogy Volodimir Zelenszkij ukrán államfő esetleg belemenne egy tűzszünetbe a meglévő frontvonalak mentén. A nagyhatalmi adok-kapok gyors gyakorlati eredménye annyi, hogy a térképen egyelőre mindenki húzza a strigulákat, miközben a diplomáciai asztalnál zajlik a licit. A nemzetközi csatározások és külföldi hatalmi játszmák hírei ezúttal is garantálják, hogy a frontvonalon tüzelőknek még a kávé sem hűl ki békésen. A hírek pörgős gépezete pontosan ott csípi el a nagyhatalmi lépéseket, ahol a füstös tárgyalótermek találkoznak a harctéri valósággal."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -363,7 +885,90 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/c/i/g/cig-8-871554.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/c/i/g/cig-8-871554.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Jelentett a CIG: lemásolta a biztosító a tavalyi évet, de van, ami nagyot változott",
+        "url": "https://www.portfolio.hu/uzlet/20261130/jelentett-a-cig-lemasolta-a-biztosito-a-tavalyi-evet-de-van-ami-nagyot-valtozott-879996",
+        "published": "Mon, 30 Nov 2026 06:50:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/c/i/g/cig-8-871554.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/palko-istvan",
+          "https://www.portfolio.hu/uzlet/osszefoglalo/jelentett-a-cig-lemasolta-a-biztosito-a-tavalyi-evet-de-van-ami-nagyot-valtozott-879996",
+          "https://www.portfolio.hu/uzlet/20260924/nevet-valt-a-cig-pannonia-mar-nem-is-igy-hivjak-865076",
+          "https://www.portfolio.hu/uzlet/20260720/nagy-ugrasra-keszul-a-cig-pannonia-ha-bejon-a-mesterterv-a-profit-harmada-hamarosan-kulfoldrol-erkezhet-850812",
+          "https://www.portfolio.hu/bank/20261027/itt-a-torvenyjavaslat-a-penzugyi-szektor-adoirol-megugrik-a-kisebb-biztositok-kulonadoja-valtozik-a-tranzakcios-illetek-872402",
+          "https://portfolio.hu/rendezvenyek/konferencia-penzugy/biztositas-2027/2188",
+          "https://www.portfolio.hu/uzlet/20261128/durvan-tulszarnyalta-a-tavalyit-az-online-forgalom-a-black-friday-alatt-879880",
+          "https://www.portfolio.hu/uzlet/20261128/konnyitest-jelentett-be-az-autogyartok-szamara-az-europai-bizottsag-879878",
+          "https://www.portfolio.hu/uzlet/20261128/nemet-mond-elon-musk-gigaszi-fizetesi-csomagjara-a-vilag-legnagyobb-szuveren-vagyonalapja-879866",
+          "https://www.portfolio.hu/arfolyam/CIGPANNONIA/CIG Pannónia",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/tanacsado-kozpont",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/szlovákia",
+          "https://www.portfolio.hu/cimke/Csehország",
+          "https://www.portfolio.hu/cimke/tőzsde",
+          "https://www.portfolio.hu/cimke/biztosítás",
+          "https://www.portfolio.hu/cimke/biztosító",
+          "https://www.portfolio.hu/cimke/budapesti értéktőzsde",
+          "https://www.portfolio.hu/cimke/cig emabit",
+          "https://www.portfolio.hu/cimke/díjbevétel",
+          "https://www.portfolio.hu/cimke/adózott eredmény",
+          "https://www.portfolio.hu/cimke/fedák istván",
+          "https://www.portfolio.hu/cimke/cig pannónia",
+          "https://www.portfolio.hu/gazdasag/20261129/a-neppart-nyerte-a-spanyol-valasztasokat-879988",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261129/meggyujtottak-a-fenyeket-az-orszag-karacsonyfajan-879982",
+          "https://www.portfolio.hu/global/20261129/tagadja-a-vadakat-a-milliardos-vallalata-allitolag-az-amerikai-erok-ellen-forditottak-a-halozatukat-879980",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/kijottek-az-exit-pollok-tarolhat-a-jobboldal-spanyolorszagban-879978",
+          "https://www.portfolio.hu/global/20261129/hat-ez-ennyi-volt-nem-tudott-megallapodni-az-opec-879974",
+          "https://www.portfolio.hu/global/20261129/ez-a-rekordok-eve-jonnek-az-adatok-a-spanyol-valasztasokrol-879972",
+          "https://www.portfolio.hu/befektetes/20261129/oriasi-lehetoseg-az-ai-panik-arnyekaban-ket-reszvenyt-mutatunk-amivel-akar-masfelszerezheted-a-penzed-879016",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261129/karman-andras-rekord-lesz-a-minimalber-emelkedese-879970",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261130/kiteszi-az-orosz-katonakat-moszkva-volt-szovetsegese-totalis-osszeomlas-egy-ukran-szektorban-haborus-hireink-hetfon-879990",
+          "https://www.portfolio.hu/global/20261130/lavrov-figyelmeztetest-kuldott-ez-a-lepes-elhozhatja-a-konfrontaciot-a-nato-val-879994",
+          "https://www.portfolio.hu/uzlet/20261130/jelentett-a-cig-lemasolta-a-biztosito-a-tavalyi-evet-de-van-ami-nagyot-valtozott-879996",
+          "https://www.portfolio.hu/gazdasag/20261130/sorsdonto-amerikai-adatok-jonnek-a-heten-a-fed-is-ezekre-figyel-879984",
+          "https://www.portfolio.hu/global/20261130/kimondta-az-amerikai-elnok-zelenszkij-bejelenteserol-ez-hozhatja-el-az-attorest-ukrajnaban-879992",
+          "https://www.portfolio.hu/gazdasag/20261130/ujabb-magyar-varosokban-jelenik-meg-a-kifli-nagy-tervekrol-beszelt-a-ceg-vezetoje-879944",
+          "https://www.portfolio.hu/gazdasag/20261130/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "35b7fba297b0a456034ecbd7b73e5fff8afef15dc6af4c3cca5c158e718b0bd6",
+        "variants": {
+          "original": {
+            "body": "A CIG biztosítócsoport az első három negyedévben a tavalyi évhez hasonló pénzügyi eredményt ért el: a konszolidált biztosítástechnikai eredmény 3,030 milliárdról 3,045 milliárd forintra, az adózott eredmény pedig 3,464 milliárdról 3,488 milliárd forintra nőtt, míg a konszolidált tőkemegfelelési mutató 227%-os volt. Az összesített díjbevétel 1%-kal 45,791 milliárd forintra csökkent, miközben az életbiztosító díjbevétele 15%-kal esett vissza, az EMABIT-é pedig 32%-kal emelkedett a felszín alatti jelentős termékcsoport-átrendeződések közepette. A külföldi terjeszkedés keretében a cseh és szlovák piacra lépést készítik elő, miközben a Budapesti Értéktőzsdén az elmúlt egy évben 18%-kal alulteljesítő részvények árfolyama az elmúlt egy hónapban 4,1%-ot emelkedett. A legfontosabb gyakorlati következmény, hogy bár a tőkehelyzet stabil és a nyereség a tavalyi szinten maradt, a növekedés lelassult, a vállalati vagyonbiztosítási nagykár pedig átrendezte a negyedéves eredmények lefutását, a jövőben pedig a kis biztosítók sávos adókedvezményének eltörlése is érintheti a társaságot."
+          },
+          "tolkien": {
+            "title": "A CIG Aranytéglái és a Cseh Határok Várromjai",
+            "body": "Az idők mérlegén a CIG népének kincstára szinte hajszálra megegyezett az egy évvel korábbi bőségével, hiszen a biztosítástechnikai nyereség 3,045 milliárd, míg az adózott haszon 3,488 milliárd aranypengőre hágott, a tőke paizsa pedig rendíthetetlen 227%-os erősséget mutatott. A mindent egybevető adósság- és díjfolyam ugyan 45,791 milliárdra apadt egyetlen százalékkal, míg az élet zászlóshajói tizenötöt veszítettek, az EMABIT hadteste harminckét százalékos diadalmas növekedést aratott a mélyben zajló viharos idők alatt. Fedák István vezérletével a cég seregei már a északi cseh és szlovák bércek meghódítására készülnek, miközben a tőzsde sötét vermében árnyék vetült a papírokra, bár az utolsó holdtölte alatt már négy egész egy tized százalékos feltámadás látszott. Ennek legsúlyosabb gyakorlati következménye, hogy a vagyonbiztosítások harcmezején elhullott egy hatalmas nagykár, amely az év eleji dicsőséget felélve a későbbi napokra kevesebb aranyat hagyott, s a jövőben a kis várurak sávos adójának eltörlése is újabb próbák elé állítja a birodalmat."
+          },
+          "reito": {
+            "title": "Ahol a nagykár elássa a milliárdokat, ott a CIG is tőzsdézik",
+            "body": "A CIG biztosítócsoport az első három negyedévben pont olyan szorgalmasan hozta a számokat, mintha lemásolta volna a házi feladatot: a biztosítástechnikai eredmény 3,045 milliárdra, az adózott pedig 3,488 milliárd forintra kúszott fel, miközben a tőkemegfelelés 227%-os betonkemény falat mutatott. A kasszába csordogáló összesített díjbevétel ugyan 1%-kal 45,791 milliárd forintra apadt, de a motorháztető alatt vad átrendeződés ment végbe, hiszen az életbiztosítások 15%-os zuhanásával szemben az EMABIT 32%-os rakéta-sebességgel lőtt ki. Főhőseink ráadásul nem ülnek a babérokon, hanem Csehország és Szlovákia felé indítanak terjeszkedési hadjáratot, miközben a BÉT-en alulteljesítő papírok az utóbbi egy hónapban mégis 4,1%-os kapaszkodást mutattak be. A mindennapi gyakorlatban ez azt jelenti, hogy a nagykár kifizetése miatt az év elején elszórt tartalékok az elkövetkező időszakra megritkították a zsákmányt, és a jövőre érkező sávos adókedvezmény-eltörlés is ad majd még fejtörést a csapatnak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -374,7 +979,37 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/s/z/a/szabadsag-szobor-new-york-amerikai-egyesult-allamok-749531.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/s/z/a/szabadsag-szobor-new-york-amerikai-egyesult-allamok-749531.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Sorsdöntő amerikai adatok jönnek a héten, a Fed is ezekre figyel",
+        "url": "https://www.portfolio.hu/gazdasag/20261130/sorsdonto-amerikai-adatok-jonnek-a-heten-a-fed-is-ezekre-figyel-879984",
+        "published": "Mon, 30 Nov 2026 06:40:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/s/z/a/szabadsag-szobor-new-york-amerikai-egyesult-allamok-749531.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://profil.portfolio.hu/portfolio-signature/csomagok"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b07575b9361249242a921478607b42c25367043c4a0279a9ae72acb3e9026525",
+        "variants": {
+          "original": {
+            "body": "A Portfolio.hu Külföld rovatában megjelent hír szerint a Portfolio Signature PRO szolgáltatás havi díja 2 990 forint, míg az egyéves hozzáférés díja 29 845 forint lett. Az éves előfizetés keretében a tíz havi díjért cserébe tizenévi helyett tizenkét havi szolgáltatást kapnak az olvasók, miközben a cikkben az amerikai gazdaság harmadik negyedéves, évesített növekedési ütemét 4,3 százalékra módosították felfelé, az októberi PCE-infláció pedig 3,8 százalékon alakult. A korábbi amerikai hálaadás miatt rövidebb kereskedési héten a befektetők a tengerentúli adatokra figyeltek, amelyek a decemberi kamatemelés mellett szólnak. Az euróövezetben a német gazdaság lendületet vett, míg Franciaországban mélyült a magánszektor visszaesése, az Európai Központi Bank jegyzőkönyve pedig a monetáris szigorítás irányába mutat."
+          },
+          "tolkien": {
+            "title": "A birodalmi kincstár mérlege és a messze földek sorsfordító számvetése",
+            "body": "A Portfolio.hu Külföld rovatának krónikája szerint a Portfolio Signature PRO szolgálata havonta 2 990 ezüstpénzbe, míg a teljes esztendőt felölelő egyéves hozzáférés 29 845 forintba kerül, utóbbi révén tíz hónap áráért tizenkét hónapnyi tudást arathatnak az olvasók. Eközben a tengerentúli birodalom harmadik negyedéves növekedési ütemét 4,3 százalékra emelték, az októberi PCE-infláció pedig 3,8 százalékos magasságot ért el, előrevetítve a decemberi kamatemelés súlyos döntéseit. Az óceán túlpartján a gazdaság hatalmas ereje és a jegybanki célt meghaladó drágulás vihara kísért, míg Európa földjén a német tartományok hajói új széllel haladnak, de Franciaország partjainál a magánszektor sötét mélységekbe merül. Az Európai Központi Bank szigorú törvényei a kamatok emelését hirdetik, így a jövő rejtélyes adatai felett bizonytalanság árnyéka lebeg."
+          },
+          "reito": {
+            "title": "Amikor a tengerentúli dollárok és a Signature PRO számok vesztésre állnak",
+            "body": "A Portfolio.hu Külföld rovatának gyorsjelentése szerint a Portfolio Signature PRO szolgáltatás havi díja 2 990 forint, az egyéves hozzáférésé pedig 29 845 forint, így tíz havi árért tizenkét havi adag jár az előfizetőknek. Közben az amerikai gazdaság 4,3 százalékra tornázta fel a harmadik negyedéves növekedését, az októberi PCE-infláció pedig beparkolt 3,8 százalékra, alaposan feladva a leckét a decemberi kamatemelést latolgató Fednek. Európában sem pazarolják az időt: Németország hirtelen sebességbe kapcsolt, míg Franciaországban a magánszektor mélyrepülése szolgáltat komor kontrasztot. Az Európai Központi Bank jegyzőkönyve is rácшіfecskendezett a szigorú szigorításra, úgyhogy a következő inflációs adatok érkezéséig garantáltan senki sem alszik majd el a monitor előtt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -385,7 +1020,79 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-eu-usa-730043.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-eu-usa-730043.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kimondta az amerikai elnök Zelenszkij bejelentéséről: ez hozhatja el az áttörést Ukrajnában",
+        "url": "https://www.portfolio.hu/global/20261130/kimondta-az-amerikai-elnok-zelenszkij-bejelenteserol-ez-hozhatja-el-az-attorest-ukrajnaban-879992",
+        "published": "Mon, 30 Nov 2026 06:26:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-eu-usa-730043.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://newsukraine.rbc.ua/news/trump-sees-progress-in-zelenskyy-s-readiness-1795991560.html",
+          "https://www.portfolio.hu/global/20261130/kiteszi-az-orosz-katonakat-moszkva-volt-szovetsegese-totalis-osszeomlas-egy-ukran-szektorban-haborus-hireink-hetfon-879990",
+          "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
+          "https://www.portfolio.hu/global/20261129/tagadja-a-vadakat-a-milliardos-vallalata-allitolag-az-amerikai-erok-ellen-forditottak-a-halozatukat-879980",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/oroszország",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/volodimir zelenszkij",
+          "https://www.portfolio.hu/cimke/amerikai elnök",
+          "https://www.portfolio.hu/cimke/frontvonal",
+          "https://www.portfolio.hu/cimke/fegyverszünet",
+          "https://www.portfolio.hu/cimke/béketárgyalás",
+          "https://www.portfolio.hu/cimke/dmitrij peszkov",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/gazdasag/20261129/a-neppart-nyerte-a-spanyol-valasztasokat-879988",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261129/meggyujtottak-a-fenyeket-az-orszag-karacsonyfajan-879982",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/kijottek-az-exit-pollok-tarolhat-a-jobboldal-spanyolorszagban-879978",
+          "https://www.portfolio.hu/global/20261129/hat-ez-ennyi-volt-nem-tudott-megallapodni-az-opec-879974",
+          "https://www.portfolio.hu/global/20261129/ez-a-rekordok-eve-jonnek-az-adatok-a-spanyol-valasztasokrol-879972",
+          "https://www.portfolio.hu/befektetes/20261129/oriasi-lehetoseg-az-ai-panik-arnyekaban-ket-reszvenyt-mutatunk-amivel-akar-masfelszerezheted-a-penzed-879016",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261129/karman-andras-rekord-lesz-a-minimalber-emelkedese-879970",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261130/lavrov-figyelmeztetest-kuldott-ez-a-lepes-elhozhatja-a-konfrontaciot-a-nato-val-879994",
+          "https://www.portfolio.hu/uzlet/20261130/jelentett-a-cig-lemasolta-a-biztosito-a-tavalyi-evet-de-van-ami-nagyot-valtozott-879996",
+          "https://www.portfolio.hu/gazdasag/20261130/sorsdonto-amerikai-adatok-jonnek-a-heten-a-fed-is-ezekre-figyel-879984",
+          "https://www.portfolio.hu/global/20261130/kimondta-az-amerikai-elnok-zelenszkij-bejelenteserol-ez-hozhatja-el-az-attorest-ukrajnaban-879992",
+          "https://www.portfolio.hu/gazdasag/20261130/ujabb-magyar-varosokban-jelenik-meg-a-kifli-nagy-tervekrol-beszelt-a-ceg-vezetoje-879944",
+          "https://www.portfolio.hu/gazdasag/20261130/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "631fb848a02a7433ef4c23c948a945000d7c9c6e573d15882f2a390ca17c3242",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök határozott igennel felelt arra a kérdésre, hogy előrelépésnek tekinti-e Volodimir Zelenszkij ukrán államfő november 29-i bejelentését, amely szerint Ukrajna nyitott a fegyvernyugvásra az aktuális frontvonalon. A külföldi események keretében tartott sajtótájékoztatón Trump a G20-csúcstalálkozóra szóló meghívásról kitérően nyilatkozott, mondván, még meglátják, hogyan alakulnak az események. Az amerikai elnök megjegyezte, hogy az európaiaknak és Oroszországnak kölcsönösen problémáik vannak egymással, míg Dmitrij Peszkov Kreml-szóvivő arról számolt be, hogy az európai országok feltételeket szabtak Oroszországnak, és a kétoldalú egyeztetések helyett kizárólag háromoldalú formátumban hajlandóak tárgyalni. Ez a diplomáciai elmozdulás alapjaiban befolyásolhatja a nemzetközi fegyveres konfliktus lezárásának lehetséges menetrendjét és a külföldi szereplők tárgyalási pozícióit."
+          },
+          "tolkien": {
+            "title": "A frontvonalak árnyéka és az amerikai trónus válasza",
+            "body": "Íme, a külföldi nagypolitika viharos mezején Donald Trump, az amerikai birodalom ura határozott igennel felelt arra a hírre, hogy Volodimir Zelenszkij ukrán fejedelem november 29-én nyitottá vált a fegyvernyugvásra a jelenlegi frontvonal sötét határán. Midőn az újságírók a G20-ak gyűléséről kérdezték, az amerikai vezető kitérő homályba burkolózott, míg Oroszország és az európai királyságok kölcsönös viszályáról értekezett. Dmitrij Peszkov, a Kreml követe arról beszélt, hogy Kijev szövetségesei vasércből font feltételeket szabtak, és csupán háromoldalú tanácskozás sátrában hajlandóak fegyvert tompítani. E birodalmi nyilatkozatok dörgése messze visszhangzik a külföldi frontok mentén, megpecsételve a harcmezők sorsát."
+          },
+          "reito": {
+            "title": "Zelenszkij békeajánlata: Trump rábólint, a Kreml meg a hármasfogat",
+            "body": "A külföldi színpadon Donald Trump amerikai elnök egy laza igennel intézte el Volodimir Zelenszkij november 29-i húzását, miszerint Ukrajna kész leállítani a harcokat a meglévő frontvonalon. Amikor a G20-as csúcstalálkozós meghívásról faggatták, Trump inkább kivárásra játszott, és megjegyezte, hogy az európaiaknak és Oroszországnak megvannak a maga bajaik egymással. Eközben Dmitrij Peszkov, a Kreml szóvivője arról mesélt, hogy az európai szövetségesek nem aprózzák el: feltételeket szabtak, és kizárólag háromoldalú formátumban hajlandóak asztalhoz ülni. Ez a diplomáciai adok-kapok alaposan átrajzolhatja a nemzetközi tárgyalások eddigi szabályait."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -396,7 +1103,81 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1412723839-elelmiszer-vasarlas-tojas-paradicsom-kenyer-olivaolaj-zoldseg-kisker-873658.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1412723839-elelmiszer-vasarlas-tojas-paradicsom-kenyer-olivaolaj-zoldseg-kisker-873658.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Újabb magyar városokban jelenik meg a Kifli – Nagy tervekről beszélt a cég vezetője",
+        "url": "https://www.portfolio.hu/gazdasag/20261130/ujabb-magyar-varosokban-jelenik-meg-a-kifli-nagy-tervekrol-beszelt-a-ceg-vezetoje-879944",
+        "published": "Mon, 30 Nov 2026 06:00:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1412723839-elelmiszer-vasarlas-tojas-paradicsom-kenyer-olivaolaj-zoldseg-kisker-873658.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/szasz-peter",
+          "https://www.google.com/preferences/source",
+          "https://portfolio.hu/rendezvenyek/konferencia-it/ai-in-business-2027/2176",
+          "https://www.portfolio.hu/gazdasag/20261130/sorsdonto-amerikai-adatok-jonnek-a-heten-a-fed-is-ezekre-figyel-879984",
+          "https://www.portfolio.hu/gazdasag/20261130/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "https://www.portfolio.hu/gazdasag/20261129/a-neppart-nyerte-a-spanyol-valasztasokat-879988",
+          "https://alrite.io/ai/hu/ingyenes-online-diktalas-demo/",
+          "https://www.portfolio.hu/cimke/logisztika",
+          "https://www.portfolio.hu/cimke/kiskereskedelem",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/e-kereskedelem",
+          "https://www.portfolio.hu/cimke/automatizáció",
+          "https://www.portfolio.hu/cimke/élelmiszer",
+          "https://www.portfolio.hu/cimke/online kereskedelem",
+          "https://www.portfolio.hu/cimke/kifli.hu",
+          "https://www.portfolio.hu/cimke/kiszállítás",
+          "https://www.portfolio.hu/cimke/árrésstop",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261129/meggyujtottak-a-fenyeket-az-orszag-karacsonyfajan-879982",
+          "https://www.portfolio.hu/global/20261129/tagadja-a-vadakat-a-milliardos-vallalata-allitolag-az-amerikai-erok-ellen-forditottak-a-halozatukat-879980",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261129/kijottek-az-exit-pollok-tarolhat-a-jobboldal-spanyolorszagban-879978",
+          "https://www.portfolio.hu/global/20261129/hat-ez-ennyi-volt-nem-tudott-megallapodni-az-opec-879974",
+          "https://www.portfolio.hu/global/20261129/ez-a-rekordok-eve-jonnek-az-adatok-a-spanyol-valasztasokrol-879972",
+          "https://www.portfolio.hu/befektetes/20261129/oriasi-lehetoseg-az-ai-panik-arnyekaban-ket-reszvenyt-mutatunk-amivel-akar-masfelszerezheted-a-penzed-879016",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261129/karman-andras-rekord-lesz-a-minimalber-emelkedese-879970",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261130/kiteszi-az-orosz-katonakat-moszkva-volt-szovetsegese-totalis-osszeomlas-egy-ukran-szektorban-haborus-hireink-hetfon-879990",
+          "https://www.portfolio.hu/global/20261130/lavrov-figyelmeztetest-kuldott-ez-a-lepes-elhozhatja-a-konfrontaciot-a-nato-val-879994",
+          "https://www.portfolio.hu/uzlet/20261130/jelentett-a-cig-lemasolta-a-biztosito-a-tavalyi-evet-de-van-ami-nagyot-valtozott-879996",
+          "https://www.portfolio.hu/global/20261130/kimondta-az-amerikai-elnok-zelenszkij-bejelenteserol-ez-hozhatja-el-az-attorest-ukrajnaban-879992",
+          "https://www.portfolio.hu/gazdasag/20261130/ujabb-magyar-varosokban-jelenik-meg-a-kifli-nagy-tervekrol-beszelt-a-ceg-vezetoje-879944",
+          "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261127/regen-minden-jobb-volt-europa-cserbenhagyta-a-fiatalokat-879762",
+          "https://www.portfolio.hu/podcast/20261127/mit-tudnak-a-jegybankok-amit-a-kisbefektetok-nem-erdekes-folyamatok-zajlanak-az-aranypiacon-879514",
+          "https://www.portfolio.hu/podcast/20261127/appot-fejleszteni-ma-mar-gyerekjatek-igy-kell-belole-nemzetkozi-sikert-epiteni-876968",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4b7bc75d36e7d6f60336e5cd1de8d911cff0c8edfa3007690a14c2e6085a58d6",
+        "variants": {
+          "original": {
+            "body": "A Kifli.hu terjeszkedési terveiről és pénzügyi eredményeiről beszélve a cég vezetője elmondta, hogy a 2025–2026-os üzleti évben több mint 73 milliárd forintos árbevétel mellett 1,2 milliárd forintos pozitív EBITDA-t, de 4,6 milliárd forintos adózás előtti veszteséget ért el, miközben a szolgáltatás jelenleg Magyarország tíz legnagyobb városából nyolcban érhető el. A fejlesztések és a logisztikai hálózat bővítése nyomán a vállalat biatorbágyi raktárának automatizáltsága eléri a 93 százalékot, és a cég kétszámjegyű, közel 35 százalékos árbevétel-növekedést mutat az előző évhez képest. A gyakorlati következmény az, hogy a vásárlók Budapesten negyedórás, míg a távolabbi, újonnan bevont vidéki területeken egyórás kiszállítási időablakokkal vehetik igénybe a 17–18 ezer árucikket kínáló online élelmiszer-áruházat."
+          },
+          "tolkien": {
+            "title": "A Kifli seregei új határok felé törnek a hazai rögökön",
+            "body": "Az online kereskedelem birodalmában a Kifli zászlóshajója hatalmas kincseket halmoz fel, hiszen a 2025–2026-os üzleti évben több mint 73 milliárd ezüsttel felemelkedő árbevételt és 1,2 milliárdos pozitív EBITDA-t mutató nyereséget aratott, miközben a mélyebb befektetések viharában 4,6 milliárdos veszteség árnyéka is vegyült a mérlegbe. A biatorbágyi csarnokok szívében a gépek szorgalma már 93 százalékosra hágott, a megrendelések áradata pedig közel 35 százalékos sebességgel duzzad a magyar föld tíz nagyvárosából mindmájra nyolcat hálójába vonva. E fenséges terjeszkedés gyümölcseként a főváros népe negyedórányi szigorú időablakokban kapja portékáit, míg a távolabbi vidékek vándorai egyórás határok között vehetik át a portékát."
+          },
+          "reito": {
+            "title": "Nagybevásárlás az autópályán túl: zsetonok, robotok és negyedórás kapkodások",
+            "body": "A Kifli.hu kapitánya kiterítette a kártyákat: a 2025–2026-os üzleti évben 73 milliárdot meghaladó árbevételt és 1,2 milliárdos pozitív EBITDA-t kaszáltak, miközben a terjeszkedés füstje 4,6 milliárdos adózás előtti veszteséget is kikevert a fazékban. A biatorbágyi raktárban a vasmarok már 93 százalékban besegít a robotizált dobozolásba, a magyar piacon pedig tízből nyolc nagyvárost hálóztak be a Tiszaújvárosból induló logisztikai bűvészmutatvánnyal. Ennek köszönhetően a budapesti éhes népség negyedórás pontossággal kapja a zöldséget, a vidéki portákra pedig egyórás ablakkal érkezik a futár, miközben a kosarakban a csirkemell és a banán diktálja a tempót."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -443,7 +1224,41 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/11/ex1HQ2DibN8wycLFPxRgWb2v4sVrvReYskod91BJnQE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS9hYmFhYWFhZjdiNWQwN2Q0NjRmY2UyZDM3MTdjMzQ5NjNmOTc5NjA4NDMxOTg2MTZlMDY4MWQyZWEwOGQxMTJm.jpg"
+      "image": "https://cdn.origo.hu/2026/11/ex1HQ2DibN8wycLFPxRgWb2v4sVrvReYskod91BJnQE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS9hYmFhYWFhZjdiNWQwN2Q0NjRmY2UyZDM3MTdjMzQ5NjNmOTc5NjA4NDMxOTg2MTZlMDY4MWQyZWEwOGQxMTJm.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Óriási a várakozás, fiatalon édesapa lesz a magyar válogatottba is behívott labdarúgó",
+        "url": "https://www.origo.hu/sport/sport-futball/2026/11/szendrei-norbert-csalad-maganelet",
+        "published": "Mon, 30 Nov 2026 05:00:00 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/11/ex1HQ2DibN8wycLFPxRgWb2v4sVrvReYskod91BJnQE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yOS9hYmFhYWFhZjdiNWQwN2Q0NjRmY2UyZDM3MTdjMzQ5NjNmOTc5NjA4NDMxOTg2MTZlMDY4MWQyZWEwOGQxMTJm.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/sport/szerzo/kovacs-bence-1",
+          "https://www.origo.hu/sport/sport-futball/2026/11/szendrei-norbert-csalad-maganelet/kommentek",
+          "https://www.origo.hu/sport/cimke/szendrei-norbert",
+          "https://www.origo.hu/sport/cimke/ujpest-2",
+          "https://www.origo.hu/sport/cimke/csalad"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9cee2c09787d6bfae9abf459213833b02b2f8f2a4d473bed076e1acb45a8d57b",
+        "variants": {
+          "original": {
+            "body": "Februárban szülők lesznek az Újpest 26 éves labdarúgója, Szendrei Norbert és párja, ami érinti a válogatott keretbe is behívott játékos magánéletét és családalapítási terveit. A legfontosabb gyakorlati következmény, hogy a párja a baba egészségének függvényében és a veszélyforrások – például a hangzavar – elkerülésével hamarosan ki fogja vinni a gyermeket egy Újpest-mérkőzésre. A hazai labdarúgás körébe tartozó sportoló a Belső Sáv című műsor negyedik epizódjában arról is beszélt, hogy a nyáron az Újpesthez csatlakozott, júniusban pedig válogatott meghívót kapott Marco Rossi szövetségi kapitánytól a Finnország és Kazahsztán elleni felkészülési mérkőzésekre. A játékos elmondása szerint a pályán kívüli élete nem annyira izgalmas, leginkább sorozatokat, tehetségkutatókat néz, sétáltatja a kiskutyáját a párjával, és nagyon ritkán jár el szórakozni."
+          },
+          "tolkien": {
+            "title": "A lila mezők vitézének várva várt tavasza",
+            "body": "Február szent hónapjában apa lett a magyar nemzet válogatottjának hírnöke, az Újpest huszonhat éves bajnoka, Szendrei Norbert, kinek szívét mély öröm tölti el a jövő hajnalán. Az idő fonalán elkövetkező változás nyomán, mihelyt a gyermek egészsége engedi és a csaták viharos hangzavara elül, a hős újszülöttje a lila hadak arénájába lép, hogy lássa atyja küzdelmét. E nemes ifjú, kit nyáron hívott zászló alá Marco Rossi mester a finnek és kazahok elleni viadalokra, most csendesebb ösvényeket jár a hazai tájakon: kiskutyájával rója a mezőket, vagy tűzfény mellett sorozatokat néz mátkájával, távol a vigalmak zajától. E krónika bizonysága szerint a pályák viharain túl e lelkek békés otthonra leltek, míg a februári nap el nem hozza a legfőbb ajándékot a hazai labdarúgás e jeles fiának."
+          },
+          "reito": {
+            "title": "A füstös lelátók margójára: babakocsi gurul az Újpesthez",
+            "body": "Februárban apa lesz Szendrei Norbert, az Újpest huszonhat éves labdarúgója, ami gyökeresen átírja a válogatott keretet is megjárt focista eddigi, sorozatnézéssel és kiskutya-sétáltatással telt mindennapjait. A legfőbb fordulat, hogy a jövevény a baba egészségétől függően, a hangzavar okozta veszélyeket elkerülve azonnal kiköt egy Újpest-meccsen, amint a párja kiállítást kap a lelátóra. A nyáron az Újpesthez igazolt, júniusban Marco Rossi szövetségi kapitánytól a finnek és kazahok ellen válogatott meghívót kapó játékos a Belső Sáv negyedik epizódjában őszintén bevallotta, hogy a ritkán látogatott szórakozóhelyeket hamar elcseréli a pelenkázásra. A hazai futball ezen ünnepelt arcának otthoni élete innentől kezdve garantáltan nem a csendes tévézéstől lesz hangos, hanem egy új csapatkapitány érkezésétől."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
