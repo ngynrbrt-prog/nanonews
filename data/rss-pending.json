@@ -886,7 +886,8 @@
       "preparedVividStyles": true,
       "commonsPhoto": {
         "unavailable": true,
-        "version": 4
+        "version": 5,
+        "queryKey": "40b2b002ac8d33aa"
       }
     },
     {
@@ -4433,7 +4434,35 @@
       "categories": [
         "seahawks"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/VTTGpmocUz07gZSroAal6JOXCmXusMiiK9WYl8853us/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2M0ZGUzYThlODc4ZjRkYjc5ZmM4MjA1OTVmYjcwNjg4.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/VTTGpmocUz07gZSroAal6JOXCmXusMiiK9WYl8853us/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2M0ZGUzYThlODc4ZjRkYjc5ZmM4MjA1OTVmYjcwNjg4.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Purdy nélkül, 14 pontos hátrányból felállva nyerte a Seahawks elleni csoportrangadót a 49ers – videó",
+        "url": "https://nemzetisport.hu/amerikai-sportok/2026/11/purdy-nelkul-14-pontos-hatranybol-felallva-nyerte-a-seahawks-elleni-csoportrangadot-a-49ers-video",
+        "published": "Mon, 30 Nov 2026 01:14:11 +0000",
+        "categories": [
+          "seahawks"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/VTTGpmocUz07gZSroAal6JOXCmXusMiiK9WYl8853us/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2M0ZGUzYThlODc4ZjRkYjc5ZmM4MjA1OTVmYjcwNjg4.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "dba00755c5c230df0b7b9851024fd1aa27ab9616a790f3896d5095b65a2497c9",
+        "variants": {
+          "original": {
+            "body": "A San Francisco 49ers Brock Purdy nélkül, 14 pontos hátrányból felállva hazai pályán 20–17-re legyőzte a Seattle Seahawks csapatát a csoportrangadón. A vereséggel a 6–5-ös mérleggel álló Seahawks lépéshátrányba került a Los Angeles Rams mögött a rájátszásért folytatott versenyben. A Seattle ellen Sam Darnold 211 yardot és 2-2 touchdownt meg interceptiont jegyzett, míg Jaxon Smith-Njigba 138 yarddal és egy hatpontossal zárt. A találkozón a Seahawks kétszer is támadhatott az egyenlítésért vagy a győzelemért, de az elsőből egy gyors 3&out lett, a második végén pedig Darnold eladta a labdát."
+          },
+          "tolkien": {
+            "title": "A sólymok árnyéka és a tizenhatodik mező",
+            "body": "A San Francisco népe bátor szívvel, cserevezérrel lépett mezőre a Seattle Seahawks elleni harcban, mikor a sötét 14 pontos vereség árnyéka borult rájuk. Sam Darnold harci kürtje és Jaxon Smith-Njigba viharos rohamai előbb felmagasztalták a Seahawks hadát, ám a harmadik kor végén a föld népének védelme acélból vert pajzsként teljesen lenullázta ellenfelét. A Seahawks utolsó esélyeit a viharos éjszakában elnyelte a sötétség, mikor az első rohamuk elhalt, a végső támadásban pedig Darnold keze elengedte a győzelem drága kincsét. Így dőlt el a csoportrangadó sorsa a hazai földön, és a Seahawks 6–5-ös sorsa tüzes nyomként maradt hátra a rájátszás rögös ösvényén."
+          },
+          "reito": {
+            "title": "Hogyan veszítsünk el egy tizennégy pontos előnyt alig néhány negyed alatt?",
+            "body": "A Seattle Seahawks hirtelen jött magabiztossággal és Sam Darnold pontjaival már 17–3-ra lépett meg a San Francisco 49ers ellen, ám a hazaiak cseppet sem zavartatták magukat a csereirányító jelenlététől. A Seahawks támadósora a második félidőre olyan szinten elnémult, mint a vasárnapi boltok zárás után, így a 49ers szép lassan ledolgozta a hátrányt, majd egy mezőnygóllal a maga javára fordította a meccset. A hajrában a Seahawks kétszer is kapott esélyt a bizonyításra, ám előbb egy gyors 3&outtal rukkoltak elő, a végén pedig Darnold egy labdaeladással koronázta meg a napot. Ezzel a bravúros bukással a 6-os mérleggel poroszkáló Seahawks máris hátrafelé leshet a Los Angeles Ramsre a rájátszásért folyó futásban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "NBAnews.hu",
@@ -4444,7 +4473,38 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Golden State Warriors – Los Angeles Clippers élő",
+        "url": "https://nbanews.hu/golden-state-warriors-los-angeles-clippers-elo/",
+        "published": "Mon, 30 Nov 2026 01:00:00 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/golden-state-warriors-los-angeles-clippers-c7qww7d5s9c/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "89e874dcaabcdac664bcaa88fcda951faab9f05115f1b9993442dbc5d1bbda5f",
+        "variants": {
+          "original": {
+            "body": "A Golden State Warriors és a Los Angeles Clippers mérkőzéséről készült automatikus előzetes alapján a találkozónak a san Franciscó-i Chase Center ad otthont, ahol a hazai Golden State Warriors fogadja a Los Angeles Clipperst. Az NBA-csapatok egymás elleni mérlege jelenleg 3–2-re a vendégeknek kedvez, legutóbb viszont a Warriors győzedelmeskedett 2026. november 2-án 124–112 arányban a Clippers ellen. Az adatok 2026."
+          },
+          "tolkien": {
+            "title": "A San Franciscó-i Csarnok vihara",
+            "body": "A Golden State Warriors csapata fogadja a Los Angeles Clipperst a san Franciscó-i Chase Center bástyájában az NBA ezen összecsapásán, amiről mesterséges intelligencia által szőtt előzetes tudósít. Az anomáliák krónikája szerint az egymás elleni örökmérleg 3–2 arányban a vendégek fegyvereit igazolja, ám a legutóbbi ütközetben 2026. november 2-án a Warriors diadalt aratott 124–112-es eredménnyel. A sors könyvét utoljára 2026."
+          },
+          "reito": {
+            "title": "Kosarak és számok bűvöletében",
+            "body": "A Golden State Warriors és a Los Angeles Clippers csatája előtt a mesterséges intelligencia sütötte meg a kötelező előzetest a san Franciscó-i Chase Center parkettáján. A statisztikák poros polcán a Clippers porosodik 3–2-es összesítéssel, miközben a Warriors még élvezi a 2026. november 2-án aratott 124–112-es győzelem ízét. Az utolsó frissítési pecsét 2026."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4455,7 +4515,79 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Őrült meccsen nyert a Giants, a Texans véget vetett a Ravens szezonjának",
+        "url": "https://fuzovelkifele.com/2026/11/orult-meccsen-nyert-a-giants-a-texans-veget-vetett-a-ravens-szezonjanak/?utm_source=rss&utm_medium=rss&utm_campaign=orult-meccsen-nyert-a-giants-a-texans-veget-vetett-a-ravens-szezonjanak",
+        "published": "Mon, 30 Nov 2026 01:16:47 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://x.com/hashtag/RavensFlock",
+          "https://x.com/hashtag/BALvsHOU",
+          "https://t.co/KqLJw6VVYv",
+          "https://x.com/FalseFinishHQ/status/2127107335009038568",
+          "https://x.com/NFLPlus",
+          "https://t.co/ypxkakkodi",
+          "https://x.com/NFL/status/2127127304711397796",
+          "https://t.co/jNXUxEbJV7",
+          "https://x.com/NFL/status/2127142435377803585",
+          "https://x.com/NFL",
+          "https://t.co/R0LQySW4mN",
+          "https://x.com/ESPNInsights/status/2127155518557020168",
+          "https://t.co/Wlt3NaQTKi",
+          "https://x.com/NFL_Stats/status/2127103361711587520",
+          "https://t.co/DeSFVEcaGE",
+          "https://x.com/NFL/status/2127115364853223568",
+          "https://t.co/6vjJ1hxWUx",
+          "https://x.com/NFL/status/2127141806852997420",
+          "https://x.com/hashtag/NYJvsMIA",
+          "https://x.com/NFLonCBS",
+          "https://x.com/paramountplus",
+          "https://t.co/T6TENebjOx",
+          "https://x.com/nyjets/status/2127120092865417697",
+          "https://x.com/nyjets",
+          "https://t.co/hOqsvwF2pf",
+          "https://x.com/JNRadio_Glenn/status/2127123335318499726",
+          "https://x.com/hashtag/JetUp",
+          "https://t.co/ScdVpxyEmu",
+          "https://x.com/FalseFinishHQ/status/2127143748026896541",
+          "https://fuzovelkifele.com/tag/baltimore-ravens/",
+          "https://fuzovelkifele.com/tag/houston-texans/",
+          "https://fuzovelkifele.com/tag/indianapolis-colts/",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://fuzovelkifele.com/tag/miami-dolphins/",
+          "https://fuzovelkifele.com/tag/new-york-giants/",
+          "https://fuzovelkifele.com/tag/new-york-jets/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d7ed32ee0663c3be7e131027dbe45dc09c06da7c7aa3901a8811683de1a0de58",
+        "variants": {
+          "original": {
+            "body": "A Houston Texans a Baltimore Ravens elleni, hosszabbításba torkolló mérkőzésen Ka’imi Fairbairn 57 yardos mezőnygóljával 2026. november 29-én életben tartotta rájátszási esélyeit, míg a vesztes Ravens a sorozatbeli újabb kudarcmmal végleg kiszállt a postseasonért folytatott versenyből. A találkozó legsúlyosabb incidenseként a Texans kiválósága, Will Anderson Jr. súlyos szemsérülést szenvedett, ami miatt kórházba kellett szállítani."
+          },
+          "tolkien": {
+            "title": "A holtak völgye és az acél vihara: Így dőlt el a sors a harcmezőkön",
+            "body": "Így dőlt el a sors a Texans és a Ravens ütközetében, ahol a fegyverek ropogásában Ka’imi Fairbairn 57 yardos, égbe szökő nyila pecsételte meg Baltimore sorsát, míg a legyőzöttek birodalma örökre elesett a rájátszás kapujában. Miközben Will Anderson Jr. szemét elvakította a harc sötét portárja és kórház mélyére kényszerült, a Jets népe végre megtörte a Miamiban fekvő, 2014 óta kísértő átkot. A Giants és a Colts fiai is vérre menő vihart vívtak, melynek végén Xavier Gipson villámgyors szárnyalása hozta el a megváltó dicsőséget a New York-i seregeknek."
+          },
+          "reito": {
+            "title": "Fűzővel kifelé: Amikor a Ravens elbukik, a Jets pedig végre megérkezik Miamiba",
+            "body": "A Houston Texans és a Baltimore Ravens csatájában Ka’imi Fairbairn 57 yardos utolsó pillanatas rúgása döntött, amely végleg kiütötte a Ravens szezonját a tábláról, Will Anderson Jr.-t pedig egyenesen a kórházba repítette egy balszerencsés szembaleset miatt. Mialatt a Jets mágiája végre Miamiban is működött és 2014 óta először hozott idegenbeli győzelmet a csonttörő fekete-fehéreknek, a Giants és a Colts is rendezett egy adok-kapok parádét. A végén a New York-i csapat Xavier Gipson lábában bízva húzta be a harmincnégy pontos mészárlást, miközben az ellenfél csak a hajszálon múló hibákat számolgathatta."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
