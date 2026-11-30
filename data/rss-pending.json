@@ -454,7 +454,7 @@
     },
     {
       "source": "Portfolio.hu",
-      "published": "Mon, 30 Nov 2026 17:15:00 +0100",
+      "published": "Mon, 30 Nov 2026 18:32:00 +0100",
       "observed": "2026-11-30T17:39:49.761332+01:00",
       "title": "Tépik a tech-részvényeket, nagy lendületben az amerikai tőzsdék",
       "link": "https://www.portfolio.hu/uzlet/20261130/tepik-a-tech-reszvenyeket-nagy-lenduletben-az-amerikai-tozsdek-880010",
@@ -710,8 +710,341 @@
         "version": 5,
         "queryKey": "4f53cda18c2baa0c"
       }
+    },
+    {
+      "source": "Telex",
+      "published": "Mon, 30 Nov 2026 18:09:09 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Szándékosan lassítja az Anthropic egy MI-modelljének fejlesztését, hogy több időt fordíthasson a biztonság javítására",
+      "link": "https://telex.hu/techtud/2026/11/30/anthropic-6-het-uj-modell-kesleltetes-claude-amodei",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261130/1796058111-temp-g7ndqvf36sma6bablpn_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Mon, 30 Nov 2026 18:01:12 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Ha Elon Musk tényleg adatközpontokat lő az űrbe, alapjaiban fog megváltozni, ahogy az égboltot látjuk",
+      "link": "https://telex.hu/techtud/2026/11/30/elon-musk-spacex-starmind-vilagur-adatkozpontok-csillagaszat-muholdak",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261127/1795792743-temp-f5f08auubv6u1klmifd_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Mon, 30 Nov 2026 17:45:23 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Az azbesztpályázatok alig harmadát támogatta a kormány, a pénz nagyrésze egyelőre a kincstárban marad",
+      "link": "https://telex.hu/belfold/2026/11/30/azbesztszennyezes-palyazat-tamogatas-elbiralas-miniszterium",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261130/1796056873-temp-uc59m250mdbu3bilfhg_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Mon, 30 Nov 2026 17:02:27 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Felmentését kérte a Debreceni Egyetem Klinikai Központjának elnöke",
+      "link": "https://telex.hu/belfold/2026/11/30/felmenteset-kerte-a-debreceni-egyetem-klinikai-kozpontjanak-elnoke",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261130/1796054503-temp-c7h0e9c0tapf9doiijf_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Mon, 30 Nov 2026 16:43:23 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Kiakadtak a könyvelők, miután a köztársasági elnök aláírta a vagyonadóról és a katázás módosításáról szóló törvényt",
+      "link": "https://telex.hu/gazdasag/2026/11/30/mkoe-magyar-konyvelok-orszagos-egyesulete-torvenyjavaslat-baka-andras-koztarsasagi-elnok-alairas",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://assets.telex.hu/images/20261130/1796053181-temp-athola8vm20e7jcjina_cimlap-normal.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Mon, 30 Nov 2026 17:30:14 Z",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Palagáz-moratórium: Kapitány Istvánék hajlandók egyeztetni a technológiáról a környezetvédelmi tárcával",
+      "link": "https://hvg.hu/gazdasag/20261130_palagaz-kutatas-kitermeles-kapitany-istvan-egyeztetes",
+      "categories": [
+        "environment",
+        "belfold"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4551f5bd-b2dc-4e36-8235-1b0b856ba939.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Mon, 30 Nov 2026 17:05:48 Z",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Nagy Ervin marad, ahogy a kérdés is, miért hibázik ilyen sokat a kulturális tárca",
+      "link": "https://hvg.hu/360/20261130_nagy-ervin-marad-miert-hibazik-ilyen-sokat-a-kulturalis-tarca",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/535d20da-b39c-49ae-983c-9e5031e5c769.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Mon, 30 Nov 2026 17:03:00 Z",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Videó: megcsinálták a GTA 6 illegális PC-s változatát, állítólag 180 fps-sel is futhat",
+      "link": "https://hvg.hu/tudomany/20261130_gta-6-illegalis-pc-valtozat-kesz-videojatek",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ae74e9f6-14ee-42c2-a232-97530c3f8258.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Mon, 30 Nov 2026 16:53:34 Z",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Magyar Péter az „orbáni” titkosszolgálatokról: Természetesen rám is dolgoztak",
+      "link": "https://hvg.hu/itthon/20261130_magyar-peter-titkosszolgalatok-atvilagitas",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/fcb277c3-0637-4376-a1e2-afe4d31f67d2.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Mon, 30 Nov 2026 17:29:19 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Jonas Källman: Ezekben a pillanatokban mutatkozik meg igazán, mit jelent, ha valaki valódi szurkoló",
+      "link": "https://nemzetisport.hu/kezilabda/2026/11/jonas-kallman-ezekben-a-pillanatokban-mutatkozik-meg-igazan-mit-jelent-ha-valaki-valodi-szurkolo",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/11/AU1J0PMSlw-tAC3z5URWFIpBMet3FylCOJg849dlTIM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2U3NDQyNDZjZjA3NDRmZGI5M2RiN2Y2ZjY2ZjQyYmJm.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Mon, 30 Nov 2026 17:13:10 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Rekordnézettség az osztrák labdarúgó-bajnokságban",
+      "link": "https://nemzetisport.hu/minden-mas-foci/2026/11/rekordnezettseg-az-osztrak-labdarugo-bajnoksagban",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/11/zJ7SHwIrYS9pLF8z52jlf3uiBruKLObDQ9GJ_UZDtq8/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzNiZjMzNTMxYmY4ZjQ4YTliYjE2YzlkOGU4MTEwYTE0.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Mon, 30 Nov 2026 17:06:25 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Emberölési kísérlet? Újabb vizsgálat indult a Marseille és a Levszki szurkolóinak ügyében",
+      "link": "https://nemzetisport.hu/europa-liga/2026/11/emberolesi-kiserlet-ujabb-vizsgalat-indult-a-marseille-es-a-levszki-szurkoloinak-ugyeben",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/11/CnWKIYtSDwHw40cVOI1EIoA-mQxLci6_q9F0yZwc72Q/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2ZjNmE0ZWJjMDk3MzRhNTdiZTdiMjZiNjhmMDhmZjk1.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Mon, 30 Nov 2026 16:54:28 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Továbbra sem versenyezhet a maratonfutás világcsúcstartója",
+      "link": "https://nemzetisport.hu/atletika/2026/11/tovabbra-sem-versenyezhet-a-maratonfutas-vilagcsucstartoja",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/11/i7_gvlsjm0Xwv0lwZwxQE4I5RjW3QdMzeqw54WpegkI/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzI3ZTMwZmUyYjdkNDRkYzViYTAyOWI5NmNlZDU5NjA0.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Mon, 30 Nov 2026 16:44:38 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Borbély András Daryl Gurney-vel játszik a darts-vb első fordulójában",
+      "link": "https://nemzetisport.hu/egyeb-egyeni/2026/11/borbely-andras-daryl-gurney-vel-jatszik-a-darts-vb-elso-fordulojaban",
+      "categories": [
+        "darts"
+      ],
+      "image": "https://cdn.nemzetisport.hu/2026/11/xSts7CpQutIdfFn4KTIC7p0URAbT5qh9eKIEblk-OVc/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzNiMDA5NmQ5NGRjNTQ2MTA5MTg2ZmZiOTNiOTgwMjgy.webp"
+    },
+    {
+      "source": "NBAnews.hu",
+      "published": "Mon, 30 Nov 2026 17:03:32 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Dončić és Durant összecsapása az éjszakai NBA-program rangadója",
+      "link": "https://nbanews.hu/nba-program-houston-lakers-tv-elo/",
+      "categories": [
+        "nba"
+      ],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Mon, 30 Nov 2026 18:27:03 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Újabb abortuszbalhé Lengyelországban: az óvatos liberalizálást is megvétózta a jobboldali elnök",
+      "link": "https://444.hu/2026/11/30/ujabb-abortuszbalhe-lengyelorszagban-az-ovatos-liberalizalast-is-megvetozta-a-jobboldali-elnok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [
+        "foreign"
+      ],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Mon, 30 Nov 2026 18:08:27 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Az azbesztalap több mint háromnegyede bentragadt az államkincstárban, Szombathely is elbukta a támogatást",
+      "link": "https://444.hu/2026/11/30/az-azbesztalap-tobb-mint-haromnegyede-bennragadt-az-allamkincstarban-szombathely-is-elbukta-a-tamogatast?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Mon, 30 Nov 2026 18:03:11 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Hat év börtönt kapott a volt moldovai miniszterelnök, de az ítélethirdetés előtt elhagyta az országot",
+      "link": "https://444.hu/2026/11/30/hat-ev-bortont-kapott-a-volt-moldovai-miniszterelnok-de-az-itelethirdetes-elott-elhagyta-az-orszagot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Mon, 30 Nov 2026 18:00:22 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Borízű hang #296: Itt az igazi rendszerváltás: a miniszterelnök kézzel ért labdába! [rövid verzió]",
+      "link": "https://444.hu/2026/11/30/borizu-hang-296-itt-az-igazi-rendszervaltas-a-miniszterelnok-kezzel-ert-labdaba-rovid-verzio?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Mon, 30 Nov 2026 17:40:54 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Tompa Andrea: A cenzúra terén találkozott egymással a Ceaușescu- és az Orbán-rendszer",
+      "link": "https://444.hu/2026/11/30/tompa-andrea-a-cenzura-teren-talalkozott-egymassal-a-ceausescu-es-az-orban-rendszer?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [
+        "foreign"
+      ],
+      "image": ""
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Mon, 30 Nov 2026 18:18:00 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Áttörésre készültek az oroszok a fagyott talajon, de drónok és HIMARS-ok várhatták őket a frontvonalon",
+      "link": "https://www.portfolio.hu/global/20261130/attoresre-keszultek-az-oroszok-a-fagyott-talajon-de-dronok-es-himars-ok-varhattak-oket-a-frontvonalon-880248",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/o/r/o/orosz-ukran-haboru-oroszorszag-ukrajna-haboru-katona-helikopter-legiero-stock-523115.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Mon, 30 Nov 2026 18:03:00 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Kiszivárgott a dátum: sürgetővé vált az előrelépés a veszélyes övezetben",
+      "link": "https://www.portfolio.hu/global/20261130/kiszivargott-a-datum-surgetove-valt-az-elorelepes-a-veszelyes-ovezetben-880242",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-874126.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Mon, 30 Nov 2026 18:01:00 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Elhalasztja következő modellfejlesztését az Anthropic",
+      "link": "https://www.portfolio.hu/befektetes/20261130/elhalasztja-kovetkezo-modellfejleszteset-az-anthropic-880246",
+      "categories": [
+        "technology",
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/c/h/a/chatgpt-deepseek-generativ-mesterseges-intelligencia-mesterseges-intelligencia-ai-mobilalkalmaza-870812.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Mon, 30 Nov 2026 18:00:00 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Sorsfordító lehet az olaj- és gázársokk, véget érhet az energiapazarlás kora",
+      "link": "https://www.portfolio.hu/global/20261130/sorsfordito-lehet-az-olaj-es-gazarsokk-veget-erhet-az-energiapazarlas-kora-880104",
+      "categories": [
+        "environment",
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/o/l/a/olaj-499540.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Mon, 30 Nov 2026 17:53:00 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Ez itt a jövő: jöhet a hivatalos AI-ügyintézés Magyarországon",
+      "link": "https://www.portfolio.hu/gazdasag/20261130/ez-itt-a-jovo-johet-a-hivatalos-ai-ugyintezes-magyarorszagon-880240",
+      "categories": [
+        "technology"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/t/i/s/tisza-kormny-dp-digitlis-llampolgrsg-digitlis-llampolgrsg-program-digitalizci-874124.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Mon, 30 Nov 2026 17:47:00 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Elindult a dollár - Kezdhet aggódni a forint?",
+      "link": "https://www.portfolio.hu/deviza/20261130/elindult-a-dollar-kezdhet-aggodni-a-forint-880028",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/f/o/r/forint-erme-keszpenz-bankjegy-mnb-696139.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Mon, 30 Nov 2026 17:43:00 +0100",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Magyar Péter: \"Politikai megrendelésre figyeltek meg újságírókat és ellenzékieket az orbáni titkosszolgálatok\"",
+      "link": "https://www.portfolio.hu/gazdasag/20261130/magyar-peter-politikai-megrendelesre-figyeltek-meg-ujsagirokat-es-ellenzekieket-az-orbani-titkosszolgalatok-880238",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/d/s/z/dszzs20261130001-874122.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Mon, 30 Nov 2026 17:30:00 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Új részekkel indul a Kincsvadászok - Dr. Katona Szandra elárulta a műsor titkát",
+      "link": "https://www.origo.hu/teve/2026/11/kincsvadaszok-dr-katona-szandra-tv2",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/09/OdPmLPWWpcWqOmmXNUFCsg4bE_k4n038jldlU4sHKro/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wOS8xNi8zYWFjOTE2OTk1OGE5OTUxZWFlZWNiMzA1M2MxZjhkYzlmNGU2MzY1Y2I2MDg5ZmVlODRmMzY3MTNmODM4MWQ4.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Mon, 30 Nov 2026 17:18:07 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Lemondott a Debreceni Egyetem Klinikai Központjának elnöke, januártól új vezetőt keresnek",
+      "link": "https://www.origo.hu/itthon/2026/11/debreceni-egyetem-klinikai-kozpont-elnok-felmentes",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/11/okwA80g-79i4DeQy1JOVzV_gyCtjjSvHmBUfl8mBrCM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8zMC80MmUzNTMyMGM3NDZlZTAzODc5ZDg3ZmM0MGY0YWMwMGMzY2MzYTFjYjU4ODZmNzdlOWI3ZTY2M2JjNzdmNTI4.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Mon, 30 Nov 2026 17:15:00 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Váratlan békülés: Britney Spears a családjával töltötte a hálaadást",
+      "link": "https://www.origo.hu/teve/2026/11/britney-spears-a-csaladjaval-toltotte-a-halaadast",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/06/8c6PD2pPrI3av_3pDCBkFbJulxtzGnL2Nw3oXUhs2Lo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wNi8wMi82ZmUwYTJhOGM3Yzk0Y2Q4YWM1MTU5N2U1MDI5YzI0MWVkMDJhOTdmZWNmYTFhZDljMDhlNjM2YmEyMzIwMWNj.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Mon, 30 Nov 2026 17:00:25 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Videón, hogyan vert meg egy szlovák bokszolót a Fradi korábbi labdarúgója – galéria",
+      "link": "https://www.origo.hu/sport/sport-egyeni/2026/11/mate-janos-profi-boksz",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/11/DZFUuplTdxZ5SuqfhttEufQEcbODhxCoyDzZuAVoyuM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8zMC80NzliNzM5ODJlMzE0YTI3MzQ5NWE0ZjE0ZTljNmFkMGMyOTE0Yzc2ZDgzNWQ1OTcxZWIwZjhmZDhiNzliN2M2.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Mon, 30 Nov 2026 16:54:11 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "A kevesebb napsütés nem csak a hangulatunkra lehet hatással",
+      "link": "https://www.origo.hu/eletmod/2026/11/d-vitamin-napsutes-egeszseg-eletmod-sport",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/11/oDAWWF8Ixy61OkLU2As_HEBhFL4x_UpoF-YRGqJ3JBs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8zMC8wMjkyNmE3NWQyM2E3MzQ2NzZjNzEzY2Q3N2UzZjQ0NjNhMzVmZjcyZDAwNmUzNGMyNGI5MWFjNDAzYmQwMDY2.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Mon, 30 Nov 2026 16:45:00 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Botrány az Arsenal-City rangadón: kiderült, mit mondott Haaland a bírónak – videó",
+      "link": "https://www.origo.hu/sport/sport-futball/2026/11/arsenal-manchester-city-erling-haaland-jatekvezeto",
+      "categories": [
+        "arsenal"
+      ],
+      "image": "https://cdn.origo.hu/2026/10/6bIUUMR9JNLtPcTZVJidsWS0Oe65rJPJENltux7onk0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8xOS80OTcwMTExMDMzMDE4MWRjZTc0NzZjZjllNzg5YjczZDAxYTdhODg0MDIyOWRjZGU3MTBhZTgxY2JjNDgzMWRm.jpg"
+    },
+    {
+      "source": "A Hetedik Sor Közepe",
+      "published": "Mon, 30 Nov 2026 17:37:18 +0000",
+      "observed": "2026-11-30T18:39:12.741119+01:00",
+      "title": "Itt a Star Wars – Csillagvadász első előzetese, Ryan Gosling Han Solo szerepkörben",
+      "link": "https://hetediksor.hu/2026/11/30/itt-a-star-wars-csillagvadasz-elso-elozetese-ryan-gosling-han-solo-szerepkorben/",
+      "categories": [],
+      "image": ""
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
-  "lastRssCollection": "2026-11-30T17:39:49.761332+01:00"
+  "lastRssCollection": "2026-11-30T18:39:12.741119+01:00"
 }
