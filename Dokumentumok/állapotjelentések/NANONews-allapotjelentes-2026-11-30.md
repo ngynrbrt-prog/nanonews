@@ -1170,3 +1170,59 @@ A mérési időszak budapesti idő szerint 2026-11-30 16:08:45 és 2026-11-30 21
 Az RSS-adatok utolsó elérhető mentése 2026-11-30 20:41:04. Az ezután esetleg begyűjtött vagy elkészült, még nem rögzített adatok ismeretlenek. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 témába illő rekordnál fordult elő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/fbef93eeb6754fddfe9c2267f29f0445482b3b5e) · [Kiadás állapota](https://github.com/ngynrbrt-prog/nanonews/commit/fbef93eeb6754fddfe9c2267f29f0445482b3b5e)
 
 Mentés indítása budapesti idő szerint 2026-11-30 21:38:17.
+
+## 22:00
+
+Mérési időszak 2026-11-30 16:08:45–22:00, budapesti idő szerint. Mentés indítása 22:05:27. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/ad36b63582422cf6a266a37e54d091c9cc63b762) · [Hivatalos archívumjegyzék](https://github.com/ngynrbrt-prog/nanonews/blob/ad36b63582422cf6a266a37e54d091c9cc63b762/data/archive/index.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 17 | ismeretlen | ismeretlen | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+| HVG | 30 | ismeretlen | ismeretlen | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+| Nemzeti Sport | 19 | ismeretlen | 0 | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+| NBAnews.hu | 1 | ismeretlen | 0 | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+| Fűzővel kifelé! | 2 | ismeretlen | 0 | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+| 444.hu | 15 | ismeretlen | ismeretlen | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+| Portfolio.hu | 40 | ismeretlen | ismeretlen | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+| Origo.hu | 41 | ismeretlen | ismeretlen | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+| A Hetedik Sor Közepe | 1 | ismeretlen | 0 | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+| Összesen | 166 | ismeretlen | ismeretlen | 0 | 0 | 0 | 0 | ismeretlen | ismeretlen |
+
+Az archívumjegyzék rögzíti a délutáni hivatalos kiadás megjelenését. A GitHub az éles és az archivált cikkrekordokhoz üres tartalmat adott vissza, ezért az ismételt publikációk kizárása és az éles változatok ellenőrzése elmaradt. Az ellenőrzött RSS-mentésben nincs előkészített stílusváltozat. A kép oszlop nullái az ellenőrzött RSS-mentés állapotát mutatják. A mentett képek alkalmassága az ismétlésszűréstől függ.
+
+### A következő kiadás adatállapota
+
+A következő hivatalos kiadás tervezett időpontja **2026-12-01 05:00**. Az előzetes adatállapot szerint az utolsó RSS-gyűjtés **2026-11-30 21:24:14**, az RSS-forráscommit ideje **21:24:31**, a gyűjtés kora **35 perc 45 másodperc**. Az alkalmas cikkek száma az archív cikkrekordok hiánya miatt ismeretlen. A kiadásig frissebb mentés érkezhet.
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | ismeretlen |
+| Manchester City | ismeretlen |
+| Bayern München | ismeretlen |
+| Manchester United | ismeretlen |
+| Como | ismeretlen |
+| Premier League | ismeretlen |
+| Bajnokok ligája | ismeretlen |
+| F1 | ismeretlen |
+| NBA | ismeretlen |
+| NFL | ismeretlen |
+| Seattle Seahawks | ismeretlen |
+| Kerékpár | ismeretlen |
+| Darts | ismeretlen |
+| Sportgazdaság | ismeretlen |
+| Téli sportok | ismeretlen |
+| Környezetvédelem | ismeretlen |
+| Filmek | ismeretlen |
+| Ingatlan | ismeretlen |
+| Technológia / Fejlesztések | ismeretlen |
+| Tenisz | ismeretlen |
+| Belföldi parlament | ismeretlen |
+| Belföld | ismeretlen |
+| Külföld | ismeretlen |
+| Belföldi tőzsde | ismeretlen |
+| Külföldi tőzsde | ismeretlen |
+| Tőzsde | ismeretlen |
+
+**Összes egyedi besorolt cikk:** ismeretlen. Egy cikk több rovatban is szerepelhet.
