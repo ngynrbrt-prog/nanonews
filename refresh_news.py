@@ -785,7 +785,6 @@ def needs_style_refresh(story):
 
 previous={}
 previous_edition={}
-pending_current=[]
 current_archive_path=None
 try:
     if latest_official_path is not None:
@@ -795,29 +794,13 @@ try:
         issue_at=parse_published(previous_edition.get("updatedAt"))
         if issue_at:
             current_archive_path=Path("data/archive")/previous_edition.get("archiveFile", f"{issue_at:%Y-%m-%d-%H%M}.json")
-        # One-off editorial handoffs for specific editions.
-        slot_at=parse_published(previous_edition.get("scheduledAt")) or issue_at
-        skip_backfill = issue_at and (
-            issue_at.date().isoformat() == "2026-11-24"
-            or previous_edition.get("scheduledAt") == "2026-11-27T16:00:00+01:00"
-            or (slot_at.date().isoformat() == "2026-11-26" and previous_edition.get("issueNumber") == 1)
-        )
-        if skip_backfill:
-            print("Skipping style backfill for this issue to prepare the next edition.")
-        else:
-            for grouped_story in previous_edition.get("stories",[]):
-              for saved_story in all_story_records(grouped_story):
-                if saved_story.get("archiveDate"):continue
-                if needs_style_refresh(saved_story):
-                    pending_current.append(saved_story)
 except Exception:pass
 api_key=os.getenv("GEMINI_API_KEY","").strip()
 if post_publish:
-    if previous_edition.get("scheduledAt") != os.environ["NANONEWS_TARGET_EDITION"] or not pending_current:
-        Path(os.environ["NANONEWS_BACKFILL_DONE"]).touch()
-        raise SystemExit(0)
-    if not api_key:
-        raise SystemExit("GEMINI_API_KEY is missing for post-publication backfill.")
+    Path(os.environ["NANONEWS_BACKFILL_DONE"]).touch()
+    raise SystemExit(0)
+if force_backfill:
+    raise SystemExit(0)
 stories=[]
 due_slots = [
     (now.replace(hour=hour, minute=0, second=0, microsecond=0), number)
@@ -831,7 +814,7 @@ scheduled_at, scheduled_issue_number = due_slots[0] if publish_only else (None, 
 cutoff = scheduled_at if publish_only else now
 previous_cutoff = parse_published(previous_edition.get("contentCutoff")) or latest_official_at
 collect_new_edition=manual or publish_only
-prepare_in_background=bool(api_key) and background and not pending_current
+prepare_in_background=bool(api_key) and background
 next_issue = min(
     slot for day in (now, now + timedelta(days=1))
     for hour in ISSUE_HOURS
@@ -1059,7 +1042,7 @@ for key, record in list(inbox.items()):
         if len(preparations) == GEMINI_WORKERS:
             finish_preparation(*preparations.popleft())
         continue
-    elif not publish_only and api_key and not pending_current and article_text:
+    elif not publish_only and api_key and article_text:
         try:
             story["variants"]=gemini_rewrites(story,article_text,api_key,vivid_styles=vivid_styles)
         except Exception as exc:print(f"Rewrite unavailable {link}: {exc}")
@@ -1078,107 +1061,11 @@ if preparation_pool is not None:
 if not publish_only and not post_publish:
     save_inbox()
 
-def backfill_story(pending_story):
-    if (background or force_backfill) and time.monotonic() >= work_deadline:
-        return False
-    updated = False
-    current_variants=pending_story.setdefault("variants",{})
-    if (pending_story.get("summaryVersion")!=SUMMARY_VERSION or
-        not current_variants.get("original",{}).get("body")):
-        article_text,_,_=fetch_article(pending_story.get("url",""))
-        try:
-            generated=gemini_rewrites(pending_story,article_text,api_key,vivid_styles=edition_uses_vivid_styles(previous_edition))
-            pending_story["variants"]=generated
-            pending_story["summaryVersion"]=SUMMARY_VERSION
-            if article_text:
-                pending_story["contentBasis"]="article"
-                pending_story["sourceHash"]=hashlib.sha256(article_text.encode("utf-8")).hexdigest()
-            updated=True
-            print(f"Refreshed v2 summary and styles for {pending_story.get('url')}")
-        except Exception as exc:
-            print(f"Pending v2 summary unavailable {pending_story.get('url')}: {exc}")
-        return updated
-    current_tolkien=current_variants.setdefault("tolkien",{})
-    current_reito=current_variants.setdefault("reito",{})
-    article_text,_,_=fetch_article(pending_story.get("url",""))
-    needs_tolkien = not current_tolkien.get("title") or not current_tolkien.get("body")
-    needs_reito = not current_reito.get("title") or not current_reito.get("body")
-    if needs_tolkien and needs_reito:
-        try:
-            generated = gemini_rewrites(
-                pending_story, article_text, api_key,
-                vivid_styles=edition_uses_vivid_styles(previous_edition), styles_only=True,
-            )
-            for style, current in (("tolkien", current_tolkien), ("reito", current_reito)):
-                for field in ("title", "body"):
-                    if not current.get(field):
-                        current[field] = generated[style][field]
-            updated = True
-            if article_text:
-                pending_story["contentBasis"] = "article"
-                pending_story["sourceHash"] = hashlib.sha256(article_text.encode("utf-8")).hexdigest()
-        except Exception as exc:
-            print(f"Pending combined style rewrite unavailable {pending_story.get('url')}: {exc}")
-        return updated
-    if needs_tolkien:
-        try:
-            generated=gemini_tolkien_rewrite(pending_story,article_text,api_key,vivid_styles=edition_uses_vivid_styles(previous_edition))
-            if not current_tolkien.get("title"):current_tolkien["title"]=generated["title"]
-            if not current_tolkien.get("body"):current_tolkien["body"]=generated["body"]
-            updated=True
-            print(f"Completed missing Tolkien rewrite for {pending_story.get('url')}")
-        except Exception as exc:print(f"Pending Tolkien rewrite unavailable {pending_story.get('url')}: {exc}")
-    if not current_reito.get("title") or not current_reito.get("body"):
-        try:
-            generated=gemini_reito_rewrite(pending_story,article_text,api_key,vivid_styles=edition_uses_vivid_styles(previous_edition))
-            if not current_reito.get("title"):current_reito["title"]=generated["title"]
-            if not current_reito.get("body"):current_reito["body"]=generated["body"]
-            updated=True
-            print(f"Completed missing Rejto rewrite for {pending_story.get('url')}")
-        except Exception as exc:print(f"Pending Rejto rewrite unavailable {pending_story.get('url')}: {exc}")
-    if current_tolkien.get("title") and current_tolkien.get("body") and current_reito.get("title") and current_reito.get("body"):
-        if current_variants.get("original",{}).get("body"):
-            pending_story["summaryVersion"]=SUMMARY_VERSION
-        if article_text:
-            pending_story["contentBasis"]="article"
-            pending_story["sourceHash"]=hashlib.sha256(article_text.encode("utf-8")).hexdigest()
-    return updated
-
-
-def backfill_group(stories):
-    updated = False
-    for story in stories:
-        if backfill_story(story):
-            updated = True
-    return updated
-
-
-pending_updated = False
-if api_key and not publish_only and (not manual or pending_current) and pending_current:
-    stories_by_article = {}
-    for story in pending_current[:10]:
-        stories_by_article.setdefault(reference_key(story.get("url", "")), []).append(story)
-    with ThreadPoolExecutor(max_workers=GEMINI_WORKERS) as backfill_pool:
-        backfill_results = list(backfill_pool.map(backfill_group, stories_by_article.values()))
-    pending_updated = any(backfill_results)
-
-
 def sync_pending_archive():
-    if not (pending_updated or photo_updates) or not current_archive_path or not current_archive_path.exists():return
+    if not photo_updates or not current_archive_path or not current_archive_path.exists():return
     try:
         archived=json.loads(current_archive_path.read_text(encoding="utf-8"))
         archived_by_url={record.get("url"):record for item in archived.get("stories",[]) for record in all_story_records(item) if record.get("url")}
-        for pending_story in pending_current:
-            variants=pending_story.get("variants",{})
-            tolkien=variants.get("tolkien",{})
-            reito=variants.get("reito",{})
-            if not variants:continue
-            target=archived_by_url.get(pending_story.get("url"))
-            if target:
-                target["variants"]=pending_story["variants"]
-                target["summaryVersion"]=pending_story.get("summaryVersion",SUMMARY_VERSION)
-                if pending_story.get("contentBasis"):target["contentBasis"]=pending_story["contentBasis"]
-                if pending_story.get("sourceHash"):target["sourceHash"]=pending_story["sourceHash"]
         for url, photo in photo_updates.items():
             if url in archived_by_url:
                 archived_by_url[url]["commonsPhoto"] = photo
@@ -1186,13 +1073,13 @@ def sync_pending_archive():
     except Exception as exc:print(f"Could not sync pending summaries to current issue archive: {exc}")
 
 if not stories and not publish_only:
-    if not (pending_updated or photo_updates):
-        print("No new stories or missing Tolkien/Rejto rewrites; leaving the current edition and archive unchanged.")
+    if not photo_updates:
+        print("No new stories or Commons photo updates; leaving the current edition and archive unchanged.")
         raise SystemExit(0)
     if latest_official_path is not None:
         latest_official_path.write_text(json.dumps(previous_edition,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     sync_pending_archive()
-    print(f"Updated current issue: {len(pending_current)} style candidates, {len(photo_updates)} Commons image records saved.")
+    print(f"Updated current issue: {len(photo_updates)} Commons image records saved.")
     raise SystemExit(0)
 sync_pending_archive()
 stories.sort(key=lambda s:s["published"],reverse=True)

@@ -3,13 +3,12 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "Tesztfutás vagy a legfrissebb kiadás összefoglalóinak frissítése"
+        description: "Tesztfutás vagy a következő kiadás előkészítése"
         required: true
         type: choice
         options:
           - test
-          - reito-backfill
-          - style-refresh
+          - background
         default: test
   schedule:
     # Check styles every five minutes. The worker limits RSS collection to once per hour.

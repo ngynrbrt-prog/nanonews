@@ -97,30 +97,19 @@ A rovatok bővítésekor a rovat feliratát az index.html fájlban, a begyűjté
 
 ## 5. Kiadásrend és ütemezés
 
-A `.github/workflows/refresh.yml` óránként a :02, :07, :12, …, :57 percekre ütemezi az ellenőrzést. A GitHub Actions tényleges indítása késhet. A workflow egyszerre egy feldolgozást futtat. Egy elindult ütemezett futás 55 perces időablakban új feldolgozási kört indít, az előző kör kezdetéhez képest alaphelyzetben legalább öt perc elteltével. Ha az éles stíluspótlás haladt, maradt hiányos cikk, és a Gemini nem kért hosszabb várakozást, a mentés után azonnal indul a következő kör. Minden kör azonnal menti a módosult adatokat. A kézi indítás egy kört végez. A hivatalos kiadások az 05:00–05:59-es (/1) és a 16:00–16:59-es (/2) idősávban készülnek, Europe/Budapest szerint. Idősávonként legfeljebb egy hivatalos szám készül. Kézi futás a repó Actions → Refresh NANONews → Run workflow felületén indítható.
+A `.github/workflows/refresh.yml` óránként a :02, :07, :12, …, :57 percekre ütemezi az ellenőrzést. A GitHub Actions tényleges indítása késhet. A workflow egyszerre egy feldolgozást futtat. A háttérfutás a következő lapszám új cikkeinek leiratait készíti és menti. A hivatalos kiadások az 05:00–05:59-es (/1) és a 16:00–16:59-es (/2) idősávban készülnek, Europe/Budapest szerint. Idősávonként legfeljebb egy hivatalos szám készül. Kézi futás a repó Actions → Refresh NANONews → Run workflow felületén indítható.
 
 | Művelet | Ütemezés |
 |---|---|
 | RSS-lekérés mind a tíz forrásból | Óránként, az adott óra első elindult futásában. A kézi futás is ugyanazt az óránkénti korlátot követi |
-| Stílusátiratok előkészítése a következő kiadáshoz | Ötpercenként, egységesen minden forrásnál, ha az éles kiadás minden cikke teljes |
-| Hiányzó változatok pótlása az éles kiadásban | Ötpercenként, futásonként összesen legfeljebb tíz cikkhez |
+| Stílusátiratok előkészítése a következő kiadáshoz | Ötpercenként, egységesen minden forrásnál |
 | Hivatalos lapszám készítése | A reggeli vagy délutáni idősáv első megfelelő futásában |
 
 A rovatba nem sorolható RSS-rekordokat a frissítő legkésőbb a hétnapos határ utáni első sikeres mentéskor kiveszi a várólistából. A határt az észlelés és az elérhető publikációs idő közül a korábbitól számítja. Az új hivatalos lapszám miatti takarítás korábban is eltávolíthatja a rekordot. A Git előzményeiben a korábbi mentések megmaradnak.
 
 A rendszer az RSS-lekérés idejét és a begyűjtött cikkeket a `data/rss-pending.json` fájlban tárolja. A GitHub Actions az óra :02 percére ütemezi az első futást. Ha ez késik vagy kimarad, az adott óra első tényleges futása gyűjt. A stílusfeldolgozás a mentett cikkekből dolgozik az RSS-lekérések között is.
 
-Az éles kiadás feldolgozása akkor teljes, ha a kiadáshoz tartozó minden cikkhez rendelkezésre áll az aktuális verziójú Eredeti, Tolkien és Rejtő változat. Amíg van pótlásra váró cikk, a rendszer az éles kiadást dolgozza fel. A következő szám stílusgenerálása olyan futásban indulhat, amelynek kezdetén az éles kiadás már teljes. Ha közben elérkezik a hivatalos kiadás ideje, a rendszer a meglévő stílusokat és az elérhető kivonatokat használja a közzétételhez. Tesztkiadás esetén a feldolgozás alapja továbbra is a legfrissebb hivatalos kiadás.
-
-### Stílusváltozatok pótlása az éles kiadásban
-
-| A cikk állapota | Gemini-feldolgozás |
-|---|---|
-| Az Eredeti összefoglaló hiányzik vagy a generálási verzió elavult | Egy kérésben elkészül az Eredeti, a Tolkien és a Rejtő változat |
-| Az Eredeti naprakész, a Tolkien és a Rejtő is hiányos | Egy közös kérés pótolja a két stílust. A mentett Eredeti és a már kitöltött stílusmezők megmaradnak |
-| Csak az egyik stílus hiányos | A kérés a hiányos stílusra vonatkozik |
-
-A GitHub Actions ötpercenként ütemezi az ellenőrzést. Egy futás legfeljebb **tíz éles cikk** pótlását kísérli meg. A Gemini-kérések indítása között legalább egy másodperc telik el. A 429-es és 503-as válaszok után a várakozás fokozatosan nő, és a feldolgozó figyelembe veszi a Gemini által megadott Retry-After értéket. A következő lapszám háttér-előkészítése akkor indulhat, ha az éles kiadás minden cikkéhez rendelkezésre áll mindhárom aktuális változat.
+A stílusfeldolgozás a következő lapszámhoz kiválasztott új cikkek Eredeti, Tolkien és Rejtő változatait készíti. A már megjelent lapszám hiányos leiratai kikerültek a feldolgozási sorból. A hivatalos kiadás a határidőig elmentett változatokat és az elérhető kivonatokat használja.
 
 ### Óránkénti állapotjelentések
 
@@ -143,28 +132,14 @@ A főágon budapesti naponként egy UTF-8 Markdown-fájl készül a `Dokumentumo
 
 #### RSS-gyűjtés és a kiadások feldolgozási ciklusa
 
-Az óránkénti RSS-gyűjtés akkor is menti az új cikkeket a következő számhoz, amikor az ötpercenkénti feldolgozás még az éles kiadás stílusait pótolja. A következő szám átiratainak generálása az első olyan futásban indulhat, amelynek kezdetén az éles kiadás minden saját cikkéhez elkészült az aktuális Eredeti, Tolkien és Rejtő változat. Közzététel után az új lapszám lesz az éles kiadás, így a következő futás már annak készültségét ellenőrzi.
+Az óránkénti RSS-gyűjtés a következő lapszámhoz menti az új cikkeket. A stílusfeldolgozás a gyűjtőből dolgozik az RSS-lekérések között is.
 
 ```mermaid
 flowchart TD
-  run["Ötpercenkénti futás"] --> hourly{"Volt RSS-lekérés ebben az órában?"}
-  hourly -->|Nem| rss["RSS-lekérés és mentés a gyűjtőbe"]
-  hourly -->|Igen| issue
-  rss --> issue{"Esedékes hivatalos kiadás?"}
-  issue -->|Nem| complete{"Teljes az éles kiadás?"}
-  complete -->|Nem| backfill["Éles stílusok pótlása, legfeljebb tíz cikk"]
-  backfill -->|Mindkettő hiányos| combined["Közös Tolkien és Rejtő kérés"]
-  complete -->|Igen| prepare["A következő szám stílusainak előkészítése"]
-  backfill -->|Egyéb pótlás| saved["Elkészült változatok mentése"]
-  combined --> saved
-  prepare --> saved
-  saved --> run
-  issue -->|Igen| ready{"Teljes az éles kiadás?"}
-  ready -->|Igen| generate["Mentett átiratok átvétele és hiányzó stílusok készítése"]
-  ready -->|Nem| existing["Mentett átiratok és RSS-kivonatok használata, éles stílusok pótlása"]
-  generate --> publish["Az új lapszám lesz az éles kiadás"]
-  existing --> publish
-  publish --> run
+  collect["Óránkénti RSS-gyűjtés"] --> pending["Új cikkek mentése"]
+  pending --> prepare["A következő lapszám leiratainak készítése"]
+  prepare --> save["Elkészült változatok mentése"]
+  save --> publish["Közzététel a kiadás határidején"]
 ```
 
 #### Hasonló hírek, archív összekapcsolással
