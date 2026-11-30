@@ -1497,14 +1497,9 @@
           "contentBasis": "article",
           "sourceHash": "e3b5eb5c9508404fde147335c14ad93d4b6b5095acb9cd702eab32f9dd079bc3",
           "commonsPhoto": {
-            "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Public_basketball_court_in_Melbourne_VIC_Australia.jpg/960px-Public_basketball_court_in_Melbourne_VIC_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-            "page": "https://commons.wikimedia.org/wiki/File:Public_basketball_court_in_Melbourne_VIC_Australia.jpg",
-            "author": "KeepActive Australia from Melbourne, VIC, Australia",
-            "credit": "Own work",
-            "title": "Public basketball court in Melbourne VIC Australia.jpg",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "version": 4
+            "unavailable": true,
+            "version": 5,
+            "queryKey": "52d9c57c00a32479"
           },
           "variants": {
             "original": {
@@ -1613,8 +1608,15 @@
         }
       },
       "commonsPhoto": {
-        "unavailable": true,
-        "version": 4
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2025_Washington_Wizards_Media_Day_24.jpg/960px-2025_Washington_Wizards_Media_Day_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:2025_Washington_Wizards_Media_Day_24.jpg",
+        "author": "All-Pro Reels",
+        "credit": "https://www.flickr.com/photos/10457902@N08/54841313010/",
+        "title": "2025 Washington Wizards Media Day 24.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "8ddf40253a9ffcb8"
       }
     },
     {

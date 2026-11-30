@@ -1238,8 +1238,15 @@
       },
       "preparedVividStyles": true,
       "commonsPhoto": {
-        "unavailable": true,
-        "version": 4
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg/960px-Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg",
+        "author": "B. Molnár Béla",
+        "credit": "www.facebook.com/b.molnar.bela/photos",
+        "title": "Magyar Péter 2024. április-án.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "c77861cc6ba669fd"
       }
     },
     {
@@ -2406,11 +2413,57 @@
         "environment"
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/40341f22-7052-4816-a0e5-b3cb53725b13.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "HVG",
+        "title": "„A kihelyezett lom 63 százaléka nem lom” – miből lomiznak Budapest utcáin, és mi lesz a lomtalanítás jövője?",
+        "url": "https://hvg.hu/itthon/20261129_lomtalanitas-szemet-mohu-budapest",
+        "published": "Sun, 29 Nov 2026 19:30:14 Z",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/40341f22-7052-4816-a0e5-b3cb53725b13.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20261129_thuroczy-szabolcs-hvg-portre",
+          "https://hvg.hu/itthon/20261129_lomtalanitas-szemet-mohu-budapest",
+          "https://hvg.hu/vilag/20261130_spanyolorszag-elorehozott-parlamenti-valasztasok-neppart-jobboldali-gyozelem",
+          "https://hvg.hu/gazdasag/20261129_minimalber-garantalt-berminimum-emeles-karman-andras-penzugyminiszter",
+          "https://hvg.hu/360/20261129_le-pain-quotidien-budapest-belgium-franchise-kenyer",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/vilag/20261129_konzervativ-neppart-gyozelem-spanyolorszag-elorehozott-valasztas-kozvelemeny-kutatas",
+          "https://hvg.hu/360/20261129_pedro-sanchez-a-voros-orbantol-az-utolso-szocialista-mohikanig",
+          "https://hvg.hu/360/20261129_az-en-hetem-karafiath-orsolya",
+          "https://pulzus.hvg.hu/cimke/eletmod",
+          "https://pulzus.hvg.hu/pszichologia/20261129_alvas-szorongas-orthosomnia-okos-eszkozok",
+          "https://hvg.hu/itthon/20261129_megszolalt-a-15-eves-fiu-akinek-baratja-tiz-emeletet-zuhant",
+          "https://hvg.hu/kkv/20261129_kubatov-gabor-ferencvaros-sportallamtitkar-allami-tamogatas",
+          "https://hvg.hu/tudomany/20261129_nutricook-revolution-air-fryer-sutes-fozes-velemeny-teszt",
+          "https://hvg.hu/elet/20261129_mi-generalt-magyar-peter-csokjelenetre-orjongott-a-tomeg-krubi-mvm-dome-koncertjen",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "934ccb281e324644d327142b3d63dc4b364b69eec5d9a0cf5c43bebb764d4118",
+        "variants": {
+          "original": {
+            "body": "Budapesten az éves lomtalanítás során a kihelyezett hulladék 63 százaléka nem minősül lomnak, miközben sokan vadásznak értékes tárgyakra a kerületek utcáin. Ez a környezetvédelmi szempontból is jelentős gyakorlat határozza meg a kidobott bútorok és használati tárgyak sorsát az elszállított hulladék kezelésén keresztül. A videóriport azt is vizsgálja, hogy honnan ered ez a hagyomány, és mi történik az elszállított anyagokkal. A budapesti lomtalanítás rendszere ráadásul 2027-től megváltozhat."
+          },
+          "tolkien": {
+            "title": "A lomok rejtett birodalma és az eljövendő változás napja",
+            "body": "Budapest utcáin évente egyszer feltámad a régi hagyomány, amikor a kerületek útjait elárasztják a kidobott bútorok, a használati tárgyak és a szemét, miközben a kincsvadászok serege kutat a halmok között. A környezetet formáló lomtalanítás során a kihelyezett hulladék hatvanhárom százaléka nem is igazi lom, mégis ez a hatalmas tömeg határozza meg az elszállított anyagok sorsát. A videóriport krónikája felidézi e szokás gyökereit, és feltárja, mi történik a gyűjtőhelyekre kerülő maradványokkal. Az idő kereke azonban fordul, mert 2027-től átalakulhat a fővárosi lomtalanítás egész rendszere."
+          },
+          "reito": {
+            "title": "Hatvanhárom százaléknyi kincs a kerületek aszfaltján",
+            "body": "Budapest kerületeiben évi egyszeri alkalommal kötelezően elszabadul a káosz, amikor a kidobott bútorok, használati tárgyak és a szemét tengerében a kincsvadászok megkezdik a portyát. A környezetet alaposan átalakító lomtalanítás furcsa statisztikája szerint a kihelyezett holmik 63 százaléka köszönőviszonyban sincs a valódi lommal, mégis ez a vegyes felhozatal indul útnak az elszállítás során. A videóriportból nemcsak az derül ki, honnanfenékről ered ez a hagyomány és mi lesz a szemét sorsa, hanem az is, hogy 2027-től alaposan felkavarják a budapesti lomtalanítás állóvizét."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -4766,7 +4819,39 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261130/1796012889-temp-7a6ra6odapb65jpnlbn_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261130/1796012889-temp-7a6ra6odapb65jpnlbn_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Magyar Péter napirend előtti felszólalásával kezdődik a hétfői ülés",
+        "url": "https://telex.hu/belfold/2026/11/30/magyar-peter-miniszterelnok-napirend-elotti-felszolalasaval-kezdodik-a-hetfoi-ules",
+        "published": "Mon, 30 Nov 2026 05:30:24 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261130/1796012889-temp-7a6ra6odapb65jpnlbn_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/bakro-nagy-ferenc",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "143c0942769dc7853af361370b5be9aa8f3e1b2bbcf6f85e1f629cf0b917fb5f",
+        "variants": {
+          "original": {
+            "body": "Hétfőn 13 órakor Magyar Péter miniszterelnök napirend előtti felszólalásával veszi kezdetét az Országgyűlés ülésének második hete a parlamenti honlapon olvasható napirend szerint, ami közvetlenül érinti a belföldi parlament munkáját az azonnali kérdések órájával és a képviselői kérdésekkel együtt. Ezt követően másfél órán át kérdezhetik a kormány tagjait a képviselők, majd megtartják az azonnali kérdések és válaszok óráját. Az Országgyűlés múlt héten elfogadta többek között a politikusok vagyongyarapodási vizsgálatának szabályait rögzítő, Baka András köztársasági elnök által visszaküldött törvényt, valamint döntött a katáról, a családok adókedvezményeiről, a vagyonadóról, és kedden meg szerdán rendkívüli ülést tart a könyvpiacot, az utónévjegyzéket és a gyermekek iskolaérettségét érintő javaslatokról. A képviselők tárgyaltak a dohánykiskereskedelem koncessziójának megszüntetéséről, a Balaton közvetlen vízparti területeinek védelméről, a tudományos kutatóhálózatról, az Európai Ügyészséghez csatlakozásról, valamint az egészségügyi dolgozók új bértáblájáról is."
+          },
+          "tolkien": {
+            "title": "A Tanács csarnokának hívása és a törvények ezüstös mérlege",
+            "body": "Hétfőn tizenhárom órakor Magyar Péter miniszterelnök napirend előtti szavával nyitja meg kapuit az Országgyűlés ülésének második hete a parlamenti honlap krónikája szerint, megidézve a belföldi parlament politikai küzdőterének sorsfordító napjait. A főember beszéde után másfél órán át vihetik kérdéseik súlyos terhét a képviselők a kormány urai elé, hogy aztán az azonnali kérdések vihara söpsön végig a termen. Az elmúlt napok tanácskozásain a törvényhozás szikrázó kohójában formát öltött Baka András köztársasági elnök által visszaküldött, a vagyonok vizsgálatáról szóló törvény, és megpecsételődött a kata, a családok adói, valamint a vagyonadó sorsa is. A rendkívüli ülések napjain pedig könyvek, névjegyzékek és a gyermekek iskolaérettségének titkai vetnek árnyékot a padsorokra, miközben a Balaton partvidékének védelme és az egészségügyi dolgozók bértáblája is a nemzet mérlegére kerül."
+          },
+          "reito": {
+            "title": "Miniszterelnöki nyitány és adótörvények a belföldi parlament porondján",
+            "body": "Hétfőn pontban 13 órakor Magyar Péter miniszterelnök napirend előtti szólójával robban be az Országgyűlés ülésének második hete a parlamenti honlap menetrendje szerint, felrázva a belföldi parlament egész hétre szóló állóvizét. A felvezetés után a képviselők másfél órán át faggathatják a kormány tagjait, mielőtt még megkezdődne az azonnali kérdések és válaszok pörgős órája. A múlt heti ülésszak zakatolása nyomán változtatás nélkül átment Baka András köztársasági elnök által visszaküldött, vagyonvizsgálatról szóló törvény, de eldőlt a kata, az adójóváírás, a családok adókedvezményei és a vagyonadó sorsa is. Kedden és szerdán ráadásul rendkívüli műszakban tárgyalják a könyvpiacot, az utónévjegyzéket, a Balaton-part védelmét, az EU-s ügyészséget és az egészségügy új bértábláját."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -4777,7 +4862,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261125/1795619350-temp-je81ppun38qaaaclkid_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261125/1795619350-temp-je81ppun38qaaaclkid_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "A Roszatom a Paks II. beruházásról: Nem ildomos a gázló közepén lovakat váltani",
+        "url": "https://telex.hu/gazdasag/2026/11/30/roszatom-paks-ii-atomstroyexport-alekandr-merten",
+        "published": "Mon, 30 Nov 2026 04:46:01 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261125/1795619350-temp-je81ppun38qaaaclkid_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/csurgo-denes",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b2273d09f74edde3cc1b16f37e50dba38bbabf169a29dde9bbb17700a6e574f7",
+        "variants": {
+          "original": {
+            "body": "A Tisza-kormány által az áprilisi választások után bejelentett felülvizsgálat érinti a Paks II. Atomerőmű projektjét, amelyet Ságodi Attila vezetésével az év végéig vizsgálnak át, miközben az építkezés az 5. blokk területén vasbetonozási és betonöntési munkákkal folyamatosan zajlik. Alekszandr Merten, az Atomstroyexport JSC szenior alelnöke szerint a Roszatom nem lát jogalapot vagy gazdasági okot a 2014-es kormányközi megállapodáson alapuló projekt lemondására, és figyelmeztetett, hogy a beruházás leállítása esetén komoly kártérítést kellene fizetni, valamint több száz magyar vállalat szenvedne veszteséget."
+          },
+          "tolkien": {
+            "title": "A gázló áradásán túl: Harchangok Paks falainál",
+            "body": "A birodalom legfőbb tanácsa, az áprilisi viadalok után felvirradó Tisza-kormány Ságodi Attila vezetésével mély vizsgálatot indított a Paks II. Atomerőmű sorsa felől, amelynek végső ítéletét az esztendő végére ígérik, miközben az 5. blokk kőfalai között még zakatol az építkezés vasbeton szerszáma. Alekszandr Merten, az Atomstroyexport JSC fejedelmi követe hangoztatta, hogy az orosz kivitelező seregei hűen őrzik a 2014-es egyezmény esküjét, és az ősi orosz bölcsesség intése szerint – „nem ildomos a gázló közepén lovakat váltani” – óvnak mindenkit a vakmerő irányváltástól."
+          },
+          "reito": {
+            "title": "Nem ildomos a gázló közepén lovat cserélni, avagy mikor az atomcsata eléri a célegyenest",
+            "body": "Az áprilisi választások tüstént új szelet hoztak a paksi atomerőmű háza tájára, miután a Tisza-kormány bejelentette a Paks II. projekt átvilágítását, amelyet Ságodi Attila irányításával éppen az év végéig lapoznak át, miközben az 5. blokk gödrében még szorgosan öntik a betont. Alekszandr Merten, az Atomstroyexport JSC alelnöke egy régi orosz közmondással – miszerint nem ildomos a gázló közepén lovakat váltani – tette világossá, hogy a Roszatom semmi jogalapot nem lát a szerződés felbontására, és ha a magyar kabinet mégis megálljt parancsolna, azzal nemcsak a fővállalkozónak járó vaskos kártérítést gombolnának le az országról, hanem több száz magyar vállalatot is nyakig merítenének a veszteségbe."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -4790,7 +4906,62 @@
         "belfold",
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f3a73fec-15c9-4af5-8941-5c585d633139.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f3a73fec-15c9-4af5-8941-5c585d633139.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A konzervatív Néppárt nyerte az előrehozott parlamenti választásokat Spanyolországban",
+        "url": "https://hvg.hu/vilag/20261130_spanyolorszag-elorehozott-parlamenti-valasztasok-neppart-jobboldali-gyozelem",
+        "published": "Mon, 30 Nov 2026 04:24:47 Z",
+        "categories": [
+          "parliament",
+          "belfold",
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f3a73fec-15c9-4af5-8941-5c585d633139.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/vilag/20261129_konzervativ-neppart-gyozelem-spanyolorszag-elorehozott-valasztas-kozvelemeny-kutatas",
+          "https://hvg.hu/360/20261128_hvg-spanyol-valasztas-kormanyvaltas-pedro-sanchez-psoe-pp-vox-inflacio-korrupcio",
+          "https://www.facebook.com/peter.magyar.102/posts/pfbid02EoWqJwruDfkF6iRQCfWdcBJYXR9dHZwYca8y2hMxxQrkQv9rvqt76V26sXUdfFyul",
+          "https://hvg.hu/360/20261129_pedro-sanchez-a-voros-orbantol-az-utolso-szocialista-mohikanig",
+          "https://hvg.hu/360/20261129_thuroczy-szabolcs-hvg-portre",
+          "https://hvg.hu/itthon/20261129_lomtalanitas-szemet-mohu-budapest",
+          "https://hvg.hu/vilag/20261130_spanyolorszag-elorehozott-parlamenti-valasztasok-neppart-jobboldali-gyozelem",
+          "https://hvg.hu/gazdasag/20261129_minimalber-garantalt-berminimum-emeles-karman-andras-penzugyminiszter",
+          "https://hvg.hu/360/20261129_le-pain-quotidien-budapest-belgium-franchise-kenyer",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/360/20261129_az-en-hetem-karafiath-orsolya",
+          "https://pulzus.hvg.hu/cimke/eletmod",
+          "https://pulzus.hvg.hu/pszichologia/20261129_alvas-szorongas-orthosomnia-okos-eszkozok",
+          "https://hvg.hu/itthon/20261129_megszolalt-a-15-eves-fiu-akinek-baratja-tiz-emeletet-zuhant",
+          "https://hvg.hu/kkv/20261129_kubatov-gabor-ferencvaros-sportallamtitkar-allami-tamogatas",
+          "https://hvg.hu/tudomany/20261129_nutricook-revolution-air-fryer-sutes-fozes-velemeny-teszt",
+          "https://hvg.hu/elet/20261129_mi-generalt-magyar-peter-csokjelenetre-orjongott-a-tomeg-krubi-mvm-dome-koncertjen",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "85dd9ecd95d4f194cbe37c545770d7a96ad31cc280e87e9c31483283e8644d2b",
+        "variants": {
+          "original": {
+            "body": "A spanyolországi előrehozott parlamenti választásokon a konzervatív Néppárt (PP) nyert a voksok 85 százalékos feldolgozottságánál, míg a felsőházban 126 mandátumot szerzett. A voksok 32,4 százalékával a PP 133 mandátumot kapott az alsóházban, a szocialista PSOE 117 helyet értek el, a Vox pedig 51 mandátumot szerzett, a részvételi arány pedig 79,6 százalékos volt. A jobboldali pártok többségbe kerültek az új törvényhozásban, így a PP és a Vox képes lehet kormányt alakítani. Az alakuló ülését várhatóan december 23-án tartó új parlamentben a belföldi parlamentek mellett a nemzetközi és külföldi figyelmet is vonzó folyamatok zajlanak, miközben a magyar belföldi közéletből Magyar Péter is gratulált a győzelemhez."
+          },
+          "tolkien": {
+            "title": "A Korona Árnyéka és a Jobboldal Vasökle",
+            "body": "A spanyol birodalom földjén a konzervatív Néppárt (PP) aratott diadalt a voksok 85 százalékos feldolgozottságánál, magam mögött hagyva a régi idők törvényeit, míg a szent tanács felsőházában 126 helyet ragadott magához. Az alsóház sötét csarnokaiban a PP 133 mandátumot szerzett a nép 32,4 százalékos akaratából, míg a szocialista PSOE 117 lángot őrző helyet kapott, és a Vox 51 fegyverest küldhet a sorok közé a 79,6 százalékos, viharos részvétel dicsőségére. A jobboldal seregei egybefonódva birtokba veszik a törvényhozást, hogy december 23-án megtartsák hatalmas gyűlésüket, miközben a belföldi törvények és a messzi magyar belföldi határokontúrok is figyelik e sorsfordító napokat, ahol a külföld birodalmainak tekintete szegeződik a trónra."
+          },
+          "reito": {
+            "title": "Ahol a szocialisták lecsúsznak a spanyol paelláról, a jobboldal meg terít",
+            "body": "Spanyolországban a konzervatív Néppárt (PP) söprött be mindent a voksok 85 százalékos feldolgozottságánál, a felsőházban pedig 126 mandátummal vigyoroghatnak a trónról. Az alsóházban 32,4 százalékkal 133 mandátumot hoztak konyhára, míg a szocialista PSOE 117 hellyel, a Vox pedig 51 képviselővel száll be a buliba a 79,6 százalékos részvételi adatok mellett. A jobboldali tömb ezzel a zsebében várhatja a december 23-ra ígért parlamenti cirkuszt, ahol a belföldi parlament falai között dől el a jövő, miközben a hazai belföldi fronton Magyar Péter is gyorsan leporolta a gratulációit a külföld nagy örömére."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -4802,7 +4973,61 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/560ac6a3-beec-41a9-bd53-c8f6afaa9af1.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/560ac6a3-beec-41a9-bd53-c8f6afaa9af1.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Osztrák gazdasági delegáció érkezik Magyarországra, Rétvári lett a KDNP elnöke – Newscast",
+        "url": "https://hvg.hu/itthon/20261130_osztrak-gazdasagi-delegacio-erkezik-magyarorszagra-retvari-lett-a-kdnp-elnoke-newscast",
+        "published": "Mon, 30 Nov 2026 04:00:00 Z",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/560ac6a3-beec-41a9-bd53-c8f6afaa9af1.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://soundcloud.com/hvgonline",
+          "https://soundcloud.com/hvgonline/osztr-k-gazdas-gi-deleg-ci-1/s-caF2opg2ACT",
+          "https://hvg.hu/360/20261129_thuroczy-szabolcs-hvg-portre",
+          "https://hvg.hu/itthon/20261129_lomtalanitas-szemet-mohu-budapest",
+          "https://hvg.hu/vilag/20261130_spanyolorszag-elorehozott-parlamenti-valasztasok-neppart-jobboldali-gyozelem",
+          "https://hvg.hu/gazdasag/20261129_minimalber-garantalt-berminimum-emeles-karman-andras-penzugyminiszter",
+          "https://hvg.hu/360/20261129_le-pain-quotidien-budapest-belgium-franchise-kenyer",
+          "https://hvg.hu/360/20261129_hvg-riemann-sejtes-bizonyitasa-anthropic-ai-levent-alpoge",
+          "https://hvg.hu/360/20261129_7-tipp-ettermek-koho-roots-kandallo-huszar-verjus-hangar-getto-gulyas",
+          "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
+          "https://hvg.hu/360/20261129_202648-soft-saving-z-generacio-sporolas-helyett-fire-mozgalom-steigervald-krisztian",
+          "https://hvg.hu/vilag/20261129_konzervativ-neppart-gyozelem-spanyolorszag-elorehozott-valasztas-kozvelemeny-kutatas",
+          "https://hvg.hu/360/20261129_pedro-sanchez-a-voros-orbantol-az-utolso-szocialista-mohikanig",
+          "https://hvg.hu/360/20261129_az-en-hetem-karafiath-orsolya",
+          "https://pulzus.hvg.hu/cimke/eletmod",
+          "https://pulzus.hvg.hu/pszichologia/20261129_alvas-szorongas-orthosomnia-okos-eszkozok",
+          "https://hvg.hu/itthon/20261129_megszolalt-a-15-eves-fiu-akinek-baratja-tiz-emeletet-zuhant",
+          "https://hvg.hu/kkv/20261129_kubatov-gabor-ferencvaros-sportallamtitkar-allami-tamogatas",
+          "https://hvg.hu/tudomany/20261129_nutricook-revolution-air-fryer-sutes-fozes-velemeny-teszt",
+          "https://hvg.hu/elet/20261129_mi-generalt-magyar-peter-csokjelenetre-orjongott-a-tomeg-krubi-mvm-dome-koncertjen",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a3b19920ce1a0a54ecb54541f673d9c9b67e6b1bfdaddc8390fd4522188cd715",
+        "variants": {
+          "original": {
+            "body": "Az osztrák gazdasági miniszter december 1-jén 26 osztrák vállalat képviselőjével Magyarországra látogat, ami közvetlenül érinti az osztrák gazdasági delegáció magyarországi látogatását és a parlamenten belüli aktuális gazdasági, valamint közéleti eseményeket. A látogatás és a belföldi parlamentet is érintő események nyomán újabb gazdasági és politikai folyamatok indulnak el. A rendkívüli EU-csúcson nem sikerült előrelépést elérni a 2028–2034 közötti uniós költségvetésről szóló tárgyalásokon, miközben a Moody's után az S&P is pozitívan értékelte a Tisza-kormány gazdaságpolitikáját. Szombaton Rétvári Bencét választották meg a KDNP elnökévé, elkészült a közmédia auditja jelentős gazdálkodási visszásságokkal, és gyökeres fordulat állhat be Spanyolországban."
+          },
+          "tolkien": {
+            "title": "A bécsi küldöttek és a kereszténydemokrata trónfosztás napja",
+            "body": "Az osztrák gazdasági miniszter december 1-jén 26 osztrák vállalat képviselőjével Magyarországra látogat, magával hozva a birodalmi kereskedelem szelét a hazai tájakra és a belföldi parlamenti egyeztetések csarnokaiba. E vándorlás nyomán új szövetségek árnyéka vetül a gazdaság rögös útjára, míg a politikai várak belső bástyáin is átrendeződések szele fúj. A rendkívüli EU-csúcson elakadtak a 2028–2034 közötti uniós költségvetés hajói, de a Moody's után az S&P is aranyszínű pecséttel dicsérte a Tisza-kormány gazdaságpolitikáját. Szombaton Rétvári Bence lépett a KDNP élére, mint új vezér a tanácsban, miközben a közmédia auditja sötét gazdálkodási sebeket tárt fel, és Spanyolország földjén is gyökeres sorsfordulat közeleg."
+          },
+          "reito": {
+            "title": "Osztrák roham és elnöki trónfoglalás a magyar fronton",
+            "body": "Az osztrák gazdasági miniszter december 1-jén 26 osztrák vállalat képviselőjével Magyarországra látogat, ami alaposan felkavarja a belföldi parlament és a hazai gazdasági élet állóvizét. A küldöttség érkezése azonnal munkára fogja a döntéshozókat, mielőtt még bárki kifújhatná magát a pénzügyi frontvonalon. A rendkívüli EU-csúcson parkolópályára került a 2028–2034 közötti uniós költségvetés, ellenben a Moody's után az S&P is pacsit adott a Tisza-kormány gazdaságpolitikájának. Közben szombaton Rétvári Bence lett a KDNP elnöke, a közmédia auditja kimutatta a gazdálkodási turpisságokat, és Spanyolországban is komoly fordulat lóg a levegőben."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -4822,7 +5047,40 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/11/mv6XBoS1K9sEo4nxryNEGBa4xPVOV4b1E_ms9dj_Vmg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNy81YjZkODIwNTkzYzFkY2VkMGZkYjdlMjQxMWMxNzNhMTBkOWUyZTFiZmQxZGQ0NTBhY2ZlNmYxZDViOGUyODkx.jpg"
+      "image": "https://cdn.origo.hu/2026/11/mv6XBoS1K9sEo4nxryNEGBa4xPVOV4b1E_ms9dj_Vmg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNy81YjZkODIwNTkzYzFkY2VkMGZkYjdlMjQxMWMxNzNhMTBkOWUyZTFiZmQxZGQ0NTBhY2ZlNmYxZDViOGUyODkx.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "A fodrásztól a bevásárlókosárig: így érintheti a magyarokat a Tisza adócsomagja",
+        "url": "https://www.origo.hu/belpol/2026/11/tiszas-adocsomag-kormany-szakerto-vallalkozas-adoteher",
+        "published": "Mon, 30 Nov 2026 04:30:00 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/11/mv6XBoS1K9sEo4nxryNEGBa4xPVOV4b1E_ms9dj_Vmg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNy81YjZkODIwNTkzYzFkY2VkMGZkYjdlMjQxMWMxNzNhMTBkOWUyZTFiZmQxZGQ0NTBhY2ZlNmYxZDViOGUyODkx.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/adocsomag",
+          "https://www.origo.hu/belpol/2026/11/autos-tisza-kormany-ket-uj-energiaado-fogyaszto",
+          "https://www.origo.hu/belpol/2026/11/arresstop-multi-tisza-kormany-boka-janos",
+          "https://www.origo.hu/gazdasag/2026/11/vagyonado-mnksz-allamfo"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "49be106ee37780ee4c128aec85b79900fc506c6a889d4bd02eb95bf92b8ba794",
+        "variants": {
+          "original": {
+            "body": "Az Országgyűlés november 24-én elfogadott egy 26 adóemeléssel és új adónemmel járó csomagot, amely a hazai vállalkozásokat, a katás egyéni vállalkozókat, a lakossági vásárlókat és a családokat is érinti. A változások következtében megemelkednek a vállalkozási és vagyoni terhek, átalakul a katások adózása, szűkülnek a kétgyermekes édesanyák szja-kedvezményei, és kivezetik az árrésstopot. Ezek a gazdaságpolitikai intézkedések a költségvetési egyensúly javítását és a többletbevételek teremtését célozzák, miközben áremelkedéseket, valamint a fogyasztói és vállalkozói terhek növekedését eredményezhetik."
+          },
+          "tolkien": {
+            "title": "Így hullott a dér a csupasz mezőkre: adóterhek és új törvények az ország útjain",
+            "body": "A november huszonnegyedikei napon az Országgyűlés tanácstermében huszonhat adóemelés és új törvény pecsétje sújtotta a magyar föld népét, közvetlenül érintve a vállalkozások gazdáit, a katás iparosokat, a családokat és a vásárlókat. Az adók fegyvere nehezedik a vállakozások kincstárára, miközben a mesterek és a mindennapi kenyérért küzdők vállát új terhek nyomják, a családi tűzhelyek melegét pedig szigorúbb szabályok hűtik. E változások sötét árnyként vetülnek a jövőre, felemésztve a megtakarításokat, és nehéz esztendőket hozva a lakosság és a cégek számára."
+          },
+          "reito": {
+            "title": "Ahol a fodrász, a boltos és a kisvállalkozó is összefut a pénztárnál: így csap le a tiszás adócsomag",
+            "body": "November 24-én az Országgyűlés egy huszonhat pontos adócsomaggal ajándékozta meg a magyar gazdaságot, amely alaposan átrendezi a vállalkozások, a katás mesteremberek, a vásárlók és a családok életét. A vállalkozók a vagyonukból fizethetnek, a katások havi adója duplájára ugrik, a negyven év feletti kétgyermekes édesanyák pedig búcsút inthetnek a teljes szja-mentességnek. Az árrésstop kivezetése és az adóemelések nyomán a mindennapi bevásárlás és a szolgáltatások is megdrágulnak, miközben a költségvetés üres kasszái újabb bevételekhez jutnak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
