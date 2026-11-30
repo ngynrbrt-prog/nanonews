@@ -1085,7 +1085,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "6455d9144b0eedc2"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1167,7 +1172,8 @@
       "preparedVividStyles": true,
       "commonsPhoto": {
         "unavailable": true,
-        "version": 4
+        "version": 5,
+        "queryKey": "b5abe0c56a51002b"
       }
     },
     {
@@ -2164,7 +2170,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "b5abe0c56a51002b"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3191,7 +3202,39 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261130/1795993498-temp-6tcsf3lqbumn5ofmlma_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261130/1795993498-temp-6tcsf3lqbumn5ofmlma_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Spanyol választás: a néppárt nyert, a szélsőjobboldali Vox-szal kormányozhatnak, Sánchez elismerte a vereséget",
+        "url": "https://telex.hu/kulfold/2026/11/29/spanyolorszag-elorehozott-valasztas-eredmenyek-sanchez-feijoo-abascal-szocialistak-neppart-vox",
+        "published": "Sun, 29 Nov 2026 20:58:42 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261130/1795993498-temp-6tcsf3lqbumn5ofmlma_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/szanto-nagy-balint",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0fdd2faa5a6d5f33ec0c600d180597ec24130bda3ce48389fef6b0a05bc94aca",
+        "variants": {
+          "original": {
+            "body": "A spanyol előrehozott választáson a konzervatív Néppárt (PP) szerezte a legtöbb mandátumot Alberto Núñez Feijóo vezetésével, és a szocialista miniszterelnök, Pedro Sánchez elismerte a vereségét. A kormányzáshoz a néppártnak szüksége lesz a szélsőjobboldali Vox támogatására, mivel önállóan nem érték el az abszolút többséghez szükséges 176 mandátumot. A képviselőház 350 helyéből a néppárt 132-t, a Vox 52-t szerzett meg, így a jobboldali erőknek összesen 184 mandátumuk van, míg a szocialisták 116 helyet kaptak. A szűk két hónapos kampányt és a rekordmagas, 79,57 százalékos részvételt hozó választást Pedro Sánchez az országot érintő lakhatási válság és a szeptemberi kilakoltatások miatt kialakult elégedetlenség nyomán hozta előre."
+          },
+          "tolkien": {
+            "title": "A Korona árnyéka és a Néppárt diadala",
+            "body": "A spanyol előrehozott választások viharában a konzervatív Néppárt (PP) szerezte a legtöbb mandátumot Alberto Núñez Feijóo vezetésével, míg a birodalmat nyolc évig irányító szocialista miniszterelnök, Pedro Sánchez elismerte vereségét. A trón birtoklásához és a kormányzáshoz azonban a néppártnak egyesítenie kell erejét a szélsőjobboldali Vox seregével, mert a 350 fős képviselőházból a néppárt 132, a Vox pedig 52 helyet mondhat magáénak, összesen 184 mandátumot formálva. A történelem könyvébe illő, 79,57 százalékos népi részvételt hozó ütközetet a lakhatási válság tüzei és a nép haragja lobbantotta fel, elsöpörve a régi hatalmat."
+          },
+          "reito": {
+            "title": "Választási póker Madridban: Sánchez bedobja a törölközőt",
+            "body": "A spanyol előrehozott választáson a konzervatív Néppárt (PP) vitte el a pálmát Alberto Núñez Feijóo vezetésével, mire a nyolc éve hatalmon lévő szocialista miniszterelnök, Pedro Sánchez sportszerűen elismerte a vereségét. A kormányzáshoz mondjuk zenebona is jár, hiszen a többséghez a néppártnak muszáj kezet nyújtania a szélsőjobboldali Voxnak: a 350 fős parlamentben a PP 132, a Vox 52 mandátumot zsebelt be, így a jobboldali duó 184 hellyel vigasztalódhat a szocialisták 116 helyével szemben. A rekordot döntő, 79,57 százalékos választói kedvet az elszabadult lakásbérek és a tüntetések robbantották ki, miután Sánchez miniszterelnök az elégedetlenség hullámán előrehozta a menetet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -4387,7 +4430,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "6455d9144b0eedc2"
+      }
     },
     {
       "source": "Nemzeti Sport",
