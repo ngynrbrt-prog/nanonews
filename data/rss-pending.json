@@ -211,15 +211,15 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/cff6c218-8891-4dab-803f-167f6c830378.png",
       "commonsPhoto": {
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg/960px-Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg",
-        "author": "B. Molnár Béla",
-        "credit": "www.facebook.com/b.molnar.bela/photos",
-        "title": "Magyar Péter 2024. április-án.jpg",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Peter-Magyar-Budapest-15-03-2026.jpg/960px-Peter-Magyar-Budapest-15-03-2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Peter-Magyar-Budapest-15-03-2026.jpg",
+        "author": "Norbert Banhalmi",
+        "credit": "Own work",
+        "title": "Peter-Magyar-Budapest-15-03-2026.jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "version": 5,
-        "queryKey": "a0f748bd974d94a7"
+        "queryKey": "3b6716d2cbbdf170"
       },
       "prepared": {
         "source": "HVG",
@@ -5283,7 +5283,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -5476,7 +5481,80 @@
         "world-market",
         "foreign"
       ],
-      "image": "https://cdn.portfolio.hu/articles/images-xl/t/e/s/tesla-492814.jpg"
+      "image": "https://cdn.portfolio.hu/articles/images-xl/t/e/s/tesla-492814.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Küszöbön áll a Musk-birodalom nagy egyesülése, emelkedik a Tesla árfolyama",
+        "url": "https://www.portfolio.hu/befektetes/20261130/kuszobon-all-a-musk-birodalom-nagy-egyesulese-emelkedik-a-tesla-arfolyama-880274",
+        "published": "Mon, 30 Nov 2026 20:58:00 +0100",
+        "categories": [
+          "world-market",
+          "foreign"
+        ],
+        "image": "https://cdn.portfolio.hu/articles/images-xl/t/e/s/tesla-492814.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near",
+          "https://www.portfolio.hu/befektetes/20261130/70-szazalekos-diszkont-kiugro-novekedesi-lehetoseg-4-reszveny-amely-nagyot-szolhat-2027-ben-880168",
+          "https://www.portfolio.hu/befektetes/20261130/tortenelmi-megallapodast-kotott-a-techorias-fontos-fordulat-jon-a-mobilokon-880252",
+          "https://www.portfolio.hu/befektetes/20261130/elhalasztja-kovetkezo-modellfejleszteset-az-anthropic-880246",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/tesla",
+          "https://www.portfolio.hu/cimke/részvény",
+          "https://www.portfolio.hu/cimke/fúzió",
+          "https://www.portfolio.hu/cimke/felvásárlás",
+          "https://www.portfolio.hu/cimke/elon musk",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/spacex",
+          "https://www.portfolio.hu/cimke/összeolvadás",
+          "https://www.portfolio.hu/cimke/önvezető technológia",
+          "https://www.portfolio.hu/cimke/űripar",
+          "https://www.portfolio.hu/gazdasag/20261130/eleg-volt-a-vasuti-tamadasokbol-drasztikus-lepest-jelentett-be-a-miniszter-magyarorszagon-880284",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261130/kiderult-mit-varnak-a-befektetok-a-spanyol-valasztasok-utan-880282",
+          "https://www.portfolio.hu/gazdasag/20261130/rendkivuli-figyelmeztetest-adott-ki-az-egyesult-allamok-trump-targyalasa-utan-ujabb-korlatozasokat-leptetett-eletbe-az-azsiai-nagyhatalom-880278",
+          "https://www.portfolio.hu/ingatlan/20261130/azbesztszennyezes-a-palyazok-harmada-kapott-tamogatast-az-azbesztmentesitesre-880280",
+          "https://www.portfolio.hu/ingatlan",
+          "https://www.portfolio.hu/gazdasag/20261130/nyilvanossa-valtak-a-magyar-korhazi-fertozesek-adatai-elerheto-a-legfrissebb-adatbazis-880270",
+          "https://www.portfolio.hu/befektetes/20261130/kuszobon-all-a-musk-birodalom-nagy-egyesulese-emelkedik-a-tesla-arfolyama-880274",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/gazdasag/20261130/szinte-lehetetlen-indulni-a-mav-egyes-beszerzesein-esetenkent-mar-a-kiiraskor-lejarnak-fontos-hataridok-880268",
+          "https://www.portfolio.hu/gazdasag/20261130/megjelent-a-vagyonado-torveny-eldolt-mikortol-es-mennyit-kell-fizetni-879986",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/uzlet/20261130/kitartott-a-tech-rali-amerikaban-emelkedessel-zartak-a-vezeto-indexek-880010",
+          "https://www.portfolio.hu/deviza/20261130/elindult-a-dollar-megis-erosodik-a-forint-880028",
+          "https://www.portfolio.hu/gazdasag/20261130/tisza-kormany-jon-a-vagyonado-magyarorszagon-magyar-peter-erzelmes-beszedet-mondott-a-parlamentben-880018",
+          "https://www.portfolio.hu/gazdasag/20261130/meglepte-a-cseret-a-szechenyi-kartya-szervezete-toth-robert-az-uj-kavosz-vezer-880272",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261130/mar-latszik-milyen-eve-lehet-a-forintnak-2027-ben-ez-lehet-az-arfolyam-kulcsa-880212",
+          "https://www.portfolio.hu/podcast/20261130/rohamtempoban-telitodik-a-magyar-akkumulatorpiac-mar-nem-az-embereken-mulik-ki-profital-belole-880082",
+          "https://www.portfolio.hu/podcast/20261130/az-igeret-foldje-nemi-labjegyzettel-a-szingapuri-gazdasagi-es-politikai-modell-egy-bennfentes-szemevel-873870",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "cdfffb9d21e626f6be1e79498ae67149f232c89fdf483d3cba19d982271e364c",
+        "variants": {
+          "original": {
+            "body": "A Tesla és a SpaceX részvényei emelkedtek a New York-i kereskedésben a fúziós hírek hatására, miközben a két vállalat kijelölt bizottságai a részvénycsere-arányokon dolgoznak. A Tesla részvényeseinek legalább 20 százalékos prémiumra lesz szükségük a tranzakció támogatásához, ami a pénteki 400 dolláros záróárfolyamból kiindulva 480 dolláros ajánlati árat jelentene, de szakértők 475 és 500 dollár közötti szinteket is említenek. Az egyesülés mindkét vállalat pozícióját erősítheti a mesterséges intelligencia terén a külföldi tőzsdéken, kompenzálva a Tesla-részvényeseket a papírok értékeltsége és a szavazati jogok hígulása miatt. A külföldön működő űripari és AI-vállalatként operáló SpaceX ügyletét azonban óvatosság is kíséri, mivel Stuart Pearson szerint az autógyártó fundamentális értéke mindössze 180 dollár, és a piac a kockázatokat alulbecsüli."
+          },
+          "tolkien": {
+            "title": "A Musk-birodalom fúziójának hajnala a tőzsdék csarnokában",
+            "body": "A Tesla és a SpaceX egyesülésének hírétől felzúdulva a Tesla papírai 4,3 százalékos magasságba szöktek a New York-i kereskedésben, míg a SpaceX részvényei 2,7 százalékkal drágultak a külföldi tőzsdék birodalmában. A felek kijelölt bizottságai már a titkos arányokon munkálkodnak, ám a Tesla uraiként elégedett részvényeseknek legalább 20 százalékos prémium – a pénteki 400 dolláros aranytallér-alapból számítva 480 dolláros ajánlat – szükségeltetik a szövetség megkötéséhez. Az űrbeli birodalom és az AI hatalmas csarnokában feszülő erők viadalában Dan Ives 475 és 500 dollár közötti árat vizionál e frigyért, míg Stuart Pearson kárhoztatja a vakmerő túlfizetést, mert a Tesla mélyben rejlő valós értékét szerinte csupán 180 dollár méri. Ez a fúzió pecsételi meg a mesterséges intelligenciaért folyó külföldi harcokat, ahol a szavazati jogok hígulása árán kovácsolódik össze a jövő birodalma."
+          },
+          "reito": {
+            "title": "Csillagászati árak és földi számok: így készül a Musk-birodalom fúziója",
+            "body": "A Tesla papírai 4,3 százalékos puskalövéssel robbantak be a New York-i tőzsdére, míg a SpaceX részvényei is magabiztos, 2,7 százalékos drágulással ünnepelték a cégbirodalom készülő egyesülését a külföldi parketten. A tárgyalószobákban buzgón dolgozó bizottságok azon agyalnak, hogyan nyomják át a deal-t a Tesla-részvényeseken, akik a pénteki 400 dolláros alapárból kiindulva legalább 480 dolláros, de szakértők szerint akár 500 dolláros papíronkénti prémiumot követelnek a szavazati jogaik hígulásáért cserébe. Dan Ives az AI-piacért zajló harc tüzes katlanában 475 dollárra lövi be a belépőt, Stuart Pearson viszont azzal hűti le a kedélyeket, hogy a Tesla papírja fundamentálisan csak 180 dollárt ér, így a SpaceX csúnyán túlfizetne ezért a frigyért a külföldi piacon. Az űripar és a mesterséges intelligencia nagy dobása így csupa izgalmat és vitát hoz a befektetők konyhájára."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -5874,7 +5952,36 @@
         "parliament",
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Az Orbán Viktor firkálásával díszített dizájnórája miatt függesztenék fel a fideszes Szűcs Gábor mentelmi jogát",
+        "url": "https://444.hu/2026/11/30/az-orban-viktor-firkalasaval-diszitett-dizajnoraja-miatt-fuggesztenek-fel-a-fideszes-szucs-gabor-mentelmi-jogat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 30 Nov 2026 21:59:35 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "833da7aa6a1356b6656e33a28711465875fbfd669219d499543c884d3a08f378",
+        "variants": {
+          "original": {
+            "body": "Tóth Norbert tiszás képviselő a Parlamentben kezdeményezte Szűcs Gábor fideszes országgyűlési képviselő mentelmi jogának felfüggesztését egy Orbán Viktor firkájával díszített, közel negyedmillió forintos ajándék óra miatt. A Nemzet Óra néven 2026 számozott darabban készült, 230 ezer, illetve 250 ezer forintos áru prémium modell jelentősen meghaladja a képviselők számára törvényesen megengedett, 65 ezer forintos ajándékátvételi határt. A belföldi politikai szálat erősíti, hogy a bejelentést a Parlamentben tették meg, és a mentelmi bizottság elé terjesztett ügyben a fideszes politikus korábbi, állami tisztségeiből származó, 60 millió forintos megtakarítását is felhozták. Ezen gyakorlati következményként a mentelmi bizottságnak kell vizsgálnia a törvényi ajándékfogadási határt átlépő tárgyat és a mentelmi jog felfüggesztését."
+          },
+          "tolkien": {
+            "title": "A Nemzet Órájának árnyéka a Parlament csarnokában",
+            "body": "A törvényhozás szent csarnokában, a belföldi parlament falai között Tóth Norbert tiszás küldött emelte fel szavát Szűcs Gábor fideszes főember ellen, kérve a mentelmi jog pallosának leeresztését. A birodalom sorsát idéző ajándék egy drága karóra volt, amelyen a miniszterelnök kezének vonása, egy rúnás irka-firka ékeskedett, a Nemzet Órája nevű, kétezer-huszonhat számozott darabos ereklye. Ez a zafírüveges, nemes szerkezet kétszázharminc- és kétszázötvenezer ezüstöt ért, magasan felülmúlva a törvény szigorú szabta határát, a hatvanezer pengős ajándékhatárt. A bölcsek tanácsa, a mentelmi bizottság elé vetett ügy elkerülhetetlen következményként azt vonja maga után, hogy e túlárazott kincs birtoklása miatt a képviselő mentelmi pajzsa porladásnak indulhat."
+          },
+          "reito": {
+            "title": "Az Orbán-firkás drágaság esete a mentelmi bizottság gyomrával",
+            "body": "A Parlamentben meglehetősen sajátos ajándékozási ügy rázta meg a hazai köz életét, miután Tóth Norbert tiszás képviselő hivatalosan beadta a kulcsot – pontosabban a mentelmi jog felfüggesztésének kérelmét – Szűcs Gábor fideszes politikussal szemben. Az egész balhé főszereplője egy Orbán Viktor satnyább rajzával ellátott, Nemzet Órája névre keresztelt ketyegő, amelyből 2026 darabot gyártottak, és amely 230 ezer, illetve 250 ezer forintos árával csúfosan rácáfolt a törvényes, 65 ezer forintos ajándék-plafonra. A gyakorlati következmény sem maradt el: az ügyet a Parlamentből egyenesen a mentelmi bizottság asztalára postázták, hogy ott számoljanak el a vitatott órával és az előző kormány alatti ötszörös fizetéshalmozással."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -5913,7 +6020,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6809,7 +6921,45 @@
         "nfl",
         "seahawks"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Sam Darnold marad a kezdő (egyelőre)",
+        "url": "https://fuzovelkifele.com/2026/12/sam-darnold-marad-a-kezdo-egyelore/?utm_source=rss&utm_medium=rss&utm_campaign=sam-darnold-marad-a-kezdo-egyelore",
+        "published": "Tue, 01 Dec 2026 00:39:01 +0000",
+        "categories": [
+          "nfl",
+          "seahawks"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/seattle-seahawks/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "64a61067838e21b55b13f2e6de5bc512083fde58f20433bc0dcc9f1c30d8759e",
+        "variants": {
+          "original": {
+            "body": "Mike Macdonald vezetőedző megerősítette, hogy Sam Darnold marad a Seattle Seahawks kezdő irányítója a Dallas Cowboys elleni, hétfő esti NFL-mérkőzésen (MNF). Darnold eddigi 12 touchdownpassza mellé 11 interceptiont dobott, és nyolc kezdőként lejátszott mérkőzésén 3–5-ös mérleget ért el, míg a csapatszinten idén hét touchdownpasszt jegyző, interceptiont nem inni, három győzelmet hozó Drew Lock a kispadon vár. A Cowboys ellenfelünk gyenge, a yardok engedésében az NFL-ben a 31. helyen álló védelme jó lehetőséget nyújt a javításra, ám egy újabb rossz teljesítmény után már nem lesz érv a kezdőben tartása mellett."
+          },
+          "tolkien": {
+            "title": "A holtak passzai és a dallasi mezők vihara",
+            "body": "Sam Darnold marad a Seattle Seahawks hadvezére és kezdő irányítója, így ő vezeti csatába a seregét a Dallas Cowboys elleni hétfő esti összecsapáson (MNF). Az idei harcokban 12 touchdownpasszt hajított a levegőbe, ám 11 interception sötét árnyéka vetül rá, s 3–5-ös haditornát vívott eddigi nyolc csatájában, míg a veretlen Drew Lock a kispad árnyékából figyeli a sereget. A dallasi falak leomlani látszanak, hiszen a védelem az NFL rangsorának 31. helyén áll az engedett yardok poklában, így ez a küzdelem kínál utolsó esélyt Darnoldnak, mielőtt végleg elvész a bizalom fénycsóvája."
+          },
+          "reito": {
+            "title": "Darnold utolsó menete a seattle-i cirkuszban",
+            "body": "Mike Macdonald vezetőedző áldását adta arra, hogy Sam Darnold legyen a Seattle Seahawks kezdő irányítója a Dallas Cowboys elleni hétfő esti (MNF) ütközetben. Darnold eddigi termése 12 touchdownpassz és 11 interception, nyolc meccses kezdőként elért 3–5-ös mutatója pedig pont olyan, mint egy elromlott iránytű, miközben a három meccset nyerő, interceptiont még nem szagoló Drew Lock csendben les a kisadról. A dallasi védelem az NFL 31. helyén kullog az engedett yardokban, vagyis tálcán kínálja a javítás esélyét, de ha Darnold ezt is elszúrja, a megmentésére semmilyen érv nem marad."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6820,7 +6970,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Az Atlanta Falcons leigazolta Daniel Jonest",
+        "url": "https://fuzovelkifele.com/2026/12/az-atlanta-falcons-leigazolta-daniel-jonest/?utm_source=rss&utm_medium=rss&utm_campaign=az-atlanta-falcons-leigazolta-daniel-jonest",
+        "published": "Tue, 01 Dec 2026 00:36:55 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/atlanta-falcons/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "8823903e396e4641b2f95e65b65ecca11cd5eb26948c15bfa3f20334ebd5a8f8",
+        "variants": {
+          "original": {
+            "body": "Az Atlanta Falcons gyakorlócsapatához szerződik Daniel Jones irányító, akit tíz nappal ezelőtt engedett el az Indianapolis Colts. A játékos érkezése felkavarhatja az NFL-csapat házi rangsorát, mivel Kevin Stefanski vezetőedző korábbi tervei ellenére változhat a kezdő irányító személye az idény hátralévő részében. Michael Penix Jr. idén kilenc mérkőzésen kezdett, de az elmúlt négy találkozóján mindössze egy touchdownpasszt jegyzett kilenc interception mellett, a Minnesota Vikings elleni vasárnapi vereség során pedig három interceptiont dobott és egy fumble-t is elveszített."
+          },
+          "tolkien": {
+            "title": "A Sólyom fészkébe lépő vándor krónikája",
+            "body": "Az Atlanta Falcons harci serege és gyakorlócsapata fogadja sorai közé Daniel Jones irányítót, akit tíz holdtölttel ezelőtt bocsátott el az Indianapolis Colts tábora. Ez az érkezés megrengetheti az NFL birodalmának eddigi terveit, hiszen Kevin Stefanski hadvezér korábbi szava ellenére változhat a kezdő poszt sorsa az idény hátralévő csatáiban. Michael Penix Jr. kilenc ütközetben indult harcba, ám az utolsó négy viadalon csupán egyetlen touchdown-vezérletre futotta erejéből kilenc eltévesztett nyílvessző, azaz interception mellett, a Minnesota Vikings elleni vasárnapi vereség napján pedig három interceptiont és egy elveszített fegyvert, azaz fumble-t könyvelhetett el."
+          },
+          "reito": {
+            "title": "Az elhullajtott labdák és a friss fű szaga",
+            "body": "Daniel Jones irányító az Atlanta Falcons gyakorlócsapatához igazol, miután az Indianapolis Colts tíz napja még ajtmutatót mutatott neki. Az amerikai futball ligájában ezzel alaposan felkavarodhat az állóvíz, mert bár Kevin Stefanski vezetőedző hétfőn még Michael Penix Jr.-t szánta a kezdőbe az idény hátralévő részére, a helyzet most hirtelen új fordulatot vett. Penix idén kilenc meccset kezdett, de az utolsó négy összecsapásán összehozott egyetlen touchdown mellett kilenc interceptiont termelt, a Minnesota Vikings elleni vasárnapi bukáson pedig három interceptiont és egy elveszített fumble-t is bemutatott. Jones sem az a hibátlan hős, hiszen az idei 11 kezdő meccsén elért 1974 yardja és hét touchdownja mellett 13 interceptionnel vezeti a ligát, 65,4-es passer ratinggel büszkélkedhet, és 27 alkalommal csomagolták be a védők a gyepbe."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6831,7 +7018,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "12 egymást követő hazai vereségnél tart a Cardinals",
+        "url": "https://fuzovelkifele.com/2026/12/12-egymast-koveto-hazai-veresegnel-tart-a-cardinals/?utm_source=rss&utm_medium=rss&utm_campaign=12-egymast-koveto-hazai-veresegnel-tart-a-cardinals",
+        "published": "Tue, 01 Dec 2026 00:34:30 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/arizona-cardinals/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5292d484658424cf91d9543a65475ca2424f1641d5936ae70ecc983fd80abe66",
+        "variants": {
+          "original": {
+            "body": "Sorozatban tizenkettedik hazai mérkőzését is elveszítette az Arizona Cardinals az amerikai futball (NFL) bajnokságban, miután 27–17-re kikapott a Washington Commanderstől. Ez a vereségsorozat már új franchise-rekordot jelent az NFL-ben, és a csapat a 14 meccses negatív ligarekordhoz is egyre közelebb kerül, amelyet az 1988–1989-es Dallas Cowboys és a 2008–2009-es St. Louis Rams tart. Az arizonaiak legutóbb 2025."
+          },
+          "tolkien": {
+            "title": "A vörös homok erődítményének átka és a győzelem elenyésző emléke",
+            "body": "Az amerikai futball (NFL) mezőnyében küzdő Arizona Cardinals sötét krónikájába újabb vesztes nap vésődött be, mikor a Washington Commanders elleni küzdelemben 27–17 arányban alulmaradtak a State Farm Stadium szentélyében. Ezzel a kudarccal a hazai pályán vívott csaták sorozatában elérték a tizenkettedik gyászos vereséget, új és keserű franchise-rekordot emelve a törzs nevére. Ó, mely napok óta nem látták a diadal napját: 2025. szeptember 14-én élték meg utolsó győzelmüket a Carolina Panthers ellen, s azóta négyszáznegyvenegy nap homokja pergett le hiába."
+          },
+          "reito": {
+            "title": "Házhoz mennek a pofonok: zsinórban a tizenkettedik otthoni bukta Arizonában",
+            "body": "Az Arizona Cardinals az amerikai futball (NFL) porondján ismét bebizonyította, hogy a saját stadionja a legveszélyesebb hely a számukra, miután 27–17-re kikaptak a Washington Commanderstől. Ezzel a 12. hazai vereséggel a csapat megírta a saját, vadonatúj franchise-rekordját, és már csak két mérkőzés hiányzik ahhoz, hogy beállítsák a Dallas Cowboys (1988–1989) és a St. Louis Rams (2008–2009) 14 meccses, öröknek hitt negatív ligarekordját."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6842,7 +7066,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Véget ért a Dolphins legjobb elkapójának a szezonja",
+        "url": "https://fuzovelkifele.com/2026/12/veget-ert-a-dolphins-legjobb-elkapojanak-a-szezonja/?utm_source=rss&utm_medium=rss&utm_campaign=veget-ert-a-dolphins-legjobb-elkapojanak-a-szezonja",
+        "published": "Tue, 01 Dec 2026 00:29:48 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/miami-dolphins/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "df07ab25cf04e60936b99c1417a2b13520d4a1c00333a4223315ad5cf8e477e9",
+        "variants": {
+          "original": {
+            "body": "Elülsőkeresztszalag-szakadást szenvedett és idényre szóló sérülést gyűjtött be Malik Washington, a Miami Dolphins elkapója a New York Jets ellen vasárnap 23–12-re elveszített NFL-mérkőzésen. Ezzel a kieséssel a támadójátékos számára véget ért a szezon, miközben a csapat eddigi meghatározó hiányzóihoz – mint De’Von Achane és Malik Willis – csatlakozva súlyos veszteséget jelent a keretnek. Az utolsó játékában még 13 yardos mutatót elért, 2024-es draft hatodik körös játékos 2027 végéig szóló szerződéssel rendelkezik, de a pályát már hordágyas kocsival kellett elhagynia a térdsérülése miatt. Az idei évben összesen 433 elkapott yardot és egy touchdownt, valamint 49 futott yardot és egy touchdownpasszt is jegyző elkapó kiesése tovább nehezíti az NFL-ben szereplő Dolphins támadójátékának helyzetét."
+          },
+          "tolkien": {
+            "title": "A Dolphins ifjú harcosa elbukott a csatatéren",
+            "body": "A sors könyörtelen vihara érte utol a Miami Dolphins táborát az NFL porondján, amikor Malik Washington elkapó elülsőkeresztszalag-szakadást szenvedett a New York Jets elleni, vasárnapi 23–12-es vereség keserű órájában. A 2024-es draft hatodik köréből előkerült vitéz utolsó küzdelmében még markolt egy labdát, ám a térde végleg feladta a harcot, így hordágyas kocsival kellett elhagynia a szent mezőt, miután idei 433 elkapott yardja és egy touchdownt hozó hőstette után számára örökre lezárult az idény. Az NFL viharos évadjában nem ő az első, akit elnyel a sötétség: a futók fejedelme, De’Von Achane és a vezérlő irányító, Malik Willis sorsára jutva az ő 2027 végéig szóló küldetése is félbeszakadt. Ezzel a csapással a Dolphins vezérkara újabb pótolhatatlan oszlopát vesztette el a szezon hátralévő csatáira."
+          },
+          "reito": {
+            "title": "Hordágy viszi a nimbuszt: vége Washington szezonjának",
+            "body": "A Miami Dolphins támadógépezete újabb drága alkatrészt dobott el az NFL idényében, miután Malik Washington elkapó elülsőkeresztszalag-szakadást szenvedett a New York Jets ellen vasárnap 23–12-re elveszített meccsen. A 2024-es draft hatodik köréből származó játékos az utolsó pillanatban még összevakart két elkapásból 13 yardot, ám a térde hamar megadta magát, így a pályáról már hordágyas kocsival távozott, és a 2027 végéig szóló papírjai ellenére a szezonja is a kukába került. Az idei termése – 433 elkapott yard, egy touchdown, plusz egy 34 yardos passz – sem mentette meg attól, hogy De’Von Achane és Malik Willis sorsára jutva ő is a lelátóról nézze a meccseket. Ezzel az NFL-csapat gyűjteménye a kidőlt sztárokból megkapta a legfrissebb darabot."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6854,7 +7115,46 @@
         "nfl",
         "seahawks"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Kyle Juszczyk: A Seahawks 3-asa azt mondta, hogy megdugja a feleségem",
+        "url": "https://fuzovelkifele.com/2026/12/kyle-juszczyk-a-seahawks-3-asa-azt-mondta-hogy-megdugja-a-felesegem/?utm_source=rss&utm_medium=rss&utm_campaign=kyle-juszczyk-a-seahawks-3-asa-azt-mondta-hogy-megdugja-a-felesegem",
+        "published": "Tue, 01 Dec 2026 00:26:57 +0000",
+        "categories": [
+          "nfl",
+          "seahawks"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/san-francisco-49ers/",
+          "https://fuzovelkifele.com/tag/seattle-seahawks/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "cb95b5f95963a6a3abf9cc2c052862e50332eafcaddd250cc3c468f0c45c1bce",
+        "variants": {
+          "original": {
+            "body": "A San Francisco 49ers és a Seattle Seahawks vasárnapi mérkőzése után, amelyet a 49ers nyert meg 20-17-re, kisebb összetűzés alakult ki a pályán Kyle Juszczyk fullback és a Seattle Seahawks 3-as számú játékosa, Nick Emmanwori safety között. Juszczyk vádjai szerint ellenfele a meccs alatt átlépte a határt azzal, hogy leköpéssel fenyegetőzött, valamint sértő és vulgáris kijelentéseket tett a feleségére, miközben a feszültség már a találkozó során is jelen volt. A gyakorlati következmény az lett, hogy a mérkőzést követően mindkét játékos nyilvánosan megszólalt az ügyben, mivel Juszczyk a médiának nyilatkozott a történtekről, Emmanwori pedig a közösségi médiában reagált, elutasítva a vádakat és élesen bírálva ellenfelét. A veterán fullback már a játék alatt jelezte, hogy nem tolerálja az ilyen megjegyzéseket, míg a Seahawks safetyje röhejesnek nevezte a vádakat, és a közösségi felületeken kibaszott bohócnak, valamint a Charmin Ultra Soft vécépapírhoz mérten puhának titulálta Juszczykot."
+          },
+          "tolkien": {
+            "title": "A zöld mezők vihara és a harag tüze",
+            "body": "A San Francisco 49ers és a Seattle Seahawks vasárnapi csatájának fegyverropogása után, amelyet a 49ers vívott ki 20–17 arányú győzelemmel, komor összetűzés sötétült a gyepen a fullback Kyle Juszczyk és a Seattle Seahawks 3-as számú őrzője, a safety Nick Emmanwori között. Juszczyk szavai szerint a rivális harcos átlépte a tisztelet szent határát, midőn gyalázatos szavakat vetett felé, megfenyegetve hitvesét és méltóságát. E vészterhes összecsapás következményeként a felek nem a csendet választották: a veterán fullback a krónikások elé tárta a sérelmeit, míg a safety a rontás mezején, a közösségi hálók szelében kiáltott bírálatot, puha, Charmin Ultra Soft vécépapírhoz mérhető lélekkel bélyegezve meg ellenfelét. A feszültség lángja, mely már a vihar alatt is izzott a játékosokban, a kapuk bezárulta után sem aludt ki e keserű szóváltások nyomán."
+          },
+          "reito": {
+            "title": "Futballpálya helyett a sártenger: amikor a 3-as számú safety berágott",
+            "body": "A San Francisco 49ers 20–17-es győzelmét hozó vasárnapi meccs után a 49ers fullbackje, Kyle Juszczyk és a Seattle Seahawks 3-as számú játékosa, a safety Nick Emmanwori remek kis botrányt hozott össze a gyepen. Juszczyk szerint a 3-as számú rivális nem a labdával, hanem a szavaival játszott csúnyát, amikor gusztustalan és durva kijelentéseket tett a feleségére, miközben a meccs alatt már jelezték egymásnak, hogy itt nem osztanak rózsákat. A dolog gyakorlati szépsége, hogy a pályabeli adok-kapok után mindketten kiteregették a szennyest: Juszczyk a nyilvánosságnak panaszkodott a határokat átlépő stílus miatt, Emmanwori pedig a közösségi médiában küldte el a meccs alatti hisztit sírásnak nevezve, ahol egy Charmin Ultra Soft vécépapírhoz hasonlította a 49ers játékosát. Így aztán a futballmeccs végeredménye mellett egy hangzatos adok-kapok is maradt utána a felek között."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6865,7 +7165,46 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Történelmi meccset hozott a Giants – eddig – névtelen hőse",
+        "url": "https://fuzovelkifele.com/2026/12/tortenelmi-meccset-hozott-a-giants-eddig-nevtelen-hose/?utm_source=rss&utm_medium=rss&utm_campaign=tortenelmi-meccset-hozott-a-giants-eddig-nevtelen-hose",
+        "published": "Tue, 01 Dec 2026 00:20:49 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://t.co/ITCR9H4ssB",
+          "https://x.com/BobbySkinner_/status/2127141845557715300",
+          "https://fuzovelkifele.com/tag/new-york-giants/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f310774c6ea84165b51b88a68948598e3a2eb3c02c28ba923d2886cceb21ef17",
+        "variants": {
+          "original": {
+            "body": "Az Indianapolis Colts elleni mérkőzésen a New York Giants elkapója, Xavier Gipson egy futott és egy puntvisszahordásból szerzett touchdownnal járult hozzá csapata 34–30-as győzelméhez. A játékos teljesítménye révén a Giants 34–30-ra nyert az NFL-ben, miután Gipson az első félidőben egy 49 yardos futott, a negyedik negyed végén pedig egy 67 yardos puntvisszahordásból érkezett a győztes touchdown. Ezzel a bravúrral Gipson Darren Sproles 2015-ös teljesítménye óta az első NFL-játékos lett, aki egy meccsen futott- és punt return TD-t is szerzett, míg a Giantsnél utoljára Dave Meggett vitt véghez hasonlót 1994-ben. A tavaly még a Jetstől labdaeladás miatt elköszönt, majd az Eaglesnél is megfordult elkapónak ez volt mindössze a második mérkőzése az idei szezonban a Giants színeiben."
+          },
+          "tolkien": {
+            "title": "A vándorló elkapó, ki a mezőkön tűzként égett",
+            "body": "A New York Giants csapata és Xavier Gipson elkapó az Indianapolis Colts elleni csatában harcolt, ahol a győzelem édes gyümölcsét aratták le a 34–30-as diadal alkalmával az amerikai futball ligájában. A fegyverforgató egy negyvenkilenc yardos futással és egy hatvanhét yardos puntvisszahordásból szerzett touchdownt zsákmányolt, utóbbival a negyedik negyed végén fordítva meg a sors kerekét a hárompontos sötétségből. Ezen a napon olyan csodás tett született, amelyhez hasonlóra utoljára Darren Sproles méltttetett kétezer-tizenötben az NFL krónikái szerint, a Giants földjén pedig Dave Meggett tette ezt meg ezerkilencszázkilencvennégyben. A harcos, akit tavaly a Jets elűzött és az Eagles csarnokai is láttak, most, idei második viadalán írta be nevét a dicsőség könyvébe."
+          },
+          "reito": {
+            "title": "A kidobott fiú, aki átrohant a történelemkönyvön",
+            "body": "A New York Giants elkapója, Xavier Gipson az Indianapolis Colts ellen szerezte meg a 34–30-as győzelmet az NFL-ben egy futott és egy puntvisszahordásból érkező touchdownnal. A győztes pontokat a negyedik negyed hajrájában egy 67 yardos punt returnnel húzta be, miután az első félidőben már berámolt egy 49 yardos futott TD-t is. Ezzel a spottal Gipson beállította azt a bravúrt, amit Darren Sproles óta senki sem hozott össze az NFL-ben 2015 óta, a Giantsnél meg utoljára Dave Meggett parádézott így 1994-ben. A Jetstől tavaly egy eladott labda után lapátra tett, majd az Eaglesnél is megforduló elkapónak ez volt mindössze a második meccse az idei szezonban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6877,7 +7216,45 @@
         "nfl",
         "seahawks"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Kyle Shanahan: Deebo Samuel az egyik legsokoldalúbb támadójátékos valaha",
+        "url": "https://fuzovelkifele.com/2026/12/kyle-shanahan-deebo-samuel-az-egyik-legsokoldalubb-tamadojatekos-valaha/?utm_source=rss&utm_medium=rss&utm_campaign=kyle-shanahan-deebo-samuel-az-egyik-legsokoldalubb-tamadojatekos-valaha",
+        "published": "Tue, 01 Dec 2026 00:17:58 +0000",
+        "categories": [
+          "nfl",
+          "seahawks"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/san-francisco-49ers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "7fa2696f5be578b7641cd93f5247feb577948e15b00015d8237531c510105caf",
+        "variants": {
+          "original": {
+            "body": "Kyle Shanahan vezetőedző nyilatkozata szerint a San Francisco 49ers csapatában szereplő Deebo Samuel vállsérülést szenvedett a Seattle Seahawks elleni mérkőzésen, így jelenleg erősen kérdéses a játéka a 13. fordulóban a Giants ellen. A szakember méltatta a játékos kivételes sokoldalúságát, aki a vasárnapi, 14 pontos hátrányból megfordított seattle-i győzelem során mindkét második félidei touchdown előkészítésében fontos szerepet játszott. Samuel korábban George Kittle touchdownja előtt két elkapásból 54 yardot szerzett, Christian McCaffrey pontszerzését megelőzően pedig futóként és elkapóként is segítette együttesét."
+          },
+          "tolkien": {
+            "title": "A Sasok földjén ejtett sebek és a futó harcos legendája",
+            "body": "Kyle Shanahan, a birodalom mestere hirdette meg Deebo Samuel nevét, ki az NFL viharaiban elkapóként és futóként is a legsokoldalúbb hősök közé emelkedett. A Seattle Seahawks elleni küzdelemben azonban rút vállsérülés sújtotta a bajnokot, minek következtében sötét homály borul a 13. fordulóban a Giants ellen vívandó ütközetre. Pedig a vasárnapi csatában a zord, tizennapon túli hátrányból feltámadó 49ers serege az ő vezetésével törte meg az ellenfelet, miközben George Kittle és Christian McCaffrey diadalát is az ő halálos pontosságú elkapásai és rohamai alapozták meg."
+          },
+          "reito": {
+            "title": "Válltömés a futóárokban: Deebo Samuel esete a seattle-i fejfájással",
+            "body": "Kyle Shanahan fővezér kinyilvánította, hogy a San Francisco 49ers ásza, Deebo Samuel egyszerre érdemelne aranyérmet elkapóként és a liga top futóiként is, ám a Seattle Seahawks elleni vasárnapi adok-kapokban egy vállsérülés miatt idő előtt lehúzták a pályáról. Ezzel a 13. fordulóban esedékes Giants elleni randevúja hirtelen a lottószámok találati esélyével vetekszik, ami komoly fejtörést okoz a szakmai stábnak. Pedig a 14 pontos vereségi gödörből előbányászott győzelem jórészt az ő nyakán lógott: George Kittle touchdownja előtt 54 yardot hozott össze két elkapásból, Christian McCaffrey gólját pedig futó- és elkapószerepkörben is tepertve készítette elő."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6888,7 +7265,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Ismét súlyos sérülés a Jaguarsnál",
+        "url": "https://fuzovelkifele.com/2026/12/ismet-sulyos-serules-a-jaguarsnal/?utm_source=rss&utm_medium=rss&utm_campaign=ismet-sulyos-serules-a-jaguarsnal",
+        "published": "Tue, 01 Dec 2026 00:15:16 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/jacksonville-jaguars/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "6a07b77fac237784a60880dbed61ad7130874284a5809f01ad33a66f31ecd502",
+        "variants": {
+          "original": {
+            "body": "A Jacksonville Jaguars amerikaifutball-csapatánál Walker Little térdsérülés miatt elveszítette a 2026-os szezon hátralévő részét, így az AFC South megnyerésére törekvő együttes a szezonban már a második left tackle-jét kénytelen nélkülözni. A Trevor Lawrence vakoldalának védelméért felelős poszton korábban Anton Harrison is elülsőkeresztszalag-szakadást szenvedett az első öt mérkőzés után. A Jaguars a posztra érkezett kényszerű változtatásként a right tackle Cole Van Lanent helyezte át a támadófal bal szélére, míg a jobb oldalon Danie Faalele kapott lehetőséget, és a csapat várhatóan a következő mérkőzéseken is ebben a felállásban szerepel majd. A 8–3-as mérleggel álló Jaguars számára a két kulcsfontosságú left tackle elvesztése komoly problémát jelenthet a folytatásban."
+          },
+          "tolkien": {
+            "title": "A Vakoldal Védelmezőinek Végzete",
+            "body": "A Jacksonville Jaguars seregéből Walker Little térdét elért súlyos csapás miatt a 2026-os esztendő hátralévő csatáiban már nem léphet pályára, így a csapat elbukta második left tackle-jét is az AFC South trónjáért folyó küzdelemben. Ez a harcos azután emelkedett a kezdők pajzsfalába, hogy az évad első öt viadalán a vakoldalt védelmező Anton Harrison elülsőkeresztszalag-szakadást szenvedett. A sorscsapást követően a csapat vezérei Cole Van Lanen jobboldali őrt állították a bal szárny megóvására, míg a jobb oldali részek védelmét Danie Faalele kapta meg, és a falanx várhatóan ezen rítus szerint vívja meg a következő ütközeteket is. A 8–3-as mérleggel a dicsőség kapujában álló Jaguars számára e két vezér elvesztése sötét árnyékot vet a jövőre."
+          },
+          "reito": {
+            "title": "A balsorsú vakoldal esete a vándorló falemberekkel",
+            "body": "A Jacksonville Jaguars idénye újabb mélyütést kapott, miután Walker Little térdsérülés miatt kiesett a 2026-os szezon hátralévő részére, így az AFC South éllovasa hirtelen a második left tackle-jét is elveszítette. Little egyébként pont azért került előtérbe, mert a poszt korábbi birtokosa, Anton Harrison az első öt meccs után elülsőkeresztszalag-szakadással dőlt ki, magára hagyva Trevor Lawrence vakoldalát. A vészhelyzetre reagálva a szakvezetés átköltöztette a right tackle Cole Van Lanent a támadófal bal szélére, míg a jobb oldal őrzését Danie Faalele kapta meg, és a tervek szerint a következő meccseken is ez a hadrend marad érvényben. A 8–3-as mutatóval ugyan jól áll a gárda, de a két balszélső kidőlése igencsak feladja a leckét a folytatásra."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6899,7 +7313,45 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "John Harbaugh elérte a 200 győzelmet",
+        "url": "https://fuzovelkifele.com/2026/12/john-harbaugh-elerte-a-200-gyozelmet/?utm_source=rss&utm_medium=rss&utm_campaign=john-harbaugh-elerte-a-200-gyozelmet",
+        "published": "Tue, 01 Dec 2026 00:13:07 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/2026/11/masodik-olvasas-11-az-evtized-ostobasaga-volt-elkuldeni-john-harbaugh-t/",
+          "https://fuzovelkifele.com/tag/new-york-giants/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "db2c0ad61aff348a51a0f5fd347e2352d4f584385f0ed0301d2ca82f3726a094",
+        "variants": {
+          "original": {
+            "body": "John Harbaugh vezetőedzőként elért pályafutása 328. mérkőzésén elérte a 200 győzelmet az NFL-ben, miután a New York Giants vasárnap 34–30-ra legyőzte az Indianapolis Coltsot, így a csapat idei mérlege 7–3–1 lett. Ezzel a mérföldkővel John Harbaugh az NFL történetének 13. vezetőedzője lett, aki eléri a 200 győzelmet, csatlakozva az elit klubhoz, amelynek tagjai közé tartozik Don Shula, George Halas, Bill Belichick, Andy Reid, Tom Landry, Curly Lambeau, Paul Brown, Chuck Noll, Marty Schottenheimer, Dan Reeves, Mike Tomlin és a Denver Broncost irányító Sean Payton."
+          },
+          "tolkien": {
+            "title": "A Kétszázadik Diadal Krónikája az NFL Csataterein",
+            "body": "Íme, elérték a harc mezején: John Harbaugh vezetőedző pályafutása 328. ütközetében megszerezte 200. győzelmét az NFL bajnokságában, miközben a New York Giants csapata vasárnap 34–30 arányban diadalmaskodott az Indianapolis Colts felett, 7–3–1-re formálva az idény mérlegét. E dicső tett nyomán ő vált a tizenharmadik vezérré az NFL történetének évkönyveiben, aki e magasságokba emelkedett, csatlakozva olyan hősökhöz, mint Don Shula, George Halas, Bill Belichick, Andy Reid, Tom Landry, Curly Lambeau, Paul Brown, Chuck Noll, Marty Schottenheimer, Dan Reeves, Mike Tomlin és a Denver Broncost irányító Sean Payton."
+          },
+          "reito": {
+            "title": "Kétszázadik győzelem: Harbaugh beszállt a nagyfiúk klubjába az NFL porondján",
+            "body": "John Harbaugh vezetőedző pályafutása 328. meccsén behúzta a 200. győzelmét az NFL-ben, miután a New York Giants vasárnap 34–30-ra verte az Indianapolis Coltsot, ezzel 7–3–1-re alakítva a mérleget. Ezzel a bravúrral ő lett a liga történetének 13."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6910,7 +7362,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Történelmi mélyrepülésben a Titans védelme",
+        "url": "https://fuzovelkifele.com/2026/12/tortenelmi-melyrepulesben-a-titans-vedelme/?utm_source=rss&utm_medium=rss&utm_campaign=tortenelmi-melyrepulesben-a-titans-vedelme",
+        "published": "Tue, 01 Dec 2026 00:08:45 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/tennessee-titans/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5e5deac7aa080464972fcb03195395a16fac2667b3c0a50fd85065a557d816c3",
+        "variants": {
+          "original": {
+            "body": "A Tennessee Titans védelme történelmi mélységekbe süllyedt az NFL-ben, miután a csapat az elmúlt négy mérkőzésén összesen 171 pontot kapott, amire a 2021-es New York Jets óta nem volt példa. Ezzel a teljesítménnyel a Tennessee az 1954 óta eltelt időszakban mindössze a második olyan NFL-csapat, amely négy egymást követő mérkőzésén is legalább 37 pontot engedett ellenfeleinek, a négy találkozón pedig átlagosan 42,75 pontot kapott. A Jacksonville Jaguars ellen vasárnap elszenvedett 37–20-as vereség során a Jaguars az első öt labdabirtoklásából egyaránt pontot szerzett, így a Titans már sorozatban 18 drive-ban engedett pontot, ami a leghosszabb ilyen sorozat az NFL-ben legalább 2000 óta. A védelem összeomlásának gyakorlati következménye, hogy a csapat rekordokat döntögető pontözönnel ajándékozza meg ellenfeleit, miközben sorozatban tizennyolc ellenféli támadás végződik pontszerzéssel."
+          },
+          "tolkien": {
+            "title": "A Titánok bástyájának omlása",
+            "body": "A Tennessee Titans védelme az NFL mezőnyében történelmi mélységekbe zuhant, miután a csapat az elmúlt négy mérkőzésén összesen 171 pontot kapott, amilyen sötét sorolásra a 2021-es New York Jets óta nem akadt példa. Mint egy felsejlő ősi árnyék, a Tennessee az 1954 óta eltelt időszakban mindössze a második olyan NFL-csapat lett, amely négy egymást követő ütközetben legalább 37 pontot engedett át a riválisoknak, a négy találkozón pedig átlagosan 42,75 pontot nyelt el a sorompó nélküli védelem. A Jacksonville Jaguars elleni, vasárnapi 37–20-as vereség viharában a Jaguars az első öt labdabirtoklásából gátlástalanul pontot szerzett, így a Titans már sorozatban 18 támadássorozaton (drive-on) keresztül engedett pontot, ami a leghosszabb ilyen megtöretés a ligában legalább 2000 óta. E gyászos menetelés keserű gyümölcse, hogy a védvonal minden kaput kitár az ellenség előtt, s zsinórban tizennyolc rohamot enged át akadálytalanul."
+          },
+          "reito": {
+            "title": "Pontgyár üzemel a Titans védelmének helyén",
+            "body": "A Tennessee Titans védelme az NFL-ben olyan történelmi mélységekbe süllyedt, hogy az elmúlt négy mérkőzésén összesen 171 pontot ajándékozott az ellenfeleknek, megidézve a 2021-es New York Jets szellemét. A Tennessee az 1954 óta eltelt időszak dicső krónikájában mindössze a második olyan NFL-csapatként lép elő, amely négy egymást követő meccsen legalább 37 pontot nyelt be, így ezen a négy találkozón átlagosan 42,75 pontos csomaggal gazdagodott. A Jacksonville Jaguars elleni vasárnapi 37–20-as vereség alkalmával a Jaguars az első öt labdabirtoklásából azonnal pontot szaggatott elő, amellyel a Titans megkoronázta sorozatát: zsinórban 18 drive-on át tartó, megállíthatatlan pontgyártást engedett, ami a leghosszabb ilyen nyeretlen széria a ligában legalább 2000 óta. A kínos statisztikák ára, hogy a Titans-védősor a kapuk nyitva felejtésével zsinórban tizennyolc ellenféli támadást segített felmutatni a táblán."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
