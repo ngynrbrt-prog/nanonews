@@ -367,7 +367,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jensen_huang_and_ro_khanna_stanford_2026-04-09_029.jpg/960px-Jensen_huang_and_ro_khanna_stanford_2026-04-09_029.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_and_ro_khanna_stanford_2026-04-09_029.jpg",
+        "author": "Anders Eidesvik",
+        "credit": "Own work",
+        "title": "Jensen huang and ro khanna stanford 2026-04-09 029.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "version": 5,
+        "queryKey": "8c8dcaec7f72b51b"
+      }
     },
     {
       "source": "HVG",
@@ -3747,7 +3758,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -4824,7 +4840,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -5173,7 +5194,35 @@
       "categories": [
         "champions-league"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/LfXbrFg50P6PMl6J-PsO71D-NJ7SqrZFDCio6IqW390/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzliMTY1MjAyMzc4NzQ2MDI5NGVhZDFiMTIxNDg2MTU5.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/LfXbrFg50P6PMl6J-PsO71D-NJ7SqrZFDCio6IqW390/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzliMTY1MjAyMzc4NzQ2MDI5NGVhZDFiMTIxNDg2MTU5.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Szerdai sportműsor: Liverpool–Sunderland és Barcelona–Atlético Madrid",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2026/12/szerdai-sportmusor-liverpool-sunderland-es-barcelona-atletico-madrid",
+        "published": "Tue, 01 Dec 2026 22:07:36 +0000",
+        "categories": [
+          "champions-league"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/LfXbrFg50P6PMl6J-PsO71D-NJ7SqrZFDCio6IqW390/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzliMTY1MjAyMzc4NzQ2MDI5NGVhZDFiMTIxNDg2MTU5.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "1cba3003431da337d065c69651bb5316f0b45c64bfc473a39ed256b914a13ab0",
+        "variants": {
+          "original": {
+            "body": "A Nemzeti Sport szerdai sportműsorából kiderül, hogy a férfi kézilabda Bajnokok ligája 2. csoportkörének 3. fordulójában az I. csoportban 18.45-kor a One Veszprém HC az MT Melsungen csapatával játszik a Sport1 csatornán és az NSO-n élőben, míg 20.45-kor az Aalborg Handbold a dán és az Orlen Wisla Plock a lengyel csapattal mérkőzik a Sport1-en."
+          },
+          "tolkien": {
+            "title": "A Kézilabda Bajnokok Ligájának csarnokaiban fegyverek csörrentek",
+            "body": "A férfi kézilabda Bajnokok ligája 2. csoportkörének 3. fordulójában dicső csaták színterévé válik a küzdőtér, ahol az I. csoportban a One Veszprém HC az MT Melsungen ellen vonul hadba 18.45-kor a Sport1-en és az NSO-n, míg 20.45-kor az Aalborg Handbold és az Orlen Wisla Plock feszül egymásnak a Sport1 hullámain."
+          },
+          "reito": {
+            "title": "Gyantás labdák és büszke hálóőrök a Bajnokok ligája porondján",
+            "body": "A férfi kézilabda Bajnokok ligája 2. csoportkörének 3. fordulójában az I. csoportban 18.45-kor a One Veszprém HC az MT Melsungen csapatával ad randevút a Sport1-en és az NSO-n, míg 20.45-kor az Aalborg Handbold és az Orlen Wisla Plock kergeti a labdát a Sport1 kamerái előtt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -5211,7 +5260,35 @@
       "categories": [
         "bayern"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/8gwy9JhXzmYale_oJB2GANTsuVu6XWUF3iH0NvAH3L4/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzcxMTlhNjRiZjhmNTRlZTI4YTg1MzRiN2VhYjkzNjVl.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/8gwy9JhXzmYale_oJB2GANTsuVu6XWUF3iH0NvAH3L4/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzcxMTlhNjRiZjhmNTRlZTI4YTg1MzRiN2VhYjkzNjVl.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Nem volt kérdés, a Bayern fél tucat gólt vágott a Herthának a Német Kupában",
+        "url": "https://nemzetisport.hu/nemet-labdarugas/2026/12/nem-volt-kerdes-a-bayern-fel-tucat-golt-vagott-a-herthanak-a-nemet-kupaban",
+        "published": "Tue, 01 Dec 2026 21:40:46 +0000",
+        "categories": [
+          "bayern"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/8gwy9JhXzmYale_oJB2GANTsuVu6XWUF3iH0NvAH3L4/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzcxMTlhNjRiZjhmNTRlZTI4YTg1MzRiN2VhYjkzNjVl.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "205fcb9a3677c1a0ace951ac23257736e751f50ff05347b41b5bdfa5e50654d5",
+        "variants": {
+          "original": {
+            "body": "A 75 ezres Allianz Arénában megrendezett Bayern München–Hertha BSC Német Kupa nyolcaddöntőn a hazai csapat 6–1-es győzelmet aratott, így bejutott a negyeddöntőbe, míg a mérkőzésen Dárdai Márton végig a kispadon maradt. A találkozó elején még 3000 jegy várt gazdára, ám végül telt ház gyűlt össze a bajor stadionban. A Bayern góljait Michael Olise a 2. percben, a kapusról pattanó labdából Joshua Kimmich a 12."
+          },
+          "tolkien": {
+            "title": "A bajor sasok diadalmas vihara a Hertha falai felett",
+            "body": "A hetvenötezer lelket befogadó Allianz Aréna szentélyében a Bayern München csapata mérkőzött meg a Hertha BSC harcosaival a Német Kupa nyolcaddöntőjében, ahol a hazaiak fél tucat találattal szorították sarokba ellenfelüket. A hősies küzdelemben Michael Olise már a második percben pörkölt be egy lecsorgó zsákmányt, majd Joshua Kimmich, a kétszer is lecsapó Aleksandar Pavlovic és Tom Bischof révén a bajor kardok hat alkalommal találtak célba, míg a berliniek oldaláról Kevin Sessa válaszolt egyszer a félidő árnyékában. A csata hevületében Jonas Urbig kapus harctéri sérülést szenvedett, így a helyét átvevő Sven Ulreich lépett a gólvonal elé az idény során először, miközben Dárdai Márton végig a padra láncolva szemlélte a vihart. A Bayern München ezen dicsőséges diadalával elsöprő győzelmet aratott a másodosztály éllovasa felett, méltó módon uralva a kupa porondját."
+          },
+          "reito": {
+            "title": "Fél tucat bajor pofon: a Hertha megszeppent az Allianz Arénában",
+            "body": "A Bayern München és a Hertha BSC Német Kupa nyolcaddöntőjén a bajorok 6–1-es kiütéses győzelmet arattak a 75 ezres Allianz Arénában, ahol a meccs előtt még árválkodó háromezer jegy végül elfogyott, Dárdai Márton pedig békésen végigülte a kispadot. A gólzáporos estét Michael Olise nyitotta a 2. percben egy lecsorgó bogyóval, majd Joshua Kimmich, a mesterhármasig jutó Aleksandar Pavlovic, valamint Tom Bischof is beköszönt, míg a vendégektől csupán Kevin Sessa tudott szépíteni a szünet előtt. A zűrzavarban Jonas Urbig kapus összeütközött és agyrázkódásgyanúval le kellett cserélni, így az idényben először pályára lépő Sven Ulreich őrizhette a hálót a hátralévő időben."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -5252,7 +5329,152 @@
         "world-market",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/b/u/l/bull-bear-tozsde-539007.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/b/u/l/bull-bear-tozsde-539007.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Az AI-részvények hátán emelkedtek az amerikai tőzsdék",
+        "url": "https://www.portfolio.hu/uzlet/20261201/az-ai-reszvenyek-hatan-emelkedtek-az-amerikai-tozsdek-880314",
+        "published": "Tue, 01 Dec 2026 22:07:00 +0100",
+        "categories": [
+          "parliament",
+          "hu-market",
+          "world-market",
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/b/u/l/bull-bear-tozsde-539007.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/percrol-percre/880314/kitartottak-zarasig-a-pluszok-1069096",
+          "https://www.portfolio.hu/percrol-percre/880314/egyre-nagyobb-pluszban-a-nasdaq-1069092",
+          "https://www.portfolio.hu/arfolyam/BUSTECH100/baha us tech 100",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/tanacsado-kozpont",
+          "https://www.portfolio.hu/uzlet/20261201/megallapodott-egy-chipgyarto-az-nvidiaval-el-is-szallt-az-arfolyama-880598",
+          "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+          "https://www.portfolio.hu/uzlet/20261201/olcso-nyilt-sulyozasu-ai-modellel-robbantott-az-amazon-amely-mar-a-sajat-chipjeit-is-mesterseges-intelligenciaval-tervezi-880586",
+          "https://www.portfolio.hu/befektetes/20261201/3-reszvenyt-mutatunk-amik-decemberben-nagyot-robbanhatnak-a-tozsden-880020",
+          "https://www.portfolio.hu/percrol-percre/880314/mennek-ma-az-ai-reszvenyek-1069072",
+          "https://www.portfolio.hu/arfolyam/AMD.CUS/AMD",
+          "https://www.portfolio.hu/uzlet/20261201/emelkedtek-a-hazai-blue-chipek-reg-nem-latott-ugras-az-opusnal-880562",
+          "https://www.portfolio.hu/gazdasag/20261201/kirobbano-formaban-az-amerikai-feldolgozoipar-880550",
+          "https://www.portfolio.hu/befektetes/20261201/szetszakadtak-a-piacok-ezekkel-a-befektetesekkel-lehetett-a-legtobbet-keresni-es-legnagyobbat-bukni-2026-ban-880366",
+          "https://www.portfolio.hu/percrol-percre/880314/3-szazalek-folotti-pluszban-a-mol-1069054",
+          "https://www.portfolio.hu/arfolyam/MOL/Mol",
+          "https://www.portfolio.hu/percrol-percre/880314/bizonytalan-kezdes-amerikaban-1069052",
+          "https://www.portfolio.hu/uzlet/20261201/nagyot-ugrott-az-olaj-ara-880526",
+          "https://www.portfolio.hu/befektetes/20261201/a-vilag-legnagyobb-vagyonkezeloje-szerint-itt-az-ideje-bevasarolni-amerikai-reszvenyekbol-880516",
+          "https://www.portfolio.hu/befektetes/20261201/megtorte-a-csendet-az-nvidia-vezere-a-kinai-kembotrany-ugyeben-880510",
+          "https://www.portfolio.hu/befektetes/20261201/milliardos-tokebearamlast-hozhat-az-anthropicnak-ha-bekerul-a-nasdaq-indexbe-880502",
+          "https://www.portfolio.hu/percrol-percre/880314/mar-29-szazalekos-pluszban-az-opus-1069020",
+          "https://www.portfolio.hu/arfolyam/OPUS/Opus",
+          "https://www.portfolio.hu/ingatlan/20261201/meglepi-a-bayer-construct-atadnak-a-zugloi-irodakomplexumot-az-allamnak-880496",
+          "https://bayerconstruct.hu/kozlemeny-bayer-construct-261201/",
+          "https://www.portfolio.hu/befektetes/20261201/kiszivargott-trump-szerint-be-kene-vasarolni-nvidiabol-880470",
+          "https://www.portfolio.hu/percrol-percre/880314/hatalmas-raliban-az-opus-1068996",
+          "https://www.portfolio.hu/befektetes/20261201/amerika-elhappolja-europa-legjobb-startupalapitoinak-jo-reszet-880202",
+          "https://www.economist.com/business/2026/11/19/anthropic-soars-but-it-may-soon-be-back-cap-in-hand",
+          "https://www.portfolio.hu/global/20261201/megszolalt-az-opec-felbomlasarol-az-egyik-legnagyobb-kitermelo-minisztere-880454",
+          "https://www.portfolio.hu/percrol-percre/880314/ralizik-a-magyar-tozsde-1068982",
+          "https://www.portfolio.hu/arfolyam/BUX/BUX",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/miert-velunk",
+          "https://www.portfolio.hu/gazdasag/20261201/a-4ig-tol-erkezik-a-nav-uj-informatikai-vezetoje-880448",
+          "https://hvg.hu/gazdasag/20261201_a-4ig-tol-igazolt-uj-informatikai-vezetot-a-nav",
+          "https://www.portfolio.hu/global/20261201/szintet-lep-az-ai-forradalom-az-nvidia-es-a-spacex-mar-a-vilagurbe-telepitene-adatkozpontokat-880410",
+          "https://www.portfolio.hu/global/20261201/uj-front-nyilik-a-technologiai-haboruban-kina-a-humanoid-robotok-exportjat-is-korlatozza-880414",
+          "https://www.portfolio.hu/percrol-percre/880314/egyre-jobb-formaban-a-magyar-tozsde-1068946",
+          "https://www.portfolio.hu/befektetes/20261201/ezek-a-befektetesek-mehetnek-nagyot-2027-ben-a-vilag-legnevesebb-elemzoi-szerint-880092",
+          "https://www.portfolio.hu/befektetes/20261201/bloomberg-tobb-magyar-ceg-is-hatat-fordithat-a-tozsdenek-a-vagyonado-miatt-880362",
+          "https://www.bloomberg.com/news/articles/2026-12-01/hungary-wealth-tax-risks-denting-drive-to-expand-stock-listings",
+          "https://www.portfolio.hu/bank/20261201/nevet-valt-a-cib-bank-fel-evszazados-sztori-erkezik-uj-fejezetehez-880192",
+          "https://www.portfolio.hu/percrol-percre/880314/emelkedes-europaban-1068900",
+          "https://www.portfolio.hu/percrol-percre/880314/kis-plusz-a-magyar-tozsden-1068898",
+          "https://www.portfolio.hu/percrol-percre/880314/cafolta-az-sk-hynix-hogy-memoriagyarat-epitene-az-egyesult-allamokban-1068896",
+          "https://www.portfolio.hu/befektetes/20261130/70-szazalekos-diszkont-kiugro-novekedesi-lehetoseg-4-reszveny-amely-nagyot-szolhat-2027-ben-880168",
+          "https://www.portfolio.hu/befektetes/20261201/komoly-likviditasi-problemak-jelentkeztek-trump-kriptocegenel-880326",
+          "https://www.portfolio.hu/befektetes/20261201/vezetoi-atszervezes-jon-az-nvidianal-880318",
+          "https://www.portfolio.hu/percrol-percre/880314/europaban-folytatodhat-az-emelkedes-1068856",
+          "https://www.portfolio.hu/befektetes/20261122/fekete-hetfotol-tartanak-a-befektetok-de-most-johet-az-igazan-nagy-meglepetes-878286",
+          "https://www.portfolio.hu/befektetes/20261106/trump-a-demokratakat-es-a-valasztokat-hibaztatja-a-tozsdei-verengzesert-874612",
+          "https://www.portfolio.hu/deviza/20261006/a-morgan-stanley-a-font-gyengulesere-jatszana-a-brit-koltsegvetes-elott-867644",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/tőzsde",
+          "https://www.portfolio.hu/cimke/hang seng",
+          "https://www.portfolio.hu/cimke/CSI 300",
+          "https://www.portfolio.hu/cimke/FTSE MIB",
+          "https://www.portfolio.hu/cimke/IBEX",
+          "https://www.portfolio.hu/cimke/PX",
+          "https://www.portfolio.hu/cimke/10 éves német állampapírhozam",
+          "https://www.portfolio.hu/cimke/10 éves magyar állampapírhozam",
+          "https://www.portfolio.hu/cimke/mol",
+          "https://www.portfolio.hu/cimke/otp",
+          "https://www.portfolio.hu/cimke/richter",
+          "https://www.portfolio.hu/cimke/euró",
+          "https://www.portfolio.hu/cimke/font",
+          "https://www.portfolio.hu/cimke/dollár",
+          "https://www.portfolio.hu/cimke/arany",
+          "https://www.portfolio.hu/cimke/brent",
+          "https://www.portfolio.hu/cimke/wti",
+          "https://www.portfolio.hu/cimke/Nikkei",
+          "https://www.portfolio.hu/cimke/Nasdaq",
+          "https://www.portfolio.hu/cimke/BUX",
+          "https://www.portfolio.hu/cimke/magyar telekom",
+          "https://www.portfolio.hu/cimke/bitcoin",
+          "https://www.portfolio.hu/cimke/dow jones",
+          "https://www.portfolio.hu/cimke/s&p 500",
+          "https://www.portfolio.hu/cimke/eurusd",
+          "https://www.portfolio.hu/cimke/dax",
+          "https://www.portfolio.hu/cimke/ftse",
+          "https://www.portfolio.hu/cimke/cac",
+          "https://www.portfolio.hu/cimke/gbpusd",
+          "https://www.portfolio.hu/cimke/usdjpy",
+          "https://www.portfolio.hu/cimke/atx",
+          "https://www.portfolio.hu/uzlet/20261201/varatlan-rajtautes-volt-ket-nagy-skandinav-legitarsasagnal-880616",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/uzlet/20261201/felfordulast-hozott-a-gta-vi-kiurultek-az-edzotermek-megrohamoztak-a-boltokat-880614",
+          "https://www.portfolio.hu/global/20261201/trump-bejelentette-megkaphatja-az-egyik-legerosebb-nato-tagorszag-az-amerikai-csucsfegyvert-de-kemeny-arat-fizetnek-erte-880612",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/uzlet/20261201/emberi-hiba-okozta-a-2001-ota-nem-latott-leallast-az-egyesult-allamok-legi-kozlekedeseben-880610",
+          "https://www.portfolio.hu/global/20261201/kimondta-az-egyesult-allamok-minden-orszagnak-jogaban-all-leloni-a-legterebe-behatolo-fenyegeteseket-880608",
+          "https://www.portfolio.hu/uzlet/20261201/veszelyes-hiba-fenyeget-a-fagyban-korlatozzak-a-nepszeru-utasszallito-gepek-felszallasat-880606",
+          "https://www.portfolio.hu/uzlet/20261201/orult-modon-egeti-a-penzt-a-chatgpt-fejlesztoje-880604",
+          "https://www.portfolio.hu/uzlet/20261201/megszolalt-az-amerikai-kulugyminiszter-az-nvidia-botranyrol-nyomozas-jon-880602",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://ad.doubleclick.net/ddm/trackclk/N700015.3089524NETMEDIAZRT.0/B37356708.461667331;dc_trk_aid=656757919;dc_trk_cid=268817471;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1https://www.portfolio.hu/premium/20261201/utolso-lehetosegek-ket-cordia-lakopark-is-hajrazik-877080",
+          "https://www.portfolio.hu/premium/20261201/bel-buda-egyik-legertekallobb-reszen-epul-a-80-lakasos-the-brick-879638",
+          "https://www.portfolio.hu/premium/20261201/tobb-tizmillio-euros-kockazatok-a-magyar-vallalatoknal-879648",
+          "https://www.portfolio.hu/premium/20261201/napi-23-fuvar-egy-ut-montenegroig-es-egy-fold-koruli-tav-880086",
+          "https://www.portfolio.hu/uzlet/20261201/az-ai-reszvenyek-hatan-emelkedtek-az-amerikai-tozsdek-880314",
+          "https://www.portfolio.hu/global/20261201/tuzszunetet-javasolt-moszkva-szokatlan-idopontban-erte-sulyos-raketatamadas-kijevet-hireink-az-orosz-ukran-haborurol-kedden-880286",
+          "https://www.portfolio.hu/deviza/20261201/elfogyott-a-forint-lendulete-880304",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261201/furcsa-erzes-de-szokjunk-hozza-no-a-magyar-gazdasag-880468",
+          "https://www.portfolio.hu/podcast/20261130/mar-latszik-milyen-eve-lehet-a-forintnak-2027-ben-ez-lehet-az-arfolyam-kulcsa-880212",
+          "https://www.portfolio.hu/podcast/20261130/rohamtempoban-telitodik-a-magyar-akkumulatorpiac-mar-nem-az-embereken-mulik-ki-profital-belole-880082"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d3207a846ce105c4b8257be1068d39573d4cd00aab4358bbbdc38a9cd4334a68",
+        "variants": {
+          "original": {
+            "body": "A CIB Bank neve a tulajdonos olasz anyabank márkanevéhez igazodva 2027. március 16-ától Intesa Sanpaolo Bankra változik. A márkanév cseréjét nem tulajdonosváltás vagy pénzügyi megrázkódtatás, hanem észszerű piaci illeszkedés indokolja a pénzintézetnél. A hazai pénzpiaci szereplő névváltozása így egységes arculati tervek mentén valósul meg a megadott határidőig."
+          },
+          "tolkien": {
+            "title": "A CIB nevének alkonya és az Intesa Sanpaolo ébredése",
+            "body": "Negyvenhét hosszú esztendő vitorlásai után, melyeket a CIB lobogója alatt szeltek át, a bank új nevet ölt magára a délvidéki óriás, az olasz anyabank akaratából. Nem vérzivataros csaták vagy a kincseskamrák pusztulása hozta e fordulópontot, hanem az ősi igazodás törvénye. Így hát 2027. március tizenhatodik napján a régi cégér lekerül, és Intesa Sanpaolo Bank néven íródik tovább a pénzintézet krónikája."
+          },
+          "reito": {
+            "title": "Ahol a CIB nevet cserél, de a brancs marad",
+            "body": "Negyvenhét év után a CIB Bank úgy döntött, ideje átöltözni, és 2027. március 16-án Intesa Sanpaolo Bankra kereszteli át magát. Nem dőlt össze a világ, nem volt itt bankrablás sem, egyszerűen csak az itáliai anyabank szólt rá a fiókra, hogy legyen már egységes a díszlet. Ettől a naptól kezdve a pénzintézet új néven osztja a hitelt és a kamatot."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
