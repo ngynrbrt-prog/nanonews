@@ -344,7 +344,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Charles_Leclerc_portrait_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Charles_Leclerc_portrait_2020.png",
+        "author": "Gilzetbase",
+        "credit": "Original photo",
+        "title": "Charles Leclerc portrait 2020.png",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "580c0238edbe22b7"
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -5481,7 +5492,80 @@
         "world-market",
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/t/e/s/tesla-492814.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/t/e/s/tesla-492814.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Küszöbön áll a Musk-birodalom nagy egyesülése, emelkedik a Tesla árfolyama",
+        "url": "https://www.portfolio.hu/befektetes/20261130/kuszobon-all-a-musk-birodalom-nagy-egyesulese-emelkedik-a-tesla-arfolyama-880274",
+        "published": "Mon, 30 Nov 2026 20:58:00 +0100",
+        "categories": [
+          "world-market",
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/t/e/s/tesla-492814.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near",
+          "https://www.portfolio.hu/befektetes/20261130/70-szazalekos-diszkont-kiugro-novekedesi-lehetoseg-4-reszveny-amely-nagyot-szolhat-2027-ben-880168",
+          "https://www.portfolio.hu/befektetes/20261130/tortenelmi-megallapodast-kotott-a-techorias-fontos-fordulat-jon-a-mobilokon-880252",
+          "https://www.portfolio.hu/befektetes/20261130/elhalasztja-kovetkezo-modellfejleszteset-az-anthropic-880246",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/tesla",
+          "https://www.portfolio.hu/cimke/részvény",
+          "https://www.portfolio.hu/cimke/fúzió",
+          "https://www.portfolio.hu/cimke/felvásárlás",
+          "https://www.portfolio.hu/cimke/elon musk",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/spacex",
+          "https://www.portfolio.hu/cimke/összeolvadás",
+          "https://www.portfolio.hu/cimke/önvezető technológia",
+          "https://www.portfolio.hu/cimke/űripar",
+          "https://www.portfolio.hu/gazdasag/20261130/eleg-volt-a-vasuti-tamadasokbol-drasztikus-lepest-jelentett-be-a-miniszter-magyarorszagon-880284",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261130/kiderult-mit-varnak-a-befektetok-a-spanyol-valasztasok-utan-880282",
+          "https://www.portfolio.hu/gazdasag/20261130/rendkivuli-figyelmeztetest-adott-ki-az-egyesult-allamok-trump-targyalasa-utan-ujabb-korlatozasokat-leptetett-eletbe-az-azsiai-nagyhatalom-880278",
+          "https://www.portfolio.hu/ingatlan/20261130/azbesztszennyezes-a-palyazok-harmada-kapott-tamogatast-az-azbesztmentesitesre-880280",
+          "https://www.portfolio.hu/ingatlan",
+          "https://www.portfolio.hu/gazdasag/20261130/nyilvanossa-valtak-a-magyar-korhazi-fertozesek-adatai-elerheto-a-legfrissebb-adatbazis-880270",
+          "https://www.portfolio.hu/befektetes/20261130/kuszobon-all-a-musk-birodalom-nagy-egyesulese-emelkedik-a-tesla-arfolyama-880274",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/gazdasag/20261130/szinte-lehetetlen-indulni-a-mav-egyes-beszerzesein-esetenkent-mar-a-kiiraskor-lejarnak-fontos-hataridok-880268",
+          "https://www.portfolio.hu/gazdasag/20261130/megjelent-a-vagyonado-torveny-eldolt-mikortol-es-mennyit-kell-fizetni-879986",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/uzlet/20261130/kitartott-a-tech-rali-amerikaban-emelkedessel-zartak-a-vezeto-indexek-880010",
+          "https://www.portfolio.hu/deviza/20261130/elindult-a-dollar-megis-erosodik-a-forint-880028",
+          "https://www.portfolio.hu/gazdasag/20261130/tisza-kormany-jon-a-vagyonado-magyarorszagon-magyar-peter-erzelmes-beszedet-mondott-a-parlamentben-880018",
+          "https://www.portfolio.hu/gazdasag/20261130/meglepte-a-cseret-a-szechenyi-kartya-szervezete-toth-robert-az-uj-kavosz-vezer-880272",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/gazdasag/20261124/akkora-havazas-erkezik-magyarorszagra-hogy-a-teljes-teli-gepparkot-csatasorba-allitjak-a-kozutakon-878792",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261124/megerkezett-a-hoterkep-itt-feheredhet-ki-a-taj-magyarorszagon-878756",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261130/mar-latszik-milyen-eve-lehet-a-forintnak-2027-ben-ez-lehet-az-arfolyam-kulcsa-880212",
+          "https://www.portfolio.hu/podcast/20261130/rohamtempoban-telitodik-a-magyar-akkumulatorpiac-mar-nem-az-embereken-mulik-ki-profital-belole-880082",
+          "https://www.portfolio.hu/podcast/20261130/az-igeret-foldje-nemi-labjegyzettel-a-szingapuri-gazdasagi-es-politikai-modell-egy-bennfentes-szemevel-873870",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "67c0f8efd27cfd361a2dd46a3111ea7d1ce8f8bcbe08c5c4edb4597b80cce92a",
+        "variants": {
+          "original": {
+            "body": "A Tesla és a SpaceX tervezett egyesülése érinti a Tesla papírjait és részvényeseit, amiről a Portfolio.hu beszámolt a külföldi tőzsde rovatában. A sajtóértesülés hatására a Tesla árfolyama a New York-i kereskedésben 2,4 százalékos emelkedésnél állapodott meg, míg a SpaceX részvényei 2,7 százalékkal drágultak. A befektetők és tanácsadók szerint a tranzakció támogatásához a Tesla részvényeseinek legalább 20 százalékos prémiumra lesz szükségük, ami a pénteki 400 dolláros záróárfolyamból kiindulva részvényenként 480 dolláros ajánlati árat jelentene. A két vállalat kijelölt bizottságai jelenleg a részvénycsere-arányokon dolgoznak, miközben az elemzők a mesterséges intelligencia, az önvezető technológia és az Optimus robotprojekt értékelését, valamint a szavazati jogok hígulását is vizsgálják."
+          },
+          "tolkien": {
+            "title": "A Musk-birodalom egybeolvadása és a tőzsde hajnala",
+            "body": "A Tesla és a SpaceX birodalmának közeledő egybeolvadása rázta meg a külföldi tőzsdék világát, ahogyan arról a Portfolio.hu krónikája hírt adott. A föld alatti kincstárak és a New York-i piac csarnokai rezdültek meg a hírre: a Tesla papírjai 2,4 százalékos győzedelmes emelkedésben, míg a SpaceX részvényei 2,7 százalékos drágulásban törtek előre. A tanácsosok és a nagytőkések vénei szerint a Tesla népéhez legalább 20 százalékos prémium mértékű adomány illik, amely a 400 dolláros aranyalapú záróárból számítva 480 dolláros váltási ajánlatot hozna el. A felek kijelölt küldöttei már a részvények mérlegén munkálkodnak, hogy a gépezetek, a robotok és a mesterséges elme ereje egyetlen hatalmas birodalommá kovácsolódjék."
+          },
+          "reito": {
+            "title": "Milliárdosok fúziója a New York-i aszfalton",
+            "body": "A Tesla és a SpaceX közelgő egyesülése rázta meg a külföldi tőzsde parkettjét, miután a Portfolio.hu terítékre hozta a friss híreket. A New York-i kereskedésben a Tesla-papírok rögtön 2,4 százalékos pluszba ugrózkodtak, miközben a SpaceX részvényei is felszedtek 2,7 százalékot. A tőzsdei nagymenők és tanácsadók számításai szerint a Tesla-részvényesek legalább 20 százalékos prémium nélkül nem adják a bőrüket, ami a pénteki 400 dolláros alapból kiindulva kerek 480 dolláros részvényenkénti árcédulát vetít előre. A két cég bizottságai most a kulisszák mögött számolgatják a részvénycsere arányait, hogy eldöntsék, mennyit ér az önvezető jövő meg az Optimus robotok sereglete."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
