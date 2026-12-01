@@ -488,7 +488,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Michael_Jackson_Ryan_Gosling_Mus%C3%A9e_Gr%C3%A9vin_Montr%C3%A9al.JPG/960px-Michael_Jackson_Ryan_Gosling_Mus%C3%A9e_Gr%C3%A9vin_Montr%C3%A9al.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Michael_Jackson_Ryan_Gosling_Mus%C3%A9e_Gr%C3%A9vin_Montr%C3%A9al.JPG",
+        "author": "Eliedion",
+        "credit": "Own work",
+        "title": "Michael Jackson Ryan Gosling Musée Grévin Montréal.JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "c53066115f282285"
+      }
     },
     {
       "source": "HVG",
@@ -563,7 +574,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "0c753cceee77eb81"
+      }
     },
     {
       "source": "HVG",
@@ -5194,7 +5210,35 @@
       "categories": [
         "champions-league"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/11/LfXbrFg50P6PMl6J-PsO71D-NJ7SqrZFDCio6IqW390/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzliMTY1MjAyMzc4NzQ2MDI5NGVhZDFiMTIxNDg2MTU5.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/11/LfXbrFg50P6PMl6J-PsO71D-NJ7SqrZFDCio6IqW390/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzliMTY1MjAyMzc4NzQ2MDI5NGVhZDFiMTIxNDg2MTU5.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Szerdai sportműsor: Liverpool–Sunderland és Barcelona–Atlético Madrid",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2026/12/szerdai-sportmusor-liverpool-sunderland-es-barcelona-atletico-madrid",
+        "published": "Tue, 01 Dec 2026 23:10:00 +0000",
+        "categories": [
+          "champions-league"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/11/LfXbrFg50P6PMl6J-PsO71D-NJ7SqrZFDCio6IqW390/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzliMTY1MjAyMzc4NzQ2MDI5NGVhZDFiMTIxNDg2MTU5.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "1cba3003431da337d065c69651bb5316f0b45c64bfc473a39ed256b914a13ab0",
+        "variants": {
+          "original": {
+            "body": "A Nemzeti Sport szerdai sportműsorában többek között a férfi kézilabda Bajnokok ligája 2. csoportkörének 3. fordulója is szerepel, amelyben 18.45-kor az One Veszprém HC az MT Melsungen csapatával mérkőzik meg a Sport1 televíziós csatornán és az NSO-n élőben. Ezen kívül 20.45-kor az Aalborg Handbold a dán, az Orlen Wisla Plock a lengyel, a II."
+          },
+          "tolkien": {
+            "title": "A Bajnokok ligája csarnokai: Veszprém vihara és észak bajnokainak harca",
+            "body": "A férfi kézilabda Bajnokok ligája 2. csoportkörének 3. fordulójában sorsdöntő küzdelmek virradnak, ahol az One Veszprém HC csapata az MT Melsungen ellen lép porondra a Sport1 televízió és az NSO krónikásai előtt 18.45-ös kezdettel. A harc mezején az I."
+          },
+          "reito": {
+            "title": "Bajnokok ligája: Veszprémi randevú a Melsungen ellen, és más északi csemegék",
+            "body": "A férfi kézilabda Bajnokok ligája 2. csoportkörének 3. fordulójában pontban 18.45-kor az One Veszprém HC néz farkasszemet az MT Melsungen gárdájával a Sport1 képernyőjén és az NSO élő közvetítésében. Nem marad üresen a porond a folytatásban sem, hiszen 20.45-kor az Aalborg Handbold és az Orlen Wisla Plock, míg a II."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -5494,7 +5538,69 @@
         "hu-market",
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0213e9f4-0820-4407-bbe7-c178183bf8ca.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0213e9f4-0820-4407-bbe7-c178183bf8ca.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Már 16 milliárd forintos vagyont kezel, húszéves az első magyar ETF",
+        "url": "https://hvg.hu/gazdasag/20261201_otp-bux-etf-bet-tozsde-befektetes",
+        "published": "Tue, 01 Dec 2026 17:38:00 Z",
+        "categories": [
+          "hu-market",
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0213e9f4-0820-4407-bbe7-c178183bf8ca.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/cimke/etf",
+          "https://hvg.hu/360/20240904_hvg-befektetes-etf-alapkezeles",
+          "https://hvg.hu/cimke/otp-alapkezelo-zrt",
+          "https://hvg.hu/360/20261020_hvg-toth-tibor-bet-nyrt-vezerigazgato-bux-mnb-vagyonado-interju",
+          "https://hvg.hu/tudomany/20261201_legjobb-okostelefonok-csucskategoria",
+          "https://hvg.hu/elet/20261201_javitashoz-valo-jog-unios-szabalyozas-allami-tamogatas-tudatos-vasarlok-egyesulete-peticio",
+          "https://pulzus.hvg.hu/egeszseg/20261201_miert-mozgunk-kevesebbet-telen-neat-barna-zsirszovet-reszketeses-termogenezis",
+          "https://hvg.hu/gazdasag/20261201_karacsonyfa-dragulas",
+          "https://hvg.hu/elet/20261201_advent-karacsony-koszoru-kereszteny-hagyomany-jezus-szuletese",
+          "https://hvg.hu/kultura/20261201_new-york-orban-donald-trump-riport-utca-embere-foldes-andras-kormanyvaltas-felidos-valasztas",
+          "https://hvg.hu/kultura/20261201_meghalt-michael-caine",
+          "https://hvg.hu/itthon/20261201_mezokovesd-vonatbaleset-viviana-csalad-ugyved-mav-reakcio",
+          "https://hvg.hu/kkv/20261201_befektetok-nelkul-epitett-magyar-divatmarkat-majd-romaban-probalt-szerencset-a-kamay-ko-tortenete",
+          "https://hvg.hu/itthon/20261201_nagy-ervin-ugye-lemondasa-kozvelemeny-kutatas-europion",
+          "https://hvg.hu/itthon/20261201_molnar-aron-reakcio-magyar-peter-komment-nagy-ervin-kulturalis-tamogatas",
+          "https://hvg.hu/kultura/20261201_a-pokol-elovilaga-kritika-alfoldi-robert-cserhalmi-gyorgy-lengyel-tamas-hay-anna-tenki-reka-itt-erzem-magam-otthon-veres-attila-hartung-attila",
+          "https://hvg.hu/itthon/20261201_orosz-luxuslakonegyedben-bujkalhat-matolcsy-adam-stofa-gyorgy",
+          "https://hvg.hu/itthon/20261201_merkely-bela-fizetes-semmelweis-rektor-munkaora-atlag",
+          "https://hvg.hu/gazdasag/20261201_reagalt-a-bayer-csoport-a-csodegyezsegi-javaslatukrol-megjelent-hirekre-penzugyileg-teljesithetetlen-az-allam-kovetelese",
+          "https://hvg.hu/cegauto/20261201_bakony-traffibox-sebessegmeres-82-es-fout-cseszneki-szerpentin",
+          "https://hvg.hu/kkv/20261201_tesco-eladosodas-magyarorszag-uzletlanc-wallis-veres-tibor",
+          "https://hvg.hu/gazdasag/20261201_arrestop-kivezetes-pontos-datum",
+          "https://hvg.hu/kultura/20261201_marabu-feknyuz-nagy-ervin",
+          "https://hvg.hu/360/20261201_ai8-ai-ugynokok-kiberbunozes-vedekezes",
+          "https://hvg.hu/itthon/20261201_goroghne-bocskai-eva-orszaggyules-videk-es-telepulesfejlesztesi-bizottsag-elnok",
+          "https://hvg.hu/360/20261201_gisele-pelicot-himnusz-az-elethez-interju",
+          "https://hvg.hu/vilag/20261201_donald-trump-feher-haz-szovivo",
+          "https://hvg.hu/elet/20261201_aknaba-zuhant-csiko-celldomolk-allatmentes-tuzoltok",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "13a8ab196edcfcfe7a0a7e32eeca291b09c379fbd120820d09a9f836cae83238",
+        "variants": {
+          "original": {
+            "body": "A húsz évvel ezelőtt indult OTP BUX ETF nettó eszközértéke meghaladta a 16 milliárd forintot november végére, miközben az induláskori értékre vetített árfolyama több mint ötszörösére emelkedett. Ez a tőzsdén kereskedett alap a hazai tőkepiacon és a Budapesti Értéktőzsdén teszi elérhetővé a magyar részvénypiac vezető vállalatainak teljesítményét. A konstrukció népszerűsége azután nőtt meg dinamikusan, hogy nettó eszközértéke 2025 elején átlépte az ötmilliárdos küszöböt."
+          },
+          "tolkien": {
+            "title": "A magyar tőzsde fémkoszorús krónikája: húsz téli napforduló mérlege",
+            "body": "A belföldi tőzsde gazdag földjén az OTP BUX ETF nevet viselő, húszéves idős fémkoszorús oszlop nettó eszközértéke november végére átlépte a tizenhat milliárd aranyat érő forintot, induláskori árfolyama pedig ötszörösére duzzadt. Ezen tőzsdén kereskedett alap útján a hazai vizeken hajózó befektetők egyetlen jeggyel érhetik el a magyar részvények birodalmát, amely bástya 2025 elején még csak az ötmilliárdos határt törte át. Az ódon falak között a hazai piacon felhalmozott tudás gyümölcseként érett be ez az újszerű, versenyképes gazdasági sarokkövet emelő konstrukció."
+          },
+          "reito": {
+            "title": "Tizenhat milliárd a belföldi tőzsde asztalán: húszéves lett a hazai ETF",
+            "body": "Az OTP BUX ETF névre hallgató, belföldi tőzsdén portyázó veterán alap november végére becsúszott a tizenhat milliárd forintos vagyon birtokosai közé, miközben a kezdeti árfolyama több mint ötszörösére hízott. Ez a tőzsdén kereskedett kiszemelt – amely 2025 elején még csak ötmilliárdos zsákmánnyal büszkélkedhetett – egyetlen jeggyel nyit ajtót a magyar részvénypiac vezető cégeihez. A húszéves konstrukció mögött álló OTP Alapkezelő és a Budapesti Értéktőzsde örömmel nyugtázza, hogy a hazai piacon kovácsolt tudásból is ki lehet hozni egy ilyen sikeres pénzügyi mutatványt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -5532,7 +5638,38 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Philadelphia 76ers – Memphis Grizzlies élő",
+        "url": "https://nbanews.hu/philadelphia-76ers-memphis-grizzlies-elo/",
+        "published": "Tue, 01 Dec 2026 23:30:00 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/philadelphia-76ers-memphis-grizzlies-c7qx4if67jy/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "eb87661070d2602547f70659a7ec9fdaf90e47298c43287980c2576053eb7cd7",
+        "variants": {
+          "original": {
+            "body": "A Philadelphia 76ers és a Memphis Grizzlies összecsapása érinti a felek egymás elleni mérlegét a Wells Fargo Centerben, Philadelphia városában, ahol az automatikusan készült előzetes adatai alapján eddig 2–2-re áll a sorozat. Ennek a helyzetnek a gyakorlati következménye az, hogy a csapatok teljesen döntetlen mérleggel várják a philadelphiai mérkőzést. A felek legutóbb 2026. március 10-én találkoztak egymással, akkor a 76ers 139–129-es győzelmet aratott."
+          },
+          "tolkien": {
+            "title": "A Holtak Csarnokának árnyai és a Philadelphiai Ütközet",
+            "body": "A Philadelphia 76ers és a Memphis Grizzlies seregei gyűlnek össze a philadelphiai Wells Fargo Center szentélyében, hogy megvívják harcukat az egymás elleni dicsőségért. E küzdelem súlyát jelzi, hogy a felek mérlege egyenlő, méghozzá pontosan 2–2 arányban osztja meg a hatalmat a két tábor között. Az előttünk álló viadal sorsát az a korábbi, 2026. március 10-i nap árnyékolja be, amikor a 76ers fiai 139–129 arányban győzedelmeskedtek ellenfelük felett."
+          },
+          "reito": {
+            "title": "Kosárra magyar: Két csapat, egy asztal, nulla kegyelem",
+            "body": "A Philadelphia 76ers és a Memphis Grizzlies csapatai feszülnek egymásnak a philadelphiai Wells Fargo Center parkettáján, miután az MI által generált előzetesből kiderült, hogy a felek egymás elleni mérlege éppen 2–2-es döntetlent mutat. Ez a patthelyzet azt jelenti a gyakorlatban, hogy a parkettán tüsténkedő felek teljesen tiszta lappal, ám rögös múlttal vághatnak neki az estének. A statisztika rovatának könyvelését az a 2026. március 10-i randevú nehezíti, amelyen a 76ers 139–129-es eredménnyel húzta be a győzelmet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "NBAnews.hu",
@@ -5543,7 +5680,69 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Nyolc NBA-mérkőzés vár ránk, javításra készül a Philadelphia",
+        "url": "https://nbanews.hu/mai-nba-program-merkozesek/",
+        "published": "Tue, 01 Dec 2026 22:20:43 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://nbanews.hu/basketball/team/philadelphia-76ers-37u1ow755/",
+          "https://www.nba.com/sixers/news/sixers-to-debut-new-specter-edition-uniform-vs-grizzlies-game-preview-injury-report-and-how-to-watch-12-01-2026",
+          "https://x.com/Kalshi",
+          "https://t.co/tfIXl7s3vv",
+          "https://x.com/sixers/status/2127847169168228543",
+          "https://nbanews.hu/basketball/player/cameron-boozer-1d7ez0bozlc/",
+          "https://nbanews.hu/basketball/player/nikola-jokic-lcx0faq4lm/",
+          "https://nbanews.hu/basketball/player/antetokounmpo-giannis-lcozxumkmt/",
+          "https://t.co/QfkNWIX6nP",
+          "https://x.com/MiamiHEAT/status/2127872705399787705",
+          "https://nbanews.hu/basketball/player/durant-kevin-lcsszrrzqf/",
+          "https://x.com/hashtag/WarriorsGround",
+          "https://x.com/NBCSAuthentic",
+          "https://x.com/957thegame",
+          "https://t.co/0vjnnp4ykh",
+          "https://t.co/CHS4EdrTND",
+          "https://x.com/hashtag/DubNation",
+          "https://t.co/KlBHzPBEQH",
+          "https://x.com/warriors/status/2127794860400746503",
+          "https://nbanews.hu/basketball/game/philadelphia-76ers-memphis-grizzlies-c7qx4if67jy/",
+          "https://nbanews.hu/basketball/game/cleveland-cavaliers-indiana-pacers-c7qx2aaljov/",
+          "https://nbanews.hu/basketball/game/miami-heat-atlanta-hawks-c7qx60xg9nc/",
+          "https://nbanews.hu/basketball/game/new-york-knicks-chicago-bulls-c7qx4yoiisr/",
+          "https://nbanews.hu/basketball/game/toronto-raptors-houston-rockets-c7qx85gia9m/",
+          "https://nbanews.hu/basketball/game/los-angeles-clippers-phoenix-suns-c7qxaep1bn9/",
+          "https://nbanews.hu/basketball/game/utah-jazz-golden-state-warriors-c7qxgiqfgao/",
+          "https://nbanews.hu/basketball/game/minnesota-timberwolves-portland-trail-blazers-c7qx9nenjic/",
+          "https://nbanews.hu/meccsek/",
+          "https://nbanews.hu/tyrese-haliburton-visszateres-indiana-pacers-serules/",
+          "https://nbanews.hu/szerzo/takacs-marcell/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "519ad17397d42f15fc8f9c7be66177cb157aa85326293ee210409e7b2ec6338e",
+        "variants": {
+          "original": {
+            "body": "Szerda hajnalban nyolc NBA-mérkőzéssel folytatódik az alapszakasz, amelyben a houstoni vereség után hazai pályán javíthat a Philadelphia 76ers a Memphis Grizzlies ellen, miközben a Sport TV ma éjszaka nem közvetít mérkőzést, de az NBANews.hu-n hajnali 1 órától élő szöveges tudósítás követhető. A Philadelphia hivatalos előzetese alapján LeBron James és Joel Embiid már nem szerepel a sérüléslistán, így Embiid visszatérése jelentős előnyt jelenthet a palánkok alatt a Cameron Boozer és Zach Edey hiányával küzdő Memphis ellen, míg a Golden State Warriors a Utah Jazzt fogadja, de Steve Kerr csapata továbbra sem számíthat a hasi sérülés miatt kidőlt Stephen Curryre, valamint Jimmy Butlerre és Kristaps Porzingisre sem. Az NBA-kupa negyeddöntőinek közeledtével a csapatok számára minden győzelem kulcsfontosságú az alapszakaszban, a Meccsek menüpontban pedig mind a nyolc találkozó eredménye és statisztikái folyamatosan nyomon követhetők."
+          },
+          "tolkien": {
+            "title": "A csillagfényes küzdőtér éjszakája: Nyolc ütközet a harcmezők alján",
+            "body": "Az NBA kupa kapujában, szerda hajnalnak szürke órájában nyolc viadal lángja lobban fel a kosárlabda birodalmában, ahol a Philadelphia népe a houstoni gyászos vereség hamvából éledve fogadja a Memphis csapatát a dicsőség hajnalán. A sérültek sötét listájáról végre felködlő LeBron James és Joel Embiid alakja új reményt lehel a 76ers seregébe, miközben a palánkok viharában Embiid visszatérése nehéz sorsot mér a Boozer és Edey nélkül bukdácsoló vendégekre. Ám a távoli Golden State bástyáinál, hol a Utah Jazz vár rohamra, Steve Kerr serege vezér nélkül maradt: a hasi seb sújtotta Stephen Curry, valamint Jimmy Butler és Kristaps Porzingis távollétében a ifjak vállára nehezedik az acélpáncél súlya. A Sport TV csarnokai ezen az éjszakán némák maradnak, de az NBANews.hu krónikásai hajnali egy órától pergő sorokban hírlelik az összecsapást, míg a Meccsek szentélyében mind a nyolc harc minden részlete napvilágra kerül."
+          },
+          "reito": {
+            "title": "Nyolc meccs hajnalban: Embiid visszatér, a TV-ben meg sötétség",
+            "body": "Szerda hajnalban nyolc meccsel dübörög tovább az NBA alapszakasza, a houstoni pofon után pedig a Philadelphia saját otthonában próbálja megfoltozni a sérült becsületét a Memphis ellen, miközben a Sport TV ezen az éjszakán békésen szunyókál, így élő szöveges közvetítés csak az NBANews.hu-n indul hajnali egykor. A Philadelphia örömhíre, hogy LeBron James és Joel Embiid végre lekerült a sérüléslistáról, így Embiid pont a megfelelő pillanatban érkezik a palánkok alá, hogy borsot törjön a Boozer és Edey nélkül vergődő Grizzlies orra alá. Ezzel szemben a Golden State háza táján a fellegek tornyosulnak, mert a Utah Jazz elleni meccsen Steve Kerrnek Curry hasi sérülése, valamint Butler és Porzingis hiánya miatt megint a tartalékos fiatalokhoz kell imádkoznia. A kupa negyeddöntők előtti rohanásban minden győzelem aranyat ér, a Meccsek menüben pedig mind a nyolc küzdelem statisztikái élénken követhetők."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -5554,7 +5753,45 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Megúszta a súlyos sérülést az NFL sacklistájának két éllovasa",
+        "url": "https://fuzovelkifele.com/2026/12/meguszta-a-sulyos-serulest-az-nfl-sacklistajanak-ket-ellovasa/?utm_source=rss&utm_medium=rss&utm_campaign=meguszta-a-sulyos-serulest-az-nfl-sacklistajanak-ket-ellovasa",
+        "published": "Tue, 01 Dec 2026 23:03:49 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/houston-texans/",
+          "https://fuzovelkifele.com/tag/new-york-jets/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c64dc2b0d866e007a7fc306c835c66ebe9818f94553e08b6de529c166f91f415",
+        "variants": {
+          "original": {
+            "body": "Megúszta a súlyosabb sérülést az NFL sacklistájának két éllovasa, a Houston Texans defensive endje, Will Anderson Jr. és a New York Jets újonc pass rushere, David Bailey, miután mindketten idő előtt fejezték be vasárnapi mérkőzésüket. A gyakorlatban ez azt jelenti, hogy Anderson esetében a vizsgálatok kizárták a súlyosabb bajt – miután a Baltimore Ravens elleni meccs első negyedében Roger Rosengarten offensive tackle csaknem kitolta a szemét, és kórházba szállították –, így a Texans optimizmusa szerint már a Pittsburgh Steelers elleni vasárnap esti (SNF) találkozón visszatérhet, míg Bailey hétfői MRI-vizsgálata szintén nem mutatott ki súlyos térdsérülést a Miami Dolphins elleni meccs negyedik negyedében történt kiválása után. A holtversenyben 11,5 sackkel a ligát vezető Anderson az NFL sacklistájának éllovasaként kapcsolódik a rovat eseményeihez."
+          },
+          "tolkien": {
+            "title": "A holtverseny bajnokainak megmenekülése",
+            "body": "Megúszta a súlyosabb sérülést az NFL sacklistájának két éllovasa, a Houston Texans defensive endje, Will Anderson Jr., valamint a New York Jets újonc pass rushere, David Bailey, miután mindkét harcos idő előtt volt kénytelen befejezni csapata vasárnapi küzdelmét. E diadalmas pillanat gyakorlati következményeként Anderson, akinél a Baltimore Ravens elleni ütközetben Roger Rosengarten offensive tackle támadása után a kórházi vizsgálatok kizárták a súlyos bajt, már a Pittsburgh Steelers elleni vasárnap esti (SNF) viadalon visszatérhet, míg Bailey jobb térdének hétfői MRI-vizsgálata szintén kegyelmet talált a Miami Dolphins elleni győzelem után. A ligát 11,5 sackkel holtversenyben uraló Anderson e fegyvertények révén hordozza az NFL mezőnyének dicsőségét. A 11,5 sackkel a csúcsot osztó, az újoncok közt Hugh Douglas rekordját porrá zúzó, Leslie O’Neal 1986-os örökségét beállító, ötven szereléssel, hat kiharcolt fumble-lel és négy leütött passzal ékeskedő Bailey ugyancsak az NFL csatamezőin éri el e fejedelmi számokat."
+          },
+          "reito": {
+            "title": "Fűzővel kifelé: a sackkirályok megúszták",
+            "body": "Megúszta a súlyosabb sérülést az NFL sacklistájának két éllovasa, a Houston Texans defensive endje, Will Anderson Jr. és a New York Jets újonc pass rushere, David Bailey, mikor mindketten idő előtt parkolópályára kényszerültek a vasárnapi meccsen. A gyakorlatban ez azt hozta magával, hogy Anderson – akinek a Baltimore Ravens elleni meccsen Roger Rosengarten offensive tackle jóvoltából szinte a szemét tolták ki, így azonnal kórházba robogott – a Texans optimistái szerint már a Pittsburgh Steelers elleni vasárnap esti (SNF) partin újra rohanhat, Bailey pedig a Miami Dolphins elleni diadal negyedik negyedében elért cseréje után a hétfői MRI-n kipihenhette a jobb térdét. A holtversenyben 11,5 sackkel ligavezető Anderson az NFL statisztikai táblázatainak élén csücsülve erősíti a rovat mezőnyét."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -5566,7 +5803,45 @@
         "nfl",
         "seahawks"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Mindenki marad a helyén a Seahawks támadósorában",
+        "url": "https://fuzovelkifele.com/2026/12/mindenki-marad-a-helyen-a-seahawks-tamadosoraban/?utm_source=rss&utm_medium=rss&utm_campaign=mindenki-marad-a-helyen-a-seahawks-tamadosoraban",
+        "published": "Tue, 01 Dec 2026 23:03:44 +0000",
+        "categories": [
+          "nfl",
+          "seahawks"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/seattle-seahawks/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f79b83f79d24f00513583ec0c9fd3a8d3b8bb893916fd53c0a0889fdcf1cb6a9",
+        "variants": {
+          "original": {
+            "body": "Mike Macdonald vezetőedző bejelentése alapján a Seattle Seahawks NFL-csapatánál sem a kezdő irányító, sem a támadókoordinátor személyében nem terveznek változtatást, így Sam Darnold irányítja tovább a támadósort, és Brian Fleury offensive coordinator munkájára is számítanak. A gyakorlati következmény az, hogy senkit sem menesztenek a stábból és a játékoskeretből, ráadásul a támadósor gyengélkedéséért a teljes csapat és a vezetők felelősségét hangsúlyozva Macdonald saját felelősségét is elismerte. A Seahawks a szerzett pontok tekintetében a 20. helyen áll az NFL-ben, Darnold idén 12 touchdownpassz mellett 11 interceptiont dobott, 80,3-as passer ratingjével a 22."
+          },
+          "tolkien": {
+            "title": "A Seahawks seregeinek rendületlen őrhelye és a vezérek hűsége",
+            "body": "Mike Macdonald fővezér hirdette meg a Seattle Seahawks táborában, hogy sem a fegyveresek élén álló Sam Darnold irányító, sem Brian Fleury támadókoordinátor nem hagyja el posztját, és senkit sem küldenek száműzetésbe. A döntés nyomán a csapat törzse változatlan maradhat, miközben a vezér a teljes sereg és saját felelősségét is felvállalta a nehéz idők viharaiban. A birodalom seregében Darnold idén 12 touchdownpasszt adott, 11 interceptiont szenvedett el, passer ratingje 80,3-mal a 22. helyre esett, nyolc csatájában pedig 3–5-ös mérleget tud felmutatni."
+          },
+          "reito": {
+            "title": "A Seattle Seahawks békés csigalassúsága: senki sem pakol",
+            "body": "Mike Macdonald vezetőedző hétfői rádióbeszédében szögezte le, hogy a Seattle Seahawks NFL-csapatában sem a kezdő irányító, Sam Darnold, sem Brian Fleury támadókoordinátor nem repül, sőt senkit sem menesztenek a fedélzetről. A gyakorlatban ez azt jelenti, hogy a támadósor gyengélkedése ellenére mindenki a helyén marad, mert a hibákért a teljes csapat és a vezetőség – önkritikusan maga a főnök is – közösen vállalja a felelősséget. Darnold eddig 12 touchdownpasszt és 11 interceptiont hozott össze, 80,3-as passer ratingje a 22. helyre elég, nyolc meccses kezdőként elért 3–5-ös mérlege pedig pont annyira felemás, mint a pontszerző listán elfoglalt 20."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -5577,7 +5852,48 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Tua Tagovailoa szabadügynök, súlyos sérülések Clevelandben és Las Vegasban",
+        "url": "https://fuzovelkifele.com/2026/12/tua-tagovailoa-szabadugynok-sulyos-serulesek-clevelandben-es-las-vegasban/?utm_source=rss&utm_medium=rss&utm_campaign=tua-tagovailoa-szabadugynok-sulyos-serulesek-clevelandben-es-las-vegasban",
+        "published": "Tue, 01 Dec 2026 23:03:39 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/atlanta-falcons/",
+          "https://fuzovelkifele.com/tag/chicago-bears/",
+          "https://fuzovelkifele.com/tag/cleveland-browns/",
+          "https://fuzovelkifele.com/tag/las-vegas-raiders/",
+          "https://fuzovelkifele.com/tag/minnesota-vikings/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1852c2d4717533c9ab845b7a6be7a6eedd448242592a636fe8da582a0fb39dd8",
+        "variants": {
+          "original": {
+            "body": "Hivatalosan is szabadügynökké vált a 28 éves Tua Tagovailoa, miután egyetlen csapat sem tartott igényt az Atlanta Falcons által elengedett irányítóra, így mostantól bármelyik NFL-csapathoz szabadon szerződhet. A gyakorlati következmény az, hogy Tagovailoa korlátozások nélkül tárgyalhat az érdeklődőkkel, míg a Minnesota Vikings waiverre helyezte az elkapó Jauan Jenningst, a Las Vegas Raiders elveszítette a pénteki edzésen Achilles-ín-szakadást szenvedő támadófalszereplőjét, Jackson Powers-Johnsont, a Cleveland Browns pedig sérültlistára tette a bal sípcsonttörést és térdszalag-károsodást szenvedő irányítóját, Deshaun Watsont. Az NFL-ben szereplő Tagovailoa 2020-ban 1/5-ös választott volt a Miami Dolphinsnál, és 2023-ban ő vezette a passzolt yardokat, ám egy gyenge 2025-ös év után márciusban elküldte a Miami, Atlantában pedig csak egy meccset játszott. A szintén érintett Jauan Jennings az idei szezonban 10 elkapásból 84 yardot szerzett, és visszatérhet a San Francisco 49ershez; az ő elengedése a hüvelykujjsérüléssel bajlódó Jordan Addison e heti visszatérését is jelezheti."
+          },
+          "tolkien": {
+            "title": "A holt mezők vándorai és a megtört láncvassak krónikája",
+            "body": "Szabadügynökké lett a huszonnyolc esztendős Tua Tagovailoa, miután egyetlen sereghad sem tartott igényt az Atlanta Falcons által elengedett irányítóra az észak-amerikai futball birodalmában, így a harcos mostantól bármely táborba szabadon elszegődhet. E végzetes fordulat nyomán a magányos vándor új urat kereshet, miközben a Minnesota Vikings elűzte Jauan Jennings elkapót, a Las Vegas Raiders ifjú harcosa, a kétszázhuszonnegyedik évad második köréből származó Jackson Powers-Johnson pedig a pénteki viadalon Achilles-ín-szakadást szenvedett, így véget ért a szezonja, sőt, talán a következő viadal kezdetéről is lemarad újoncszerződése utolsó esztendejében. A Cleveland Browns ugyancsak gyászolhat, mert sérültlistára kényszerült helyezni Deshaun Watson irányítót, akinek bal sípcsontja a térdízületnél eltörött és térdszalagjai károsodtak a Las Vegas Raiders elleni vasárnapi csatában. A hétfői műtét után újabb operáció vár a harcosra, aki idén már bizonyosan nem lép pályára a gyepen."
+          },
+          "reito": {
+            "title": "Irányítók a műtőasztalon, lakat a csapatok ajtaján",
+            "body": "Hivatalosan is szabadügynökké vált a 28 éves Tua Tagovailoa, miután az Atlanta Falcons által elengedett irányítóra egyetlen NFL-gárda sem csapott le a waiveren, így a játékos mostantól bárkivel szabadon üzletelhet. Ezzel a papírforma szerint bárki lecsaphat a portékára, miközben a Minnesota Vikings kihelyezte Jauan Jenningst, a Las Vegas Raiders elveszítette Jackson Powers-Johnnsont egy pénteki edzésen összehozott Achilles-ín-szakadás miatt, a Cleveland Browns pedig Deshaun Watson irányítót pakolta fel a sérültlistára. Tagovailoa a 2020-as draft 1/5-ös választottjaként kezdetben a Miami Dolphins fényét emelte, 2023-ban ő lett a passzolt yardok királya, ám a 2025-ös blamák után márciusban elküldte a Miami, Atlantában pedig mindössze egyetlen fellépés jutott neki. A Minnesota által menesztett Jauan Jennings az idei 10 elkapásából 84 yardot hozott össze, és akár vissza is térhet a San Francisco 49ershez, az ő távozása pedig valószínűvé teszi, hogy a hüvelykujjsérüléssel küszködő Jordan Addison héten esedékes visszatérése közeleg."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -5588,7 +5904,45 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Sérültlistára kerül Derrick Harmon, visszatér Jonathon Brooks",
+        "url": "https://fuzovelkifele.com/2026/12/serultlistara-kerul-derrick-harmon-visszater-jonathon-brooks/?utm_source=rss&utm_medium=rss&utm_campaign=serultlistara-kerul-derrick-harmon-visszater-jonathon-brooks",
+        "published": "Tue, 01 Dec 2026 23:03:35 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/carolina-panthers/",
+          "https://fuzovelkifele.com/tag/pittsburgh-steelers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0c4ce86f1d3a9a927e8a2c30eedaa456a74882048cb5ed33d702cd81da407e0c",
+        "variants": {
+          "original": {
+            "body": "A Pittsburgh Steelers defensive tackle-je, Derrick Harmon ismét lábfejsérülés miatt került sérültlistára, így legalább négy mérkőzést kihagy, de az is lehetséges, hogy számára véget ért az idény. Az amerikaifutball-hírben érintett Carolina Panthers a héten aktiválja a sérültlistáról a hasizomsérülése miatt műtéten átesett és az elmúlt kilenc meccset kihagyó futót, Jonathon Brookst, aki Dave Canales vezetőedző tájékoztatása szerint már a 13. fordulóban szerepet kap a támadósorban. A Chicago Bears safetyje, Coby Bryant – akit márciusban hároméves, 40 millió dolláros szerződéssel igazoltak le, és augusztusban térdműtéten esett át – szintén az NFL ezen időszaki fejleményeihez kapcsolódik, mivel Ben Johnson vezetőedző szerint a legutóbbi biztató orvosi visszajelzések ellenére a játékos még nem áll készen az edzésekre, de a csapat továbbra is bízik az idei bemutatkozásában."
+          },
+          "tolkien": {
+            "title": "A lábfej sebei és a gyep mezőinek viharai",
+            "body": "Ismét a fájdalom árnyéka borul a Pittsburgh Steelers védőfalára, miután Derrick Harmon defensive tackle lábfejsérülése miatt újra a sérültlistára kényszerül, és legalább négy ütközetet, netán a teljes idényt kihagyja. E sötét órában a Carolina Panthers táborában új fény gyúl, mikor Jonathon Brooks futó a hasizomvész és a műtétek sötét völgyéből visszatér a csatába, hogy Dave Canales vezetésével már a 13. forduló vasárnapján harcba induljon. A Chicago Bears hadában Coby Bryant safety, e drága és tavaszon hűbéresküt tett harcos augusztus óta térdsérülés fogságában szenved, ám Ben Johnson szavai szerint a gyógyulás hajnala pörkölődik a horizonton, jóllehet a fegyverforgatáshoz még nem elég erős a karja."
+          },
+          "reito": {
+            "title": "Kórházi ágyak és rohamtempó a gyepen",
+            "body": "Ismét a sérültlistán pihen a Pittsburgh Steelers defensive tackle-je, Derrick Harmon, akit makacs lábfejsérülése kényszerít padlóra, így legalább négy meccset tuti kihagy, de az sem kizárt, hogy idén már csak a tévéből nézi a meccseket. Ezzel párhuzamosan a Carolina Panthers gyorsan kiköszörüli a csorbát, és a héten visszarángatja a pályára a hasizom-műtét után lábadozó futót, Jonathon Brookst, aki Dave Canales főnök ígérete szerint már a 13. fordulóban rohamozni fog. A Chicago Bears háza táján is a dokik osztják a lapokat: a márciusban negyvenmillió dollárért, három évre szerződtetett Coby Bryant safety augusztusi térdműtétje óta még nem edz, de Ben Johnson főnök bíztató jelekre hivatkozva még mindig várja a csodát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -5599,7 +5953,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Határozatlan időre kiesett a Saints kezdő irányítója",
+        "url": "https://fuzovelkifele.com/2026/12/hatarozatlan-idore-kiesett-a-saints-kezdo-iranyitoja/?utm_source=rss&utm_medium=rss&utm_campaign=hatarozatlan-idore-kiesett-a-saints-kezdo-iranyitoja",
+        "published": "Tue, 01 Dec 2026 23:03:30 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/new-orleans-saints/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5351fdb58242ee80bcb8cfd404b96350078f12d19fc411a45870f039fab87291",
+        "variants": {
+          "original": {
+            "body": "Határozatlan időre elveszítette kezdő irányítóját, Tyler Shough-ot a New Orleans Saints, miután a játékos súlyosabb AC-ízületi rándulást szenvedett a jobb vállában a Cincinnati Bengals elleni vasárnapi vereség során. A hétfői orvosi vizsgálatok alapján egyelőre nem lehet tudni, mikor térhet vissza a másodéves irányító, aki az idényben eddig 2633 passzolt yardot, 17 touchdownpasszt, kilenc interceptiont és négy elveszített fumble-t jegyzett a 3–8-as mérleggel álló, sorozatban három vereséget szenvedő csapatban. A NFL-ben szereplő együttesnél Shough távollétében várhatóan Spencer Rattler veszi át a kezdő irányító szerepét, míg Zach Wilson a harmadik számú irányítóból az első számú cserévé léphet elő. Emiatt a Saintsnek át kell alakítania a támadójátékát a következő mérkőzésekre."
+          },
+          "tolkien": {
+            "title": "A Fekete Vállseb Árnyéka a Szentek Táborán",
+            "body": "Határozatlan időre elveszítette vezérlő irányítóját, Tyler Shough-ot a New Orleans Saints, mikor a Cincinnati Bengals elleni vasárnapi csata viharában a játékos jobb vállának AC-ízülete súlyos sebet kapott. A hétfői gyógyító próbák tüze nem fedte fel, mikor térhet vissza a másodéves bajnok, ki e szezonban 2633 passzolt yardot, 17 égi célt, kilenc elrabolott labdát és négy elveszett kincset hagyott hátra a 3–8-as viharvert seregnél. Az NFL porondján küzdő alakulatnál a harcos távollétében Spencer Rattler ölti magára a fővezér vértjét, míg Zach Wilson a harmadik sorból lép elő a trónus árnyékába. E sorscsapás következtében a szentek zászlóaljának új ösvényt kell keresnie a küzdőtéren."
+          },
+          "reito": {
+            "title": "Vállat ránt a balsors a New Orleans-i udvarban",
+            "body": "Határozatlan időre eltűnt a süllyesztőben a New Orleans Saints kezdő irányítója, Tyler Shough, miután a Cincinnati Bengals elleni vasárnapi csörtén a jobb vállában lévő AC-ízület egy határozott mozdulattal megadta magát. A hétfői doktorok sem tudták megjósolni a kristálygömbből, mikor láthatják újra a pályán a másodéves vezért, aki idén 2633 passzolt yarddal, 17 touchdowottal, kilenc interceptionnel és négy elejtett labdával gazdagította a 3–8-as mérlegű csapat gyűjteményét. Az NFL porondján ezentúl Spencer Rattler húzza meg a szálakat kezdőként, míg Zach Wilson a kispad mélyéről előlépve éppen csak átugorja az első számú csere fokát. Így a csapat kénytelen új karmesterrel folytatni a botladozást a gyep."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -5610,7 +6001,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "A Buccaneers kitart Baker Mayfield mellett",
+        "url": "https://fuzovelkifele.com/2026/12/a-buccaneers-kitart-baker-mayfield-mellett/?utm_source=rss&utm_medium=rss&utm_campaign=a-buccaneers-kitart-baker-mayfield-mellett",
+        "published": "Tue, 01 Dec 2026 23:03:22 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/tampa-bay-buccaneers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ec1a946d815fbd98f881cb6190002306be9f3b818e67d0d8371316e01dff012b",
+        "variants": {
+          "original": {
+            "body": "A sorozatban harmadik vereségét elszenvedő Tampa Bay Buccaneers vezetőedzője, Todd Bowles kedden megerősítette, hogy a 3–8-as mérleggel álló csapat nem cseréli le Baker Mayfield irányítót és Zac Robinson offensive coordinatort. A gyakorlati következmény az, hogy a posztokon nincs változás a stábban, így Mayfield a pályán marad annak ellenére, hogy idén 1432 yardot passzolt hat touchdownnal, hat interceptionnel és tizenkét turnovert érő passzal, ami a 120 millió dollár garantált összegű, évi 55 millió dolláros szerződése miatt is érthető döntés. A Bucs szezonja a Panthershez képest fennálló hárommeccses hátrány miatt már elúszott, és bár a játékos nem lesz leültetve vagy kivágva a jövőre is megmaradó 50 millió (sőt 2028-ig járó 20 millió) dolláros garanciája miatt, a szezon után váratlan lenne, ha az edzői gárdában nem történnének változtatások. Az amerikaifutball-bajnokságban szereplő Tampa Bay Buccaneers gárdájánál a gyenge eredmények és a vezetés bizalmi döntése határozza meg a szezont."
+          },
+          "tolkien": {
+            "title": "A viharvert Buccaneers hűsége a vezérhez",
+            "body": "A harmadik sötét vereséget is elviselő Tampa Bay Buccaneers serege megerősítette, hogy továbbra is kitart Baker Mayfield irányító és Zac Robinson támadásokat irányító fővezér mellett. A harcmezőn három győzelemmel és nyolc vereséggel álló Todd Bowles fővezér kedden kijelentette, hogy a kudarcok árán sem váltja meg a csapat élén álló vezéreit. A hűség ára, hogy a pályán marad az a harcos, aki tizenkét veszélyes hibát és hat eltévedt lövést számlál, míg kincstárából évi ötvenötmillió, összesen százhúszmillió garantált aranyat kapott. Mivel a Panthers serege már három napi járóföldre elhagyott előlük, a diadal napjai elmentek, ám a vezér nem lesz láncra verve a jövőre is járó ötvenmillió és a kétezer-huszonnyolcig szóló huszonmillió garantált garancia miatt."
+          },
+          "reito": {
+            "title": "Nincs padra küldés, amikor a pénz beszél",
+            "body": "A sorozatban harmadik vereségét lenyelő Tampa Bay Buccaneers vezetőedzője, Todd Bowles kedden hivatalosan is bejelentette, hogy a 3–8-as mutatóval bukdácsoló csapat nem cseréli le Baker Mayfield irányítót és Zac Robinson offensive coordinatort. A gyakorlati eredmény az, hogy a posztok betonbiztosak maradnak, miközben a QB idén 1432 yardot passzolt hat touchdownnal, hat interceptionnel és tizenkét labdaeladást érő passzal, ami egy évi 55 milliós, 120 millió garantált dolláros szerződés édes terheként még valahol érthető is. A Panthers elleni hárommeccses hátrány miatt a Bucs szezonja már füstbe ment, és bár a játékos a jövőre is érvényes 50 millió (meg a 2028-as 20 millió) dolláros garanciája miatt esélytelen a padra ültetés, a szezon után bizonyára átnézik az edzői gárdát. Az amerikaifutball-bajnokság porondján mozgó Tampa Bay Buccaneers ezzel a döntéssel pontot tesz a személyi kérdésekre, amíg a pénztárca és a vereségek vihara ezt diktálja."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -5621,7 +6049,47 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Újra elővehetik az elkapás-szabályt",
+        "url": "https://fuzovelkifele.com/2026/12/ujra-elovehetik-az-elkapas-szabalyt/?utm_source=rss&utm_medium=rss&utm_campaign=ujra-elovehetik-az-elkapas-szabalyt",
+        "published": "Tue, 01 Dec 2026 23:01:18 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://t.co/mh6QNXsnPJ",
+          "https://x.com/MySportsUpdate/status/2126168279429660974",
+          "https://t.co/WHVKHE8MLU",
+          "https://x.com/AryePulliNFL/status/2124655653570720041",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a44f161f2f7a27cf760237674fba988c1d3bbd442091f056074da9acb6f557a8",
+        "variants": {
+          "original": {
+            "body": "Az NFL a következő holtszezonban ismét napirendre tűzheti az elkapások megítélésének kérdését, miután a Kansas City Chiefs elkapója, Rashee Rice és a Jacksonville Jaguars játékosa, Parker Washington körüli vitatott játékok ráirányították a figyelmet a videóbírói visszajátszások gyakorlatára. A gyakorlati következmény az, hogy a vitatott esetek miatt kirobbant viták nyomán a liga újraértékelheti, pontosan milyen szigorú feltételek – jelenleg a pályán hozott ítélet egyértelmű és nyilvánvaló hibája – mellett szabad megváltoztatni a játékvezetők döntését. A Chiefs és a Buffalo Bills hálaadásnapi mérkőzésén, amely 13–10-es eredménnyel zárult, Rice 11 yardos elkapását videózás után sikertelen passzra módosították, miután a labda hozzáért a talajhoz, ami miatt Andy Reid vezetőedző és a rajongók is vitatták az ítéletet. A másik hasonlóan vitatott esetben Parker Washington Giants elleni megmozdulásánál a pályán hozott sikertelen ítéletet a videózás után fenntartották, jóllehet a visszajátszások alapján az eset inkább elkapásnak tűnt."
+          },
+          "tolkien": {
+            "title": "A labda rejtélyes útja a zöld mezők bírái előtt",
+            "body": "Az északi amerikai futball birodalmának nagy ura, az NFL a következő téli holtszezonban ismét napirendre tűzi az elkapások titokzatos kérdését, miután a Kansas City Chiefs harcosa, Rashee Rice és a Jacksonville Jaguars vitéze, Parker Washington körüli vitatott jelenetek újjáélesztették a harci kedvet a videóbírók tornyában. E szigorú ítéletek nyomán a harcosok sorsa és a csaták kimenetele forog kockán, miközben a ligát vezénlő törvények szerint a pályán született döntést csak akkor szabad megváltoztatni, ha a mennyei felvételek fényt derítenek a csalhatatlan igazságra. A Chiefs és a Buffalo Bills hálaadásnapi összecsapásán, amely végül a Bills 13–10-es diadalával ért véget, Rice tizenegy yardos dicső elkapását a videók vizsgálata után érvénytelenítették, mert a labda megérintette a szent földet. A másik oldalon Parker Washington Giants elleni csodás mozdulatánál a kezdeti elutasító ítéletet kőbe vésték a felülvizsgálat során, így a két eset mély sebeket hagyva tereli a közösséget a jövőbeni nagy viták mezsgyéjére."
+          },
+          "reito": {
+            "title": "Videóbírók vihara és a földet ért labdák rejtélye az amerikai futballban",
+            "body": "Az NFL a következő holtszezonban ismét terítékre hozza az elkapások megítélésének ügyét, miután a Kansas City Chiefs elkapója, Rashee Rice és a Jacksonville Jaguars játékosa, Parker Washington vitatott jelenetei alaposan felkavarták az állóvizet a videószobákban. Ennek kézzelfogható eredménye, hogy a játékvezetők által a pályán hozott döntések megváltoztatásához megkövetelt, kőbe vésett szabály – miszerint csak egyértelmű és nyilvánvaló hiba esetén lehet bírálatot felülírni – azonnali viták céltáblájává vált. A Chiefs és a Buffalo Bills 13–10-es hálaadásnapi csatájában Rice 11 yardos elkapását a képernyők bámulása után érvénytelenítették, mert a labda leért a fűre, mire Andy Reid vezetőedző is hangot adott nemtetszésének. A másik oldalon Parker Washington Giants elleni csodás akcióját annyira sikertelen passznak bélyegezték a videózás után, hogy a pályán hozott elutasító ítéletet meg is hagyták, újabb fejtörést okozva a ligának."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -5632,7 +6100,43 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Megvannak az Art Rooney-díj idei jelöltjei",
+        "url": "https://fuzovelkifele.com/2026/12/megvannak-az-art-rooney-dij-idei-jeloltjei/?utm_source=rss&utm_medium=rss&utm_campaign=megvannak-az-art-rooney-dij-idei-jeloltjei",
+        "published": "Tue, 01 Dec 2026 23:01:08 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "aabb948355b412ca64dd6efad16a01246493dca5c7958895fa7bd77b983e0d5a",
+        "variants": {
+          "original": {
+            "body": "Az NFL nyilvánosságra hozta az idei Art Rooney Sportsmanship Award 32 jelöltjének nevét, amely elismerést a pályán tanúsított magatartásával, sportszerűségével és az ellenfelek iránti tiszteletével példát mutató játékos kaphat meg. A következő fordulóban négy korábbi NFL-játékos, Warrick Dunn, Larry Fitzgerald, Curtis Martin és Leonard Wheeler választja ki a nyolc finalistát, konferenciánként négyet, majd a győztesről az NFL játékosai szavaznak a Pro Bowl-szavazás keretében. A gyakorlati következmény az, hogy a díjazott 25 ezer dollárt ajánlhat fel egy általa kiválasztott jótékonysági szervezetnek. Mind a 32 franchise egy játékost jelölhetett erre a rangos sportszerűségi díjra."
+          },
+          "tolkien": {
+            "title": "A nemes küzdelem harminckét bajnoka",
+            "body": "Az NFL nyilvánosságra hozta az idei Art Rooney Sportsmanship Award 32 jelöltjének nevét, kik a pályán tanúsított magatartásukkal, sportszerűségükkel és az ellenfelek iránti tiszteletükkel emelkednek ki a harcosok seregéből. A viadal következő kapujában négy egykori bajnok, Warrick Dunn, Larry Fitzgerald, Curtis Martin és Leonard Wheeler rostálja meg a mezőnyt, hogy kiválassza a nyolc finalistát, konferenciánként négyet. E szigorú próbatétel után a győztes sorsáról maguk az NFL játékosai határoznak a Pro Bowl-szavazás szent esztendejében. A diadalmas hős kezét pedig az ajándék is ékesíti, hiszen 25 ezer dollárt ajánlhat fel egy általa választott jótékonysági szervezetnek, míg mind a 32 franchise egyetlen jelölttel járult a trónus elé."
+          },
+          "reito": {
+            "title": "A sportszerűség szűk ösvénye huszonötezer dollárért",
+            "body": "Az NFL nyilvánosságra hozta az idei Art Rooney Sportsmanship Award 32 jelöltjének nevét, elismerve azokat, akik a pályán ritka erényként sportszerűséggel és az ellenfelek tiszteletével terelik mederbe a brutális összecsapásokat. A szűrőn átjutáshoz azonban át kell menniük egy négyfős bizottságon: Warrick Dunn, Larry Fitzgerald, Curtis Martin és Leonard Wheeler válogatja ki a nyolc finalistát, konferenciánként négyet. A végső pecsétet az NFL játékosai ütik rá a Pro Bowl-szavazás cirkuszában, eldöntve, ki vigye haza a dicsőséget. A tét nem csupán a büszkeség, hiszen a győztes 25 ezer dollárt vághat zsebre, hogy felajánlja egy általa kiválasztott jótékonysági szervezetnek, miután mind a 32 franchise leadta a maga egyetlen voksát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
