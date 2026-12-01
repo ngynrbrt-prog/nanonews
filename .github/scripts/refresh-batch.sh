@@ -50,8 +50,8 @@ for attempt in 1 2 3; do
 
   echo "Saving NANONews batch: $mode"
   git commit -m "NANONews: $mode"
-  if [[ "$mode" == post-publish ]]; then
-    # Retry from fresh edition data if any other writer moved main.
+  if [[ "$mode" == background || "$mode" == post-publish ]]; then
+    # Re-evaluate the live edition and its style window if another writer moved main.
     if git push origin HEAD:main; then
       exit 0
     fi

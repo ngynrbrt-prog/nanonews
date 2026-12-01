@@ -16,6 +16,7 @@ from commons_photos import enrich_photos
 TZ=ZoneInfo("Europe/Budapest")
 ISSUE_HOURS={5:1,16:2}
 SUMMARY_VERSION="short-v2.1-3-4"
+LIVE_STYLE_WINDOW=timedelta(hours=2)
 VIVID_STYLE_START=datetime(2026,11,24,17,0,tzinfo=TZ)
 now=datetime.now(TZ)
 dispatch_mode=os.getenv("NANONEWS_MODE","test" if os.getenv("GITHUB_EVENT_NAME")=="workflow_dispatch" else "").strip().lower()
@@ -606,22 +607,27 @@ gemini_next_request = 0.0
 gemini_request_lock = Lock()
 
 
-def request_gemini(request):
+def request_gemini(request, *, deadline=None):
     global gemini_next_request
+    if background or force_backfill:
+        deadline = min(work_deadline, deadline) if deadline is not None else work_deadline
     for attempt in range(3):
         while True:
             with gemini_request_lock:
                 started = time.monotonic()
                 remaining = gemini_next_request - started
-                if (background or force_backfill) and started + max(remaining, 0) >= work_deadline:
+                if deadline is not None and started + max(remaining, 0) >= deadline:
                     raise TimeoutError("Gemini request deferred to a later processing batch")
                 if remaining <= 0:
                     gemini_next_request = started + 1
                     break
             time.sleep(remaining)
         try:
+            request_timeout = 50 if deadline is None else min(50, deadline - time.monotonic())
+            if request_timeout <= 0:
+                raise TimeoutError("Gemini processing window closed")
             print("Requesting Gemini style processing.", flush=True)
-            with urllib.request.urlopen(request, timeout=50) as response:
+            with urllib.request.urlopen(request, timeout=request_timeout) as response:
                 return json.loads(response.read().decode("utf-8"))
         except HTTPError as exc:
             if exc.code not in (429, 503):
@@ -642,7 +648,7 @@ def request_gemini(request):
                 raise
 
 
-def gemini_rewrites(story,article_text,api_key,vivid_styles=False,*,styles_only=False):
+def gemini_rewrites(story,article_text,api_key,vivid_styles=False,*,styles_only=False,deadline=None):
     if not article_text:
         raise ValueError("Article text unavailable; leaving source link as fallback")
     source_text=article_text
@@ -669,7 +675,7 @@ Alapanyag ({basis}):
 {source_text[:18000]}"""
     payload=json.dumps({"model":"gemini-3.5-flash-lite","input":prompt,"store":False}).encode()
     request=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions",data=payload,headers={"Content-Type":"application/json","x-goog-api-key":api_key},method="POST")
-    result = request_gemini(request)
+    result = request_gemini(request, deadline=deadline)
     raw=result.get("output_text","")
     if not raw:
         parts=[]
@@ -700,7 +706,7 @@ Alapanyag ({basis}):
     variants["reito"]={"title":reito_title[:180],"body":reito_body[:1400]}
     return variants
 
-def gemini_tolkien_rewrite(story,article_text,api_key,vivid_styles=False):
+def gemini_tolkien_rewrite(story,article_text,api_key,vivid_styles=False,*,deadline=None):
     if not article_text:
         raise ValueError("Article text unavailable; leaving source link as fallback")
     source_text=article_text
@@ -718,7 +724,7 @@ Alapanyag ({basis}):
 {source_text[:18000]}"""
     payload=json.dumps({"model":"gemini-3.5-flash-lite","input":prompt,"store":False}).encode()
     request=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions",data=payload,headers={"Content-Type":"application/json","x-goog-api-key":api_key},method="POST")
-    result = request_gemini(request)
+    result = request_gemini(request, deadline=deadline)
     raw=result.get("output_text","")
     if not raw:
         parts=[]
@@ -735,7 +741,7 @@ Alapanyag ({basis}):
     body=concise_sentences(value.get("body",""),4)
     if not title or not body:raise ValueError("Missing Tolkien rewrite")
     return {"title":title[:180],"body":body[:1400]}
-def gemini_reito_rewrite(story,article_text,api_key,vivid_styles=False):
+def gemini_reito_rewrite(story,article_text,api_key,vivid_styles=False,*,deadline=None):
     if not article_text:
         raise ValueError("Article text unavailable; leaving source link as fallback")
     source_text=article_text
@@ -753,7 +759,7 @@ Alapanyag ({basis}):
 {source_text[:18000]}"""
     payload=json.dumps({"model":"gemini-3.5-flash-lite","input":prompt,"store":False}).encode()
     request=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions",data=payload,headers={"Content-Type":"application/json","x-goog-api-key":api_key},method="POST")
-    result = request_gemini(request)
+    result = request_gemini(request, deadline=deadline)
     raw=result.get("output_text","")
     if not raw:
         parts=[]
@@ -783,6 +789,81 @@ def needs_style_refresh(story):
     )
 
 
+def refresh_live_story(story, api_key, vivid_styles, deadline):
+    if time.monotonic() >= deadline:
+        return None
+    article_text, _, _ = fetch_article(story["url"])
+    if not article_text or time.monotonic() >= deadline:
+        return None
+
+    variants = story.get("variants", {})
+    original = variants.get("original", {})
+    try:
+        if story.get("summaryVersion") != SUMMARY_VERSION or not original.get("body"):
+            variants = gemini_rewrites(story, article_text, api_key, vivid_styles, deadline=deadline)
+        else:
+            missing = [
+                style for style in ("tolkien", "reito")
+                if not all(variants.get(style, {}).get(field) for field in ("title", "body"))
+            ]
+            if len(missing) == 2:
+                generated = gemini_rewrites(
+                    story, article_text, api_key, vivid_styles, styles_only=True, deadline=deadline,
+                )
+            else:
+                style = missing[0]
+                rewrite = gemini_tolkien_rewrite if style == "tolkien" else gemini_reito_rewrite
+                generated = {style: rewrite(story, article_text, api_key, vivid_styles, deadline=deadline)}
+            variants = {
+                **variants,
+                **{style: {**variants.get(style, {}),
+                           **{field: text for field, text in fields.items()
+                              if not variants.get(style, {}).get(field)}}
+                   for style, fields in generated.items()},
+            }
+    except Exception as exc:
+        print(f"Live style refresh unavailable {story['url']}: {exc}")
+        return None
+
+    if time.monotonic() >= deadline:
+        return None
+    return {
+        "variants": variants,
+        "summaryVersion": SUMMARY_VERSION,
+        "contentBasis": "article",
+        "sourceHash": hashlib.sha256(article_text.encode("utf-8")).hexdigest(),
+    }
+
+
+def refresh_live_styles(edition, api_key, deadline, elapsed_seconds):
+    records_by_key = {}
+    for lead in edition.get("stories", []):
+        for story in all_story_records(lead):
+            if story.get("url") and not story.get("archiveDate") and needs_style_refresh(story):
+                records_by_key.setdefault(reference_key(story["url"]), []).append(story)
+
+    groups = list(records_by_key.values())
+    if not groups:
+        return {}, False
+
+    # Start subsequent runs at different articles so unavailable sources do not monopolize the batch.
+    offset = int(elapsed_seconds // 300) * GEMINI_WORKERS % len(groups)
+    groups = groups[offset:] + groups[:offset]
+    vivid_styles = edition_uses_vivid_styles(edition)
+    updates = {}
+    with ThreadPoolExecutor(max_workers=GEMINI_WORKERS) as pool:
+        results = pool.map(
+            lambda group: refresh_live_story(group[0], api_key, vivid_styles, deadline),
+            groups,
+        )
+        for group, update in zip(groups, results):
+            if update:
+                for story in group:
+                    story.update(update)
+                    updates[story["url"]] = update
+    return updates, any(needs_style_refresh(story) for group in groups for story in group)
+
+
 previous={}
 previous_edition={}
 current_archive_path=None
@@ -792,7 +873,9 @@ try:
     previous={record.get("url"):record for story in previous_edition.get("stories",[]) for record in all_story_records(story) if record.get("url")}
     if not previous_edition.get("testEdition"):
         issue_at=parse_published(previous_edition.get("updatedAt"))
-        if issue_at:
+        if latest_official_path.parent == Path("data/archive"):
+            current_archive_path = latest_official_path
+        elif issue_at:
             current_archive_path=Path("data/archive")/previous_edition.get("archiveFile", f"{issue_at:%Y-%m-%d-%H%M}.json")
 except Exception:pass
 api_key=os.getenv("GEMINI_API_KEY","").strip()
@@ -917,6 +1000,19 @@ if collect_only:
     save_inbox()
     print(f"RSS collection complete; {len(inbox)} stored articles.", flush=True)
     raise SystemExit(0)
+
+style_updates = {}
+if prepare_in_background and latest_official_at:
+    elapsed = time.time() - latest_official_at.timestamp()
+    remaining = LIVE_STYLE_WINDOW.total_seconds() - elapsed
+    if 0 <= elapsed and remaining > 0:
+        live_deadline = time.monotonic() + remaining
+        style_updates, still_pending = refresh_live_styles(
+            previous_edition, api_key, min(work_deadline, live_deadline), elapsed,
+        )
+        prepare_in_background = not still_pending or time.monotonic() >= live_deadline
+        if not prepare_in_background:
+            print("Live edition styles retain priority until the two-hour window closes.")
 
 photo_updates = {}
 if background and previous_edition and not previous_edition.get("testEdition"):
@@ -1062,24 +1158,29 @@ if not publish_only and not post_publish:
     save_inbox()
 
 def sync_pending_archive():
-    if not photo_updates or not current_archive_path or not current_archive_path.exists():return
+    if (not (style_updates or photo_updates) or not current_archive_path
+            or current_archive_path == latest_official_path or not current_archive_path.exists()):
+        return
     try:
         archived=json.loads(current_archive_path.read_text(encoding="utf-8"))
         archived_by_url={record.get("url"):record for item in archived.get("stories",[]) for record in all_story_records(item) if record.get("url")}
+        for url, update in style_updates.items():
+            if url in archived_by_url and not archived_by_url[url].get("archiveDate"):
+                archived_by_url[url].update(update)
         for url, photo in photo_updates.items():
             if url in archived_by_url:
                 archived_by_url[url]["commonsPhoto"] = photo
         current_archive_path.write_text(json.dumps(archived,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    except Exception as exc:print(f"Could not sync pending summaries to current issue archive: {exc}")
+    except Exception as exc:print(f"Could not sync changes to current issue archive: {exc}")
 
 if not stories and not publish_only:
-    if not photo_updates:
-        print("No new stories or Commons photo updates; leaving the current edition and archive unchanged.")
+    if not (style_updates or photo_updates):
+        print("No current edition style or Commons photo updates to save.")
         raise SystemExit(0)
     if latest_official_path is not None:
         latest_official_path.write_text(json.dumps(previous_edition,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     sync_pending_archive()
-    print(f"Updated current issue: {len(photo_updates)} Commons image records saved.")
+    print(f"Updated current issue: {len(style_updates)} style and {len(photo_updates)} Commons image records saved.")
     raise SystemExit(0)
 sync_pending_archive()
 stories.sort(key=lambda s:s["published"],reverse=True)
