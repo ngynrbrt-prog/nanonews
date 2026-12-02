@@ -815,7 +815,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/FC_Bayern_Munich%2C_Allianz_Arena_%28_Ank_Kumar%2C_Infosys_Limited%29_01.jpg/960px-FC_Bayern_Munich%2C_Allianz_Arena_%28_Ank_Kumar%2C_Infosys_Limited%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:FC_Bayern_Munich,_Allianz_Arena_(_Ank_Kumar,_Infosys_Limited)_01.jpg",
+        "author": "Ank kumar",
+        "credit": "Own work",
+        "title": "FC Bayern Munich, Allianz Arena ( Ank Kumar, Infosys Limited) 01.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "14c57ed1b6a0dbf2"
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -6214,7 +6225,73 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4c49bf4a-96ef-47fc-9c93-5a6f083d7ae9.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4c49bf4a-96ef-47fc-9c93-5a6f083d7ae9.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A Fidesz zsákutcába kormányozta a magyar munkaerőpiacot, és úgy tűnik, a Tisza se fog kitolatni belőle",
+        "url": "https://hvg.hu/gazdasag/20261202_munkaeropiac-humaneroforras-fejlesztes-beruhazasok-pogatsa-zoltan-workforce-hipa-fidesz-tisza",
+        "published": "Wed, 02 Dec 2026 03:30:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4c49bf4a-96ef-47fc-9c93-5a6f083d7ae9.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/cimke/pogatsa-zoltan",
+          "https://hvg.hu/cimke/szijjarto-peter",
+          "https://hvg.hu/cimke/matolcsy-györgy",
+          "https://real.mtak.hu/182581/",
+          "https://hvg.hu/kkv/20261114_uzleti-szolgaltato-szektor-business-services-hungary-felmeres-hipa-ai-bevandorlok",
+          "https://hvg.hu/gazdasag/20261005_munka-foglalkoztatasi-piac-ai-mesterseges-intelligencia-toborzas-fehergallerosok",
+          "https://hvg.hu/tudomany/20261201_legjobb-okostelefonok-csucskategoria",
+          "https://hvg.hu/elet/20261201_javitashoz-valo-jog-unios-szabalyozas-allami-tamogatas-tudatos-vasarlok-egyesulete-peticio",
+          "https://pulzus.hvg.hu/egeszseg/20261201_miert-mozgunk-kevesebbet-telen-neat-barna-zsirszovet-reszketeses-termogenezis",
+          "https://hvg.hu/gazdasag/20261201_karacsonyfa-dragulas",
+          "https://hvg.hu/elet/20261201_advent-karacsony-koszoru-kereszteny-hagyomany-jezus-szuletese",
+          "https://hvg.hu/360/20261202_az-iden-meg-szakvizsgazokkal-megfelelo-a-nyiro-szakorvosi-ellatottsaga-mi-var-a-nyirore-az-igazgatovaltas-utan",
+          "https://hvg.hu/gazdasag/20261202_munkaeropiac-humaneroforras-fejlesztes-beruhazasok-pogatsa-zoltan-workforce-hipa-fidesz-tisza",
+          "https://hvg.hu/szerzok/tiszai-balazs",
+          "https://hvg.hu/gazdasag/20261202_warren-buffett-berkshire-hathaway-milliardos-meghalt",
+          "https://hvg.hu/kultura/20261201_meghalt-michael-caine",
+          "https://hvg.hu/gazdasag/20261202_azbeszt-oladi-plato-gazelzarok-szombathely-azbesztbotrany",
+          "https://hvg.hu/itthon/20261202_a-kormany-eveken-at-szettrollkodta-az-eliteltek-emberi-jogairol-szolo-parbeszedet-most-az-exallamtitkart-is-hajnali-fel-otkor-ebresztik-kiskunhalason",
+          "https://hvg.hu/itthon/20261202_tiborcz-peter-495-millio-forintert-arulja-budai-hazat",
+          "https://hvg.hu/kultura/20261201_a-pokol-elovilaga-kritika-alfoldi-robert-cserhalmi-gyorgy-lengyel-tamas-hay-anna-tenki-reka-itt-erzem-magam-otthon-veres-attila-hartung-attila",
+          "https://hvg.hu/itthon/20261202_marabu-feknyuz-semjen-zsolt-oroksege",
+          "https://pulzus.hvg.hu/egeszseg/20261202_csontsuruseg-agyi-egeszseg-oregedes",
+          "https://hvg.hu/itthon/20261201_mezokovesd-vonatbaleset-viviana-csalad-ugyved-mav-reakcio",
+          "https://hvg.hu/kkv/20261201_tesco-eladosodas-magyarorszag-uzletlanc-wallis-veres-tibor",
+          "https://hvg.hu/gazdasag/20261201_arrestop-kivezetes-pontos-datum",
+          "https://hvg.hu/kultura/20261201_new-york-orban-donald-trump-riport-utca-embere-foldes-andras-kormanyvaltas-felidos-valasztas",
+          "https://hvg.hu/vilag/20261202_kina-urfegyver-pentagon-usa-muhold",
+          "https://hvg.hu/itthon/20261201_orosz-luxuslakonegyedben-bujkalhat-matolcsy-adam-stofa-gyorgy",
+          "https://hvg.hu/itthon/20261201_goroghne-bocskai-eva-orszaggyules-videk-es-telepulesfejlesztesi-bizottsag-elnok",
+          "https://hvg.hu/kkv/20261201_befektetok-nelkul-epitett-magyar-divatmarkat-majd-romaban-probalt-szerencset-a-kamay-ko-tortenete",
+          "https://hvg.hu/gazdasag/20261201_reagalt-a-bayer-csoport-a-csodegyezsegi-javaslatukrol-megjelent-hirekre-penzugyileg-teljesithetetlen-az-allam-kovetelese",
+          "https://hvg.hu/itthon/20261201_merkely-bela-fizetes-semmelweis-rektor-munkaora-atlag",
+          "https://hvg.hu/cegauto/20261201_bakony-traffibox-sebessegmeres-82-es-fout-cseszneki-szerpentin",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "bef5491765b64ccfd721d29fe19cc77b4e319791ba7dddd311ab6f7a3d4af593",
+        "variants": {
+          "original": {
+            "body": "A magyar munkaerőpiac helyzetét és kihívásait elemezve Pogátsa Zoltán közgazdász a Workforce üzleti workshopján elmondta, hogy a Fidesz és a Tisza Párt gazdaságpolitikája is zsákutcába viszi az országot, miközben a népességfogyás és az AI is fenyegeti a foglalkoztatást. A harmadik hullámban érkező mesterséges intelligencia – a legfejlettebb nagy nyelvi modellek révén – 15-20 éves távlatban a szolgáltató szektort is átalakítja, ami miatt a cégek egyszerűen nem vesznek majd fel új embereket. Ezzel párhuzamosan az oktatás elsorvasztása, az alacsony hozzáadott értékű autóipari beruházások (CATL, BYD, BMW) térnyerése és a humán tőke fejlesztésének hiánya oda vezetett, hogy 2024-re az elkölthető mediánjövedelem vásárlóerő-paritáson a legutolsó lett az EU-ban. A folyamat gyakorlati következménye, hogy a magyar gazdaság stabil alapok és saját brand helyett alacsony bérekbe és a legalacsonyabb hozzáadott értékű munkákba ragadt bele, miközben a szellemi pozíciók és az informatikusi székek is fokozatosan leépülnek."
+          },
+          "tolkien": {
+            "title": "A Szürkület Veremének Árnyai: Miként Vész El a Hazai Munka Mezeje",
+            "body": "A birodalom gazdaságának földjén Pogátsa Zoltán mester tárta fel a Workforce tanácskozásán, hogy a Fidesz és a Tisza útjai is ezen a baljós, zsákutcás vidéken kanyarognak. Az oktatás szent ligeteit elhanyagolták, és a helyükre ültetett, alacsony értékű gyárak füstölgő bástcái – mint a CATL, a BYD és a BMW csarnokai – csupán sovány bérrel és fogsággal jutalmazzák a népet. A jövő horizontján pedig egy új, félelmetes sereg közeleg: a harmadik nagy automatizációs hullám és a mesterséges intelligencia láthatatlan serege, amely 15-20 év alatt a fehérgalléros tornyokat és a szellemi munkák csarnokait is letarolja. E sötét gépezet miatt a cégek elfelejtik az új szolgák felvételét, s a magyar nép jövedelme az EU legutolsó, fagyos posztjára süllyed."
+          },
+          "reito": {
+            "title": "Ahol a Jövő Beszállítói Lánca és a Nagy Nyelvi Modellek Csapdája Összeér",
+            "body": "Pogátsa Zoltán a Workforce rendezvényén világossá tette, hogy a Fidesz és a Tisza is ügyesen navigálja a magyar munkaerőpiacot a semmibe, miközben az oktatást évtizedek óta éhen halni hagyják. A gigantikus autóipari beruházások – nevezetesen a CATL, a BYD és a BMW gyárai – ugyan hoztak némi pénzt a konyhára, de csak a legalacsonyabb hozzáadott értékű rabszolgamunkát és az uniós lista alját biztosították be 2024-re. A hab a tortán, hogy a tizedik iksz felé tartó mesterséges intelligencia nem kér szabadságot, nem alapít szakszervezetet, és a következő 15-20 évben simán lenyomja a szolgáltató szektor embertársait az e-mail-írogatásban. A vicc az egészben, hogy emiatt senkit sem fognak ünnepélyesen kirúgni, egyszerűen csak soha többé senkit sem vesznek fel a megüresedett székekbe."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -6234,7 +6311,68 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/07c165c2-3bdb-4d5a-bc00-f8767f068ac5.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/07c165c2-3bdb-4d5a-bc00-f8767f068ac5.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Tiborcz Péter 495 millió forintért árulja budai házát",
+        "url": "https://hvg.hu/itthon/20261202_tiborcz-peter-495-millio-forintert-arulja-budai-hazat",
+        "published": "Wed, 02 Dec 2026 03:04:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/07c165c2-3bdb-4d5a-bc00-f8767f068ac5.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20260416_tiborcz-istvan-testvere-tiborcz-peter-biralo-bizottsag-microsoft-nemzeti-ado-vamhivatal",
+          "https://hvg.hu/tudomany/20261201_legjobb-okostelefonok-csucskategoria",
+          "https://hvg.hu/elet/20261201_javitashoz-valo-jog-unios-szabalyozas-allami-tamogatas-tudatos-vasarlok-egyesulete-peticio",
+          "https://pulzus.hvg.hu/egeszseg/20261201_miert-mozgunk-kevesebbet-telen-neat-barna-zsirszovet-reszketeses-termogenezis",
+          "https://hvg.hu/gazdasag/20261201_karacsonyfa-dragulas",
+          "https://hvg.hu/elet/20261201_advent-karacsony-koszoru-kereszteny-hagyomany-jezus-szuletese",
+          "https://hvg.hu/360/20261202_az-iden-meg-szakvizsgazokkal-megfelelo-a-nyiro-szakorvosi-ellatottsaga-mi-var-a-nyirore-az-igazgatovaltas-utan",
+          "https://hvg.hu/gazdasag/20261202_munkaeropiac-humaneroforras-fejlesztes-beruhazasok-pogatsa-zoltan-workforce-hipa-fidesz-tisza",
+          "https://hvg.hu/szerzok/tiszai-balazs",
+          "https://hvg.hu/gazdasag/20261202_warren-buffett-berkshire-hathaway-milliardos-meghalt",
+          "https://hvg.hu/kultura/20261201_meghalt-michael-caine",
+          "https://hvg.hu/gazdasag/20261202_azbeszt-oladi-plato-gazelzarok-szombathely-azbesztbotrany",
+          "https://hvg.hu/itthon/20261202_a-kormany-eveken-at-szettrollkodta-az-eliteltek-emberi-jogairol-szolo-parbeszedet-most-az-exallamtitkart-is-hajnali-fel-otkor-ebresztik-kiskunhalason",
+          "https://hvg.hu/itthon/20261202_tiborcz-peter-495-millio-forintert-arulja-budai-hazat",
+          "https://hvg.hu/kultura/20261201_a-pokol-elovilaga-kritika-alfoldi-robert-cserhalmi-gyorgy-lengyel-tamas-hay-anna-tenki-reka-itt-erzem-magam-otthon-veres-attila-hartung-attila",
+          "https://hvg.hu/itthon/20261202_marabu-feknyuz-semjen-zsolt-oroksege",
+          "https://pulzus.hvg.hu/egeszseg/20261202_csontsuruseg-agyi-egeszseg-oregedes",
+          "https://hvg.hu/itthon/20261201_mezokovesd-vonatbaleset-viviana-csalad-ugyved-mav-reakcio",
+          "https://hvg.hu/kkv/20261201_tesco-eladosodas-magyarorszag-uzletlanc-wallis-veres-tibor",
+          "https://hvg.hu/gazdasag/20261201_arrestop-kivezetes-pontos-datum",
+          "https://hvg.hu/kultura/20261201_new-york-orban-donald-trump-riport-utca-embere-foldes-andras-kormanyvaltas-felidos-valasztas",
+          "https://hvg.hu/vilag/20261202_kina-urfegyver-pentagon-usa-muhold",
+          "https://hvg.hu/itthon/20261201_orosz-luxuslakonegyedben-bujkalhat-matolcsy-adam-stofa-gyorgy",
+          "https://hvg.hu/itthon/20261201_goroghne-bocskai-eva-orszaggyules-videk-es-telepulesfejlesztesi-bizottsag-elnok",
+          "https://hvg.hu/kkv/20261201_befektetok-nelkul-epitett-magyar-divatmarkat-majd-romaban-probalt-szerencset-a-kamay-ko-tortenete",
+          "https://hvg.hu/gazdasag/20261201_reagalt-a-bayer-csoport-a-csodegyezsegi-javaslatukrol-megjelent-hirekre-penzugyileg-teljesithetetlen-az-allam-kovetelese",
+          "https://hvg.hu/itthon/20261201_merkely-bela-fizetes-semmelweis-rektor-munkaora-atlag",
+          "https://hvg.hu/cegauto/20261201_bakony-traffibox-sebessegmeres-82-es-fout-cseszneki-szerpentin",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c8c16dabf1516c201142fcdbf282b6d5cf1c469f529a7a87da3dec30a8da96d8",
+        "variants": {
+          "original": {
+            "body": "A II. kerületben eladó Tiborcz Péter – Orbán Viktor volt kormányfő vejének testvére – 240 négyzetméteres, csaknem 720 négyzetméteres telken álló luxusingatlana, amelynek meghirdetett ára 495 millió forint. A háromszintes, ötszobás, 2021-ben épült, berendezéssel együtt hirdetett, panorámás ház eladása kapcsán Tiborcz Péter a HVG-nek kijelentette, hogy sokat dolgozik külföldön, de nem tervezem véglegesen elhagyni a hazámat. A belföldi ingatlanpiaci hír azért kapcsolódik a NAV-hoz és a Microsoft-ügyhöz is, mert Tiborcz Péter korábban a Nemzeti Adó- és Vámhivatal főosztályvezetőjeként annak a bírálóbizottságnak volt az elnöke, amely eljárt a szabálytalannak vélt Microsoft-licencek beszerzéseinél."
+          },
+          "tolkien": {
+            "title": "A Kőbe Vésett Ház és a Hét Esztendős Árnyék",
+            "body": "Magasra emelt küszöbű, ötszobás, háromszintes kőpalota, egy 240 négyzetméteres hajlék keres új urat a II. kerület rögös földjén, miután Tiborcz Péter, a hatalmasok útjától távol eső testvér megválik csaknem 720 négyzetméteres telkén álló, 495 millió forintért mért birtokától. E belföldi földdarab sorsa elválaszthatatlanul egybefonódik a múlt viharaival, mikor a Nemzeti Adó- és Vámhivatal egykori bírálóbizottságának feje a Microsoft-licencek sötét ösvényein járt, s e gazdátlan alkuk nyomán Magyarországnak 3,3 milliárd arannyal felérő uniós támogatást kellett visszafizetnie az Európai Csalás Elleni Hivatal ítélete szerint. A Központi Nyomozó Főügyészség hét hosszú esztendeje hajszolja az igazságot e tekervényes ügyben, hol két gyanúsított már hálóba esett, ám az eladó csupán tanúként állt a bírák elé, s most messzi földeken vándorol, bár a szülőföld kötelékét még nem tépte szét végleg."
+          },
+          "reito": {
+            "title": "Félmilliárdos kecó a II. kerületben, avagy mikor a luxuslakás-eladás találkozik a hét év óta tartó nyomozással",
+            "body": "Budai luxusportékáját, egy 240 négyzetméteres, ötszobás palotát dob piacra 495 millió forintért Tiborcz Péter, a miniszterelnöki rokon, miközben a VII. kerületi betonrengeteg helyett inkább külföldi széllel béleli a vitorláját. A II. kerületi, 2021-ben emelt, panorámás és berendezett épület csupán egy apró fejezet a történetben, hiszen a tulajdonos korábban a Nemzeti Adó- és Vámhivatal bírálóbizottságát vezette a Microsoft-licencek viharos időszakában."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "NBAnews.hu",
@@ -6245,7 +6383,38 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Golden State Warriors – Utah Jazz élő",
+        "url": "https://nbanews.hu/golden-state-warriors-utah-jazz-elo/",
+        "published": "Wed, 02 Dec 2026 02:32:00 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/utah-jazz-golden-state-warriors-c7qxgiqfgao/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "e38c92f3e717459c6a99c25cc11ffbd95b091683bba2d3e4facf8784edc6ed4e",
+        "variants": {
+          "original": {
+            "body": "A Utah Jazz 114–110-re legyőzte a Golden State Warriorst a San Franciscó-i Chase Centerben megrendezett NBA-mérkőzésen, miután a második negyedben még huszonegy pontos hátrányban volt. A győzelem következtében a Utah sikeresen ledolgozta hátrányát, és a negyedik negyedben kiharcolta a győzelmet a 2026. december 2-i adatok szerint. A Jazz színeiben Bailey 26, Peterson 19, Sensabaugh 18 pontot szerzett, míg a Warriorsnál Lendeborg 22, Podziemski 21, Williams 15 ponttal zárt."
+          },
+          "tolkien": {
+            "title": "A sárkányként feltámadó Utah vihara a Chase Center csarnokában",
+            "body": "Íme, a harc krónikája, melyben a Utah Jazz csapata mély árnyékból, huszonegy pontos jajkiáltásból emelkedett fel a San Franciscó-i Chase Center arénájában, hogy végül 114–110 arányban legyőzze a Golden State Warriors büszke seregét. Miként a vihar söpri el a nyarat, úgy törte meg a Jazz a harcot, és a hősök közül Bailey huszonhat, Peterson tizenkilenc, míg Sensabaugh tizennyolc fényes ponttal ékesítette fegyverét. A Warriors hada, bár Lendeborg huszonkét, Podziemski huszonegy és Williams tizenöt pontjával hosszan dacolt, végül alulmaradt az éji sötétbe vesző csatatéren."
+          },
+          "reito": {
+            "title": "Húszpontos pofonból büszke trónfosztás San Franciscóban",
+            "body": "A Utah Jazz emberei egy komótos, huszonegy pontos hátrányból induló reggeli kávézás után úgy döntöttek, megfordítják a meccset, és végül 114–110-re kerekedtek felül a Golden State Warriors otthonában, a Chase Center parkettáján. Amikor a füst elült, a statisztika azt mutatta, hogy Bailey huszonhat, Peterson tizennilenc, Sensabaugh pedig tizennyolc ponttal szórta meg a vendégeket. A hazaiaknál Lendeborg huszonkettővel, Podziemski huszoneggyel, Williams pedig tizenöttel próbált menteni a menthetőt, de a végén csak a stopperóra maradt nekik."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6257,7 +6426,46 @@
         "nfl",
         "seahawks"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "IR-re került Drew Lock!",
+        "url": "https://fuzovelkifele.com/2026/12/ir-re-kerult-drew-lock/?utm_source=rss&utm_medium=rss&utm_campaign=ir-re-kerult-drew-lock",
+        "published": "Wed, 02 Dec 2026 02:07:06 +0000",
+        "categories": [
+          "nfl",
+          "seahawks"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/2026/12/mindenki-marad-a-helyen-a-seahawks-tamadosoraban/",
+          "https://fuzovelkifele.com/tag/seattle-seahawks/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "99918f33316f38a278b84802f67c101b7b4f8a4b7672120dd29d70cdf5d6da35",
+        "variants": {
+          "original": {
+            "body": "Sérültlistára helyezte Drew Lockot a Seattle Seahawks az NFL-ben, így a csereirányító könyökíngyulladás miatt legalább a következő négy mérkőzést kihagyja. A lépés következtében okafogyottá vált az irányítókérdés, és Mike Macdonald vezetőedző megerősítése szerint továbbra is a San Francisco 49ers elleni 20–17-es vereség után is Sam Darnold marad a csapat kezdő irányítója. Lock az idei szezonban mindhárom kezdőként lejátszott mérkőzését megnyerte, karriercsúcsot jelentő 73 százalékos passzpontossággal, hét touchdownpasszal és interception nélkül zárt, míg Darnold 61 százalékos pontossággal, 12 touchdownnal, 11 interceptionnel és 3–5-ös mérleggel rendelkezik nyolc mérkőzésen. Ez a fejlemény a címvédő Seahawks rájátszásba jutásába is kerülhet a szezon további részében."
+          },
+          "tolkien": {
+            "title": "A csereirányító csendje és a Seahawks sorsa",
+            "body": "A Seattle Seahawks csapata az NFL viharos mezején sérültlistára kényszerítette Drew Lockot, így a könyökíngyulladással sújtott harcos legalább a következő négy ütközetet kihagyja. E sötét órában Mike Macdonald vezér szavai dördültek meg: a birodalom táborában mindenki marad a helyén, és Sam Darnold őrzi a kezdő irányítói posztot. Míg a bajnokcsapat eddigi harcai során Lock fényt hozott három győzelemmel, 73 százalékos pontossággal és hét zsákmányolt touchdownnal interception nélkül, addig Darnold 61 százalékkal, 12 touchdownnal és 11 interceptionnel, valamint 3–5-ös mérleggel szolgál. A San Francisco 49ers elleni 20–17-es vereség árnyékában ez a döntés akár a címvédő rájátszásba vezető útjának elvesztését is jelentheti a jövő küzdelmeiben."
+          },
+          "reito": {
+            "title": "Dokumentumok a fűzőn túl: Lock kiesése Seattle-ben",
+            "body": "Sérültlistára tette könyökíngyulladással küszködő csereirányítóját, Drew Lockot a Seattle Seahawks az NFL porondján, így a játékos legalább a következő négy összecsapást kénytelen kihagyni. Mike Macdonald főnök azonnal tisztázta a frontvonalat: a San Francisco 49ers elleni 20–17-es zakó után sem változik semmi, Sam Darnold marad a kezdő irányító a támadósorban. Lock eddigi három győzelmével, 73 százalékos passzmutatójával, hét touchdownjával és nulla interceptionjével remekelt, szemben Darnold 61 százalékos pontosságával, 12 touchdownjával, 11 interceptionjével és a 3–5-ös mérleggel. A kényszerű lépéssel minden vita lezárult, és nincs jobb opció Darnoldnál, ami könnyen a címvédő rájátszásbeli reményeibe kerülhet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6268,7 +6476,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Elengedte Von Millert a Cowboys",
+        "url": "https://fuzovelkifele.com/2026/12/elengedte-von-millert-a-cowboys/?utm_source=rss&utm_medium=rss&utm_campaign=elengedte-von-millert-a-cowboys",
+        "published": "Wed, 02 Dec 2026 01:47:52 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/dallas-cowboys/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "bcfd76cf423ba78e6cfb474cf39bf4be60b185e6dd61cb9688cc13ffd1479d40",
+        "variants": {
+          "original": {
+            "body": "A Dallas Cowboys kedden bejelentette, hogy megvált Von Millertől, így a veterán edge rusher a waiverre kerül, ahol bármelyik másik csapat igényt tarthat rá, vagy ennek hiányában szabadon választhat új együttest. Ennek a gyakorlati következménye az, hogy a játékos – aki augusztusban kötött egyéves szerződést, az idei szezonban 12 mérkőzésen lépett pályára rotációs szerepben, csupán a defensive snapek 26 százalékát játszva, 1 sackkel és 2 negatív yardos szereléssel – máshol folytathatja pályafutását a National Football League-ben, miközben a lehetséges érdeklődők között a Lions vagy a Rams is felmerült. Mivel Miller tavaly 17 mérkőzésen 9 sacket, 6 negatív yardos szerelést és 15 QB hitet ért el a Washington Commanders színeiben, a jelenlegi teljesítménye elmaradt a korábbitól, de a waiver folyamat lezárulta után a Ramsnél akár az elmúlt 15 év három legjobb védője is egy csapatban játszhatna. A klub keddi döntése nyomán a veterán amerikaifutball-játékos sorsa most a többi NFL-csapat kezében van."
+          },
+          "tolkien": {
+            "title": "A Dallas klánja elengedte a veterán harcost",
+            "body": "A Dallas Cowboys keddi napján e bátor csarnokban hírhedt döntés született, mikor a vezérek elengedték Von Millert, a veterán edge rushert, kinek sorsa most a waiver viharos ösvényein dől el, hogy más seregek hívhatják-e vagy szabad vándorként magányosan járja a mezőket. E fegyverforgató, ki ezen idény tizenkét csatájában mind ott termett, s augusztusban kötött egyéves frigyet, csupán a védelmi ütközetek huszonhat hatodán kapott parancsot, s egyetlen sacket meg két vesztes yardot hozott a harcmezőről. Amikor az NFL bástsái között a Lions vagy a Rams kapui megnyílhatnak előtte, a Rams seregében az elmúlt tizenöt év három leghatalmasabb védője egyesíthetné pajzsát, bár e hős dicső múltja – mikor a Washington Commanders zászlaja alatt még kilenc sacket és tizenöt QB hitet aratott – most halványabb lánggal ég. E nemes NFL-krónika új fejezetet nyit, mikor a vándor harcos jövője a többi csapat döntésére bízatik."
+          },
+          "reito": {
+            "title": "Miller a falon túl: a Cowboys kitette a szűrét",
+            "body": "A Dallas Cowboys kedden hivatalosan is lapátra tette Von Millert, így a veterán edge rusher most a waiver nevű bürokratikus céllövöldében kacsázik, ahol vagy lecsap rá egy másik éhes NFL-csapat, vagy szabadon igazolhat, ahová akar. A gyakorlatban ez azt jelenti, hogy a játékos, aki augusztus óta egyéves papírral a zsebében idén mind a tizenkét meccsen játszott ugyan, de a védelemben csak a snapek huszonhat százalékára kapott labdát, és mindössze egy sacket meg két negatív yardos szerelést tudott felmutatni, új munkahelyet kereshet a profi amerikaifutball-ligában. A Washington Commanders színeiben tavaly még kilenc sacket, hat negatív yardos szerelést és tizenöt QB hitet arató Miller most halványabb formát hozott, de a Lions vagy a Rams – utóbbi helyen akár az elmúlt tizenév három legjobb védője is egy öltözőbe kerülhetne – még behúzhatja. Ezzel a Cowboys lezárta a rotációs időszakot, és a labda most a többi profi csapat térfelén pattog."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6279,7 +6524,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Brandon Aiyuk 1,1 millió dollárt fizetett a 11-es mezszámért",
+        "url": "https://fuzovelkifele.com/2026/12/aiyuk-11-millio-dollart-fizetett-a-11-es-mezszamert/?utm_source=rss&utm_medium=rss&utm_campaign=aiyuk-11-millio-dollart-fizetett-a-11-es-mezszamert",
+        "published": "Wed, 02 Dec 2026 01:43:57 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/washington-commanders/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d5d04362d42098057bda88161d475fc0f2f29d78ee221f240f195e41e2882c7e",
+        "variants": {
+          "original": {
+            "body": "Brandon Aiyuk elkapó az Instagramon tett állítása szerint 1,1 millió dollárt, vagyis mintegy 371 millió forintot fizetett új csapattársának, Luke McCaffreynek azért, hogy a Washington Commandersnél is megkapja a 11-es mezszámot, amivel a San Francisco 49ersnél is játszott. A jelentős összegű tranzakciót Mike Florio egyelőre nem tudta független forrásból megerősíteni, ráadásul az összeg meghaladja a játékos idény hátralévő részében várható keresetét, és a 49ersnek is van egy 13 millió dolláros követelése vele szemben. A szokatlanul magas kifizetés miatt, ha a megállapodás valós, Luke McCaffrey rendkívül kedvező üzletet kötött. Az amerikai futball világát érintő hír jól mutatja, mekkora összegek mozoghatnak a csapatok váltásakor egy-egy mezszám megszerzése mögött."
+          },
+          "tolkien": {
+            "title": "A tizenegyes mez ára: aranyat a számért",
+            "body": "A Washington Commanders bajnokságának mezsgyéjén Brandon Aiyuk elkapó adta hírül az Instagram krónikájában, hogy 1,1 millió dollárt, azaz mintegy 371 millió forintot fizetett testvérének a csapatban, Luke McCaffreynek a 11-es mezszámért, hogy az San Francisco 49ers földjei után itt is viselhesse azt. E királyi váltságdíj híre azonban vihart kavart, miként Mike Florio sem tudta hitelesíteni a kincsek vándorlását, s a san francisco-i seregek is éppen egy 13 millió dolláros követelést tartanak fenn a harcos ellen. Az amerikai futball mezőin ritkán látható, hogy a mezszámért többet adjanak, mint amennyit a játékos a szezon hátralevő napjaiban keresni fog, így e paktum Luke McCaffrey számára felér egy kincsesbánya megnyitásával."
+          },
+          "reito": {
+            "title": "Milliók egyetlen számért: Aiyuk árszabása",
+            "body": "Brandon Aiyuk elkapó az Instagramon jelentette be, hogy 1,1 millió dollárt, vagyis mintegy 371 millió forintot gombolt le a sajtóhírek szerint a Washington Commandersnél játszó Luke McCaffrey-től a 11-es mezszámért cserébe, hogy a San Francisco 49ers után itt is ebben feszíthessen. A nagylelkűnek szánt árat Mike Florio egyelőre nem tudta független forrásból igazolni, ami nem csoda, hiszen az összeg több, mint amennyit Aiyuk a szezon hátralévő részében a Commandersnél kaszálna, miközben a 49ers is lógat egy 13 milliós követelést a fejógépe felett. Az amerikai futball csatatereit idéző átigazolási cirkuszban, ha az összeg igaz, Luke McCaffrey egyetlen mez átadásával minden idők egyik legjövedelmezőbb üzletét hozta tető alá."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6290,7 +6572,54 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Elhunyt Haloti Ngata, a Ravens Super Bowl-győztes védőfalembere",
+        "url": "https://fuzovelkifele.com/2026/12/elhunyt-haloti-ngata-a-ravens-super-bowl-gyoztes-vedofalembere/?utm_source=rss&utm_medium=rss&utm_campaign=elhunyt-haloti-ngata-a-ravens-super-bowl-gyoztes-vedofalembere",
+        "published": "Wed, 02 Dec 2026 01:43:38 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/2026/12/42-eves-koraban-elhunyt-haloti-ngata-a-ravens-legendas-vedofalembere/",
+          "https://fuzovelkifele.com/membership-account/membership-levels/",
+          "https://fuzovelkifele.com/login/",
+          "https://fuzovelkifele.com/product/fk-eves/",
+          "https://fuzovelkifele.com/product/fk/",
+          "https://fuzovelkifele.com/product/fk-tamogato-eves/",
+          "https://fuzovelkifele.com/product/fk-tamogato/",
+          "https://fuzovelkifele.com/tag/baltimore-ravens/",
+          "https://fuzovelkifele.com/tag/detroit-lions/",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://fuzovelkifele.com/tag/philadelphia-eagles/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1bb297e61c9c785ea385c3990f6e872f69b2f664d55dbfa0c883d233a794e1af",
+        "variants": {
+          "original": {
+            "body": "Haloti Ngata, a Baltimore Ravens egykori Super Bowl-győztes védőfalembere 42 éves korában elhunyt. A sportoló, akit a 2006-os NFL-draft első körében választott ki a csapata, tragikusan fiatalon vesztette életét. Az NFL-ben elért sikerei és pályafutása során kitörölhetetlen örökséget hagyott hátra az amerikai futball világában."
+          },
+          "tolkien": {
+            "title": "A Hatalmas Fal Védelmezőjének Végső Hazatérése",
+            "body": "A sors könyvében megíratott, hogy az amerikai futball csataterein edzett Haloti Ngata, a Baltimore Ravens egykori Super Bowl-győztes védőfalembere, negyvenkét esztendős korában elhunyt. A hős, akit egykor a 2006-os NFL-draft első körében szólítottak a viadalba, most végleg lezárta hatalmas küzdelmeit. Az észak-amerikai profi ligában kivívott dicsősége és viharos életútja olyan maradandó örökség, amely túlél minden mulandóságot."
+          },
+          "reito": {
+            "title": "Ahol a védőfal végleg bezárul: elment Ngata",
+            "body": "Negyvenkét éves korában elhunyt Haloti Ngata, a Baltimore Ravens legendás, Super Bowl-győztes védőfalembere. Az amerikaifutball-pályák egykori óriása még a 2006-os NFL-draft első körében robbant be a profik közé, hogy aztán kitörölhetetlen nyomot hagyjon a liga történetében. A pályán elért dicsőségei és emlékezetes rohamai után most végleg lehúzta a sisakot."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6301,7 +6630,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261202/1796189671-temp-feldoo9q6ipf8mpceme_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261202/1796189671-temp-feldoo9q6ipf8mpceme_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "12 órán át tartott Jensen Huang meghallgatása, a kongresszusi képviselők szerint az Nvidia vezére elkerülő válaszokat adott a kérdéseikre",
+        "url": "https://telex.hu/kulfold/2026/12/02/jensen-huang-nvidia-kongresszusi-meghallgatas-kembotrany-washington",
+        "published": "Wed, 02 Dec 2026 06:43:47 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261202/1796189671-temp-feldoo9q6ipf8mpceme_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/barnoczki-brigitta",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "162b14f51c9308b25b467b98507fd7de63826afeff02bb4a6af8888c48a30ca6",
+        "variants": {
+          "original": {
+            "body": "Több mint 12 órán keresztül tartott kedden Washingtonban, a Capitol Hillen Jensen Huangnak, az Nvidia volt vezérigazgatójának a kongresszusi meghallgatása, amelyet külföldi állampolgárokkal fennálló kapcsolatai, köztük egy kínai kémnővel, Alice Huanggal folytatott viszonya, valamint a cég fejlett chipjeinek esetleges Kínába irányuló csempészete miatt tartottak két kongresszusi bizottság előtt. A kongresszusi képviselők, köztük John Moolenaar és Brian Mast szerint az Nvidia vezére elkerülő válaszokat adott, nem győzte meg a bizottság tagjait, szavahihetősége nemzetbiztonsági szempontból súlyos hiányosságokat mutatott, és többször azt állította, nincs tudomása kulcsfontosságú kérdésekről, például a Megaspeed nevű szingapúri vállalat szerepéről vagy a külföldi kapcsolatok bejelentési kötelezettségéről. Jensen Huang előre megírt nyilatkozatában kijelentette, nem hiszi, hogy az Nvidiával kapcsolatos érzékeny vagy bizalmas információkat adott volna át Alice Huangnak, hozzátette, hogy tudomása szerint a Megaspeed nem irányított át chipeket Kínába, az Nvidia pedig betartotta az összes nemzetbiztonsági és exportellenőrzési törvényt, emellett elismerte házasságon kívüli kapcsolatát és családi fájdalomokozását. A botrány és Jensen Huang november közepén történt lemondása jelentős eladási hullámot indított el, amellyel az Nvidia részvényei novemberben csaknem 33 százalékot veszítettek érté"
+          },
+          "tolkien": {
+            "title": "A szilícium birodalmának ura a washingtoni palota törvényhozói előtt",
+            "body": "Több mint tizenkét órán át viaskodott a washingtoni Capitolium falai között Jensen Huang, az Nvidia birodalmának ura a kongresszusi bizottságok előtt, akit a kínai kémnővel, Alice Huanggal szőtt titkos kötelékek és a birodalom legféltettebb, fejlett chipjeinek Kína földjére vándorlása miatt kérdőre vontak. John Moolenaar és Brian Mast küldöttek szigorú szavakkal illették a vezért, mondván, hogy elkerülő válaszai nemzetbiztonsági sebeket fedtek fel, és Huang maga is elismerte a felesége ellen elkövetett hűtlenség sötét árnyékát. A tajvani születésű vezér ugyanakkor pajzsként emelte fel azt a hitét, hogy soha nem adta át az Nvidia legféltettebb titkait a nőnek, és hogy birodalma hűen követte az export törvényeit a szingapúri Megaspeed révén. E súlyos viharok és a november közepén bekövetkezett lemondás nyomán a részvények aranymérlege megtört, és a papírok harminchárom százalékot veszítettek értékükből a tőzsdék viharos tengerén."
+          },
+          "reito": {
+            "title": "Tizenkét óra Washingtonban: amikor a chipkirály válaszok helyett csak ködöt gyújtott",
+            "body": "Washingtonban, a Capitol Hillen tizenkét órán át izzott a levegő, miközben Jensen Huang, az Nvidia volt főnöke két kongresszusi bizottság előtt próbált manőverezni az Alice Huang nevű kínai kémnővel folytatott viszonya és a Megaspeed nevű szingapúri cég által Kínába csempészett chipek ügyében. John Moolenaar és Brian Mast törvényhozók nem voltak lenyűgözve: szeritük Huang válaszai olyan hézagosak voltak, mint egy szitálás, ráadásul a vezér még azt is elfelejtette bejelenteni, hogy külföldiekkel kavar, miközben a magánéleti ámokfutását is büszkén rábízta a nyilvánosságra. Huang a meghallgatáson váltig állította, hogy semmilyen bizalmas adatot nem passzolt át, az Nvidia pedig patyolattiszta a nemzetbiztonsági törvények szemében, bár ez a büszkeség nem mentette meg a cég kasszáját. A november közepén lemondott vezér botránya ugyanis olyan eladási cunamiat indított el, hogy az Nvidia részvényei szép csendben harminchárom százalékot estek egyetlen hónap alatt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6313,7 +6673,39 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261130/1796068297-temp-a3r0stvd0fud1jboeel_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261130/1796068297-temp-a3r0stvd0fud1jboeel_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Jézus állítólagos reinkarnációja elmegyógyintézetbe került, aztán kongresszusi képviselő lett belőle",
+        "url": "https://telex.hu/eszkombajn/2026/12/02/amerika-republikanusok-manuel-herrick-kongresszus-kepviselo-jezus",
+        "published": "Wed, 02 Dec 2026 05:53:58 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261130/1796068297-temp-a3r0stvd0fud1jboeel_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/flachner-balazs",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "81f264c4eba826d373fa498e630c8cb657e33fca9931d53550204601a8a6f70a",
+        "variants": {
+          "original": {
+            "body": "Manuel Herrick – akit édesanyja hiszemvilága miatt Jézus Krisztus reinkarnációjának tartottak, és 1893-as vonatrablási kísérlete után elmegyógyintézetbe zártak – 1921 és 1923 között az oklahomai képviselőház tagjaként kongresszusi képviselő lett az Egyesült Államokban. A republikánus politikus 1920-ban azért nyerte meg a mandátumát, mert ellenfele halála miatt ő maradt az egyetlen jelölt, ám a törvényhozásban végül nem sikerült újraválasztatnia magát. A belföldi parlament ülésein aktív képviselőként többek között a vámok mellett emelt szót, míg az országos belföldi közéletben később illegális szeszfőzés, peres ügyek és sikertelen választási próbálkozások is kísérték az életét, mígnem 1952-ben megfagyott a Sierra Nevadában."
+          },
+          "tolkien": {
+            "title": "A prérin született próféta, ki sasok szárnyán és bíróságok porában bujdosott",
+            "body": "Manuel Herrick, kit anyja szent hevülettel a Megváltó újjászületett magzatának hitt, vonatrablás sötét árnyai után az elmegyógyintézet rácsai mögé jutott, majd 1921 és 1923 között az oklahomai törvényhozás képviselőjeként emelkedett a nemzet magaslataira. Az oklahomai földek szülötte 1920-ban a sors szeszélyéből – riválisa hirtelen halála által – egyedüli harcosként nyerte el a kongresszusi széket, ám viharos útja végén nem nyert újabb koronát. A belföldi parlament csarnokaiban harcoló férfi később törvények rabjaként, peres viharokban és letűnt idők romjai közt járva, végül 1952-ben a fagyos Sierra Nevada csúcsai között lelte meg végső nyugtáját."
+          },
+          "reito": {
+            "title": "A vonatrablástól a kongresszusig: hogyan lett a hamis Messiásból oklahomai törvényhozó?",
+            "body": "Manuel Herrick, akit édesanyja mindennél többre tartott, mint Krisztus reinkarnációját, egy balul sült 1893-as vonatrablás után még az elmegyógyintézetben talajfogott, ám 1921 és 1923 között már az oklahomai képviselőház tagjaként ténykedett a washingtoni nagypolitikában. A szerencse vaktában lövő nyila 1920-ban érte utol, amikor ellenfele halálával egyedüli republikánus jelöltként behúzta a választást, de a törvényhozási székből hamar ki is kopott. A belföldi parlament törvényhozójaként aktív politikus a későbbiekben már csupán peres ügyekkel, titkos ügynöknek hazudott szeszfőzéssel és 1952-es, Sierra Nevadabeli fagyos végzetével borzolta a kedélyeket."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6324,7 +6716,38 @@
       "categories": [
         "technology"
       ],
-      "image": "https://assets.telex.hu/images/20261201/1796140093-temp-o7viaepnp8smbplkpgd_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261201/1796140093-temp-o7viaepnp8smbplkpgd_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Arte: Minden idők legnagyobb lopásáért lenne felelős a mesterséges intelligencia?",
+        "url": "https://telex.hu/kulfold/2026/12/02/arte-mesterseges-intelligencia-muveszet-lopas-generativ-szerzoi-jog",
+        "published": "Wed, 02 Dec 2026 05:41:35 +0100",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://assets.telex.hu/images/20261201/1796140093-temp-o7viaepnp8smbplkpgd_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/bozso-agnes",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "3cb480e098b7c084149c7cb63fee5161353e8444037bb86dfd132356172eaaca",
+        "variants": {
+          "original": {
+            "body": "Az Arte európai platform és a BEAM Hálózat kilenc nyelven teszi elérhetővé azt a műsort, amely azt vizsgálja, hogy a mesterséges intelligencia fejlesztése során hogyan használják fel a művészek munkáit, és hol húzódnak a szerzői jog határai. A műsor elkészítését és a kilencnyelvű elérhetőséget biztosító médiahálózatot az Arte koordinálja, tagjai közé pedig olyan lapok tartoznak, mint a spanyol El País, a lengyel Gazeta Wyborcza, az olasz Internazionale, a litván Ir, a görög Kathimerini, a belga Le Soir és a Telex. A technológiai fejlődés és a művészek tiltakozása nyomán indult kezdeményezés uniós finanszírozásban részesül, miután az Európai Bizottság Kommunikációs Hálózati, Tartalmi és Technológiai Főigazgatósága (DG CNECT) európai médiaközpontok létrehozására irányuló felhívást tett közzé az EU-s multimédia-cselekvések keretei közt. Emiatt az Európai Uniónak lépnie kell a szerzői jogok és a mesterséges intelligencia által átdolgozott alkotásokból származó bevételek tisztázása érdekében."
+          },
+          "tolkien": {
+            "title": "A gépek árnyéka a művészet csarnokain",
+            "body": "Az Arte európai platformja és a BEAM Hálózat kilenc nyelven tárja a világ elé azt a krónikát, amely azt kutatja, miként emésztik fel a gépek a dalokat, könyveket és képeket a mesterséges intelligencia kovácsműhelyében. Az Arte vezetésével egybeállt szövetség – amelyben a spanyol El País, a lengyel Gazeta Wyborcza, az olasz Internazionale, a litván Ir, a görög Kathimerini, a belga Le Soir és a Telex is kardot ragad – most arra keres választ, hol húzódnak a szerzői jog szent határai. A technológiai fejlődés e viharos órájában, amikor a művészek hangosan tiltakoznak alkotásaik elrablása miatt, az Európai Uniónak kell igazságot tennie a nyers code és a halhatatlan művészet birodalmában. E nemes küzdelmet az EU-s multimédia-cselekvések keretében, a DG CNECT európai médiaközpontok létrehozására szólító kiáltása nyomán királyi, uniós arannyal, azaz támogatással jutalmazzák."
+          },
+          "reito": {
+            "title": "Gépcsere, giga-lopás: mikor fizet a robot?",
+            "body": "Az Arte európai platform és a BEAM Hálózat kilenc nyelven küldi adásba azt a műsort, amely azon rágódik, vajon az MI-korszak legnagyobb dobása valójában egy gigantikus műkincsrablás-e. A technológiai fejlesztések zátonyain hajózó kezdeményezést az Arte koordinálja, olyan fedélzeti társakkal, mint az El País, a Gazeta Wyborcza, az Internazionale, az Ir, a Kathimerini, a Le Soir és a Telex. Mivel a művészek a fejüket fogják, amiért a mesterséges intelligencia a dalaikból és képeiből épít birodalmat, Brüsszelnek kell megmondania, ki gombolja le a pénzt a végén. A balhé finanszírozása simán ment, miután a DG CNECT az EU-s multimédia-cselekvések keretében bedobta az európai médiaközpontok létrehozásáról szóló felhívást."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6335,7 +6758,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261130/1796041588-temp-rmh8r6pu2dfn4mcchef_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261130/1796041588-temp-rmh8r6pu2dfn4mcchef_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Kiszivárgott átvilágítás: aprópénzért bérelnek ki vendégházakat az államtól, majd több tízszeres áron adják ki azokat",
+        "url": "https://telex.hu/gazdasag/2026/12/02/elo-kornyzetert-felelos-miniszterium-atvilagitas-erdogazdasagok-mukodese",
+        "published": "Wed, 02 Dec 2026 05:12:58 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261130/1796041588-temp-rmh8r6pu2dfn4mcchef_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/fabk-blint",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c4eae8ea3ac2a74909273a5088033c9f694f5106813be633e3cb9b2a650c636d",
+        "variants": {
+          "original": {
+            "body": "Az Élő Környezetért Felelős Minisztérium által megrendelt, nem nyilvános átvilágítás szerint az Egererdő Zrt. és más állami erdőgazdaságok, így az Északerdő és a Nefag is, értékaránytalanul olcsón, sok esetben havi néhány ezer forintért adtak bérbe vendégházakat, kulcsosházakat, valamint belső ingatlanokat külsősöknek, egyesületeknek és saját vezetőiknek. Az Egererdőnél például egy 30 ágyas mátrai vendégházat havi 158 ezer forintért, míg egy másik egyesület hét kisebb kulcsosházat összesen havi 80 ezer forintért bérelt, miközben a piaci hirdetési árak ennél nagyságrenddel magasabbak voltak. A dokumentumok rögzítik azt is, hogy a 21 állami erdőgazdaság 2025-től kezdődően, három év alatt összesen 2,25 milliárd forintos – évi 750 milliós – támogatást hagyott jóvá a modell váltott Soproni Egyetem fenntartójának, a Soproni Egyetemért Alapítványnak, ám az átvilágítást végző ügyvédi iroda ezt a megállapodást a kuratóriumi projektterv hiánya miatt semmisnek és érvénytelennek minősítette."
+          },
+          "tolkien": {
+            "title": "A zöldellő bérc titkos sátrai és az erdők kincseinek árulása",
+            "body": "A csöndes rengetegek mélyén, hol patakok vize mossa a köveket, az Egererdő Zrt. és más állami erdőgazdaságok birtokán fekvő vendégházak, kulcsosházak, valamint belső ingatlanok kerültek bérbeadásra a napvilágra jutott átvilágítás iratai szerint. A törvények rejtekén kötött alkuk nyomán a harminc ágyas mátrai menedéket mindössze havi 158 ezer ezüstpénzért, míg hét kisebb hajlékot összesen havi 80 ezerért adtak át külsősöknek és főembereknek, miközben a kincsek valódi ára a százszorosát is elérte volna. E sötét ügyletek sorát gyarapítja a Soproni Egyetemért Alapítvány részére a 21 állami erdőgazdaság által 2025-től ígért, három esztendő alatt évi 750 millió, összesen 2,25 milliárd aranyat érő támogatás is, amelyet a bölcsek jóváhagyásának hiányában érvénytelennek ítéltek a krónikák."
+          },
+          "reito": {
+            "title": "Az erdő közepén aranyat érő kulcsok veszendőben, avagy hová tűntek a milliárdos cseppek?",
+            "body": "A békés fák alatt megbújó, huszonegy állami erdőgazdaságot – köztük az Egererdő Zrt.-t, az Északerdő Zrt.-t és a Nefag Zrt.-t – érintő titkos átvilágítás rántotta le a leplet arról, hogyan adtak ki vendégházakat, kulcsosházakat és belvárosi lakásokat egy garzon áráért vagy éppen havi 15 ezer forintért a kiválasztottaknak. A Mátra legöregebb, 30 ágyas büszkeségét havi 158 ezerért, míg hét kisebb házat összesen havi 80 ezerért bérelték a szerencsések, hogy aztán a napidíjakat százszoros áron hirdessék a mit sem sejtő világnak. Ráadásul a Soproni Egyetemért Alapítvány is kapott egy csekélynek nem mondható, évi 750 milliós, három évre szóló, összesen 2,25 milliárdos ajándékcsomagot 2025-től, amit az ellenőrök utólag papírfecninek minősítettek a projektterv hiánya miatt. A gyakorlati eredmény az, hogy míg a bérlők a számlák tengerében fulladoznak, az állami kassza helyett a szerencsés pályázók zsebe tömődik meg, az érintett cégek meg csak lapítanak, mint erdőben a vaddisznó a fegyverropogás elől."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6373,7 +6827,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261201/1796127696-temp-bc9f2jt1o8bv0gekgpg_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261201/1796127696-temp-bc9f2jt1o8bv0gekgpg_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "„Azt ígérte, hogy ezreket fog megölni, és így is tett” – az egész világ követi Rodrigo Duterte perét Hágában",
+        "url": "https://telex.hu/kulfold/2026/12/01/rodrigo-duterte-fulop-szigetek-nemzetkozi-buntetobirosag-droghaboru-gyilkossag-per-targyalas-icc",
+        "published": "Tue, 01 Dec 2026 23:08:29 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261201/1796127696-temp-bc9f2jt1o8bv0gekgpg_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/ignacz-peter",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fd4e2afd4a6a316b4cefc13ef2f204cfd7f629a0f2394468b82b6d2e72637540",
+        "variants": {
+          "original": {
+            "body": "Hétfőn Hágában megkezdődött Rodrigo Duterte, a Fülöp-szigetek volt elnöke és davao-i polgármestere pere a Nemzetközi Büntetőbíróságon (ICC) emberiesség elleni bűncselekmények vádjával. A 81 éves egykori államfőt a Fülöp-szigeteki drogháború alatt, valamint davao-i polgársága idején elkövetett emberölésekkel és emberölési kísérlettel vádolják az ICC által összeállított, három vádpontot tartalmazó dokumentum alapján. A bíróság elutasította a védőügyvédek azon érvelését, hogy a rossz egészségi állapot miatt nem indítható eljárás, így a vádlott akár életfogytig tartó börtönbüntetést is kaphat. Az ügyészek a 2013 és 2018 közötti időszakra vonatkozóan összesen 76 konkrét gyilkosságot kötnek hozzá, miközben a hivatalos adatok szerint több mint 6200 gyanúsított, míg a jogvédők becslései szerint 12–30 ezer ember vesztette életét a hatósági akciókban."
+          },
+          "tolkien": {
+            "title": "A Kigyújtott Város Urának ítélete a Nemzetek Csarnokában",
+            "body": "Ítélet napja virradt a Fülöp-szigetek egykori urára, midőn Rodrigo Duterte a Nemzetközi Büntetőbíróság hágai csarnokának vádlottak padjára lépett. A sötét idők krónikái szerint a 81 éves férfi, ki egykor halálosztagokat vezényelt a gyúlékony utcákra, most emberiesség elleni bűnök és ontott életek súlya alatt felel a bírák előtt. Bár védelmezői törékeny egészségre és holt betűkre hivatkozva kísérelték meg elkerülni a fogságot, a láncok csörgését nem némíthatta el semmi, és a vád három vádpontban követel számadást a kiontott ezrekért. A fegyveresek által kísért egykori hatalmas sötét árnyként áll a törvény előtt, míg a messzi földek népei és az áldozatok gyászoló nemzetségei feszült figyelemmel kísérik sorsának beteljesülését."
+          },
+          "reito": {
+            "title": "A manilai Dirty Harry hágai mutatványa",
+            "body": "A manilai utcák egykori fenegyereke, a 81 éves Rodrigo Duterte ezúttal nem egy újabb drogellenes akcióban vett részt, hanem Hágában, a Nemzetközi Büntetőbíróság vádlottak padján kezdte meg a hetét. Az ügyészek három vádpontban felsorakoztatott 76 hulla és a hivatalosan elszámolt több mint 6200 áldozat után most életfogytiglani kikapcsolódást kínálnak a volt elnöknek. A védelem ugyan arra hivatkozott, hogy a főnök már alig emlékszik a saját nevére sem, a bíróság ezt hirtelen elutasította, így a halálosztagok egykori megálmodója most személyesen élvezheti a nemzetközi igazságszolgáltatás vendégszeretetét."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6384,7 +6869,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261201/1796161526-temp-ermr5r6jb9si9dbgald_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261201/1796161526-temp-ermr5r6jb9si9dbgald_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Több mint 15 millió forintnyi Pokémon-kártyát lopott el egy amerikai UPS-dolgozó",
+        "url": "https://telex.hu/kulfold/2026/12/01/florida-posta-ups-pokemon-kartya-lopas",
+        "published": "Tue, 01 Dec 2026 22:45:38 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261201/1796161526-temp-ermr5r6jb9si9dbgald_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/sarkadi-zsolt",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d311dd9f073508bfe877fbda7c24cb832a892e38c386f90411357176cad9799a",
+        "variants": {
+          "original": {
+            "body": "Letartóztatta a floridai Martin megye rendőrsége a 40 éves Matthew Kyle Mazurt, mert a gyanú szerint a UPS stuarti csomagelosztójának dolgozójaként ellopott egy floridai gyűjtő 46 ezer dollár, azaz több mint 15,5 millió forint értékű, 52 csomagból álló Pokémon-kártya szállítmányát. A gyakorlatban ez azt jelentette, hogy az elakadt küldemény egy részét a férfi eladta a Double Infinity Gaming nevű helyi kereskedőnek, aminek munkatársai a gyűjtő jelzése után értesítették a hatóságokat. A külföldi rendőrségi ügyben a UPS közölte, hogy nem tűrik a lopást, és mindenben együttműködnek a hatóságokkal, miközben a bolt nem tudta, hogy a Mazurtól vett kártyák lopottak voltak. A nyomozók így gyorsan összerakták a szálakat."
+          },
+          "tolkien": {
+            "title": "A stuarti raktár rejtélye és a drága kártyák útja",
+            "body": "A floridai Martin megye bátor őrei láncra verték a negyvenéves Matthew Kyle Mazurt, miután fény derült arra, hogy a férfi elemelte egy helyi gyűjtő 46 ezer dollárt, vagyis több mint 15,5 millió forintot érő, 52 csomagból álló Pokémon-kártya kincsét. A sors forgandóságaként a drágaságok a UPS stuarti csomagszéfjében akadtak el, ahonnan a tolvaj kezén át a Double Infinity Gaming kereskedőinek csarnokába vándoroltak. Ekként a külföldi igazságszolgáltatás hálójába gabalyodott az ügy, miután a bolt emberei a gyűjtő segélykiáltása nyomán azonnal a hatóságokhoz siettek. A UPS eközben hűségesen együttműködik az igazság bajnokaival, kijelentve, hogy a lopás sötét árnyát nem tűrik falaik között."
+          },
+          "reito": {
+            "title": "Hogyan lett a UPS raktárából Pokémon-üzlet a kártyákból?",
+            "body": "A floridai Martin megye rendőrsége bilincsbe verte a negyvenéves Matthew Kyle Mazurt, mert az amerikai UPS stuarti elosztójában dolgozó férfi feltűnően könnyen kézre kerített egy 46 ezer dolláros, azaz több mint 15,5 millió forintot érő, 52 darabos Pokémon-kártya csomagot. A gyakorlati fordulat ott indult be, hogy a zsákmány egy részét rögtön el is adta a Double Infinity Gaming nevű helyi boltnak, ahol a kereskedők gyanútlanul átvették az árut, majd a megrendelő jelzésére azonnal kihívták a rendőrséget. Ezzel a külföldi szálak simán összeálltak a nyomozók asztalán, a UPS pedig fensőbbségesen kijelentette, hogy nem tűrik a lopást, és mindenben segítik a zsarukat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6395,7 +6911,38 @@
       "categories": [
         "environment"
       ],
-      "image": "https://assets.telex.hu/images/20261201/1796160494-temp-a7bg9mcjnn7dfhbodjb_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261201/1796160494-temp-a7bg9mcjnn7dfhbodjb_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "A tavalyinál tíz százalékkal drágább lehet idén a karácsonyfa, néhány év múlva hiány is lehet belőle",
+        "url": "https://telex.hu/gazdasag/2026/12/01/karacsonyfa-dragulas-aszaly",
+        "published": "Tue, 01 Dec 2026 22:39:47 +0100",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://assets.telex.hu/images/20261201/1796160494-temp-a7bg9mcjnn7dfhbodjb_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/pupli-anna-sara",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d33ba9645de616aeffe0fe38b7f0a9abb04975b34b6d68e01d34c4e54d41a0a9",
+        "variants": {
+          "original": {
+            "body": "A termelők megnövekedett költségei miatt idén a tavalyinál akár tíz százalékkal drágább is lehet a karácsonyfa, a surdi termelő becslése szerint pedig a normand fenyő méterára 12 ezer, az ezüstfenyőé 8 ezer, a lucfenyőé pedig 6 ezer forint lehet. A gyakorlatban ez azt jelenti, hogy a vásárlóknak méterenként mélyebben a zsebükbe kell nyúlniuk a piaci árak emelkedése miatt. A nyári aszály komoly károkat okozott a környezetvédelem területéhez tartozó fenyvesekben is, mivel a frissen ültetett fák 80-90 százaléka elszáradt Surdon, országos szinten pedig helyenként a 80 százalékot is elérhette a veszteség a nyári szárazság miatt. A termelők jelzései szerint a klímaváltozás és a csapadékhiány miatt a következő években az ültetéseket őszre kell időzíteni, és új fajokat kell telepíteni, mert ha a következő nyarak is hasonlóan szárazak lesznek, 8-10 év múlva hiány is alakulhat ki karácsonyfából."
+          },
+          "tolkien": {
+            "title": "A fenyvesek gyásza és a dráguló ünnep árnyéka",
+            "body": "A surdi termelők földjén és az ország fenyveseiben a tavalyi árakhoz képest tíz százalékkal drágábbá vált a karácsonyfa, miközben a méterárak a normand fenyőnél 12 ezer, az ezüstfenyőnél 8 ezer, a lucnál pedig 6 ezer ezüstre forintra hágantak. E sötét drágulás miatt a vásárlók terhei nehezednek, miközben a nyári aszály tüze felemésztette a környezetvédelem és a zöld erdők jövőjét őrző friss ültetéseket: a csemeték 80-90 százaléka elszáradt Surdon, és helyenként országosan is nyolcvanszázalékos lett a pusztulás. Ezen idők próbájaként a termelők úgy határoztak, hogy a következő években őszre vetik majd az új magokat, és új fajokat hoznak a földbe. Ha ugyanis az égbolt továbbra is fövenyesen száraz marad a nyarakon, nyolc-tíz év múlva keserves karácsonyfa-hiány sújtja majd a vidéket."
+          },
+          "reito": {
+            "title": "Tűlevél a tűző napon: drágább és kevesebb lesz a fenyő",
+            "body": "A termelők megemelkedett költségei miatt idén tíz százalékkal többe kerülhet a karácsonyfa, a surdi kínálatban pedig a normand fenyő 12 ezer, az ezüst 8 ezer, a luc pedig 6 ezer forintos méteráron mozog. A vásárlóknak ez annyit tesz, hogy a megszokottnál alaposabban át kell gondolniuk a fenyővásárlást. A környezetvédelem frontján a nyár nem bánt kesztyűs kézzel a csemetékkel: Surdon a friss ültetések 80-90 százaléka hamuvá – vagyis eher szárazzá – vált, és országosan is elérhette a helyenkénti 80 százalékos veszteséget a csapadékhiány. A bajra tekintettel a szakemberek az öntözés helyett az őszi ültetésre és új fajok bevezetésére váltanak, mert ha így folytatódik az időjárás, 8-10 év múlva hiánycikk lesz a karácsonyfa."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6406,7 +6953,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261201/1796156515-temp-vcrbf4u9aeno2hfdlin_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261201/1796156515-temp-vcrbf4u9aeno2hfdlin_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Az ENSZ szerint Izrael háborús bűncselekményeket követhetett el Libanonban, a Hezbollah pedig Izraelben",
+        "url": "https://telex.hu/kulfold/2026/12/01/izrael-haborus-buncselekmenyek-libanon-ensz-vizsgalat",
+        "published": "Tue, 01 Dec 2026 22:05:03 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261201/1796156515-temp-vcrbf4u9aeno2hfdlin_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/pupli-anna-sara",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "747860da0ed163f2b46ced4997161bbd32afd4d9dc4194acdea093cbca9df5ff",
+        "variants": {
+          "original": {
+            "body": "Az ENSZ Emberi Jogi Tanácsának kedden közzétett, 188 oldalas jelentése szerint Izrael a márciusi katonai hadműveletek újraindítása óta háborús bűncselekményeket követhetett el Libanonban, míg a Hezbollah északi lakott területek elleni támadásai szintén annak minősülhetnek. A Külföld rovat határontúli eseményeit érintő dokumentum rögzíti több mint egymillió dél-libanoni lakos áttelepítését, mintegy 60 falu megsemmisítését, valamint az április 8-i légitámadásokat, amelyekben a libanoni hatóságok szerint több mint 370-en meghaltak és több mint 1200-an megsebesültek. A vizsgálat következményeként az ENSZ további büntetőjogi nyomozások lefolytatását javasolta az izraeli parancsnoki lánc elkövetői ellen, miközben Izrael elutasította az elfogultnak tartott jelentést."
+          },
+          "tolkien": {
+            "title": "A pusztulás árnyéka a cédrusok földjén és az északi bástyák vihara",
+            "body": "Az ENSZ Emberi Jogi Tanácsának keddi krónikája szerint Izrael seregei a márciusi fegyverforgatás újrakezdése óta háborús bűnök sötét árnyát vetették Libanon földjére, míg a Hezbollah északi vidékeket sújtó, válogatás nélküli csapásai ugyancsak e súlyos vád alá esnek. E Külföld rovat lapjaira kívánkozó, messze földön zajló háborúban több mint egymillió lakostűzhely néptelenedett el Dél-Libanonban, és mintegy hatvan település porladt hamuvá a harckocsik és a sárkányként lecsapó drónok tüze által. Az égre kiáltó tettek nyomán a vizsgálódók az izraeli parancsnoki lánc elkövetői ellen újabb büntetőjogi vizsgálatokat sürgetnek, miközben a felperzselt föld pusztaságában a sebesültek és halottak száma a napfényben is sötétlő árnyékot hagy."
+          },
+          "reito": {
+            "title": "Diplomáciai sortűz és 188 oldalnyi papíralapú vihar a Közel-Keleten",
+            "body": "Az ENSZ Emberi Jogi Tanácsának kedden napvilágot látott, 188 oldalas jelentése keményen kimondja, hogy Izrael és a Hezbollah is jócskán kijátszotta a szabályokat a márciusi katonai hadműveletek újraindítása óta. A Külföld rovat távoli tájain játszódó történetben több mint egymillió embert telepítettek át Dél-Libanonból, hatvan falut tüntettek el a föld színéről, és az április 8-i légitámadások tíz perce alatt több mint 370 ember vesztette életét. A hivatalos vizsgálat az izraeli parancsnoki lánc felelőseit célozza meg újabb nyomozásokkal, míg Izrael a jelentést simán az ENSZ hanyagságának minősítve elutasította."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -6453,7 +7031,71 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d9494dee-dcc8-48a2-96bf-8320543ad61b.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d9494dee-dcc8-48a2-96bf-8320543ad61b.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A Fidesz-kormány sosem akart értelmesen beszélni a rabok jogairól, most az exállamtitkárt is hajnali fél ötkor ébresztik Kiskunhalason",
+        "url": "https://hvg.hu/itthon/20261202_a-kormany-eveken-at-szettrollkodta-az-eliteltek-emberi-jogairol-szolo-parbeszedet-most-az-exallamtitkart-is-hajnali-fel-otkor-ebresztik-kiskunhalason",
+        "published": "Wed, 02 Dec 2026 04:54:11 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d9494dee-dcc8-48a2-96bf-8320543ad61b.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/cimke/nka",
+          "https://nszo.hu/2026/11/25/belfold/nka-ugy-botrany-varga-bajusz-veronika-szemlelo-ugyved-enyhebb-kenyszerintezkedes-borton/",
+          "https://bv.gov.hu/sites/default/files/mhazirend_2026_majus_vfb_signed_0.pdf",
+          "https://rtl.hu/hirado/2026/11/14/a-bortonkorulmenyek-is-hozzajarulhattak-ferje-halalahoz-karteritest-var-a-meggyilkolt-rab-ozvegye",
+          "https://hvg.hu/tudomany/20261201_legjobb-okostelefonok-csucskategoria",
+          "https://hvg.hu/elet/20261201_javitashoz-valo-jog-unios-szabalyozas-allami-tamogatas-tudatos-vasarlok-egyesulete-peticio",
+          "https://pulzus.hvg.hu/egeszseg/20261201_miert-mozgunk-kevesebbet-telen-neat-barna-zsirszovet-reszketeses-termogenezis",
+          "https://hvg.hu/gazdasag/20261201_karacsonyfa-dragulas",
+          "https://hvg.hu/elet/20261201_advent-karacsony-koszoru-kereszteny-hagyomany-jezus-szuletese",
+          "https://hvg.hu/360/20261202_az-iden-meg-szakvizsgazokkal-megfelelo-a-nyiro-szakorvosi-ellatottsaga-mi-var-a-nyirore-az-igazgatovaltas-utan",
+          "https://hvg.hu/gazdasag/20261202_munkaeropiac-humaneroforras-fejlesztes-beruhazasok-pogatsa-zoltan-workforce-hipa-fidesz-tisza",
+          "https://hvg.hu/szerzok/tiszai-balazs",
+          "https://hvg.hu/gazdasag/20261202_warren-buffett-berkshire-hathaway-milliardos-meghalt",
+          "https://hvg.hu/kultura/20261201_meghalt-michael-caine",
+          "https://hvg.hu/gazdasag/20261202_azbeszt-oladi-plato-gazelzarok-szombathely-azbesztbotrany",
+          "https://hvg.hu/itthon/20261202_a-kormany-eveken-at-szettrollkodta-az-eliteltek-emberi-jogairol-szolo-parbeszedet-most-az-exallamtitkart-is-hajnali-fel-otkor-ebresztik-kiskunhalason",
+          "https://hvg.hu/itthon/20261202_tiborcz-peter-495-millio-forintert-arulja-budai-hazat",
+          "https://hvg.hu/kultura/20261201_a-pokol-elovilaga-kritika-alfoldi-robert-cserhalmi-gyorgy-lengyel-tamas-hay-anna-tenki-reka-itt-erzem-magam-otthon-veres-attila-hartung-attila",
+          "https://hvg.hu/itthon/20261202_marabu-feknyuz-semjen-zsolt-oroksege",
+          "https://pulzus.hvg.hu/egeszseg/20261202_csontsuruseg-agyi-egeszseg-oregedes",
+          "https://hvg.hu/itthon/20261201_mezokovesd-vonatbaleset-viviana-csalad-ugyved-mav-reakcio",
+          "https://hvg.hu/kkv/20261201_tesco-eladosodas-magyarorszag-uzletlanc-wallis-veres-tibor",
+          "https://hvg.hu/gazdasag/20261201_arrestop-kivezetes-pontos-datum",
+          "https://hvg.hu/kultura/20261201_new-york-orban-donald-trump-riport-utca-embere-foldes-andras-kormanyvaltas-felidos-valasztas",
+          "https://hvg.hu/vilag/20261202_kina-urfegyver-pentagon-usa-muhold",
+          "https://hvg.hu/itthon/20261201_orosz-luxuslakonegyedben-bujkalhat-matolcsy-adam-stofa-gyorgy",
+          "https://hvg.hu/itthon/20261201_goroghne-bocskai-eva-orszaggyules-videk-es-telepulesfejlesztesi-bizottsag-elnok",
+          "https://hvg.hu/kkv/20261201_befektetok-nelkul-epitett-magyar-divatmarkat-majd-romaban-probalt-szerencset-a-kamay-ko-tortenete",
+          "https://hvg.hu/gazdasag/20261201_reagalt-a-bayer-csoport-a-csodegyezsegi-javaslatukrol-megjelent-hirekre-penzugyileg-teljesithetetlen-az-allam-kovetelese",
+          "https://hvg.hu/itthon/20261201_merkely-bela-fizetes-semmelweis-rektor-munkaora-atlag",
+          "https://hvg.hu/cegauto/20261201_bakony-traffibox-sebessegmeres-82-es-fout-cseszneki-szerpentin",
+          "https://hvg.hu/360/20261124_a-fidesz-beagyazottsaga-egyszerre-rendult-meg-minden-tarsadalmi-retegben",
+          "https://hvg.hu/360/20261126_hamvay-peter-most-mulik-pontosan-fulszoveg-lapajanlo",
+          "https://hvg.hu/360/20261125_para-kovacs-imre-bunos-viszony-semjen-zsolt-velemeny",
+          "https://hvg.hu/360/20261126_network4-media-borsany-gyenes-andras-interju"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "328d452030b7ae9b5dd5118beb332e136386320ac7d5fba95b0cf4163dd02958",
+        "variants": {
+          "original": {
+            "body": "A Kiskunhalasi Országos Büntetés-végrehajtási Intézetben, valamint a Váci Fegyház és Börtönben is hajnali fél ötkor van az ébresztő, ami érinti az NKA-ügyben pszichikai bűnsegédlettel vádolt Varga-Bajusz Veronika volt államtitkárt is. A korai ébresztési időpont megnehezítheti a fogvatartottak pihenését és a társadalomba való visszailleszkedését, miközben a magyar börtönökben a BVOP novemberi adatai szerint 18 404 férőhelyen 21 153 embert tartanak fogva. A belföldi börtönök működését bemutató ügy kapcsán a Büntetés-végrehajtás Országos Parancsnoksága közölte, hogy a napirendet a működési rend, a létszám és a foglalkoztatás határozza meg, a Magyar Helsinki Bizottság pedig érdemi szakmai párbeszædet szorgalmaz a fogvatartási körülményekről."
+          },
+          "tolkien": {
+            "title": "A Kiskunhalasi Börtön Hajnali Harsonája és a Bilincsbe Vert Államtitkár Sorsa",
+            "body": "A Kiskunhalasi Országos Büntetés-végrehajtási Intézetben, valamint a Váci Fegyház és Börtönben a hajnali sötétség óráján, pontosan fél ötkor harsan fel az ébresztő, amely láncra vert sorsként éri az NKA-ügyben pszichikai bűnsegédlettel vádolt Varga-Bajusz Veronika volt államtitkárt is. Ez a könyörtelen, hajnali kényszerrend sötét árnyként nehezedik a belföldi börtönök mélyére, ahol a BVOP adatai szerint 18 404 kőfalak közti helyre 21 153 ember zsúfolódik be a fojtogató falak közé. Míg a Büntetés-végrehajtás Országos Parancsnoksága a logisztika vasas törvényeire hivatkozik, a Magyar Helsinki Bizottság krónikásai az emberi méltóság sebeit kongatják meg ebben a feszült hazai drámában."
+          },
+          "reito": {
+            "title": "Fél ötkor már nincs kegyelem: így ébresztik a volt államtitkárt Kiskunhalason",
+            "body": "A Kiskunhalasi Országos Büntetés-végrehajtási Intézetben és a Váci Fegyház és Börtönben is pontban hajnali fél ötkor csattan az ébresztő, ami mostantól az NKA-ügyben pszichikai bűnsegédlettel vádolt Varga-Bajusz Veronika volt államtitkár reggeli tornája is egyben. A belföldi intézmények falai között ez a tempó alaposan felkavarja az állóvizet, különösen úgy, hogy a BVOP friss fejszámolása szerint a magyar börtönök 18 404 darabos férőhelyére 21 153 rab jut. Miközben a hatóságok a logisztikai gépezet zökkenőmentes működésével magyarázzák a kora reggeli talpra ugrást, a Magyar Helsinki Bizottság szakértői szerint ideje lenne komolyabban átbeszélni, mi történik a rácsok mögött."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -6500,7 +7142,35 @@
       "categories": [
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Az amerikai kongresszus tagjai szerint Jensen Huang szavahihetősége nemzetbiztonsági szempontból súlyos hiányosságokat mutatott",
+        "url": "https://444.hu/2026/12/02/az-amerikai-kongresszus-tagjai-szerint-jensen-huang-szavahihetosege-nemzetbiztonsagi-szempontbol-sulyos-hianyossagokat-mutatott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Wed, 02 Dec 2026 06:24:25 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "b8fbb6bbc5cc73c0dab47f129f415f5a8efe1dedeed2bc0899c673b7881ee80f",
+        "variants": {
+          "original": {
+            "body": "Külföldön, a washingtoni kongresszusban zárt ajtók mögött több mint 12 órán át hallgatták meg Jensen Huangot, az Nvidia vezérigazgatóját, miután viszonyba keveredett egy kínai kémnővel, Alice Huanggal, a szingapúri székhelyű Megaspeed vezetőjével. A kínai ügyekkel foglalkozó képviselőházi bizottság elnöke, John Moolenaar a meghallgatást követően úgy fogalmazott, hogy a vezető szavahihetősége nemzetbiztonsági szempontból súlyos hiányosságokat mutatott. Huang a Reuters szerint bocsánatot kért a vállalatnál okozott zavarért, tagadta, hogy érzékeny vagy bizalmas információkat osztott volna meg, és kijelentette, betartották a fejlett AI-chipek kínai értékesítését tiltó amerikai törvényeket. A történtek ellenére Donald Trump személyesen járta ki az Nvidia igazgatótanásvánál, hogy a múlt héten – magas rangú tisztségviselők tájékoztatása alapján – vegyék vissza Huangot az igazgatói posztjára."
+          },
+          "tolkien": {
+            "title": "A birodalom tanácstermének árnyai és az ezüstös chipek ura",
+            "body": "A távoli és hatalmas tengeren túli birodalom szigorúan zárt kapuk mögött, több mint tizenkét órán át kérdőjelezte meg Jensen Huangot, az Nvidia urát, akinek sorsa a külföldi földrészek nagypolitikai viharaihoz köti az uralmát. John Moolenaar, a kínai ügyeket vizsgáló tanács feje a felelősségre vonás után úgy nyilatkozott, hogy a vezérigazgató szavahihetősége nemzetbiztonsági szempontból súlyos hiányosságokat mutatott egy kínai kémnővel, Alice Huanggal szőtt viszonya miatt. Bár Donald Trump, a birodalom legfőbb ura maga járta ki az igazgatótanácsnál, hogy a múlt héten visszahelyezzék posztjára, a vezető bocsánatot kért a zavarokért, és esküdött, hogy nem adott át titkokat vagy tiltott eszközöket a Megaspeed szingapúri vállalatán keresztül."
+          },
+          "reito": {
+            "title": "Ahol a milliárd dolláros chipek és egy kínai kémnő találkoznak a washingtoni bürokráciában",
+            "body": "A globális techvilág külföldi csúcsfigurája, Jensen Huang több mint 12 órán keresztül felelt a kemény kérdésekre a kongresszusban zárt ajtók mögött, miután kiderült a viszonya Alice Huanggal, a szingapúri Megaspeed vezetőjével. John Moolenaar bizottsági elnök azonnal le is szögezte a kihallgatás után, hogy az Nvidia vezérigazgatójának szavahihetősége nemzetbiztonsági szempontból súlyos hiányosságokat mutatott. Eközben a diplomáciai gépezet sem ült tétlenül, hiszen Donald Trump elnök személyesen lobbizott az igazgatótanácsnál, hogy a múlt héten vegyék vissza a cég élére. Huang bocsánatot kért a céges kavarodásért, de váltig állította, hogy sem érzékeny adatokat nem adott át, sem a kínai chipek exportját tiltó amerikai törvényeket nem hágta át."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -6521,7 +7191,36 @@
         "property",
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "„Aki nem szokta meg, annak nagyon nehéz” – élet az ország perifériájának perifériáján",
+        "url": "https://444.hu/2026/12/02/aki-nem-szokta-meg-annak-nagyon-nehez-elet-az-orszag-periferiajanak-periferiajan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Wed, 02 Dec 2026 06:02:09 +0100",
+        "categories": [
+          "property",
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "c5e0964ef7257813c7885dcac853dc3e39aa3403672f9db81ca7a1be78a164ea",
+        "variants": {
+          "original": {
+            "body": "A tarpai kocsmatulajdonos, Kálmán életét és az ország perifériájának perifériáján elhelyezkedő település gazdasági, valamint társadalmi helyzetét mutatja be az ingatlan- és külföldi témájú külpolitikai-közéleti cikk. A vállalkozások és a lakosság megélhetési nehézségeit jól szemlélteti, hogy a kocsmában a korábbi heti ötszáz literrel szemben ma már csak százhúsz liter sör fogy, az alkalmazotti bér kitermelhetetlen, és a tulajdonos jövő évi nyugdíjba vonulásával az utolsó kocsma is bezárhat. A hanyatláshoz a nyerőgépek kivezetése, a nemzeti dohányboltok megjelenése és a Covid utáni időszak is hozzájárult, miközben a Beregben fekvő Tarpa a helyi vállalkozásoknak és a 2010 óta hivatalban lévő fideszes polgármesternek köszönhetően még így is a környék legjobb településének számít. A községben a fenti nehézségek ellenére a környéken egyedüliként még van posta, és működik a kárpátaljai gyerekeket képző fociakadémia is."
+          },
+          "tolkien": {
+            "title": "A Bereg szélén elvesző fény krónikája",
+            "body": "A sötétlő peremvidék legutolsó menedékében, Tarpán Kálmán kocsmáros harminchat esztendeje őrzi a múlt lángját, miközben a falakon még Mészöly Kálmán és Csank János dicső arcai néznek le a magányos vendégekre. Az ingatlanok szomszédságában álló, egykori vendéglátóhelyen, ahol egykor ötszáz liter aranyló sör zubogott fel egyetlen vasárnapon, ma már csupán százhúsz liter fogy hetente, és a tulajdonos jövő évi nyugdíjba vonulása pecsételheti meg a hely sorsát. A messze földről elszigetelt, külső határok menti tájon a nyerőgépek eltűnte, a nemzeti dohányboltok szele és a világot sújtó járvány mély sebeket ejtett, mégis a 2010 óta uralkodó fideszes vezetés oltalma alatt a falu tartja magát, s posta meg kárpátaljai fociakadémia dacol az idő vasfogával. Így vész el lassan a Bereg élete, ahol e portékák és kocsmai falak között dől el egy elfeledett vidék sorsa."
+          },
+          "reito": {
+            "title": "Százhúsz liter sör a semmi kapujában",
+            "body": "Tarpán, a Bereg sűrűjében Kálmán harminchat éve nyitja ki az utolsó kocsmát, ahol egy néni sorsjegyért, egy férfi pálinkáért, a biliárdasztal meg a sötétségért kopogtat be. Az ingatlanok és a határok menti világ sorsát hűen tükrözi, hogy míg régen ötszáz liter sör úszott le egy erős vasárnapon, ma a heti százhúsz litert is alig bírja el a pult, alkalmazottat meg már képtelenség kitermelni. A nyerőgépek betiltása, a nemzeti dohányboltok olcsóbb italai és a covid alaposan átrendezték a frontvonalakat, így Kálmán jövő évi nyugdíjba menetele után a kocsma is lehúzhatja a rolót. Szerencsére a 2010 óta trónoló fideszes polgármesternek köszönhetően a helyiek legalább a postát és a kárpátaljai gyerekek fociakadémiáját még megmentették a süllyesztőtől."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -6532,7 +7231,85 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukrajna-haboru-frontvonal-percrol-percre-szerda-874476.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukrajna-haboru-frontvonal-percrol-percre-szerda-874476.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Gripeneket kap Ukrajna, kezdődik Druzskivka ostroma - Híreink az orosz-ukrán háborúról szerdán",
+        "url": "https://www.portfolio.hu/global/20261202/gripeneket-kap-ukrajna-kezdodik-druzskivka-ostroma-hireink-az-orosz-ukran-haborurol-szerdan-880628",
+        "published": "Wed, 02 Dec 2026 06:47:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukrajna-haboru-frontvonal-percrol-percre-szerda-874476.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/global/20261202/rendkivuli-intezkedest-hozott-az-europai-orszag-teljesen-lezartak-az-orosz-hatart-vedelmi-rendszereket-telepitettek-880632",
+          "https://www.pravda.com.ua/eng/news/2026/12/01/8065576/",
+          "https://www.portfolio.hu/global/20261202/hamarosan-megkapjak-az-ukranok-a-magyar-hadero-csucsfegyveret-kiderul-mit-tudnak-a-gripenek-az-orosz-vadaszgepek-ellen-880630",
+          "https://unn.ua/news/ukraina-hotuietsia-otrymaty-gripen-iz-raketamy-meteor-i-chomu-teper-rosiianam-varto-vyvchyty-poniattia-zona-bez-poriatunku",
+          "https://www.portfolio.hu/percrol-percre/880628/gripeneket-kap-ukrajna-kezdodik-druzskivka-ostroma-hireink-az-orosz-ukran-haborurol-szerdan-1069100",
+          "https://www.portfolio.hu/global/20261201/tuzszunetet-javasolt-moszkva-szokatlan-idopontban-erte-sulyos-raketatamadas-kijevet-hireink-az-orosz-ukran-haborurol-kedden-880286",
+          "https://www.portfolio.hu/cimke/háború",
+          "https://www.portfolio.hu/cimke/oroszország",
+          "https://www.portfolio.hu/cimke/orosz-ukrán konfliktus",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/orosz-ukrán válság",
+          "https://www.portfolio.hu/cimke/tudósítás",
+          "https://www.portfolio.hu/cimke/orosz-ukrán krízis",
+          "https://www.portfolio.hu/cimke/percről percre",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/cimke/ukrán-orosz háború",
+          "https://www.portfolio.hu/befektetes/20261202/mit-tanulhatunk-warren-buffett-tol-15-idezet-penzrol-sikerrol-es-az-eletrol-880624",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261202/igy-bucsuzik-a-befektetesi-vilag-warren-buffett-tol-880622",
+          "https://www.portfolio.hu/uzlet/20261202/meghalt-warren-buffett-96-eves-volt-880620",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/gazdasag/20261201/ujabb-korhazi-osztalyok-leallasara-figyelmeztet-a-miniszter-elszivja-az-orvosokat-a-maganegeszsegugy-880618",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261201/varatlan-rajtautes-volt-ket-nagy-skandinav-legitarsasagnal-880616",
+          "https://www.portfolio.hu/uzlet/20261201/felfordulast-hozott-a-gta-vi-kiurultek-az-edzotermek-megrohamoztak-a-boltokat-880614",
+          "https://www.portfolio.hu/global/20261201/trump-bejelentette-megkaphatja-az-egyik-legerosebb-nato-tagorszag-az-amerikai-csucsfegyvert-de-kemeny-arat-fizetnek-erte-880612",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/uzlet/20261201/emberi-hiba-okozta-a-2001-ota-nem-latott-leallast-az-egyesult-allamok-legi-kozlekedeseben-880610",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://ad.doubleclick.net/ddm/trackclk/N700015.3089524NETMEDIAZRT.0/B37356708.461667331;dc_trk_aid=656757919;dc_trk_cid=268817471;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1https://www.portfolio.hu/premium/20261201/utolso-lehetosegek-ket-cordia-lakopark-is-hajrazik-877080",
+          "https://www.portfolio.hu/premium/20261201/bel-buda-egyik-legertekallobb-reszen-epul-a-80-lakasos-the-brick-879638",
+          "https://www.portfolio.hu/premium/20261201/tobb-tizmillio-euros-kockazatok-a-magyar-vallalatoknal-879648",
+          "https://www.portfolio.hu/premium/20261201/napi-23-fuvar-egy-ut-montenegroig-es-egy-fold-koruli-tav-880086",
+          "https://www.portfolio.hu/global/20261202/gripeneket-kap-ukrajna-kezdodik-druzskivka-ostroma-hireink-az-orosz-ukran-haborurol-szerdan-880628",
+          "https://www.portfolio.hu/global/20261202/az-egesz-emberiseg-szamara-katasztrofa-lenne-a-spacex-terve-miatt-figyelmeztet-egy-asztrofizikus-880474",
+          "https://www.portfolio.hu/bank/20261202/felujitasi-tamogatas-kedvezo-kkv-hitelek-berlakasprogram-megtudtuk-a-reszleteket-mi-keszul-879674",
+          "https://www.portfolio.hu/gazdasag/20261201/tisza-kormany-feljelenteseket-tett-az-agrarminiszterium-is-uj-kozep-europai-szovetseg-lehetosege-merult-fel-880316",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261125/akar-10-20-centi-ho-is-eshet-a-heten-elarultak-a-meteorologusok-milyen-tel-var-magyarorszagra-878984",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261201/furcsa-erzes-de-szokjunk-hozza-no-a-magyar-gazdasag-880468",
+          "https://www.portfolio.hu/podcast/20261130/mar-latszik-milyen-eve-lehet-a-forintnak-2027-ben-ez-lehet-az-arfolyam-kulcsa-880212",
+          "https://www.portfolio.hu/podcast/20261130/rohamtempoban-telitodik-a-magyar-akkumulatorpiac-mar-nem-az-embereken-mulik-ki-profital-belole-880082"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "34c3d8533ef556a235415fce9807dd813bb51d485a2a2031d1b1d68108245aae",
+        "variants": {
+          "original": {
+            "body": "Az orosz-ukrán háború nemzetközi eseményeihez kapcsolódóan az észt hadsereg fizikai akadályokkal, köztük betonelemekkel, páncéltörő akadályokkal és szögesdróttal torlaszolta el az orosz határon található két, korábban már lezárt átkelőhelyet. Ezzel a külföldi határvédelmi intézkedéssel fizikailag is elzárták a forgalom elől a már korábban lezárt határátkelőket az orosz határ mentén. Emellett Ukrajna a tervek szerint 2027 januárjában vagy februárjában veszi át az első svéd Gripen C/D vadászgépeket és a velük érkező nagy hatótávolságú Meteor rakétákat, amelyek jelentősen növelhetik az ukrán légierő képességeit az orosz repülőgépek elleni harcban."
+          },
+          "tolkien": {
+            "title": "A vasmezsgye lezárása és az égi sólymok eljövetelének ígérete",
+            "body": "Az észt hadsereg fegyverforgatói fizikai akadályokkal, komor betonelemekkel, acélos páncéltörő gátakkal és fojtogató szögesdróttal pecsételték meg a birodalom határán tátongó két, már korábban elnémított átkelőhelyet. Ezzel a szigorú határzárral hermetikusan elrekesztették a birodalmak közötti utakat a külföldi hadszíntér északi bástyáinál. Az eljövendő idők homályából pedig hír érkezett, hogy az ukrán nép 2027 első havaiban, januárban vagy februárban kapja kézbe az északi svéd földről származó Gripen C/D viharmadarakat, amelyek szárnyán Meteor névre hallgató, messze hordozó dárda-rakéták érkeznek. Ez a fegyverzet fénylő pajzsként növeli majd az ukrán égbolt védelmezőinek erejét a ballisztikus veszedelmet és tüzes bombákat szóró orosz égi torzok ellen."
+          },
+          "reito": {
+            "title": "Betonakadályok a határon és svéd sólymok a távolban",
+            "body": "Az észt hadsereg nem bízott a véletlenre: betonelemekkel, páncéltörő akadályokkal és szögesdróttal torlaszolta el az orosz határon lévő, már korábban is lezárt két átkelőhelyet, hogy a határzár valóban papírból a valóságba is megérkezzen. Ezzel a határozott külföldi manőverrel fizikai formát öltött a korábbi lakat, átjárhatatlan falat emelve a kordonok mögé. Eközben Ukrajna is rendezgeti a sorait, hiszen a tervek szerint 2027 januárjában vagy februárjában veszik át az első svéd Gripen C/D vadászgépeket a hozzájuk csomagolt, nagy hatótávolságú Meteor rakétákkal együtt. Ez a légi erősítés éppen jókor érkezik, hogy feladja a leckét az irányított bombákat és ballisztikus rakétákat hordozó orosz repülőgépeknek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -6553,7 +7330,103 @@
         "environment",
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2189441731-874362.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2189441731-874362.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "„Az egész emberiség számára katasztrófa lenne” – a SpaceX terve miatt figyelmeztet egy asztrofizikus",
+        "url": "https://www.portfolio.hu/global/20261202/az-egesz-emberiseg-szamara-katasztrofa-lenne-a-spacex-terve-miatt-figyelmeztet-egy-asztrofizikus-880474",
+        "published": "Wed, 02 Dec 2026 06:30:00 +0100",
+        "categories": [
+          "environment",
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2189441731-874362.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/muller-andras",
+          "https://www.portfolio.hu/global/osszefoglalo/az-egesz-emberiseg-szamara-katasztrofa-lenne-a-spacex-terve-miatt-figyelmeztet-egy-asztrofizikus-880474",
+          "https://docs.fcc.gov/public/attachments/DOC-427572A1.pdf",
+          "https://portfolio.hu/rendezvenyek/konferencia-it/ai-in-business-2027/2176",
+          "https://arstechnica.com/space/2026/11/the-fcc-has-authorized-spacex-to-deploy-1-million-satellites/",
+          "https://www.bbc.com/news/articles/cwp836l8n1jgo",
+          "https://theconversation.com/elon-musk-has-approval-to-launch-1-million-satellites-an-astronomer-explains-how-this-would-impact-the-sky-297646",
+          "https://www.portfolio.hu/global/20261202/gripeneket-kap-ukrajna-kezdodik-druzskivka-ostroma-hireink-az-orosz-ukran-haborurol-szerdan-880628",
+          "https://www.portfolio.hu/global/20261202/rendkivuli-intezkedest-hozott-az-europai-orszag-teljesen-lezartak-az-orosz-hatart-vedelmi-rendszereket-telepitettek-880632",
+          "https://www.portfolio.hu/global/20261202/hamarosan-megkapjak-az-ukranok-a-magyar-hadero-csucsfegyveret-kiderul-mit-tudnak-a-gripenek-az-orosz-vadaszgepek-ellen-880630",
+          "https://www.portfolio.hu/global/20261201/szintet-lep-az-ai-forradalom-az-nvidia-es-a-spacex-mar-a-vilagurbe-telepitene-adatkozpontokat-880410",
+          "https://www.portfolio.hu/befektetes/20261125/nagy-tetekben-jatszik-elon-musk-egymillio-muholdat-kuldene-az-urbe-879186",
+          "https://aas.org/press/spacex-data-center-fcc-approval",
+          "https://apnews.com/article/spacex-data-center-elon-musk-b9897fe06f851ffaf92fd304ae69075c",
+          "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+          "https://www.portfolio.hu/ingatlan/20261130/eleguk-lett-a-helyieknek-elon-muskbol-komoly-ellenallasba-utkozott-a-milliardos-gigaprojektje-880184",
+          "https://www.portfolio.hu/bank/20261130/elfordulnak-a-nagy-amerikai-felhoszolgaltatoktol-az-europai-es-azsiai-bankok-880016",
+          "https://www.portfolio.hu/gazdasag/20261129/nagy-pofonba-szaladhat-bele-az-ai-szektor-ha-nem-sikerul-elharitani-egy-kulcsfontossagu-akadalyt-879124",
+          "https://www.portfolio.hu/uzlet/20261127/itt-a-figyelmeztetes-sulyos-osszeomlas-jon-az-ai-buborek-kipukkadasaval-879182",
+          "https://www.portfolio.hu/uzlet/20261127/harold-james-az-nvidia-esete-fajdalmas-emlekeket-idez-fel-a-2008-as-penzugyi-valsag-idejebol-879036",
+          "https://www.portfolio.hu/befektetes/20261127/kozel-a-piaci-osszeomlas-egy-friss-tanulmany-szerint-evekig-tarthat-a-hatasa-879604",
+          "https://www.portfolio.hu/gazdasag/20261126/ujabb-2008-as-lepteku-osszeomlas-johet-sulyos-figyelmeztetest-adtak-ki-a-hitelminositok-879364",
+          "https://www.portfolio.hu/gazdasag/20261125/az-ai-ternyerese-es-a-trumpizmus-hanyatlasa-hatarozza-meg-2027-et-878796",
+          "https://www.portfolio.hu/befektetes/20261121/figyelmeztet-az-ekb-ez-mar-nem-csak-a-techcegekrol-szol-igy-rendezheti-at-az-ai-a-vallalatok-versenyet-877742",
+          "https://www.portfolio.hu/gazdasag/20261115/krugman-ha-kipukkad-az-ai-lufi-szinte-biztos-a-recesszio-es-a-kilabalas-lassu-lesz-876280",
+          "https://www.portfolio.hu/cimke/amazon",
+          "https://www.portfolio.hu/cimke/környezetszennyezés",
+          "https://www.portfolio.hu/cimke/elon musk",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/műhold",
+          "https://www.portfolio.hu/cimke/spacex",
+          "https://www.portfolio.hu/cimke/google",
+          "https://www.portfolio.hu/cimke/csillagászat",
+          "https://www.portfolio.hu/cimke/adatközpont",
+          "https://www.portfolio.hu/cimke/űrtechnológia",
+          "https://www.portfolio.hu/befektetes/20261202/mit-tanulhatunk-warren-buffett-tol-15-idezet-penzrol-sikerrol-es-az-eletrol-880624",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261202/igy-bucsuzik-a-befektetesi-vilag-warren-buffett-tol-880622",
+          "https://www.portfolio.hu/uzlet/20261202/meghalt-warren-buffett-96-eves-volt-880620",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/gazdasag/20261201/ujabb-korhazi-osztalyok-leallasara-figyelmeztet-a-miniszter-elszivja-az-orvosokat-a-maganegeszsegugy-880618",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261201/varatlan-rajtautes-volt-ket-nagy-skandinav-legitarsasagnal-880616",
+          "https://www.portfolio.hu/uzlet/20261201/felfordulast-hozott-a-gta-vi-kiurultek-az-edzotermek-megrohamoztak-a-boltokat-880614",
+          "https://www.portfolio.hu/global/20261201/trump-bejelentette-megkaphatja-az-egyik-legerosebb-nato-tagorszag-az-amerikai-csucsfegyvert-de-kemeny-arat-fizetnek-erte-880612",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/uzlet/20261201/emberi-hiba-okozta-a-2001-ota-nem-latott-leallast-az-egyesult-allamok-legi-kozlekedeseben-880610",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://ad.doubleclick.net/ddm/trackclk/N700015.3089524NETMEDIAZRT.0/B37356708.461667331;dc_trk_aid=656757919;dc_trk_cid=268817471;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1https://www.portfolio.hu/premium/20261201/utolso-lehetosegek-ket-cordia-lakopark-is-hajrazik-877080",
+          "https://www.portfolio.hu/premium/20261201/bel-buda-egyik-legertekallobb-reszen-epul-a-80-lakasos-the-brick-879638",
+          "https://www.portfolio.hu/premium/20261201/tobb-tizmillio-euros-kockazatok-a-magyar-vallalatoknal-879648",
+          "https://www.portfolio.hu/premium/20261201/napi-23-fuvar-egy-ut-montenegroig-es-egy-fold-koruli-tav-880086",
+          "https://www.portfolio.hu/global/20261202/az-egesz-emberiseg-szamara-katasztrofa-lenne-a-spacex-terve-miatt-figyelmeztet-egy-asztrofizikus-880474",
+          "https://www.portfolio.hu/bank/20261202/felujitasi-tamogatas-kedvezo-kkv-hitelek-berlakasprogram-megtudtuk-a-reszleteket-mi-keszul-879674",
+          "https://www.portfolio.hu/gazdasag/20261201/tisza-kormany-feljelenteseket-tett-az-agrarminiszterium-is-uj-kozep-europai-szovetseg-lehetosege-merult-fel-880316",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261125/akar-10-20-centi-ho-is-eshet-a-heten-elarultak-a-meteorologusok-milyen-tel-var-magyarorszagra-878984",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261201/furcsa-erzes-de-szokjunk-hozza-no-a-magyar-gazdasag-880468",
+          "https://www.portfolio.hu/podcast/20261130/mar-latszik-milyen-eve-lehet-a-forintnak-2027-ben-ez-lehet-az-arfolyam-kulcsa-880212",
+          "https://www.portfolio.hu/podcast/20261130/rohamtempoban-telitodik-a-magyar-akkumulatorpiac-mar-nem-az-embereken-mulik-ki-profital-belole-880082",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "2cf5df5585a4f5fdc065b976141a07090473369e3bde8a706206195a8164e30a",
+        "variants": {
+          "original": {
+            "body": "Az FCC jóváhagyta a SpaceX számára a Starmind műholdrendszer telepítését, amely 14 éves szabályozási kifutást kapott: legkésőbb 2033 novemberéig el kell kezdeni a telepítést, 2035 novemberéig 100 ezer, 2040 novemberéig pedig legfeljebb egymillió működő egységet kell pályára állítani. Ez a döntés környezetvédelmi és csillagászati aggályokat vetett fel, mivel az Amerikai Csillagászati Társaság szerint az űreszközök veszélyeztetnék az optikai és rádiócsillagászati kutatásokat, valamint az éjszakai égbolt élvezetét. Kutatók és jogászok emellett arra figyelmeztetnek, hogy a légkörben elégő műholdak alumínium-oxid kibocsátása pusztíthatja az ózont, míg a pályák zsúfoltsága az űrszemét-ütközések láncreakciójához, a Kessler-szindrómához vezethet. Az FCC mindeközben eltekintett a NEPA szerinti átfogó hatásvizsgálattól, mert a hatóság álláspontja szerint az űrbeli tevékenységek az Egyesült Államok területén kívül zajlanak."
+          },
+          "tolkien": {
+            "title": "A Magasságok Fekete Fátyla és a Csillagok Pusztulása",
+            "body": "Az égi boltozat ősi csarnokait megrengető döntés született, mikor az FCC zöld utat adott a SpaceX hatalmas tervének, hogy a Starmind nevet viselő műholdak ezrei és milliói népesítsék be a mindenség határtalan óceánját, 2040 novemberéig beteljesítve a teljes építkezést. E gigászi flotta árnyéka azonban már most rászakad a tudomány szentélyeire, mert a csillagászok éji őrjáratait vakító fényesség és éteri sugárzás fojtja meg, felemésztve a távcsövek éleslátását. A földi világ légkörébe hulló, tüzesen aláhulló ércdarabok mérgező lehelete, az alumínium kísértete pedig az ózon pajzsát marcangolja, míg a zsúfolt pályákon keringő vasak elkerülhetetlen ütközése a Kessler-szindróma végzetes láncreakcióját zúdíthatja a világra."
+          },
+          "reito": {
+            "title": "Egymillió csillag helyett egy termoszként füstölgő űrközpont",
+            "body": "A SpaceX hivatalosan is megkapta a kulcsot a végtelenhez: a cég 14 évet kapott arra, hogy 2040 novemberéig legfeljebb egymillió Starmind-műholdat pöfögtesson fel az alacsony Föld körüli pályára, a telepítést pedig legkésőbb 2033 novemberéig meg kell indítani. Miközben a fellelkesült hatóságok az amerikai innováció diadalát ünneplik, a csillagászok közössége a haját tépi, mert a 75 méter széles, csillagoknál is fényesebb monstrumok menten elhomályosítják az éjszakai égboltot és a rádiócsillagászati műszereket. Az űrben ugyanis nincs se víz, se ventilátor, így a számítógépek hőtükörként beszorult felesleges hűlése és a légkörbe visszahulló tonnányi alumínium miatt a kritikusok szerint az egész mutatvány egy veszélyes, láncreakcióval fenyegető Kessler-kalandba torkollhat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -6574,7 +7447,90 @@
         "property",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/m/f/b/mfb-2-568310.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/m/f/b/mfb-2-568310.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Felújítási támogatás, kedvező kkv-hitelek, bérlakásprogram: megtudtuk a részleteket, mi készül",
+        "url": "https://www.portfolio.hu/bank/20261202/felujitasi-tamogatas-kedvezo-kkv-hitelek-berlakasprogram-megtudtuk-a-reszleteket-mi-keszul-879674",
+        "published": "Wed, 02 Dec 2026 06:00:00 +0100",
+        "categories": [
+          "property",
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/m/f/b/mfb-2-568310.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/palko-istvan",
+          "https://www.portfolio.hu/bank/osszefoglalo/felujitasi-tamogatas-kedvezo-kkv-hitelek-berlakasprogram-megtudtuk-a-reszleteket-mi-keszul-879674",
+          "https://www.portfolio.hu/bank/20261117/kapitany-istvan-bejelentette-kedvezobbe-tette-a-kormany-a-kamatmentes-hitelek-felteteleit-877054",
+          "https://www.portfolio.hu/bank/20261201/uj-vezerigazgato-az-mbh-jelzalogbank-elen-880578",
+          "https://www.portfolio.hu/bank/20261201/attores-a-hazai-tozsden-tobb-mint-otszorosere-emelkedett-az-ikonikus-magyar-alap-arfolyama-880476",
+          "https://www.portfolio.hu/bank/20261201/az-eddiginel-nagyobb-tokepuffert-ir-elo-az-mbh-banknal-a-mnb-880492",
+          "https://portfolio.hu/rendezvenyek/eloado/kasziba-levente/9484",
+          "https://www.portfolio.hu/ingatlan/20261027/lakossagi-penzeso-megerkeztek-a-kormany-bejelentesei-a-3-os-hitelrol-a-felujitasi-programrol-es-a-lakastakarekrol-872230",
+          "https://www.portfolio.hu/ingatlan/20261027/lakasfelujitasi-tamogatas-2027-igenylesi-feltetelek-elvarasok-tudnivalok-egy-helyen-872324",
+          "https://www.portfolio.hu/cimke/KKV",
+          "https://www.portfolio.hu/cimke/zöld világ",
+          "https://www.portfolio.hu/cimke/Magyar Péter",
+          "https://www.portfolio.hu/cimke/mfb",
+          "https://www.portfolio.hu/cimke/bérlakás",
+          "https://www.portfolio.hu/cimke/hitelprogram",
+          "https://www.portfolio.hu/cimke/energetikai felújítás",
+          "https://www.portfolio.hu/cimke/kamatmentes hitel",
+          "https://www.portfolio.hu/cimke/otthonfelújítási támogatás",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/befektetes/20261202/mit-tanulhatunk-warren-buffett-tol-15-idezet-penzrol-sikerrol-es-az-eletrol-880624",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261202/igy-bucsuzik-a-befektetesi-vilag-warren-buffett-tol-880622",
+          "https://www.portfolio.hu/uzlet/20261202/meghalt-warren-buffett-96-eves-volt-880620",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/gazdasag/20261201/ujabb-korhazi-osztalyok-leallasara-figyelmeztet-a-miniszter-elszivja-az-orvosokat-a-maganegeszsegugy-880618",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261201/varatlan-rajtautes-volt-ket-nagy-skandinav-legitarsasagnal-880616",
+          "https://www.portfolio.hu/uzlet/20261201/felfordulast-hozott-a-gta-vi-kiurultek-az-edzotermek-megrohamoztak-a-boltokat-880614",
+          "https://www.portfolio.hu/global/20261201/trump-bejelentette-megkaphatja-az-egyik-legerosebb-nato-tagorszag-az-amerikai-csucsfegyvert-de-kemeny-arat-fizetnek-erte-880612",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/uzlet/20261201/emberi-hiba-okozta-a-2001-ota-nem-latott-leallast-az-egyesult-allamok-legi-kozlekedeseben-880610",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://ad.doubleclick.net/ddm/trackclk/N700015.3089524NETMEDIAZRT.0/B37356708.461667331;dc_trk_aid=656757919;dc_trk_cid=268817471;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1https://www.portfolio.hu/premium/20261201/utolso-lehetosegek-ket-cordia-lakopark-is-hajrazik-877080",
+          "https://www.portfolio.hu/premium/20261201/bel-buda-egyik-legertekallobb-reszen-epul-a-80-lakasos-the-brick-879638",
+          "https://www.portfolio.hu/premium/20261201/tobb-tizmillio-euros-kockazatok-a-magyar-vallalatoknal-879648",
+          "https://www.portfolio.hu/premium/20261201/napi-23-fuvar-egy-ut-montenegroig-es-egy-fold-koruli-tav-880086",
+          "https://www.portfolio.hu/global/20261202/gripeneket-kap-ukrajna-kezdodik-druzskivka-ostroma-hireink-az-orosz-ukran-haborurol-szerdan-880628",
+          "https://www.portfolio.hu/global/20261202/rendkivuli-intezkedest-hozott-az-europai-orszag-teljesen-lezartak-az-orosz-hatart-vedelmi-rendszereket-telepitettek-880632",
+          "https://www.portfolio.hu/global/20261202/az-egesz-emberiseg-szamara-katasztrofa-lenne-a-spacex-terve-miatt-figyelmeztet-egy-asztrofizikus-880474",
+          "https://www.portfolio.hu/global/20261202/hamarosan-megkapjak-az-ukranok-a-magyar-hadero-csucsfegyveret-kiderul-mit-tudnak-a-gripenek-az-orosz-vadaszgepek-ellen-880630",
+          "https://www.portfolio.hu/bank/20261202/felujitasi-tamogatas-kedvezo-kkv-hitelek-berlakasprogram-megtudtuk-a-reszleteket-mi-keszul-879674",
+          "https://www.portfolio.hu/gazdasag/20261201/tisza-kormany-feljelenteseket-tett-az-agrarminiszterium-is-uj-kozep-europai-szovetseg-lehetosege-merult-fel-880316",
+          "https://www.portfolio.hu/uzlet/20261124/a-legmagasabb-szintu-riasztast-rendelte-el-a-microsoft-878834",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261125/akar-10-20-centi-ho-is-eshet-a-heten-elarultak-a-meteorologusok-milyen-tel-var-magyarorszagra-878984",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261201/furcsa-erzes-de-szokjunk-hozza-no-a-magyar-gazdasag-880468",
+          "https://www.portfolio.hu/podcast/20261130/mar-latszik-milyen-eve-lehet-a-forintnak-2027-ben-ez-lehet-az-arfolyam-kulcsa-880212",
+          "https://www.portfolio.hu/podcast/20261130/rohamtempoban-telitodik-a-magyar-akkumulatorpiac-mar-nem-az-embereken-mulik-ki-profital-belole-880082"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b38ee64cbc5bdb6b14b3a7927f3c8a2c4d9f98eaf68385d1da0a77c208be1b32",
+        "variants": {
+          "original": {
+            "body": "A Magyar Fejlesztési Bank a Gazdasági és Energetikai Minisztériummal, valamint az irányító hatósággal egyeztetve egységesítette és lazította a Ganz Ábrahám márkanév alatti három uniós kamatmentes vállalati konstrukció feltételeit, és az igénylési határidőt 2026 végéről 2027 közepéig hosszabbította meg. Ennek gyakorlati következménye, hogy a módosításokkal a cégeknek elegendő idejük lesz a 2–2,5 éves megvalósítási idő letöltésére egészen a 2029 végi uniós elszámolási határidőig. A kkv-hitelek és a tőkeemelések kapcsán érintett a Ganz Ábrahám Európai Uniós KKV Technológia Plusz hitelprogram és a Ganz Ábrahám Nemzeti Bajnokok hitelprogram, míg az ingatlanfejlesztési és lakáspiaci szegmensben a Wekerle program részeként egy 195 milliárd forintos megfizethető bérlakás- és kollégiumfejlesztési keret, valamint egy 2030-ig 633 milliárd forintos kormányzati felújítási program és egy 273 milliárd forintos Wekerle Plusz társasházi energetikai felújítási program részletei is megismerhetőkváltak."
+          },
+          "tolkien": {
+            "title": "A kincstár kapui megnyílnak: Idő és arany fonalai",
+            "body": "Megújultak a Ganz Ábrahám nevével fémjelzett, uniós kincsekből táplálkozó vállalati hitelkonstrukciók szigorú láncai, miután a bank és a minisztérium hatóságai kitágították az idő határait egészen 2027 közepéig. E kegyes türelem által a vállalkozó lelkek elegendő évszakot kapnak a megvalósításra, hogy a 2029-es végső számvetés előtt sikeresen célba érjenek. Az építkezések és otthonok földjén a Wekerle program hatalmas, 195 milliárdos tőkéből merítő bérlakás-alapja és a 2030-ig tartó, 633 milliárdos otthonfelújítási vitézség vet magot, míg a Wekerle Plusz társasházi energetikai program 273 milliárdos öröksége a tégla- és panelműveket készíti fel a jövő fagyaira. Így fonódik össze a gazdaság belföldi rögös útja a messziről hozott források hatalmas folyamával."
+          },
+          "reito": {
+            "title": "Ahol a bankfiók és a kőműveskanál találkozik: Hitelvihar a horizonton",
+            "body": "A Magyar Fejlesztési Bank és a minisztérium urai úgy döntöttek, hogy nem szorítják sarokba a vállalkozókat, ezért a Ganz Ábrahám uniós hitelprogramok határidejét békésen kitolták 2027 közepéig. Ennek köszönhetően a cégeknek nem kell stopperórával a kezükben rohanniuk, hanem kényelmesen kihasználhatják a 2–2,5 éves megvalósítási időt egészen a 2029-es záró gongig. A belföldi ingatlanfronton sem maradt kő kövön: a Wekerle program 195 milliárdos bérlakás-kasszája, a 2030-ig 633 milliárdosra tervezett nagy lakásfelújítási hadművelet, valamint a 273 milliárdos Wekerle Plusz társasházi energetikai program gondoskodik róla, hogy a pénz a számlákon ne rozsdásodjon el."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -6594,7 +7550,37 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://cdn.origo.hu/2026/12/jm9BiQK0-q6mLy5ALZZB1oKpHqnujxp3kdju-jgQezY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS9lOTRjNDgwMmZjMmMwZWExOWZmMDAxMjZkNzc3NWUyMjNiNTc2ZTNhMDE3M2NkMmI3MDc1OWI2MDgxOWU2NmY1.jpg"
+      "image": "https://cdn.origo.hu/2026/12/jm9BiQK0-q6mLy5ALZZB1oKpHqnujxp3kdju-jgQezY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS9lOTRjNDgwMmZjMmMwZWExOWZmMDAxMjZkNzc3NWUyMjNiNTc2ZTNhMDE3M2NkMmI3MDc1OWI2MDgxOWU2NmY1.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Bekeményített az EU, népszerű kínai autók válnak hiánycikké!",
+        "url": "https://www.origo.hu/auto/2026/12/kinai-autok-hibridkvotai",
+        "published": "Wed, 02 Dec 2026 05:30:00 +0000",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/jm9BiQK0-q6mLy5ALZZB1oKpHqnujxp3kdju-jgQezY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS9lOTRjNDgwMmZjMmMwZWExOWZmMDAxMjZkNzc3NWUyMjNiNTc2ZTNhMDE3M2NkMmI3MDc1OWI2MDgxOWU2NmY1.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/autos-hir"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "13e963405576e7263fa10e04fbd63e87cfb8b783a9e4548b5e0e47763166ca8f",
+        "variants": {
+          "original": {
+            "body": "2026. december 1-én az Európai Unió bevezette a hibrid hajtású személygépkocsikra vonatkozó importkvótákat a helyi járműipar védelme és a kínai dömping visszafogása érdekében, ami a külföldi piaci kapcsolatokat és a nemzetközi kereskedelmet is közvetlenül érinti. A kezdetben 200 napig érvényes, a tagállamok jóváhagyásával meghosszabbítható korlátozás nemcsak a plug-in, a full és a lágy hibrid járműveket érinti, hanem a listán szereplő Kínát is, amely legfeljebb 191 780 darab hibrid autót szállíthat az EU-ba a tervezett mennyiség feléért. A külföldi gyártók közül Japán és Dél-Korea még növelheti is a kivitelét, míg a kínai márkák válaszként az európai gyártás fokozását tervezik, beleértve a BYD új szegedi üzemét is."
+          },
+          "tolkien": {
+            "title": "A vasrácsok árnyéka: Határok szabattak az acél lovaknak",
+            "body": "Az Európai Unió birodalma 2026. december 1-én vaskos törvényekkel pecsételte meg a hibrid hajtású személygépkocsik sorsát, korlátok közé szorítva a messzi földről érkező kereskedelmi hadjáratokat. A kezdetben kétszáz napig érvényes, ám a fejedelmek jóváhagyásával tovább nyújtható tilalmak és kvóták megrendítik a plug-in, a full és a lágy hibrid járművek áramlását, miközben a külső birodalmak – észak-amerikai, afrikai és nem uniós európai tartományok – portékáira is pecsét került. Kína hatalmas seregnyi, portyázó autódömpingje megtörik ezen a gáton, ugyanis a harminc ezüstpénz helyett szigorú szám vetül eléjük: a tervezett mennyiség felét jelentő, legfeljebb 191 780 darab szekér léphet csak át a határon."
+          },
+          "reito": {
+            "title": "A számok birodalma visszavág: Kínai hibridstopp az EU határán",
+            "body": "2026. december 1-én az Európai Unió hivatalosan is behúzta a kéziféket, amikor importkvótákat vetett ki a hibrid hajtású személygépkocsikra, alaposan felkavarva a nemzetközi autópiac állóvizét. Az első körben 200 napra szóló, de a tagállamok áldásával tovább hosszabbítható korlátozás nemcsak a plug-in, a full és a lágy hibrid verdákat érinti, hanem a listavezető Kínát is, amely a tervezett importmennyiségének a felével, legfeljebb 191 780 darabbal vigasztalódhat. Míg az észak-amerikai, afrikai és szerb vagy brit exportőrök is kaptak a kvótákból, Japán és Dél-Korea még növelheti is a behozott autók mennyiségét, Kína pedig kénytelen lesz helyben csinálni a bizniszt: a BYD például az új szegedi üzemében pörgeti fel a gyártást."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
