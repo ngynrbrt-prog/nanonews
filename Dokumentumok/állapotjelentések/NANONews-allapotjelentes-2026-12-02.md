@@ -312,3 +312,61 @@ A következő hivatalos kiadás tervezett ideje **2026-12-02 05:00**. A mérési
 | Tőzsde | 0 |
 
 **Összesen 71 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
+
+## 06:00
+
+Mérési időszak 2026-12-01 16:46:49–2026-12-02 06:00. Mentés indítása 06:00:19. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/7f0900c973bc55175ea343b61a82c56a4078b10e) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/05aaa8ff846443d544dcfd1e9356b36171a9c78e/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 17 | 1 | 0 | 1 | 1 | 1 | 1 | 100,0% | 12 |
+| HVG | 31 | 11 | 0 | 9 | 9 | 9 | 9 | 81,8% | 7 |
+| Nemzeti Sport | 31 | 6 | 2 | 6 | 6 | 6 | 6 | 100,0% | 6 |
+| NBAnews.hu | 4 | 4 | 0 | 3 | 3 | 3 | 3 | 75,0% | 0 |
+| Fűzővel kifelé! | 13 | 13 | 0 | 9 | 9 | 9 | 9 | 69,2% | 0 |
+| 444.hu | 12 | 5 | 0 | 5 | 5 | 5 | 5 | 100,0% | 3 |
+| Portfolio.hu | 36 | 22 | 0 | 22 | 22 | 22 | 22 | 100,0% | 12 |
+| Origo.hu | 46 | 9 | 0 | 9 | 9 | 9 | 9 | 100,0% | 5 |
+| Mafab | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| A Hetedik Sor Közepe | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| BringaSport | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 1 |
+| Összesen | 190 | 71 | 2 | 64 | 64 | 64 | 64 | 90,1% | 46 |
+
+Az éles oszlop az adott szám saját cikkrekordjait és az azokhoz tartozó kapcsolódó cikkeket vizsgálja. A stílusellenőrzés a mérési határig mentett kiadási rekordokra vonatkozik. Az éles szám kétórás leiratpótlási időablaka 2026-12-01 18:46:49-kor lezárult. Az oszlop a fennmaradt hiányokat mutatja. Az archívumra mutató hivatkozások a korábbi kiadásokhoz tartoznak. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 rovatba sorolható jelöltnél.
+
+### A következő kiadás adatállapota
+
+A következő hivatalos kiadás tervezett ideje **2026-12-02 05:00**. A kiadás a mérési határig nem jelent meg a kiadási adatokban. A következő rendes időpont **2026-12-02 16:00**. Az előzetes számok az esedékes, elmaradt kiadás cikkidőhatárát követik. A mentés előzetes állapota **71 rovatba illő cikk**, közülük **64** mindhárom stílussal és **2** Commons-képpel. A kiadásig frissebb mentés érkezhet. Az utolsó RSS-gyűjtés **2026-12-02 04:51:53**, az RSS-forráscommit ideje **2026-12-02 04:52:01**, a gyűjtés kora **68 perc 6 másodperc**. A képoszlop a mentett Commons-találatokat számolja.
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 1 |
+| Bayern München | 1 |
+| Manchester United | 0 |
+| Como | 0 |
+| Premier League | 0 |
+| Bajnokok ligája | 1 |
+| F1 | 1 |
+| NBA | 4 |
+| NFL | 13 |
+| Seattle Seahawks | 2 |
+| Kerékpár | 0 |
+| Darts | 1 |
+| Sportgazdaság | 0 |
+| Téli sportok | 0 |
+| Környezetvédelem | 3 |
+| Filmek | 6 |
+| Ingatlan | 0 |
+| Technológia / Fejlesztések | 7 |
+| Tenisz | 0 |
+| Belföldi parlament | 5 |
+| Belföld | 17 |
+| Külföld | 15 |
+| Belföldi tőzsde | 5 |
+| Külföldi tőzsde | 4 |
+| Tőzsde | 0 |
+
+**Összesen 71 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
