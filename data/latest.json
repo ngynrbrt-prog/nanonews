@@ -561,7 +561,18 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Becsei_Andr%C3%A1s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Becsei_Andr%C3%A1s.jpg",
+        "author": "Mereteik",
+        "credit": "Own work",
+        "title": "Becsei András.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "6da1df6c46566e59"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -575,9 +586,27 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1706384046-capitolium-amerikai-egyeslt-llamok-washington-kongresszus-politika-trv-842872.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "4751b9b889e498cb1df63b4e33e30f6865ad7a51a66ac026b0532474e121f88f",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Reuters beszámolója és források szerint szerda délelőtt a Capitoliumban Jensen Huang, az Nvidia vezérigazgatója tárgyalóasztalhoz ült Jim Himes képviselővel, a képviselőház hírszerzési bizottságának rangidős demokrata tagjával, ami kapcsolódik a belföldi parlamentek törvényhozási munkájához és a tengerentúli tőkepiacok folyamataihoz is. Ennek a sűrű, többnapos meghallgatássorozatnak a részeként a vezérigazgató egy nappal korábban már részt vett egy maratoni hosszúságú egyeztetésen két másik képviselőházi bizottság előtt, csütörtökön pedig a szenátus banki bizottságának nyilvános meghallgatásán vesz részt. A megbeszélések gyakorlati következménye, hogy az Nvidia szóvivőjének hangsúlya szerint a vállalat továbbra is pártok felett álló módon, mindkét politikai oldallal együttműködve folytat párbeszédet a kongresszussal, és készséggel válaszol a törvényhozók minden felmerülő kérdésére."
+        },
+        "tolkien": {
+          "title": "A Fény Hírnöke a Törvények Magas Csarnokában",
+          "body": "A törvényhozás szikrázó csarnokában, a Capitolium bástsái között szerda délelőtt lépkedett Jensen Huang, az Nvidia ura, hogy Jim Himes képviselővel, a képviselőház hírszerzési bizottságának rangidős demokrata vezérével találkozzon, mely esemény a belföldi parlamentek hatalmi és a külföldi birodalmak tőkepiaci világának sorsát is összefonja. Ez a tanácskozás egy több napon át hömpölygő, súlyos meghallgatás-folyam sodrának egyetlen állomása volt, miután a vezérigazgató már az előző napon kimerítő vitát vívott két másik képviselőházi bizottság gyűrűjében, s csütörtökön a szenátus banki bizottságának nyilvános színe elé járul. E találkozók legfőbb gyümölcseként a vállalat őrzői kijelentették, hogy az Nvidia hajója a pártok viharain felül, mindkét politikai oldallal szövetséget ápolva hajózik a kongresszus hálójában, készen állva a trónusok minden kérdésére felelni."
+        },
+        "reito": {
+          "title": "Füstmentes övezetek a Capitoliumban: Huang maratoni körúton",
+          "body": "Szerda délelőtt Jensen Huang, az Nvidia kapitánya bebocsátást nyert a Capitoliumba, ahol Jim Himes képviselővel, a képviselőház hírszerzési bizottságának rangidős demokrata emberével koccintott tárgyalóasztal mellett, pontosan úgy, mint aki otthonosan mozog a belföldi parlamentek és a tengerentúli tőkepiacok viharos vizein. Ez a randevú csupán egy jól megtervezett, többnapos kihallgatássorozat egyik köre volt, hiszen a vezérigazgató már az előző napon letudott egy maratoni egyeztetést két másik képviselőházi bizottság előtt, csütörtökön pedig a szenátus banki bizottságának nyilvános porondjára lép. A buli végeredménye annyi, hogy az Nvidia szóvivőjének közlése szerint a cég továbbra is elegánsan lebeg a pártok felett, a kongresszus mindkét oldalának kezet nyújtva felel majd a törvényhozók összes csípős kérdésére."
+        }
+      },
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "e90be6b2685ae590"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1351,9 +1380,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/a/l/b/alberto-nunez-feijoo-spanyol-miniszterelnok-neppart-elnoke-spanyolorszag-874770.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "336c086e33cc3cc27df7e7acaf9fbe774042909f395f8c0ec6a9fb78f0acad15",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A kormányalakításra készülő Alberto Feijóo spanyol miniszterelnök-jelölt kedden telefonon egyeztetett Volodimir Zelenszkij ukrán államfővel a vasárnapi választási győzelmét követő első hivatalos diplomáciai tárgyalásán. A megbeszélés során Feijóo biztosította az ukrán elnököt Ukrajna függetlenségének, szuverenitásának és területi épségének támogatásáról, valamint a Madrid és Kijev közötti szoros viszony fenntartásáról. Az X közösségi oldalon megosztott bejegyzés szerint Zelenszkij meghívta őt Ukrajnába, és a felek tervei szerint a jövő év első heteiben személyesen is találkoznak. A külföldi diplomáciai kapcsolatok ezen fejleménye szervesen illeszkedik Spanyolország korábbi lépéseibe, hiszen a Pedro Sánchez leköszönő szocialista kormányfővel november elején egyeztetett ukrán elnökkel már bejelentettek egy újabb, 437 millió eurós katonai segélycsomagot Kijev számára."
+        },
+        "tolkien": {
+          "title": "A Trón várományosának szózata és az északi szövetség hajnala",
+          "body": "A vasárnapi diadal után a kormányrúd átvételére vágyó Alberto Feijóo kedden első hivatalos követségként telefonon szólt Volodimir Zelenszkij ukrán uralkodóhoz. A királyság küszöbén álló vezető megerősítette hűségét a távoli ukrán ügyhöz, szuverenitáshoz és a birodalmak közötti szoros szövetség fennmaradásához. A felek a jövő évi tervek szerint személyes találkozóra sereglenek össze, miután az ukrán vezér a jövő év első heteire szóló meghívással élve Kijev földjére szólította a spanyol várományost. E messze földön zajló külföldi eseménysor tisztán mutatja Madrid rendíthetetlen szándékát, amely a leköszönő Pedro Sánchez idején megkötött, 437 millió eurós fegyveres segélycsomag pajzsával támogatja a megtámadottakat."
+        },
+        "reito": {
+          "title": "Választási győzelem után telefonhívás: Feijóo és Zelenszkij összehozza a spanyol-ukrán csúcsot",
+          "body": "A vasárnapi választást behúzó, kormányalakításra készülő Alberto Feijóo kedden felkapta a telefont, hogy Volodimir Zelenszkij ukrán elnökkel letudja a győzelem utáni első hivatalos diplomáciai körét. A vonal túlsó végén Feijóo nemcsak az ukrán függetlenség melletti kiállását ígérte meg, hanem azt is, hogy Madrid és Kijev eddigi barátsága a jövőben sem rozsdásodik meg. A beszélgetés végén Zelenszkij gyorsan meg is hívta a spanyol politikust egy ukrajnai vizitre, így a felek a tervek szerint a jövő év első heteiben személyesen is összefutnak. Ez a külföldi csúcstalálkozó-szervezés szépen illeszkedik a spanyol diplomácia vonalába, amely korábban Pedro Sánchez leköszönő kormányfő idején egy 437 millió eurós katonai csomagot is pakolt már Kijev felé vezető útra."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1751,9 +1793,22 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "c4c67510731427fbb83ff13478807aaa6068347152e02df7b078041f44c16cd1",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "December 7-étől, jövő hétfőtől a gyártásban is részt vevő The Guardian brit lap világszerte ingyenesen elérhetővé teszi a NAZA című dokumentumfilmet a honlapján, több mint 20 különböző nyelvű felirattal. A Velencei Filmfesztiválon díjat nyert alkotás a filmek világában egyedi módon 24 izraeli katona és hírszerző névtelen vallomásán keresztül mutatja be a gázai célpontkijelölési és bombázási rendszert. A Yuval Abraham és Rachel Szor által rendezett, a Bem Moziban Magyarországon is többször vetített dokumentumfilm online közzétételével az alkotók célja, hogy elhárítsanak minden akadályt a nézők elől a gázai öldöklés miatt. Az izraeli hadsereg tagadja a film állításait, és több politikus is az állampolgárság megvonását követeli a rendezőktől."
+        },
+        "tolkien": {
+          "title": "A NAZA titkai a filmek birodalmában és a gázai árnyak krónikája",
+          "body": "Íme, jövő hétfőn, december hetedik napján a The Guardian brit lap a filmek birodalmában kitárja kapuit, és világszerte ingyenesen bocsátja a népek elé a NAZA című dokumentumfilmet. Huszonnégy izraeli katona és hírszerző sötét háztetőkön eltakart arccal, eltorzított hangon zengő vallomása tárja fel e mozgóképen a gázai célpontkijelölés és bombázás belső gépezetét. A Velencei Filmfesztiválon diadalmaskodó, Magyarországon a Bem Mozi vásznát is megjárt alkotás több mint húsz nyelven szólal meg a hálón, hogy az alkotók szándéka szerint semmilyen akadály ne válassza el a művet a szemlélődőktől. Miközben az izraeli hadsereg elveti a film szavait, és a rendezők ellen vihar kerekedik, e súlyos riportvideóként is emlegetett film örök mementóként mutatja meg a háború új valóságát a drónok és a szofisztikált megfigyelőrendszerek korában."
+        },
+        "reito": {
+          "title": "A NAZA vargánya: amikor a filmek világában a tények ingyen futnak a neten",
+          "body": "Jövő hétfőn, december 7-én a The Guardian brit lap elintézi, hogy a NAZA című dokumentumfilm a filmek mezőnyében világszerte ingyenesen, több mint 20 különböző nyelvű felirattal guruljon ki a nézők elé a honlapjukon. A Velencei Filmfesztiválon díjat nyert, a Bem Moziban Magyarországon is többször levetített mozgókép 24 izraeli katona és hírszerző sötét háztetős, eltorzított hangú vallomásával pakolja ki az asztalra, hogyan működik a gázai célpontkijelölés és bombázási rendszer. A Yuval Abraham és Rachel Szor rendezte alkotás azért landol ingyen a neten, mert a gázai öldöklés miatt az alkotók minden akadályt el akarnak hárítani a film és a nézők között. Az izraeli hadsereg persze köszöni szépen, de tagadja a film állításait, míg néhány politikus hirtelen nagyon kedvet kapott arra, hogy megvonja a rendezők izraeli állampolgárságát."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1766,8 +1821,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/d/b/z/dbzol20260828040-874758.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c9420ee79a38235d494cbdb979cbe00f149855d27435fc64fb7a0547e01e1bf1",
       "relatedStories": [
         {
           "source": "HVG",
@@ -1780,8 +1835,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8d344ff7-b916-40b6-abbe-e7cd2a448abb.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "33b3281edef394cb21760c2105e3b0f8cd5e764ef73ac0af11301b8fbc0dd841",
+          "variants": {
+            "original": {
+              "body": "Korábbi ígérete ellenére nem jelent meg az Országgyűlés Művelődési Bizottságának ülésén Nagy Ervin kultúráért felelős államtitkár, akinek a testület előtti meghallgatását Szentkirályi Alexandra fideszes képviselő kezdeményezte a pályázat nélkül kiosztani tervezett 3 milliárd forintos kulturális támogatások ügyében. A tízfős bizottság kormánypárti tagjai Hende Máté javaslatára töröltették az államtitkár meghallgatására vonatkozó pontot, így a testület előtt elmaradt az érintett számonkérése. A múlt héten kiderült, hogy Nagy Ervin pályáztatás nélkül osztott volna szét hárommilliárd forintnyi állami támogatást, ami miatt hétfőn elismerte hibáját és felajánlotta lemondását, ám Magyar Péter kormányfő azt nem fogadta el. A kulturális minisztérium a felháborodásra reagálva jelölte, hogy felülvizsgálják a támogatási döntéseket, miközben az Országgyűlés hétfői ülésén Magyar Péter arra is kitért, hogy Szentkirályinak el kellene számolnia a főpolgármester-választási kampányának pénzeivel."
+            },
+            "tolkien": {
+              "title": "A Művelődési Tanács csarnoka, hol a kultúra ezüstjéről és az államtitkár elmaradt lépteiről tanácskoztak",
+              "body": "Az Országgyűlés Művelődési Bizottságának magas kőtermében nem jelent meg az ígérete dacára Nagy Ervin kultúráért felelős államtitkár, akinek szigorú meghallgatását Szentkirályi Alexandra fideszes képviselő követelte a nyilvános pályázat nélkül szétosztani szándékozott 3 milliárd forintos kincs ügyében. A tíz fős tanács kormánypárti őrei Hende Máté szavára eltörölték a sorsdöntő napirendi pontot, így a viharos tanácskozáson az államtitkár érdemi számonkérése elmaradt. Az elmúlt napok viharaiban kiderült, hogy az államtitkár egyedi döntéssel ítélte volna oda a mérhetetlen állami vagyont, mire hivatkozva hétfőn elismeré sorsát és lemondást ajánlott, ám Magyar Péter fővezér nem fogadta el azt. A minisztérium e zivataros időkben ígéretet tett a döntések szigorú felülvizsgálatára, míg a főtanácsban a kormányfő Szentkirályi korábbi főpolgármester-választási ezüstjeinek elszámolását követelte."
+            },
+            "reito": {
+              "title": "A miniszteri szék árnyéka, avagy hova tűnt a hárommilliárd forintos kulturális zsákbamacska?",
+              "body": "Nagy Ervin kultúráért felelős államtitkár nagy ívben kihagyta az Országgyűlés Művelődési Bizottságának ülését, ahol Szentkirályi Alexandra fideszes képviselő kezdeményezésére terítékre került volna a pályázat nélkül szétosztani tervezett 3 milliárd forintos állami támogatás ügye. A tízfős bizottság kormánypárti különítménye Hende Máté indítványára gyorsan ki is húzta a napirendből az üresen maradt székű államtitkár meghallgatását, mintha ott se lenne. Miután kiderült, hogy a pénz pályázat nélkül vándorolt volna a kulturális intézményekhez, Nagy hétfőn hirtelen elismerte a hibáját és felajánlotta a lemondását, de Magyar Péter miniszterelnök ezt udvariasan visszadobta. A minisztérium most ígérete szerint átnézi a döntéseket, miközben a Parlamentben a kormányfő arra is felszólította Szentkirályit, hogy számoljon el a korábbi főpolgármester-választási kampány pénzeivel."
+            }
+          }
         },
         {
           "source": "HVG",
@@ -1815,7 +1883,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Nagy Ervin kultúráért felelős államtitkár nem jelent meg a parlamenti Művelődési Bizottság meghallgatásán, amelyet a fideszes Szentkirályi Alexandra kezdeményezett november 27-én az 3 milliárd forintos, pályáztatás nélkül tervezett kulturális támogatások miatt. Az ülésen a tiszás tagok először el sem akarták fogadni a napirendet, de végül mégis megtették, miközben Nagy Ervin november 30-án lemondást ajánlott fel Tarr Zoltánnak és Magyar Péter miniszterelnöknek. Magyar Péter a parlamentben nem fogadta el a lemondást, kiemelve, hogy egyetlen forint közpénz sem tűnt el, a forrásokról pedig szakmai szervezetek javaslatai alapján döntöttek, majd a kormányfő bírálta Szentkirályi Alexandrát az el nem számolt 500 millió forintos kampánypénze miatt. A belföldi parlament ezen ülése közvetlenül kapcsolódik a belföldi politikai szereplők vitájához, mivel a bizottsági meghallgatás elmaradása és a miniszterelnöki reakciók a hazai törvényhozás színterén zajlottak le."
+        },
+        "tolkien": {
+          "title": "A dicső csarnokok árnyéka és az elmaradt tanácskozás",
+          "body": "A belföldi parlament kőbe vésett oszlopai között, a Művelődési Bizottság sorsfordító ülésén nem jelent meg Nagy Ervin kultúráért felelős államtitkár, holott a tiszás testvérek előbb elutasították, majd mégis jóváhagyták a napirend fonalát. Szentkirályi Alexandra fideszes vezér emelte fel szavát november 27-én, háborogva a hárommilliárd aranyat érő, pályázat tüzét nélkülöző kulturális adományok miatt, ám a vádlott november harmincadikán lemondását nyújtotta át Tarr Zoltánnak és Magyar Péter főúrnak. Magyar Péter a trónus magasságából elutasította a felajánlást, hirdetvén, hogy egyetlen dénár sem veszett el a közkincsből, s a kormányfő nyomban Szentkirályi ötszázmillió elszámolatlan ezüstjére terelte a figyelmet. E belföldi vihar a hatalom legfőbb tanácsában dörömböl, ahol a belföldi parlament falai visszhangozzák a tiszviselők és államtitkárok harcát."
+        },
+        "reito": {
+          "title": "Hárommilliárdos fejtörő a parlamenti büfé árnyékában",
+          "body": "Nagy Ervin kultúráért felelős államtitkár elegánsan kihagyta a parlament Művelődési Bizottságának meghallgatását, ahol a fideszes Szentkirályi Alexandra november 27-én hirtelen felindulásból hárommilliárd forint sorsát akarta számon kérni pályázatmentes kiosztás miatt. A bizottság tiszás tagjai előbb megmakacsolták magukat a napirend ellen, de aztán mégis rábólintottak a cirkuszra, miközben Nagy Ervin november 30-án gyorsan felajánlotta a lemondását Tarr Zoltánnak és Magyar Péter miniszterelnöknek. Magyar a parlamentben egy mozdulattal lesöpörte a lemondást, kijelentve, hogy egy fillér közpénz sem szívódott fel, majd visszakérdezett Szentkirályi el nem számolt ötszázmillió forintos kampányköltségére. Ez a parázs jelenet a belföldi parlament falai között zajlott, pontosan ott, ahol a belföldi politikai élet szereplői rendeznek felejthetetlen adok-kapok műsort."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1829,8 +1910,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/d/_/p/d-prg20260622017-1-874760.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "967dda00f006cd9a99bc388033a206bb4fd5f2dd4f9c70c3963b326f7bae2d20",
       "relatedStories": [
         {
           "source": "HVG",
@@ -1842,10 +1923,36 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e28b4f09-0dd2-4559-b5f5-ce69e0e76b2a.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "eac1f640b4ccfc5ebc0c5bbe0557fcbb50469296f1dd6e8717a3cc6da6542278",
+          "variants": {
+            "original": {
+              "body": "A Külgazdasági és Külügyminisztérium, valamint Velkey György László parlamenti államtitkár nyilvánosságra hozta, hogy 53 433 853 forint közpénzt fizettek ki egy amerikai ügyvédi irodának azért, hogy az akkor a Miniszterelnöki Kabinetirodát vezető Rogán Antalt képviseljék az amerikai szankciós listáról való lekerülése érdekében. A diplomáciai és külföldi ügyekhez kapcsolódó lépés eredményeként Rogánt tavaly áprilisban vették le a listáról, miután a tavaly januárban korrupciós érintettség miatt bevezetett intézkedés ellen a távozó Biden-kabinet idején, tavaly februárban megkötötték a szerződéseket. A Külügyminisztérium megbízásából az akkori washingtoni nagykövet, valamint Szijjártó Péter közigazgatási államtitkára és Rogán Antal közigazgatási államtitkára is részt vett a folyamatban. Velkey György László közlése szerint vizsgálják a közpénz ilyen módú felhasználását és az esetleges büntetőjogi felelősség kérdését is."
+            },
+            "tolkien": {
+              "title": "A birodalmi kincstár árnyéka és az Atlant-óceánon túli alkuk",
+              "body": "A Külgazdasági és Külügyminisztérium és Velkey György László parlamenti államtitkár ébersége nyomán napvilágra jutott, hogy 53 433 853 adófizetői forint áramlott ki a magyar állam kincstárából egy távoli, amerikai ügyvédi iroda számlájára. E hatalmas összeg fejében – melyet a külföldi ügyek színterén mozgósított washingtoni nagykövet és a Miniszterelnöki Kabinetirodát egykor vezető Rogán Antal, valamint Szijjártó Péter közigazgatási államtitkárai is felügyeltek – az amerikai hatalmasságok tavaly áprilisban eltávolították Rogánt a tavaly januárban, korrupciós vádakkal emelt szankciós listáról. A tavaly februárban köttetett szerződések és az átutalt bizonylatok sötét krónikája után a minisztérium most vizsgálja a közpénzek ezen sorsát és az esetleges büntetőjogi felelősséget. Az egykor milliárdosként küzdő Rogán helyett így a nép adókból verbuvált vagyona állta a cehvet a tengerentúli hatalmi csarnokokban."
+            },
+            "reito": {
+              "title": "Ötvenhárommillió forintos különjárat a washingtoni nagykövetségről",
+              "body": "A Külgazdasági és Külügyminisztérium, valamint Velkey György László parlamenti államtitkár elszámolásából kiderült, hogy pontosan 53 433 853 forint közpénzbe került az a nemzetközi jogi manőver, amellyel az akkor a Miniszterelnöki Kabinetirodát vezető Rogán Antalt leimádkozták az amerikai szankciós listáról. A tavaly januárban korrupciós pecséttel ellátott politikust a távozó Biden-kabinet idején, tavaly februárban szerződtetett amerikai ügyvédi iroda és a bevetett washingtoni nagykövet segítségével tavaly áprilisban sikeresen le is vették a lajstromról. A külföldi diplomáciai térfélen játszódó ügyben Szijjártó Péter és Rogán Antal közigazgatási államtitkárai is ott bábáskodtak a kapcsolatok tartásánál, a számlát pedig a milliárdos feltaláló helyett zökkenőmentesen a magyar adófizetők rendezték. Velkey most bejelentette: a kifizetett bizonylatok után a közpénzek ilyen felhasználását és az esetleges büntetőjogi felelősséget is tüzetesen átvilágítják."
+            }
+          }
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Rogán Antal volt minisztert 2025 januárjában helyezte szankciós listára az Egyesült Államok korrupcióra hivatkozva, ahonnan néhány hónappal később, áprilisban törölték. A Szijjártó Péter vezette minisztérium 2025 februárjában 53 433 853 forint értékű szerződést kötött egy amerikai ügyvédi irodával a belföldi parlamentben is vizsgált ügyben, hogy közpénzből érjék el a magánszemélyt érintő törlést. A belföldi kormányzati tárca átvilágítása során feltárt dokumentumok és az akkori washingtoni nagykövet közreműködése nyomán a parlamentben most azt követelik, hogy a politikusok adják vissza a személyes ügyben elköltött közpénzt a magyaroknak. Velkey György László parlamenti államtitkár hangsúlyozta, hogy a minisztérium a közpénzek ilyen módú felhasználását és az esetleges büntetőjogi felelősség kérdését is vizsgálja."
+        },
+        "tolkien": {
+          "title": "A tengerentúli pecsét töretése és a kincstár árnyéka",
+          "body": "Az Amerikai Egyesült Államok hatalmasai 2025 januárjában sötét szankciós pecséttel sújtották Rogán Antal egykori minisztert, ám néhány holdtöltével később, áprilisban a nevek kitörlódtek a tilalmas lajstromról. A Szijjártó Péter által felügyelt belföldi tárca titkos kamráiból előkerült dokumentumok és átutalási bizonylatok tanúsága szerint 2025 februárjában egy tengerentúli jogi céh bérletére 53 433 853 ezüstpénzzel felértékelődött összeget fizettek ki a birodalom fővárosában udvarló nagykövet útján. Míg a belföldi parlament falai között a magánszemélyként megvádolt férfi ügye miatt vihar kavarodott, Velkey György László felelősségre vonást és a nép aranyának visszatérését követelte. A krónikák szerint a hatalom most vizsgálja e felelőtlen kincstári kiáramlást, míg a listáról megszabadult vezér erkölcsi dicsőségért kiált."
+        },
+        "reito": {
+          "title": "Hogyan vegyünk le egy minisztert a listáról ötvenmillió apróért?",
+          "body": "Az Egyesült Államok hivatalnokai 2025 januárjában írták fel Rogán Antal volt minisztert a szankciós listára, de áprilisra már el is felejtették a dolgot. A Szijjártó Péter vezette belföldi minisztérium ugyanis nem bízta a véletlenre a szabadulást: 2025 februárjában kemény 53 433 853 forint közpénzt perkált le egy amerikai ügyvédi irodának a washingtoni nagykövet közreműködésével. Mivel az amerikai intézkedés csak a magánszemélyt érintette, a belföldi parlamentben Velkey György László államtitkár most joggal kérdezi, hogy miért a magyar adófizetők pénzéből intézték el a nagytakarítást. A tárca belső vizsgálata már vizsgálja ezt a nem mindennapi számlát, miközben Rogán Antal erkölcsi elégtételért kiált a sikeres akció után."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1857,9 +1964,27 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/n/e/w/new-york-manhattan-felhokarcolo-toronyhaz-irodahaz-magashaz-nagyvaros-epulet-varos-usa-874754.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "4a6a4cf8a0b0dd9ca24d779a1740392fe22f10c5f16491f484215cca65131c70",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A külföldi tőkepiacon, azon belül az amerikai ingatlanpiacon októberben a vételi hajlandóság háromhavi mélypontra esett, miközben a hitelezési aktivitás magas szinten maradt a JLL adatai szerint. A dráguló finanszírozás és a kötvényhozamok emelkedése miatt a befektetők szigorúbban kalkulálnak, ami az ingatlanok átárazódásához vezet, amíg az eladói elvárások nem igazodnak a jelenlegi szintekhez. A kínálati és a nyertes vételi árak közötti különbséget mérő mutató öthavi mélypontra süllyedt, és a hitelezési feltételek is enyhén szigorodtak. A piacon továbbra is sok az aktív szereplő, az érdeklődők száma nem csökkent, de az árazásnál a minőséget, az elhelyezkedést és a bevételek stabilitását helyezik előtérbe."
+        },
+        "tolkien": {
+          "title": "Az Óceánon túli kőcsarnokok árnyéka: midőn a vágyak tüze lankad a kamatok viharában",
+          "body": "Az amerikai tőkepiac és az ingatlanok birodalmában oly változás vette kezdetét, hol a JLL bölcsei által mért vételi kedv háromhavi mélypontra hanyatlott, miközben a hitelezők ereje megmaradt. A dráguló ezüst és a kötvények viharos hozamai miatt a vándorok és urak immár sokkal keserűbben mérik meg minden egyes kő áhított árát. Az eladók vágyai és a vevők kínálta kincsek közötti szakadék öthavi mélypontra süllyedt, s a hitelezési igák is szigorúbbá váltak az áprilisi magasságok óta. Ám a seregek nem oszlottak szét, az érdeklődők száma nem apadt el, csupán a tornyok elhelyezkedése és belső kincsei döntenek a jövő sorsáról, míg az el nem jő a várt árak igazodásának órája."
+        },
+        "reito": {
+          "title": "Ahol a dollár megáll a jégen: amikor a vevők hirtelen nagyon nézni kezdik az árcédulát",
+          "body": "Az amerikai ingatlanpiacon olyat húzott a sors, hogy a JLL számlálója szerint a vételi kedv októberben háromhavi mélypontra zuhant, miközben a bankok hitelezési kedve makacsul a magasban maradt. A dráguló pénz és a kötvényhozamok ugrása miatt a vevők hirtelen rendkívül óvatos könyvelőkké változtak, akik nem hajlandóak minden áron kifizetni a számlát. Az eladók által álmodott összegek és a vevők által ténylegesen letett garasok közötti távolság öthavi mélypontra süllyedt, miközben a hitelfedezeti mutatók is visszavettek a lendületükből. A porondon persze továbbra is tolonganak a befektetők, csak mostantól az elhelyezkedés és a stabil bevétel számít, egészen addig, amíg az eladók lejjebb nem faragják a túlzó elvárásaikat."
+        }
+      },
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1871,8 +1996,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/s/6/a/s6a3028-874590.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "6637134ba76a650a73c61ae74d2303d6dbd59d07de546f1b22360ce9504da6d8",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -1963,7 +2088,25 @@
           },
           "archiveDate": "2026. 12. 01."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A nyerskávé világpiaci ára mérséklődött ugyan, de a KSH októberi gyorsjelentése szerint a 647 forintos árral még sosem volt ilyen drága egy csésze eszpresszó a magyarok számára. Az ellentmondást az infláció és a meg nem szűnő hazai költségek, például a bérek és az üzemanyag ára magyarázzák, amelyeket a vállalatoknak ki kell gazdálkodniuk. A helyzetet a HoReCa szektorban a munkaerőhiány és a visszaeső vendégforgalom is nehezíti, miközben az uniós erdőirtási rendelet (EUDR) 2026. december 30-án induló alkalmazása újabb kötelezettségeket hoz a kávépiacon."
+        },
+        "tolkien": {
+          "title": "A Fekete Bab Krónikája: Hol a tengeren túlról hozott arany nem hoz enyhülést a vándor ajkára",
+          "body": "Ím, a nyers kávébab áradása megcsappant a távoli tengereken túl, ám a magyar nép földjén a KSH írnokainak vészjósló jegyzéke szerint a csészébe zárott eszpresszó ára a 647 ezüstpénzes magasságot érve soha nem látott csúcsra hágott. A nemesérc gyanánt erősödő forint sem hoz megváltást a hazai vándoroknak, mert a belső tartományok mélyén a lángoló üzemanyag, a bérek és a terhek sárkánya továbbra is emészti a vagyont. A HoReCa céh birodalmában a munkaerő szitáló vize elfolyik, a vendégek serege ritkul, s az erdők védelméről szóló EUDR törvény bélyegzője 2026. december 30-án sújt le a kereskedők útjára."
+        },
+        "reito": {
+          "title": "Eszpresszó-revü: Hova tűnt a filléres fekete, ha egyszer a forint is izmosodik?",
+          "body": "A tőzsdei kávébab, mint egy lekésett vonat, lefelé tartott, de a KSH októberi számlája szerint a magyar eszpresszó mégis 647 forintos rekordmagasságban kacsint vissza a pult mögül. A forint ugyan izmosodik, de a rezsi, a bérek meg a benzinár annyira makacsok, hogy a kávé semmiről sem tud, és zsebre vágja a pénzünket. A vendéglátás ezerrel küzd a barista-hiánnyal – ami olyan, mint szitában vizet hordani –, míg 2026. december 30-án be nem fut az EUDR erdőirtási rendelet a zöldhatósági vonattal."
+        }
+      },
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1975,9 +2118,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/h/i/g/high-line-park-new-york-874750.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "0513463f76ef815353afbd2ab99596f734f1d9bd17a8a0581ff841c06d00f502",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A New York-i High Line Park 2009-es megnyitása és a West Chelsea negyedet érintő városi övezeti átsorolások alapjaiban rendezték át az ingatlanpiacot, mivel a gazdasági szereplők cseréje már az 1990-es évektől megkezdődött. Az ipari területek 2005-ös vegyes – kereskedelmi és lakóövezeti – fejlesztési területté minősítése nyomán a kereskedelmi ingatlanok bérleti díjai megugrottak, ami a hagyományos kisvállalkozások és 2024-ig az utolsó húsipari vállalkozás kiszorulásához vezetett. Ez a folyamat a lakossági kiszorítás helyett a gazdasági szereplők váltását hozta magával, miközben a lakáskínálat bővítése az egykori ipari területek rovására történt. Az ingatlanpiaci beruházások és a várostervezők számára ez azt jelenti, hogy a jövőbeni közcélú fejlesztéseknél a lakosok mellett a munkahelyeket biztosító helyi vállalkozások és iparágak kiszorulását is mérlegelni kell."
+        },
+        "tolkien": {
+          "title": "A Magasvasút Árnyéka és a Kövek Változása",
+          "body": "Íme, a vasút fémútja, mely egykor az ég felé kanyargott, 2009-ben új életre kelt mint a világ egyik leghatalmasabb városrehabilitációs ligete, ám e liget nyomán dollármilliárdos ingatlanbefektetések áradata zúdult a vidékre. Az idők kerekén túl, már az 1990-es évek végén megkezdődött e térség átváltozása, midőn a kereskedelmi csarnokok bérei felszöktek, és a régi idők míves céhei – nyomdák, műhelyek és húsüzemek – örökre elhagyták a hajlékaikat, hogy helyüket irodák és galériák vegyék át. Mikor pedig 2004-ben az utolsó húsipari céh is elvándorolt, a tornyosuló raktárak porából új törvények sarjadtak: 2005-ben a város urai megváltoztatták a régiók pecsétjét, ipari pusztaságokból vegyes földeket formálva. E változások láncolata éppúgy formálta az ingatlanpiacot, mint a régi korok sorsfordító csatái, tanúsítva, hogy a kő és a beton birodalmában minden építkezés végleg átírja a telepek sorsát."
+        },
+        "reito": {
+          "title": "Vasútból park, nyomdából galéria: így túrta ki a vas az ipart",
+          "body": "A New York-i High Line Park 2009-es megnyitása alaposan felkavarta az ingatlanpiac állóvizét, miután turisták millióit és dollármilliárdos ingatlanbefektetéseket csábított a tizedik sugárút nyugati oldalára. A helyi kisvállalkozásoknak – nyomdáknak, autószerelő műhelyeknek és húsüzemeknek – nem sok maradásuk volt, miután az 1990-es évek végétől a bérleti díjak az égbe szöktek, és 2024-re az utolsó húsipari cég is belátta, hogy az elöregedett raktárépület helyett okosabb másra használni a területet. A folyamatot a városvezetés sem hagyta annyiban: 2005-ben egy speciális övezeti átsorolással – amely ipari területekből vegyes kereskedelmi és lakóövezeteket faragott – pecsételte meg a környék sorsát, legalizálva az irodák, üzletek és galériák előrenyomulását. Az ingatlanpiaci matek végül mindent elintézett: a városvezetés a galériákat védte, az építkezéseket a sugárút mentén koncentrálta, a hagyományos iparágaknak pedig csak a hűlt helyük maradt."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -1989,9 +2145,22 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "3e79d917b4f9f318fc73d2306801e3c0892ee23b898e719c96baf06d012e2c43",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A New York Knicks ellen 123-117-re megnyert meccsen Matias Buzelis, a Chicago Bulls NBA-ben szereplő játékosa 26 pontot szerzett, amivel bőven hozzájárult a győzelemhez, miközben a teljesítményét az amerikai kosárlabda-élet a Lil Uzi Vert rapperre utaló „Lil Buzi Vert” becenévvel is ünnepli. A gyakorlati következmény az, hogy a 2004-ben született, litván származású, sportolócsaládból származó, az USA-ba emigrált és 20 éves kora óta az NBA-ben játszó játékosra Chicago-szerte roppant divatos lett ezen a néven hivatkozni. A családban mindkét szülő és mindkét nagyszülő is profi kosaras volt, leghíresebb rokona pedig az apai nagyapja, a Szovjetunió idején ismert Petras Buzelis. Matias a gimnáziumban is felhívta magára a figyelmet tehetségével, így ünnepelkedik most az NBA és a Chicago Bulls a New York Knicks ellen."
+        },
+        "tolkien": {
+          "title": "A Bulls csarnokának dicsérete és a Lil Buzi Vert néven magasztalt hős",
+          "body": "A New York Knicks ellen 123-117 arányban megnyert ütközetben Matias Buzelis, a Chicago Bulls NBA-ben harcoló ifjú bajnoka 26 pontot szerezve emelkedett fel a győzelem napján, miközben a nép ajkán a Lil Uzi Vert rapper nevéből fakadó Lil Buzi Vert titulus zendül fel. Ennek dicső következményeként a 2004-ben született, litván vérvonalú, az óceánon túlra vándorolt ifjúra Chicago földjén akként tekintenek, mint ki 20 éves kora óta az NBA porondján vív. Őseinek sátraiban – hol mindkét szülő és mindkét nagyszülő is a kosár harcosa volt, s hol apai nagyapja, a Szovjetunió idején hírnevet szerzett Petras Buzelis a nemzetség büszkesége – e győzelem fénye ragyogja be a New York Knicks elleni csatatért. A gimnázium csarnokait is megjárt ifjú így vált a kosárlabda viadalain ünnepelt alakká."
+        },
+        "reito": {
+          "title": "A 26 pontos névváltozás: amikor a Bulls ifjoncából Lil Buzi Vert lesz",
+          "body": "A New York Knicks ellen 123-117-re lezajlott csatában Matias Buzelis, a Chicago Bulls NBA-ben edződő játékosa 26 pontot termelt, miközben az egész mezőny azon kapta magát, hogy a fiút a Lil Uzi Vert rapperre rímelő Lil Buzi Vert becenéven élteti. A dolog szépséghibája és egyben gyakorlati haszna, hogy a 2004-es születésű, litván gyökerekkel rendelkező, az USA-ba bevándorolt játékosra Chicago-szerte ráragadt ez a divatos címke a 20 éves kora óta tartó NBA-karrierje és gimnáziumi évei után. A családi fa sem esett messze a palánktól, hiszen mindkét szülő és mindkét nagyszülő profi kosaras volt, köztük a szovjet idők sztárja, az apai nagyapa, Petras Buzelis. Így ünnepli most a Chicago Bulls ezt a győzelmet és a csatárt a kosárlabda világában."
+        }
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -2005,7 +2174,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -2017,9 +2191,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/25d374d5-c64c-4a2a-9bd3-351877152f33.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "a2bfb8183e5a76b5f45384404456dd565f77f74bb5a705d14446383271a45926",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Lengyelországban a kormánypártokhoz kötődő 219 ember, köztük 80 miniszterelnöki pártbeli kapott megbízást állami cégek igazgatósági és felügyelőbizottsági tisztségeibe, holott három éve kizárólag a szakértelmet ígérték. A TVN televízió feltárta, hogy Marcin Kierwinski belügy- és közigazgatási miniszter 2023-as kampányára összegyűjtött 724 000 zloty – nagyjából 65 millió forint – támogatásának több mint felét olyanok fizették be, akik önkormányzati hivatali dolgozók voltak vagy állást kaptak tőle. A kormányzatot emellett Karol Nawrocki köztársasági elnök vétói bénítják, aki megakadályozta az abortusztörvény enyhítését, az igazságügyi kompromisszumot, valamint a jövő évi adótörvényeket, utóbbival megfosztva a költségvetést 6 milliárd zlotytól – nagyjából 500 milliárd forinttól. A kormánypártok visszautasították a politikai korrupció vádját, ám a kommentátorok szerint a fejlemények a jövő évi választási vereség felé sodorják őket."
+        },
+        "tolkien": {
+          "title": "A lengyel trónus árnyai és az aranyat mérő hivatali székek",
+          "body": "Így esett, hogy a lengyel birodalom kormánypártjai kétszáztizenkilenc embert ültettek az állami cégek magas tanácstermmeibe, megszegve a szent ígéretet, mely szerint egyedül a bölcsesség és a függetlenség mértéke dönt majd. E sötét órában a TVN krónikásai feltárták, amint Marcin Kierwinski belügy- és közigazgatási miniszter hatalmas kincstári hálójában, a hétszázhuszonnégyezer zlotyra – mintegy hatvankillió ezüstpénzre – rúgó adományok gyűrűjében a saját szolgáitól és kegyeltjeitől kapott ajándékokat. Eközben Karol Nawrocki fővezér vaskos pajzsaként állt útjaiba, megakadályozva az igazság útját és elragadva a kincstártól hatezer zloty – csaknem ötszázmilliárd ezüstsúly – adóját, miközben a hatalom urai sértődötten tagadják a bűnt. A krónikák írói szerint e göröngyös ösvényen a bukás tüzes szakadéka felé robognak a magasságos urak."
+        },
+        "reito": {
+          "title": "A vajdák kincseskamrája és a makacs elnöki stop",
+          "body": "A lengyel kormánycsapatoknál meglepő módon kétszáztizenkilenc pártszimpatizáns pottyant bele az állami cégek zsíros igazgatói székébe, holott három éve még a független szakértelem dalát énekelték. A TVN nevű éles szemű tévécsatorna kiderítette, hogy Marcin Kierwinski belügyminiszter 2023-as kampánykasszájába beérkezett 724 000 zloty (kb. 65 millió forint) oroszlánrészét azok fizették be, akik a hivatalaiban gubbasztottak vagy épp a győzelem után kaptak tőle állást. Ráadásul Karol Nawrocki elnök úr egy sor vétóval – beleértve a jövő évi adótörvényeket is – egyszerűen elvett a költségvetéstől 6 milliárd zlotyt (úgy 500 milliárd forintot), mire a kormány sértődötten elhúzta a szááját. A helyzet annyira fest, mint egy gyorsvonat, amely féékek nélkül robog a jövő évi választási falnak."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2033,7 +2220,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -2118,7 +2310,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -2133,7 +2330,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2175,7 +2377,12 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2363,7 +2570,12 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -2377,7 +2589,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2393,7 +2610,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -2646,7 +2868,12 @@
           "sourceHash": "12b427987d3054edbc55eebfe684bcccd1320c4a02a4dcd6c369637f0be28a2d",
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3485,7 +3712,12 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3666,7 +3898,12 @@
             }
           }
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3929,7 +4166,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -4124,7 +4366,12 @@
           "body": "A magyar kormány Ciprussal, Csehországgal, Dániával, Görögországgal, Litvániával, Romániával, Szlovákiával és Szlovéniával együtt bejelentkezett a Readiness 2030 program fennmaradó, kétezer milliárd forintos hiteleinek maradékáért. Az összegből nemcsak drónelhárítókra és légvédelemre futja, de még az M49-es autóút két szakaszát is aszfaltoznák belőle. Most az Európai Bizottság bírálja el a projekteket, és két héten belül kiderül, ki mit kap a belföldi védelmi kassza zsetonjaiból."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -4136,9 +4383,27 @@
       ],
       "image": "https://assets.telex.hu/images/20261123/1795447558-temp-bvigg5tcsaej9bkaabi_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "056ceea8b081c14368974274cbf8975374373d28b4a5e8710fd63f315b778db8",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Egy magánszemélyként használt, 2011-es évjáratú Peugeot 3008-as adásvételét követően a vevő motorhiba miatt perelte be az eladót, Ritát, akinek a másodfokú ítélet nyomán a vételárral, a perköltségekkel, a szakértői díjjal és a kamatokkal együtt jelenleg 7,5 millió forintos tartozása halmozódott fel. Az ingatlan- és gépjárműügyletek során a bírósági eljárás azt is tisztázta, hogy a felelősség megállapításakor nem az eladó jóhiszeműsége, hanem a gépjármű vásárlás előtti tényleges műszaki állapota számít, ami miatt az eladás előtti alapos állapotfelmérés mindkét fél számára kulcsfontosságú. A Kúriához benyújtott felülvizsgálati kérelemnek nincs halasztó hatálya, de a részletfizetési kérelem elfogadásával Rita havi 100 ezer forint törlesztéssel csökkentheti a tartozását, miközben lakására és jelenlegi autójára végrehajtási jogot jegyeztek be."
+        },
+        "tolkien": {
+          "title": "A vaskalácsos paripa átka és a hétmillió aranyat emésztő per",
+          "body": "E gyászos történetben egy 2011-es évjáratú Peugeot 3008-as egyterű sorsa pecsételődött meg, melynek eladása után a csalódott vevő motorhiba miatt fordult a bíróság igazságáért Rita ellen. Az ingatlanok és járművek birtoklásának rögös mezsgyéjén a törvény nem az eladónak a rejtett hibákról vallott tudatlanságát, hanem a vas testének rideg valóságát mérlegeli, így a figyelmetlen adásvétel végül hétmillió-ötszázezer forintos adósság hegyét zúdította a terhelt vállára. Bár a Kúria kapujához kérelem futott, az ítélet vihara nem csillapodik azonnal, s a lakásra meg a jelenlegi kocsira ránehezedő végrehajtás láncai csörögnek. Mindezért cserébe havi százezer ezüstpénznyi részletfizetés enyhítheti a kötelezett terhét, míg a motorok mélyén a koksz tüze emészti a gépezetet."
+        },
+        "reito": {
+          "title": "Hétéves Peugeot a garázsból, hétmillió forintos fejfájás a törvényszékről",
+          "body": "Egy 2011-es évjáratú Peugeot 3008-as váltotta ki a magyar igazságszolgáltatás legújabb háborúját, amikor a vevő nyolc hónappal a 2,3 millió forintos vétel után motorhiba miatt beperelte Ritát. Az ingatlan- és gépjárműpiaci adásvételek vadnyugati világában a bíróság most azt is bebizonyította, hogy az ártatlan tekintet mit sem ér a szakértői kulcsok előtt, ha a motorban koksz gyűlik. A másodfokú vereség után a cekk kamatostul, perköltségestül máris 7,5 millió forintra hízott, amiből a Kúria áldása nélkül jelenleg havi 100 ezer forintos részletekben lehet kimászni, miközben a lakást és a jelenlegi kocsit már le is foglalták."
+        }
+      },
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -4164,8 +4429,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261202/1796209798-temp-h7u57g2jabpe6ekngnd_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "f1d529bd7af6de08d91356aa5d325c95d20852604ede4a125de560e2059929e5",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -4177,10 +4442,36 @@
           ],
           "image": "https://cdn.origo.hu/2026/11/BO6nQNVbiFcAtMNOIrOq8ngSYyeMHTJtMTVhN4tj8oM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yMi9iMDY3ZmE4OTMyMzgwM2FjMTc4OWY3NzY1NzQwNmViYWVjYmZmNjgyOGM1OWE1MDA3NGY3ZjA5ODE3YjljZDBm.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "e3e3432c90ee65c511474c8087f6a31af1f8581ada578dc4de83d7aee2160ec1",
+          "variants": {
+            "original": {
+              "body": "A Nemzeti Adó- és Vámhivatal (NAV) kedden kutatást tartott a Dunaújvárosi Egyetemért Alapítványnál, és a nyomozók lefoglalták a főépület felújításához kapcsolódó dokumentáció szinte egészét, köztük közbeszerzési iratokat, műszaki terveket és számlákat. Ez a fejlemény szorosan kapcsolódik a technológiai fejlesztésekhez, mivel a hatósági eljárás közvetlenül a felsőoktatási intézmény főépületének milliárdos korszerűsítési iratait és kivitelezési dokumentumait vizsgálja. A 2023-ban a ZÁÉV által elnyert, 2025 januárjában átadott beruházás eredeti értéke közel nettó 4,7 milliárd forint volt, amit a 2026 májusában közzétett szerződésmódosítás nettó 285 millió forintos pótmunkával egészített ki, miközben az alapítvány új vezetése által indított átvilágítás szerint a teljes érték 6,6 milliárd forintot tẻtt ki. Az MBH Banktól felvett hitelből finanszírozott projekt kapcsán az átvilágítás nem talált ajánlatkérésre utaló dokumentumokat más pénzintézetektől."
+            },
+            "tolkien": {
+              "title": "Az Adóhivatal árnyéka vetül a Tudás Tornyára",
+              "body": "Kedden a Nemzeti Adó- és Vámhivatal nyomozói hatoltak be a Dunaújvárosi Egyetemért Alapítvány kapuin, hogy a főépület falainak emelését és modern technológiai fejlesztéseit rögzítő iratokat, terveket és számlákat magukkal ragadják. E nemes épület korszerűsítése egykor a ZÁÉV keze munkáját dicsérte, s a 2025 januárjában átadott, közel nettó 4,7 milliárd forintos beruházás terhét – melyet 2026 májusában nettó 285 millió forintos pótmunka gyarapított, míg az új vezetés vizsgálata 6,6 milliárdra becsült – az MBH Banktól felvett aranyakból verték ki, miközben más bankok kapuján nem kopogtattak. Az alapítvány kincstárát most hárommilliárd forintos sötét tőketartozás terheli, amelyet december harmincegyedik napjáig képtelenek megváltani. A főigazgató szavai szerint e gigászi adósság és a hatósági ostrom árnyékában, állami segítség oltalma nélkül, magának az egyetemnek és őrzőjének fennmaradása is végveszélybe sodródhat."
+            },
+            "reito": {
+              "title": "Milliárdos számlák és váratlan NAV-látogatás Dunaújvárosban",
+              "body": "Kedden a Nemzeti Adó- és Vámhivatal emberei kopogtattak a Dunaújvárosi Egyetemért Alapítványnál, hogy alaposan átnézzék és elvigyék a főépület felújítási papírjait, közbeszerzési iratait és számláit. Ez a hirtelen revízió rögvest a technológiai fejlesztések színterére irányítja a figyelmet, hiszen a ZÁÉV által 2023-ban elnyert és 2025 januárjában átadott korszerűsítés papírhalmaza került terítékre, amelynek nettó 4,7 milliárdos árcéduláját a 2026 májusában megjelent pótmunkák újabb nettó 285 millióval toldották meg, az új vezetés belső vizsgálata szerint pedig mindez 6,6 milliárdra rúg. Az MBH Banktól anno felvett hitel felvételénél az átvilágítók nagy meglepetésre nem találtak nyomát annak, hogy más bankoktól is árajánlatot kértek volna a projekthez. A kasszában most tátongó, december 31-ig egészen biztosan vissza nem fizethető hárommilliárd forintos tőketartozás miatt a főigazgató nyíltan kongatja a vészharangot: állami segítség nélkül hamarosan lehúzhatják a rolót."
+            }
+          }
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Nemzeti Adó- och Vámhivatal (NAV) munkatársai kedden délelőtt kutatást tartottak a Dunaújvárosi Egyetem fenntartójánál, a Dunaújvárosi Egyetemért Alapítványnál, és lefoglalták a főépület 2023-ban a Mészáros Lőrinc érdekeltségébe tartozó ZÁÉV által elnyert, nettó 4,7 milliárd forintos beruházásának, valamint a pótmunkák nettó 285 millió forintos díjának szinte teljes dokumentációját. A lefoglalás érinti a kapcsolódó levelezéseket, közbeszerzési dokumentumokat, terveket, műszaki leírásokat, számlákat és a könyvelést, miközben az alapítványnak jelenleg 3 milliárd forintos tőketartozása van, amit december 31-ig nem tud visszafizetni. Ez a fejlemény azért kapcsolódik szorosan a belföldi közélethez és intézményi működéshez, mert a hazai felsőoktatási intézmény fenntartójának működése állami segítség nélkül veszélybe kerülhet az adóhatósági nyomozás és a milliárdos hiteltartozás miatt. Bomba Gábor főigazgató nyilatkozata alapján a hatóságok az iratok feldolgozását követően a beruházásról döntőket és az átvilágításon dolgozókat is meghallgathatják."
+        },
+        "tolkien": {
+          "title": "A vaspénz árnyéka: amikor a NAV bélyege lepecsételi az egyetemi tornyok sorsát",
+          "body": "A Nemzeti Adó- és Vámhivatal (NAV) küldöttei kedd délelőtt megjelentek a Dunaújvárosi Egyetemért Alapítvány kapuinál, mint békétlen idők hírnökei, és elragadták a főépület közel nettó 4,7 milliárd forintos építkezésének, valamint a nettó 285 millió forintos pótmunkáknak szinte teljes iratcsomóját. A ZÁÉV által 2023-ban elnyert és 2025 januárjában átadott beruházás krónikái, a tervek, számlák és levelezések mind a hatóságok kezére jutottak, miközben az alapítvány belföldi bástmái felett sötét árnyék lebeg a december 31-ig visszafizethetetlen, 3 milliárd forintos tőketartozás miatt. E roppant teher és az adóhatósági vizsgálat vihara elől állami segedelem nélkül nincs menekvés, így az egyetem sorsa egy szál fonálon pendül a hazai rögös rögökön. Bomba Gábor főigazgató szavai szerint a vizsgálódók hamarosan azok ajtaján is kopogtatnak, akik egykor e sorsfordító döntéseket hozták a Magyar Bankholding hitelének árnyékában."
+        },
+        "reito": {
+          "title": "Milliárdos számlák és bilincsek helyett papírtömegek: a NAV látogatása Dunaújvárosban",
+          "body": "A Nemzeti Adó- és Vámhivatal (NAV) emberei kedd délelőtt úgy csaptak le a Dunaújvárosi Egyetemért Alapítványnál, mintha csak egy rosszul időzített ajándékcsomagot hoznék, és vihargyorsan lefoglalták a Mészáros Lőrinc-féle ZÁÉV által 2023-ban elnyert, közel nettó 4,7 milliárdos főépület-felújítás meg a nettó 285 milliós pótmunka szinte összes papírját. A tervektől a könyvelésig mindent vittek, ami kapható volt, pont akkor, amikor a belföldi alapítvány kasszájában kong az üresség egy 3 milliárd forintos tőketartozás miatt, amit december 31-ig garantáltan nem tudnak kifizetni. Ezzel a belföldi intézményfenntartó és maga az egyetem is oly helyzetbe került, hogy állami segítség nélkül menthetetlenül zátonyra futnak a pénzügyi viharban. Bomba Gábor főigazgató szerint a nyomozók most már csak arra várnak, hogy az iratbányászat után személyesen is kikérdezzék a beruházás egykori döntéshozóit meg a vizsgálatot végző embereket."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -4256,8 +4547,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/_Yi8FEL9nn6tkT3EBlyo5CBSoZDE0-zgAW81GItp5fY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi8wM2IyZjMzNDMxOWZhMzVlNWM1MzhkMzQ3NDMxMTBhMzhjZGU5ZTMwM2FhZmEyNjQ1NzM5ODg4NjhmMzM5YzRi.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "98d541b893e432a60a18f558596379670ad89d5a9fd412db77276ada68976ae9",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -4337,7 +4628,25 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A budapesti Zuglóban november 27-én elfogott 51 éves H. Viktor férfinál a rendőrség több mint 25 kilogrammnyi kábítószert és ahhoz kapcsolódó anyagot, valamint közel 30 millió forintot és mintegy 4700 eurót foglalt le. A belföldi bűnügyi intézkedések során kiderült, hogy a gyanúsított eredetileg M. Attilaként volt ismert, de a nyomozás azonosította a valódi kilétét, továbbá drogtesztje is pozitív eredményt mutatott."
+        },
+        "tolkien": {
+          "title": "A zuglói rejtekhely kincsei és a bilincsek fémje",
+          "body": "November huszonhetedikének napján a belföldi hatalom fegyveresei Zugló földjén nyomra leltek, és elfogták az 51 esztendős H. Viktort, akit korábban M. Attilaként ismertek a krónikák. A férfi bérleményében és annak sötét tárolójában a rend őrei több mint huszonöt kilogrammnyi bűnös port, valamint a mérgek méricskéléséhez és elosztásához való eszközöket találtak."
+        },
+        "reito": {
+          "title": "A hamis név, a mérgezett raktár és a harmincmilliós kassza",
+          "body": "November 27-én Zuglóban a hatóságok lefülelték a M. Attilaként bujkáló, de a való életben H. Viktor nevet viselő 51 éves belföldi férfit, akinek a lakásában és a tárolójában több mint 25 kiló kábítószert, valamint a bizniszhez illő szerszámkészletet találtak. A rendőrségi razzián nemcsak a drogteszt lett pozitív, de a nyomozók lefoglalták az autót, a lakásban lapuló csaknem 30 millió forintot és a 4700 eurót is."
+        }
+      },
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6066,9 +6375,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/-PKpm6jMvs2IRVVsFEO3-daGoVzhP0vJM3j6VhwDv9I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi82ODlkN2FkNzczZjE1ZjQ1NDljOTBlYzAwMTI5NGMwYjBmNWE2MTZhN2U3YzQwMzU0YjQ5YzE3ZGRmZGU3MmM0.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "9a4552dadc49a10cc25302ae57bafabd7c9e88370c03d81e0e4dfb3f2b59ce43",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Rágalmazás és becsületsértés miatt tett feljelentést Horváth Lóránt ügyvéd Pócs János fideszes országgyűlési képviselő ellen, amiért a politikus az októberi videóiban a kulturális támogatásokkal és közel félmilliárd forintnyi közpénzzel összefüggésben sértő és valótlan kijelentéseket tett Molnár Áron színész-aktivistára. A bírósági eljárás megindításának következményeként a felek eddigi, a közpénzek felhasználásáról és Nagy Ervin hárommilliárdos kulturális támogatási ügyéről szóló nyilvános vitája bírósági úton folytatódik, ahol a képviselő fényképekkel, hang- és videófelvételekkel, valamint tanúkkal kívánja bizonyítani állításait. Mivel az ügy a fideszes törvényhozó országgyűlési tevékenységét, a hazai kulturális támogatások elosztását és közpénzek felhasználását érinti, az eset közvetlenül kapcsolódik a belföldi parlament munkájához és a belföldi közélet eseményeihez. A feljelentő ügyvéd közölte, hogy várják a bíróság intézkedését, míg a fideszes politikus kijelentette, hogy nem tart az eljárástól."
+        },
+        "tolkien": {
+          "title": "A félmilliárd arany árnyéka és a szó csatája",
+          "body": "A sors hálójában rágalmazás és becsületsértés vádjával Horváth Lóránt emelte szavát Pócs János fideszes országgyűlési képviselő ellen, miután a politikus októberi krónikáiban Molnár Áron színész-aktivistát közel félmilliárd forintnyi közpénzzel hozta összefüggésbe. A bíróság kapuinak megnyílása az igazság bajnokait viharos küzdelemre szólítja, ahol a fideszes törvényhozó tanúkkal, fényképekkel, hang- és videófelvételekkel felszerelkezve dacol a vádakkal, míg ellenfelei a kulturális támogatások tisztaságáért vívnak harcot. Ez a szócsata, amely a belföldi parlament falai között született törvények és a belföldi népek sorsát formáló közpénzek hálójából ered, Nagy Ervin hárommilliárdos támogatási ügyének viharát is magával sodorta a felek felett. A felperesek gyülekezete most a bíróság ítéletére várakozik e birodalmi sorsú küzdelemben, holott a megvádolt hatalmas büszkén hirdeti, hogy semmilyen eljárástól nem retteg."
+        },
+        "reito": {
+          "title": "Félmilliárdos kanyar a bíróság felé, avagy mikor a kultúra ringbe száll",
+          "body": "A belföldi parlament és a belföldi közélet porondján Horváth Lóránt ügyvéd hivatalosan is feljelentette Pócs János fideszes országgyűlési képviselőt rágalmazás és becsületsértés vétsége miatt, mivel a politikus októberi mozgóképeiben közel félmilliárd forintnyi közpénzt hozott összefüggésbe Molnár Áron színész-aktivistával. A papírok benyújtása után a felek eddigi stúdiózása egyenesen a bíróság terembe költözik, ahol a fideszes törvényhozó fényképekkel, hang-, videófelvételekkel és tanúk hadával készül bizonyítani igazát a kulturális támogatások ügyében. A paprikás hangulatú csetepaté ráadásul átcsapott Nagy Ervin hárommilliárdos támogatási ügyébe is, ahol még maga a színész-aktivista is elismerte a számonkérés jogosságát a kulturális tárca felé. Míg az ügyvéd buzgón várja a bíróság intézkedését, a fideszes politikus elegáns lazasággal kijelentette, hogy ő aztán egyáltalán nem tart az egész eljárástól."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6374,8 +6696,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261202/1796206545-temp-ogbqghcj7ca16dggann_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "8ca25817370f037cb09b390003f20b4534bc1d637015f12e39e925371884af35",
       "relatedStories": [
         {
           "source": "HVG",
@@ -6438,7 +6760,20 @@
             }
           }
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Válasz Online összesítése szerint a Petőfi Kulturális Ügynökség (PKÜ) 2021 és 2026 között 6,9 milliárd forintnyi közpénzt osztott szét 278 szervezet között, ami belföldi közéleti és kulturális alapítványokat is érint. Ebből az összegből hat, az Orbán-kormányhoz köthető alapítvány összesen 2,1 milliárd forintot, 14 folyóirat és háttérintézmény pedig 378 millió forintot kapott, miközben a támogatások egy része az NKA titkos kalapjából is érkezett. A Petőfi Kulturális Ügynökség korábbi vezetője, Demeter Szilárd a lapnak úgy nyilatkozott, hogy soha nem osztogatott pártpolitikai alapon támogatást, és a pénzek a szervezetpályázatok céljaira mentek."
+        },
+        "tolkien": {
+          "title": "A kincstár titkos kapui: milliárdok áramlása a hazai mezők civil krónikájában",
+          "body": "A Petőfi Kulturális Ügynökség belföldi kincstárából a 2021 és 2026 közötti esztendőkben összesen 6,9 milliárd aranyat, azaz forintot mértek ki kétszázhetvennyolc szervezetnek. E mély belföldi folyamból hat, az Orbán-kormány koronájához köthető alapítvány várai kétmilliárd egyszázmillióhoz jutottak, míg tizennégy folyóirat és háttérvár háromszázhetvennyolc millióval gazdagodott. Demeter Szilárd, az ügynökség egykori ura e vándorlásokról úgy vallott, hogy a kincseket sohasem pártok pecsétje szerint osztották, hanem a kérelmezők írásai szerint. Az ősi idők szokásai szerint a hatalom mezején mozgó szervezetek maguk keresik a támogatást, miközben a vidék bástyáin humánerőforrás-szűke uralkodik."
+        },
+        "reito": {
+          "title": "Közpénz-szalon: amikor a kultúra pénztárcája kinyílik a belföldi civil udvarban",
+          "body": "A Válasz Online gyűjtése szerint a Petőfi Kulturális Ügynökség 2021 és 2026 között 6,9 milliárd forint közpénzt passzolt át 278 szervezetnek, amiből a belföldi közélet szereplői is bőven részesültek. Az osztogatásból hat, az Orbán-kormányhoz bekötött alapítvány 2,1 milliárdot nyert a főnyereményen, míg 14 folyóirat és háttérintézmény 378 milliót könyvelhetett el. A PKÜ volt főnöke, Demeter Szilárd a lapnak elmagyarázta, hogy szó sincs itt pártpolitikáról, egyszerűen csak arról, hogy ha konjunktúra van, a civil szervezet arra hívja a politikusokat, aki éppen hatalmon van. Demeter szerint vidéken akkora a hiány a jó emberből, hogy a helyi erdőjárók elnökei önkormányzati képviselők is egyben, mert a fák alatt egyszerűen kevés a jelentkező."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8295,7 +8630,12 @@
           },
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -8441,6 +8781,11 @@
               "title": "Buszra fel, de hova? – A fehérgyarmati megállórejtély",
               "body": "Fehérgyarmaton december 1-jén kitört a közlekedési káosz, miután a belvárosi autóbusz-állomás kulcsra zárt, mert a belföldi parlament és a helyi bölcsek tanácsa úgy határozott, hogy a beton helyett parkban gyönyörködik a belföldi nép. A járatok mostantól a Gimnáziumtól 630 méterre, a Kórház megállótól pedig 870 méterre kezdeményezik a futást, miközben az új, vasútállomás melletti központ még csak a tervek kék tengerében létezik. A huszonéves hivatali rutinjával büszkélkedő Tilki Attila fideszes parlamenti képviselő a védekezés rohamcsapatait indította, közölve, hogy esélye sem volt időben tisztázni a frontvonalakat a testülettel, amely 5-4 arányban szavazott a leghűségesebbek győzelmére. A MÁV hiába rágta a körmét a rossz döntés miatt, a polgármester és a hat fideszes testületi társaság hajthatatlan maradt a papírok nélkül is bezárt udvaron."
             }
+          },
+          "commonsPhoto": {
+            "unavailable": true,
+            "version": 5,
+            "queryKey": "4f53cda18c2baa0c"
           }
         }
       ]
@@ -8541,9 +8886,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261201/1796126625-temp-7ckmdud4qdoffbgmhac_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "0e74c47243e4e1adaa73023cf2067a8bda19d130e2d2a38052731f563bc76097",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Augusztusi hivatalba lépése óta Baka András több vezetőt leváltott a Sándor-palotában, de több korábbi stábtagot is megtartott. November 16-i hatállyal menesztette Timár István Szilveszter hivatalvezetőt, akinek helyét ideiglenesen a Sólyom László egykori titkársága mellett is dolgozó Landi Balázs vette át. A változtatások következtében egyes igazgatói posztok üresen maradtak, míg mások – például Király András László, Klinghammer István és Csuhány Péter – megőrizték pozíciójukat az elnöki hivatalban. A köztársasági elnök stábjában végrehajtott személycserék és maradások közvetlenül érintik a Sándor-palota napi irányítását, valamint a stratégiai döntés-előkészítő testületek összetételét."
+        },
+        "tolkien": {
+          "title": "A Sándor-palota trónusának árnyékában: új parancsnokok és ősi túlélők",
+          "body": "Az augusztusi naplementében Baka András vette át a Sándor-palota kulcsait, s keze nyomán változások szele söprt végig a falakon. November fagyos napján elnémult Timár István Szilveszter fővezér parancsnoki szava, s helyét az a Landi Balázs vette át átmenetileg, aki egykor Sólyom László mellett is hűséggel szolgált. Ám a viharban nem minden tölgyfa dőlt ki: Király András László, Klinghammer István és Csuhány Péter megőrizték helyüket a palota belső tanácsában. E személyi változások alapjaiban formálják át a köztársasági elnök hatalmi bázisát és a napi döntések titkos ösvényeit."
+        },
+        "reito": {
+          "title": "Forgóajtók a Sándor-palotában: ki maradt a fedélzeten, mikor Baka átvette a kormányt?",
+          "body": "Amikor Baka András augusztusban átvette a Sándor-palotát, azonnal nekilátott a legénység átalakításának. November közepén menesztette Timár István Szilveszter hivatalvezetőt, akinek a székébe a Sólyom-korszakból visszatérő Landi Balázs ült be megbízottként. Miközben több igazgató távozott a fedélzetről, olyan figurák, mint a Corvin-lánc Irodát vezérlő Klinghammer István vagy a jogi ügyeket intéző Csuhány Péter, rendíthetetlenül maradtak a helyükön. Ez a belső átrendeződés alapvetően határozza meg, hogy kik rángatják a kulcsfontosságú szálakat a köztársasági elnök háta mögött."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8799,8 +9157,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261202/1796205023-temp-u0gdvpvl8ubs3cpopoh_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "5270644cc07b083192d4b8fbebcbd1a370bd7f1ec15b82133897ac9abf928daf",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -9073,7 +9431,20 @@
           "sourceHash": "aa489f970e2f042cc7ccacdd5e87f8edd69ccdea77057e9b37f375b1c983cc63",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Magyar Államkincstár a Népszabadság közérdekűadat-igénylésére adott válaszában elárulta, hogy a Seszták Miklós büntetőügyében lefoglalt és átadott készpénz összegéből hatszáz euróval és negyvenezer forinttal magasabb összeget számolt el, mint amit a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal korábban közölt. A belföldi eseményekhez kapcsolódóan az ellenőrző átszámolás során a MÁK munkatársai összesen 5 071 672 000 forintot és 2 658 950 eurót számoltak össze, míg a dollárösszegnél nem volt eltérés. A készpénz átadás-átvételi eljárása november 13-án 11 óra 15 perctől 18 óra 45 percig, pontosan hét és fél órán át tartott, amelynek során a forintot letéti számlán írták jóvá, a valutát pedig hatósági letétként kezelik a MÁK közlése szerint. A Volánbusz beszerzéseit érintő korrupciós ügyben, amelyben a volt minisztert 12,6 milliárd forintnyi kenőpénz elfogadásával gyanúsítják, eddig hat gyanúsított letartóztatásáról döntött a bíróság."
+        },
+        "tolkien": {
+          "title": "A kincsek rejtett háza és a mérlegelő írnokok számvetése",
+          "body": "Íme, a Magyar Államkincstár falai között a föld gyomrából előbányászott, erdők homályából és rejtett széfek mélyéről elhozott kincsek sorsa pecsételődött meg e belföldi krónikában. A Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal által lefoglalt és Seszták Miklós büntetőügyéhez kötött gazdagság átadásának órái november 13-án, délelőtt tizenegytől estig hét és fél hosszas órán át emésztették az időt. Az írnokok mérlegén azonban a számok makacs makacssággal túlléptek az első hírnökök szaván: kétszáz forint híján negyvenezernél is több ezüstpénz-érték és hatszázzal több aranyat érő euró találtatott a kincstári kútban, míg az amerikai dollár súlya változatlan maradt. E lomha kincsek sorsáról a hatóságok határozata dönt, míg a Volánbusz sötét ügyének hat gyanúsítottja a bíróság ítéletére vár."
+        },
+        "reito": {
+          "title": "Ahol a kincstári mérleg többet mutat, mint amivel a hivatal előállt",
+          "body": "A belföldi pénzügyi körhintában megint sikerült rálicitálni a saját számtanra, miután a Magyar Államkincstár emberei újraszámlálták a Seszták Miklós büntetőügyében erdőkből, raktárakból és széfekből előkerült, majd a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal által lefoglalt vaskos kötegeket. November 13-án pontosan hét és fél órán át, délelőtt negyed tizenegytől este három negyed hétig tartott a nagy átadás-átvételi procedúra, amelynek végén a kincstár kaszaőrei negyvenezer forinttal és hatszáz euróval többet találtak a zsákokban, mint a korábbi NVVH-s jelentés. Az NVVH később úgy védekezett, hogy ők maguk nem is számolták meg a pénzt, csupán a MÁK adataira hagyatkoztak, miközben a Volánbusz-ügy hat gyanúsítottja közül már többen is rács mögül figyelik az események alakulását."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -9411,8 +9782,8 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/Po9YO1D5qleQOXt6CZByxLOVHfMuNLvPKT2prHLyNw0/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzlhNjkyOGFlYzUyMjQwMDg5YTZmMWJhNDJmZGQwMjg4.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c083cb77a108e5f084586842a9f19176b22570bff8ffe795acdaaa8820f230d3",
       "relatedStories": [
         {
           "source": "Fűzővel kifelé!",
@@ -9489,7 +9860,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Aaron Rodgers irányító, aki 22 éven át játszott az NFL-ben, a Green Bay Packers, a New York Jets és a Pittsburgh Steelers csapatait érintően viharos körülmények között fejezte be pályafutását. A karrierje során négy alapszakasz-MVP-címet és egy Super Bowlt nyerő játékost a Steelers 2026-ban padoztatott, majd kivágott a gyenge teljesítménye és a vezetőséget érintő kritikái miatt. A gyakorlati következmény az, hogy a botrányoktól és sérülésektől kísért utolsó idény után a klasszis quarterback búcsúmeccs nélkül, valószínűleg végleg kikerült a ligából. A zseniális képességei ellenére nehéz személyiségűként ismert irányító távozásával lezárult a 2005 óta tartó, rekordokkal teli korszaka."
+        },
+        "tolkien": {
+          "title": "A villámdobó bukása a zöld mezők után",
+          "body": "Aaron Rodgers, az NFL mérhetetlen birodalmának félelmetes karú irányítója, aki huszonkét éven át szórta tüzes passzait a zöld mezőkön, a magányos dicsőség és a saját sötét árnyai fogságában éomlott össze. A Green Bay, a New York Jets és végül a Pittsburgh Steelers táborában viharokat szító, négy szent MVP-koronával és a Super Bowl aranyával ékesített hős utolsó napjaira a fagyos csizmák és a mélybe zuhanás jutott. A fenséges sereg vezérei padozásra kényszerítették, majd a rideg kapun túlra vetették a megfáradt óriást, mert a dicső múlt hamuvá égett a belső harcok tüterében. Ezzel a végzetes csapással végérvényesen lezárult egy halhatatlan éra, és az egykor csodált titán búcsúszó nélkül térdelt le a történelem porába."
+        },
+        "reito": {
+          "title": "Hajrá, Rodgers: amikor a zseni saját magának rúg gólt",
+          "body": "Aaron Rodgers, az NFL huszonkét évet megért, négy MVP-címmel és egy Super Bowllal dekorált vándorcirkusza végre bezárta a kapuit a Pittsburgh Steelersnél. Miután a Green Bay és a Jets után a Steelers is megunta az éles nyelvű irányító balhéit és az Achilles-sérülés utáni vergődését, Mike McCarthy egykori pajtása utolsó húzásként egyszerűen a kispadra ültette, majd lapátra tette a fenegyereket. A gyakorlati csattanó az, hogy a legendás passzmester búcsúmeccs, sőt igazából csendes percek nélkül, egy podcastes tereferével zárta le pályafutását, bebizonyítva, hogy a saját egójánál még a legkeményebb védősor sem tudott nagyobb lyukat ütni. A végeredmény: huszonkét év szórakozás, ezer yardok, megannyi összeesküvés-elmélet és egy nagyon hangos ajtócsapódás."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -9502,9 +9886,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261202/1796202910-temp-5j7adj7c40js9cadoke_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "38096cc5464ecc3979d4e8908a8d35c6fc0bc77e4e536e434c2235f017829c34",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Kedden az uniós döntéshozók megegyeztek a csomagolási szabályok ideiglenes egyszerűsítéséről, ami érinti a más EU-tagokba csomagot küldő kisebb forgalmú cégeket, mikrovállalkozásokat, kis- és középvállalkozásokat, valamint a magyar kormányt és Győri Enikő európai parlamenti képviselőt is, akik a Belföldi parlament és a Belföld rovatokhoz kapcsolódóan uniós szintű jogalkotásban és hazai nyilvános véleménynyilvánításban vettek részt. A keddi alku értelmében 2032-ig kivételt adnak a meghatalmazott képviselők kijelölése alól azokban az országokban, ahová egy cég egy év alatt egy tonnánál kevesebb csomagot küld, de egy biztonsági záradék alapján a nemzeti hatóságok kötelezhetik a vállalatot képviselő kijelölésére, ha trükközést észlelnek. A végsőnek szánt szöveg a Tanács és az Európai Parlament szavazása után lép életbe, miután a 2024 decemberében a magyar és 24 másik kormány által megszavazott eredeti jogszabály körüli viták és a tavaly decemberben kezdeményezett felfüggesztési javaslat nyomán megszületett a megállapodás. A szabályozás hátterében az áll, hogy a körforgásos gazdaság erősítése és a hulladék csökkentése mellett a potyautasokat, különösen az EU-n kívüli országokból érkezőket kívánják kiszűrni, miközben a cégek 60 százaléka korlátozta a küldést a tagállamonként több száz eurós képviselői költségek miatt."
+        },
+        "tolkien": {
+          "title": "A csomagok mély vizein túl: mentőöv a törpe birodalmaknak",
+          "body": "Kedden az unió tanácsának és parlamentjének tornyaiban az uniós döntéshozók megállapodásra jutottak a csomagolási szabályok ideiglenes egyszerűsítéséről, amely oltalmazó kezet nyújt a más birodalmakba árut küldő kisebb forgalmú cégeknek, mikrovállalkozásoknak, valamint a magyar kormány és Győri Enikő európai parlamenti képviselő által is képviselt Belföldi parlament és Belföld viharos mezején érintett népeknek. E szent alkunak köszönhetően a kereskedők 2032-ig mentesülnek a meghatalmazott képviselők terhe alól azon birodalmakban, ahol évi egy tonnánál kevesebb csomagot bocsátanak útra, ám az óvatos őrök tüzes záradéka felsejlik a csalárd módon ostozkodók felett. A végső pecsétet még rá kell ütni a tekercsekre, ám a 2024 decemberében a magyar és huszonnégy testvéri kormány által jóváhagyott törvény rögös útján a kereskedelem viharai csitulni látszanak."
+        },
+        "reito": {
+          "title": "Csomagküldés bürokratikus akadálypályán: évi egy tonna a menekülőút",
+          "body": "Kedden az uniós döntéshozók hivatalosan is megköötötték az alkut a csomagolási szabályok ideiglenes egyszerűsítéséről, ami a más EU-tagokba csomagot küldő kisebb forgalmú cégeket, mikrovállalkozásokat, valamint a Belföldi parlament és a Belföld rovatok hazai szereplőit, így a magyar kormányt és Győri Enikőt is alaposan érinti. A keddi megegyezés értelmében 2032-ig megússzák a kötelező meghatalmazott képviselő kijelölését azok a cégek, amelyek egy év alatt egy tonnánál kevesebb csomagot postáznak az adott országba, hacsak a hatóságok rá nem bírják őket a szabályok kijátszására utaló trükkök miatt. A szöveg hatályba lépéséhez már csak a Tanács és az EP formális szavazása hiányzik, ami szép kerek lezárása lesz a 2024 decemberében még huszonöt igen szavazattal – köztük a magyar kabinetével – megszavazott, majd brüsszeli abszurdként emlegetett jogszabály-kálváriának."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -9516,8 +9913,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/AUJ7y0KH_d0XtS0VxhexnbmMK8R8fO9fesv_bjNw_tI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi8xOTViNjFlM2IyNWI3N2M1NWI3YjdmOWRhZjZjN2FiOWNkY2QxMDQzZmJhMzRjZDU5YWVmMzY3YTUxNzIxNWEw.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "41c78a1e7615d9e811dc3cf8f69bf294f61c9e2a6a37e015128cd970bdef802b",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -9951,7 +10348,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Wolfgang Hattmannsdorfer osztrák gazdasági miniszter 26 vállalat képviselőjével érkezett Budapester, hogy Kapitány István gazdasági és energetikai miniszterrel tárgyaljon, mivel az osztrák cégek milliárdos üzletekre számítanak a magyarországi kormányváltást követően. Az évtized végéig további mintegy kétmilliárd eurónyi exportlehetőséggel számolnak, valamint céljuk a különadók eltörlése, a piacra lépési korlátozások feloldása, továbbá energetikai, közlekedési és építőipari beruházások. A belföldi gazdasági hírekhez kapcsolódóan kedden az is kiderült, hogy az MVM Next átirányította az egyik földgázszámlák befizetését az osztrák tulajdonú Erste Bankhoz, Vitézy Dávid közlekedési és beruházási miniszter bejelentése szerint pedig a MÁV személyszállítási monopóliumának megszűnésével 2030-2031 körül külföldi szolgáltatók is átvehetnek egyes HÉV- és InterCity-járatokat. A tárgyalások során Kapitány István a gazdasági kapcsolatok bővítését méltatta, de a költségvetés helyzete miatt a különadók eltörlésére még nem tett konkrét ígéretet."
+        },
+        "tolkien": {
+          "title": "A bécsi követek útja a magyar rögökön és az északi vaspályák kapui",
+          "body": "Íme, Wolfgang Hattmannsdorfer osztrák gazdasági miniszter hatvankét (helyesen huszonhat) cég követeivel érkezett a magyar fővárosba, hogy Kapitány István gazdasági és energetikai miniszter színe előtt jelentős üzletekről tárgyaljanak a kormányváltás utáni időkben. Az osztrák vállalatok az évtized végéig kétmilliárd eurónyi exportlehetőség reményében lépnek fel, miközben a belföldi földeken az MVM Next az Erste Bank bástyájára terelte a gázszámlák ezüstjét, Vitézy Dávid pedig hírül adta, hogy 2030–2031 tájékán idegen vaspályás cégek is birtokba vehetik a HÉV- és InterCity-járatok útjait. A belföldi határok mentén zajló gazdasági egyeztetéseken a különadók és korlátozások eltörlése jövendölődik, ám Kapitány István a kincstár szűkössége miatt még nem adott szilárd ígéretet e terhek alóli feloldásra."
+        },
+        "reito": {
+          "title": "Osztrák küldöttség Budapesten: gázszámla az Ersténél és sínre tett külföldiek",
+          "body": "Wolfgang Hattmannsdorfer osztrák gazdasági miniszter huszonhat cég kíséretében érkezett Budapestre, hogy Kapitány István gazdasági és energetikai miniszternél kopogtasson a kormányváltás utáni milliárdos üzletekért reménykedve. A belföldi gazdasági porondon a látogatással egy napon az MVM Next átpakolta az egyik bankszámláját az osztrák Erste Bankhoz, Vitézy Dávid pedig bejelentette, hogy 2030–2031 körül külföldi vasúttársaságok is átvehetik egyes HÉV- és InterCity-járatok üzemeltetését. Az osztrák nagyságok az évtized végéig kétmilliárd eurós exportot, adóeltörlést és szabadabb piacot követelnek, de Kapitány István a költségvetés állapota miatt egyelőre nem ígért fűzfát-fát a különadók eltörléséről."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -10610,7 +11020,12 @@
           "body": "A látvány-csapatsportok Tao-kedvezménye és a hozzá kapcsolódó adófelajánlási rendszer 2027-től a jelenlegi formájában egyszerűen megszűnik a belföldi porondon. A gyakorlatban ez azt jelenti, hogy a sportszeretők és az adóforintjaikkal bűvészkedők búcsút inthetnek a megszokott kiskapuknak, mielőtt még feleszmélnének. A határidő közeledtével a pénztárcák is kénytelenek lesznek alkalmazkodni az új szelekhez, hiszen a bürokrácia malmai pontosan 2027-ben zárják be a régi ablakot. Nincs többé kedvezményes szundikálás a Tao ágyában, itt bizony az alapoktól kell újraépíteni a kasszát."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -13403,9 +13818,27 @@
       ],
       "image": "https://assets.telex.hu/images/20261201/1796132237-temp-pq86n0i12vfn5hjcfjc_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "2bbd43f809b2d81e9d21c66bf5e8a7714d05b3de33ff177a4ae4f770d9d0f7c2",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A magyar kormányzat belföldi költségvetése a rezsicsökkentéshez kapcsolódóan 1165 milliárd forintos összeget tartalmaz, amelyen belül külön soron szerepel egy éven áthúzódó, 5 milliárd forintos tétel. Ez a gyakorlatban azt jelenti, hogy az összeg nem egy újabb rezsistopot takar, hanem a tavalyi intézkedés elszámolásának a hatása, mivel a 2021-ben kirobbanó energiaválság és a tavaly januári alacsonyabb hőmérséklet miatt kedvezményes sávból kicsúszott, éves elszámolású fogyasztók januári elszámolását kezelik a büdzsében. A módosított költségvetés szerint az idei rezsistop egyébként 62,6 milliárd forintos állami kiadással járt."
+        },
+        "tolkien": {
+          "title": "A fagy birodalmának számlája és a kincstár rejtekútjai",
+          "body": "A magyar kormányzat büdzséjének belföldi bástgáinál a rezsicsökkentés hatalmas, 1165 milliárd forintos kincstári folyója hömpölyög, amelynek medrében egy 5 milliárdos aranytallér-tétel is külön utat kapott. Ebből a szent esztendők fagyos örökségéből fakadóan a tavalyi tél hideg szele, amely a lakosság gázfogyasztását megzabolázta és sokakat kivetett a keggyel mért sávból, most éven áthúzódó elszámolás árnyékaként éri el a 2027-es évet. A krónikák szerint ez a szám nem egy újabb rezsistop zászlója alatt vonul, hanem a régi idők éves elszámolású vándorainak januárban esedékes igazságát hivatott beteljesíteni a 62,6 milliárdot emésztő idei rezsistop mellett."
+        },
+        "reito": {
+          "title": "A rezsicsökkentés rejtélyes számlája és a januári fagy hagyatéka",
+          "body": "A magyar kormány belföldi kasszájában a rezsicsökkentés 1165 milliárd forintos büdzséjéből egy magányos, 5 milliárdos tétel kapott saját kuckót a költségvetésben. Ez a gyakorlatban annyit tesz, hogy nem egy friss rezsistop gőzölög a fazékban, hanem a tavalyi fagyos januári napok számlája ugrott be utólagosan, mivel a gázszámlájukkal elcsúszott, éves elszámolású fogyasztók ügyét csak így tudta kezelni a büdzsé. Így aztán a tavalyi rezsistop 62,6 milliárdos kalandja után ez a maradék kis összeg is pontosan ott landolt, ahol a naptár szerint a januári elszámolások várják a sorsukat."
+        }
+      },
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -13419,7 +13852,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -17260,7 +17698,12 @@
           "body": "Tarpán, a Bereg sűrűjében Kálmán harminchat éve nyitja ki az utolsó kocsmát, ahol egy néni sorsjegyért, egy férfi pálinkáért, a biliárdasztal meg a sötétségért kopogtat be. Az ingatlanok és a határok menti világ sorsát hűen tükrözi, hogy míg régen ötszáz liter sör úszott le egy erős vasárnapon, ma a heti százhúsz litert is alig bírja el a pult, alkalmazottat meg már képtelenség kitermelni. A nyerőgépek betiltása, a nemzeti dohányboltok olcsóbb italai és a covid alaposan átrendezték a frontvonalakat, így Kálmán jövő évi nyugdíjba menetele után a kocsma is lehúzhatja a rolót. Szerencsére a 2010 óta trónoló fideszes polgármesternek köszönhetően a helyiek legalább a postát és a kárpátaljai gyerekek fociakadémiáját még megmentették a süllyesztőtől."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
