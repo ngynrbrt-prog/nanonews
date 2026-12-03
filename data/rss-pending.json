@@ -542,7 +542,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "a17add56dc3de028"
+      }
     },
     {
       "source": "HVG",
@@ -608,7 +613,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "07dccf493166a71c"
+      }
     },
     {
       "source": "HVG",
@@ -1916,7 +1926,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2269824003-874866.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2269824003-874866.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2228,11 +2243,37 @@
         "environment"
       ],
       "image": "https://assets.telex.hu/images/20261201/1796138876-temp-p52rl1gtjqv16pogbjn_cimlap-normal.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Telex",
+        "title": "Miért az aktív erdőgazdálkodás a klímavédelem motorja? (x)",
+        "url": "https://telex.hu/pr-cikk/2026/12/03/miert-az-aktiv-erdogazdalkodas-a-klimavedelem-motorja-x",
+        "published": "Thu, 03 Dec 2026 10:55:01 +0100",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://assets.telex.hu/images/20261201/1796138876-temp-p52rl1gtjqv16pogbjn_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/ez-itt-egy-pr-cikk",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "8a76ca7b98261c310f711a2e484eac6ba2941b653d682a16ed9717a97701cdff",
+        "variants": {
+          "original": {
+            "body": "A Soproni Egyetem ErdőLab projektjének eredményei szerint a fakitermelés teljes megszüntetése az erdők szén-dioxid-kibocsátásának növekedéséhez és az ökoszisztéma-szolgáltatások romlásához vezethet, ami a környezetvédelem területét közvetlenül érinti. A kutatás rávilágított, hogy a klímavédelmi célok teljesítéséhez elengedhetetlen az aktív erdőkezelés, a gyérítés és a sokféleséget növelő erdőművelés. A vizsgálat során három erdőkezelési forgatókönyvet elemeztek, emellett bemutatták a Vas megyei Káld település közelében végzett, a szárazságot tűrő őshonos fafajok csoportos ültetését alkalmazó 30 éves projektet, valamint a törökszentmiklósi mezővédő erdősáv vizsgálatát is. A TKP2021-NKTA-43 azonosítószámú projekt eredményei hozzájárulhatnak ahhoz, hogy a CRCF-rendszer alkalmazásával az erdőgazdálkodók a klímavédelmi szerepért pénzügyi ellentételezésben részesüljenek."
+          },
+          "tolkien": {
+            "title": "A zöld lombok őrzőinek örök körforgása",
+            "body": "A Soproni Egyetem ErdőLab projektjének szentelt krónikái rögzítik, hogy a fák csendes birodalmában a fakitermelés teljes leállítása nem a megmenekülést, hanem az erdők rothadását és a szén mérgének szabad áramlását hozná el, megsebződve a környezetvédelem szent ligetét. Az ősi ligetek védelme és a jövő évezredeinek megmaradása érdekében az élőlények otthonát aktív kézzel kell ápolni, gyérítéssel és éber gondoskodással erősítve a lombos óriások pajzsát. Vas földjén, Káld határában harminc esztendőn át formálták az erdő arcát a szárazságot megvető, új csemeték ültetésével, míg Törökszentmiklós mezővédő sávjai a szén megkötésének titkait őrzik a viharok ellen. A TKP2021-NKTA-43 számú rejtélyes küldetés tanúsága szerint e fásult kertek és az LSL technológiák, valamint a TimberPlus építési rendszerek fája a jövő épületeiben él tovább, hogy a szén évszázadokra kővé dermedve szolgálja a föld békéjét."
+          },
+          "reito": {
+            "title": "Miért nem érdemes múzeummá változtatni a rengeteget?",
+            "body": "A Soproni Egyetem ErdőLab projektje kíméletlenül rávilágított, hogy ha teljesen betiltanánk a fakitermelést, azzal saját magunkat lőnénk lábon a környezetvédelem frontján, mivel a magukra hagyott erdők idővel több szén-dioxidot bocsátanának ki, mint amennyit elnyelnek. A túléléshez bizony aktív erdőgazdálkodásra, ritkításra és az LSL technológiák, valamint a TimberPlus építési rendszerek faanyagainak okos felhasználására van szükség ahelyett, hogy érintetlen múzeumi tájként kezelnénk a fákat. Káld mellett harminc éve ültetnek szárazságtűrő fajokat a lékekbe, Törökszentmiklóson pedig mezővédő erdősávok szívják magukba a szenet a tudósok nagy örömére. A TKP2021-NKTA-43 számú projekt támogatásával futó kutatás arra is utal, hogy a CRCF-rendszer révén a gazdák talán még pénzt is kaphatnak a fák szénmegkötő túlóráiért."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -4802,7 +4843,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5175,7 +5221,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -6704,7 +6755,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "444.hu",
@@ -6816,7 +6872,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -7019,7 +7080,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -7173,11 +7239,93 @@
         "belfold"
       ],
       "image": "https://pcdn.hu/articles/images-xl/e/p/i/epitkezes-tabla-kozlekedesi-874988.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Megjelent a rendelet: akár ötmillió forintba is kerülhet a szakvélemény Magyarországon januártól",
+        "url": "https://www.portfolio.hu/gazdasag/20261203/megjelent-a-rendelet-akar-otmillio-forintba-is-kerulhet-a-szakvelemeny-magyarorszagon-januartol-881016",
+        "published": "Thu, 03 Dec 2026 12:10:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/e/p/i/epitkezes-tabla-kozlekedesi-874988.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/gulyas-veronika",
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/rendezvenyek/konferencia-ingatlan/epitoipar-2027/2172/attekintes",
+          "https://www.portfolio.hu/gazdasag/20261203/aki-azt-hiszi-hogy-az-ai-hajtja-az-amerikai-novekedest-tevuton-jar-880718",
+          "https://www.portfolio.hu/gazdasag/20261203/oriasvillamos-allt-forgalomba-budapesten-erkeznek-az-uj-szerelvenyek-881106",
+          "https://www.portfolio.hu/gazdasag/20261203/letarolta-europat-a-dunkelflaute-a-magyar-aramarak-a-2022-es-energiavalsagot-idezik-881010",
+          "https://www.portfolio.hu/gazdasag/20261201/megszolalt-a-szakjogasz-igy-szigorodik-a-csodtorveny-880244",
+          "https://www.portfolio.hu/gazdasag/20261203/elkaszalta-a-tisza-torvenymodositasat-az-alkotmanybirosag-880992",
+          "https://www.portfolio.hu/gazdasag/20261203/a-tiszaban-egyszer-magyar-peter-egyedul-ment-szembe-a-frakciojaval-minden-otodik-szavazasnal-megosztott-a-fidesz-880542",
+          "https://www.portfolio.hu/gazdasag/20261202/tisza-kormany-mar-a-heten-indulhat-az-alkotmanyozas-ulesezik-a-kabinet-880668",
+          "https://www.portfolio.hu/cimke/építőipar",
+          "https://www.portfolio.hu/cimke/közbeszerzés",
+          "https://www.portfolio.hu/cimke/magyar közlöny",
+          "https://www.portfolio.hu/cimke/mkik",
+          "https://www.portfolio.hu/cimke/kormányrendelet",
+          "https://www.portfolio.hu/cimke/közbeszerzési hatóság",
+          "https://www.portfolio.hu/cimke/magyar kereskedelmi és iparkamara",
+          "https://www.portfolio.hu/cimke/szakértő",
+          "https://www.portfolio.hu/cimke/alvállalkozó",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/global/20261203/egyetlen-lepessel-kivagta-a-biztositekot-trump-moszkvaban-oroszorszag-most-amerikat-fenyegeti-881102",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20261203/vegrehajtoi-visszaelesek-eles-loszer-a-postaladaban-kilazitott-kerekcsavarok-881098",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261203/szarnyal-az-amerikai-szolgaltatoszektor-881100",
+          "https://www.portfolio.hu/gazdasag/20261203/hogyan-lehet-megmenteni-a-velencei-tavat-es-a-tokornyeki-turizmust-tobb-javaslat-is-erkezett-880530",
+          "https://www.portfolio.hu/gazdasag/20261203/warren-buffett-gondolkodasa-a-sajat-szavaival-880998",
+          "https://www.portfolio.hu/befektetes/20261203/panik-a-kriptopiacon-10-kerdes-es-10-valasz-arrol-hogy-mi-tortenik-es-mivel-lehet-most-penzt-keresni-881076",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/ingatlan/20261203/jp-morgan-olyan-fordulatot-hoz-a-klimavaltozas-az-ingatlanpiacon-amire-kevesen-vannak-felkeszulve-881074",
+          "https://www.portfolio.hu/ingatlan",
+          "https://www.portfolio.hu/gazdasag/20261203/ujabb-fordulat-a-botranyos-aranykonvojugyben-lepett-a-legfobb-ugyesz-881092",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/bank/20261203/meghatralhat-a-kormany-a-bankado-ugyeben-olaszorszagban-881128",
+          "https://www.portfolio.hu/bank/20261203/meg-mindig-csak-probal-kivonulni-oroszorszagbol-az-intesa-sanpaolo-881126",
+          "https://www.portfolio.hu/bank/20261203/tobbsegi-tulajdonos-lett-lengyel-leanybankjaban-az-erste-881120",
+          "https://www.portfolio.hu/global/20261203/itt-a-fordulopont-europai-katonak-mennek-a-gazai-ovezetbe-881118",
+          "https://www.portfolio.hu/bank/20261203/megvan-a-datum-atveszik-a-commerbank-iranyitasat-az-unicredit-vezetoi-881114",
+          "https://www.portfolio.hu/global/20261203/dontott-a-hadugyminiszter-sorsarol-donald-trump-a-kozossegi-oldalan-kozolte-a-hirt-881112",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/global/20261203/uj-europai-orszag-telepithet-atomfegyvereket-a-teruletere-881110",
+          "https://www.portfolio.hu/uzlet/20261203/nagy-eses-a-kriptopiacon-a-tech-cegek-figyelmeztetese-utan-880928",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261203/bona-szabolcs-ezermilliardos-kar-sujtotta-a-magyar-agrariumot-2026-ban-881064",
+          "https://www.portfolio.hu/podcast/20261203/a-cel-a-legtokeletesebb-eszpresszo-szaz-eve-a-vilag-elvonalaban-a-magyar-gyokeru-illy-872010",
+          "https://www.portfolio.hu/podcast/20261203/oveket-becsatolni-most-jon-a-mikulas-rali-880488"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "6c64aecaf78496ce2b78a4a03cf2fb986e1f1c33d9a95d1e6d96b77ec8a3668d",
+        "variants": {
+          "original": {
+            "body": "A Magyar Közlönyben megjelent 621/2026. (XII. 2.) Korm. rendelet értelmében 2027."
+          },
+          "tolkien": {
+            "title": "A Bizonyság Mérlegeinek Új Törvénye Magyarország Földjén",
+            "body": "Íme, a Magyar Közlöny pergamenjére rótt 621/2026. (XII. 2.) Korm. rendelet pecsétje, mely 2027."
+          },
+          "reito": {
+            "title": "Ötmillió forintos igazságosztás: amikor a szakértő is fizet, ha elalszik",
+            "body": "A Magyar Közlönyből előkerült 621/2026. (XII. 2.) Korm. rendelet parancsára 2027."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -7379,7 +7527,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -7471,7 +7624,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -7707,7 +7865,40 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/493qtyEMUHAqshNsJy_zwHbihocCWJ0NDRaz1LJISQw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy81YTEzYzYxZTdkMGMxYmZkODZlMGJlYjZjNjBlNTYwMTgwYzEwNWZmNTEzNzAwNDZiZGVlOTJmOGUwZDBhNmFl.jpg"
+      "image": "https://cdn.origo.hu/2026/12/493qtyEMUHAqshNsJy_zwHbihocCWJ0NDRaz1LJISQw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy81YTEzYzYxZTdkMGMxYmZkODZlMGJlYjZjNjBlNTYwMTgwYzEwNWZmNTEzNzAwNDZiZGVlOTJmOGUwZDBhNmFl.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "„Min van meglepődve, miniszterelnök úr?” – Magyar Péternek üzent a Fidesz",
+        "url": "https://www.origo.hu/belpol/2026/12/fidesz-magyar-peternek-uzent",
+        "published": "Thu, 03 Dec 2026 12:03:00 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/493qtyEMUHAqshNsJy_zwHbihocCWJ0NDRaz1LJISQw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy81YTEzYzYxZTdkMGMxYmZkODZlMGJlYjZjNjBlNTYwMTgwYzEwNWZmNTEzNzAwNDZiZGVlOTJmOGUwZDBhNmFl.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/asz-2",
+          "https://www.origo.hu/belpol/2026/12/multik-magyar-cegek-ado-tisza-fidesz-paloc-andre-elo",
+          "https://www.origo.hu/belpol/2026/12/hidveghi-balazs-origo-kinos-nagy-ervin-botrany",
+          "https://www.origo.hu/belpol/2026/12/nagy-ervin-meghallgatas-muvelodesi-bizottsag-elo"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "68e205ab5d91924340e1b8ecac0a5e90510fd2fd8dd710122602516d950dc1c2",
+        "variants": {
+          "original": {
+            "body": "A Fidesz közleményében Magyar Péternek üzent és arra a Facebook-bejegyzésre reagált, amelyben a kormányfő a Tavaszi szél című dokumentumfilm vizsgálatát és Hankó Balázsék 17 milliárd forintos tiltott kampányfinanszírozási ügyét említette. A gyakorlatban a vita amiatt alakult ki, hogy a Fidesz szerint a pártokat a kampányt követően mindig vizsgálja a számvevőszék – éppen most a Fideszt is –, és emiatt nincs ok a feszültségre vagy az alkotmányos szervek elleni kirohanásokra. A kormánypárt hangsúlyozta, hogy a törvények mindenkire vonatkoznak, a magyar választópolgárokat pedig megilleti a nyilvánosság, az átláthatóság és az elszámoltathatóság. A Fidesz hozzátette, hogy ők a számvevőszéki vizsgálat miatt senkit sem fenyegetnek, míg Magyar Péterrel kapcsolatban azt kérdezték, mit rejteget, hogy egy rutinszerű ellenőrzés ekkora indulatokat vált ki belőle."
+          },
+          "tolkien": {
+            "title": "A Számvevőszék mérlege és a Tavaszi szél vihara",
+            "body": "A Fidesz felelte meg üzenetét Magyar Péternek azon a nyomdokon, hol a kormányfő a Tavaszi szél nevű, magánpénzből származó, legnézettebb magyar dokumentumfilm vizsgálatát, valamint a Hankó Balázsék által elkövetett 17 milliárd forintos tiltott kampányfinanszírozási ügyet emlegette. E napokban e szóváltás nyomán a mindennapokban az a rend fakad, hogy a Fidesz szerint a kampányok után a számvevőszék láncai minden pártot utolérnek, így most őket is, ám ők békével viselik, míg ellenfelük háborgatja az alkotmányos szerveket. Hirdetik, hogy a törvények vasszigora minden halandóra kiterjed, és a magyar népnek joga van az átláthatóság tiszta forrásából meríteni. A kormányrész emlékeztet arra is, hogy ők nem fenyegetőznek az ellenőrzés súlya alatt, miközben azt kérdezik, mi rejtőzik a homályban, hogy a rutinszerű vizsgálat ekkora vihart kavar."
+          },
+          "reito": {
+            "title": "Tizenhét milliárdos szellő és a számvevőszéki bűvészmutatvány",
+            "body": "A Fidesz egy közlemény erejéig megüzente Magyar Péternek, miután a politikus a Facebookon a Tavaszi szél című dokumentumfilm vizsgálatát és a Hankó Balázsékhoz kötődő 17 milliárd forintos tiltott kampányfinanszírozási ügyet kritizálta. A mindennapi gyakorlatban ez annyit tesz, hogy a kormánypárt szerint a számvevőszéki vizsgálat a kampányok után rutinművelet, ami éppen most őket is utolérte, ám ők legalább nem fenyegetőznek miatta. A Fidesz rögzítette, hogy a törvények hálója mindenkit befog, a választóknak pedig jár a tiszta beszéd és az elszámoltathatóság. Végül feltették a kérdést, hogy mit kellene elásni vagy takargatni, ha egyszer a számvevőszék sima ellenőrzése ilyen heves indulatokat szül."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -7737,11 +7928,36 @@
         "foreign"
       ],
       "image": "https://cdn.origo.hu/2026/11/bIrNcPfQab0T0neQnGvkw9ZlroFHy0VuDFFo8DEWPd8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8wOS85N2Q4YjIzZGRmMDdlZDM3ODBkYjk0NDRkZDcwOWRiODk1OWRhNjFiZmU4ZmM3N2MzMjQ0OTc3YTk3ZmYzODgw.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Vészriadót fújtak a techóriások, veszélybe kerülhet az internetes bankolás biztonsága - titkolják, hogy mit fedeztek fel",
+        "url": "https://www.origo.hu/techbazis/2026/12/mesterseges-intelligencia-veszely-internetes-bankolas",
+        "published": "Thu, 03 Dec 2026 11:57:23 +0000",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://cdn.origo.hu/2026/11/bIrNcPfQab0T0neQnGvkw9ZlroFHy0VuDFFo8DEWPd8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8wOS85N2Q4YjIzZGRmMDdlZDM3ODBkYjk0NDRkZDcwOWRiODk1OWRhNjFiZmU4ZmM3N2MzMjQ0OTc3YTk3ZmYzODgw.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/mesterseges-intelligencia-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1d0623a44efaf694863984706f1ea08cbd15d37a2d5900aac10d998e95f04278",
+        "variants": {
+          "original": {
+            "body": "Az OpenAI, a Google, az Apple, a Microsoft, az Amazon, az Anthropic, a Cloudflare és az Oracle közösen sürgette a szervezeteket a korszerűbb titkosítási megoldásokra való mielőbbi áttérésre, miután az amerikai Nemzetbiztonsági Ügynökség (NSA) december 2-án arra figyelmeztetett, hogy a mesterséges intelligenciát fejlesztő vállalatok olyan felfedezésekről számoltak be, amelyek veszélyeztethetik a jelenlegi titkosítási rendszereket. A gyakorlati következmény az, hogy a bankoknak, technológiai szolgáltatóknak, állami intézményeknek és kritikus infrastruktúrát üzemeltető vállalatoknak szóló figyelmeztetés ellenére az amerikai hatóságok és a brit Nemzeti Kiberbiztonsági Központ szerint a felfedezések még nem jelentenek közvetlen fenyegetést, így nincs ok a bankolás vagy a titkosított üzenetküldés abbahagyására, és a brit szervezet sem változtatott a korszerűsítési ütemtervén. Az Anthropic november végén bejelentette, hogy egy nyilvánosan még nem elérhető mesterségesintelligencia-modellje új elméleti módszereket talált a titkosítási technológiák matematikai problémáinak vizsgálatára, bár a módszer alkalmazásához jelenleg nem áll rendelkezésre a szükséges számítási kapacitás. A szakemberek a posztkvantum-titkosítás bevezetését sürgetik, Magyarországon pedig a 2024."
+          },
+          "tolkien": {
+            "title": "A Rejtett Rúnák Árnyéka és a Titkosítás Végórája",
+            "body": "Az OpenAI, a Google, a Microsoft és rokon céheik, az Apple, az Amazon, a Cloudflare meg az Oracle birodalmai együtt kiáltottak fel, hogy a titkos rúnák védelme megrendülhet, miután az NSA december 2-án hírt adott a mesterséges elmések sötét felfedezéseiről. E sorsfordító intelmek nyomán a bankoknak, a gépek uraiként szolgálóknak és a népek őrhelyein állóknak sürgősen új, posztkvantum-pecéteket kell kovácsolniuk, noha a brit és amerikai bölcsek tanácsa szerint a veszély még nem törte át a kapukat. Az Anthropic még be nem váltott, titkos modellje új kulcsokat lelt a rejtett matematikai labirintusokhoz, amelyek óriási hatalomért kiáltanak, de a szükséges viharos erő még nem éri el a földet. Magyarország földjén már a 2024."
+          },
+          "reito": {
+            "title": "A gigászok pánikolnak, a kvantum meg a kód meg kávét főz",
+            "body": "Az OpenAI, a Google, az Apple, a Microsoft, az Amazon, az Anthropic, a Cloudflare és az Oracle összeállt egy asztalhoz, hogy riadót fújjon a bankolás és az üzenetküldés biztonságáért, miután december 2-án az amerikai NSA elejtette a bombát: a mesterséges intelligencia fejlesztői olyan felfedezést tettek, ami megizzaszthatja a régi titkosításokat. Ennek az az élvezetes gyakorlati következménye, hogy a bankok, államok és kritikus infrastruktúrák most kapkodva cserélhetik a zárakat, miközben a hatóságok meg a brit Nemzeti Kiberbiztonsági Központ gyorsan hozzátették, hogy közvetlen vészhelyzet sincs, úgyhogy senki se dobja ki a mobilját a kukába. Az Anthropic november végén még be sem mutatott modellje persze talált valami elméleti kiskaput a legkeményebb matekban, de szerencsére pont olyan számítási kapacitás kéne hozzá, ami most senkinek sincs a zsebében. Magyarországon a 2024."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -7845,11 +8061,36 @@
         "foreign"
       ],
       "image": "https://cdn.origo.hu/2026/12/UCczP-OOwHxDEcZHkXgEFC-8o4wEq7rt_VOtQV-TK9U/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy85Yjc2ZjM5MTRlNWZlMjQ3NjgxYjIyOWIxN2EyNGQ4MzhhNDYzNGEyYzdmMDJlNWE0MGVjZDQyZDMyMWNkNmUy.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Autóval törték be egy ékszerüzlet kirakatát, 90 millió forintos kárt okoztak – videó",
+        "url": "https://www.origo.hu/nagyvilag/2026/12/ekszeruzlet-betores-auto-lengyelorszag-arany-ekszerek",
+        "published": "Thu, 03 Dec 2026 10:48:25 +0000",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/UCczP-OOwHxDEcZHkXgEFC-8o4wEq7rt_VOtQV-TK9U/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy85Yjc2ZjM5MTRlNWZlMjQ3NjgxYjIyOWIxN2EyNGQ4MzhhNDYzNGEyYzdmMDJlNWE0MGVjZDQyZDMyMWNkNmUy.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/rablas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ed1b8d3ae63a904630c0ed23dfe9028dcfcdd38af6485a23f438048bdc370146",
+        "variants": {
+          "original": {
+            "body": "November 20-án éjszaka Ostrów Wielkopolskiban egy személyautóval áttörték egy bevásárlóközpont bejárati ajtaját és kirakatát, amellyel egy lengyelországi ékszerüzletet érintően 90 millió forintos kárt okoztak, majd arany ékszereket tulajdonítottak el. A bűncselekmény következtében a rendőrök november 30-án elfogtak egy 26 és egy 47 éves férfit, akiket betöréses lopással és rendszámtáblák ellopásával gyanúsítanak, három hónapra letartóztatásba helyeztek, és akár tíz év szabadságvesztésre is számíthatnak. Az elkövetők egy másik autóval menekültek el, a betöréshez használt, lopott rendszámtáblás járművet a helyszínen hagyták, míg a zsákmányolt összes ékszert egy padló alatti rejtekhelyen találták meg a nyomozók. Az eset a külföldi bűnüldözési hírek vonalán illeszkedik a nemzetközi rendőri beszámolók sorába."
+          },
+          "tolkien": {
+            "title": "Az acélszekerek éjszakai rohama Ostrów kapuinál",
+            "body": "November sötét éjszakáján, Ostrów Wielkopolski földjén egy acélból kovácsolt szekérrel zúzták át a bevásárlóközpont kapuját és törték be a kirakatot, kilencvenmillió forintnyi arany kincset rabolva egy ékszerüzletből a külföldi tájak bűnös krónikája szerint. E vad roham nyomán a törvény őrzői november harmincadikán, a Nyugat-pomerániai vajdaság határain túl fülön csíptek egy huszonhat és egy negyvenhét esztendős vándort, akiket fémek és rendszámok tolvajaként bilincsbe vertek. A zsákmányt rejtő, padló alatti titkos kamrára is fény derült, a gonosztevőkre pedig háromhavi fogság és akár tízéves sötét börtönévek várakoznak bűneik súlya alatt."
+          },
+          "reito": {
+            "title": "Négy keréken a zsákmányért: parkolás a bolt közepén",
+            "body": "November 20-án éjszaka Ostrów Wielkopolskiban egy személyautó parkolt be közvetlenül egy ékszerüzlet kirakatán keresztül, miután áttörte a bevásárlóközpont ajtaját, így 90 millió forintos kárt okozva a külföldi aranybizniszben. A tolvajok csapata egy másik kocsival lépett le, de a bélyegzett rendszámmal felszerelt hátrahagyott járműhöz és a padló alatti rejtekhelyen elásott összes ékszerhez hamar megérkeztek a naptár szerint november 30-án tüsténkedő nyomozók. A Craplinek községben elfogott 26 és 47 éves férfiakat betöréses lopással és rendszámlopással gyanúsítják, jelenleg három hónapos letartóztatásukat töltik, és akár tíz évre is rács mögé kerülhetnek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -7906,11 +8147,39 @@
         "belfold"
       ],
       "image": "https://cdn.origo.hu/2026/12/M49FV6AT5MCndy4d5Nguef2qA5lxp14ZWFlx-kv6ssQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9lNjI4YTVkYjZjNGU4MzhhNGIwNDQ5ODU0ZjEyOWU4ZGNiOGUwNTY2NGVhMWQ0MDMyYTQxNDIzYTJhOTQxMjY1.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Több mint 500 milliárd forintnyi megrendelés ment magyar cégek helyett külföldi multiknak a Tisza kormányzása alatt",
+        "url": "https://www.origo.hu/belpol/2026/12/multik-magyar-cegek-ado-tisza-fidesz-paloc-andre-elo",
+        "published": "Thu, 03 Dec 2026 10:01:37 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/M49FV6AT5MCndy4d5Nguef2qA5lxp14ZWFlx-kv6ssQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9lNjI4YTVkYjZjNGU4MzhhNGIwNDQ5ODU0ZjEyOWU4ZGNiOGUwNTY2NGVhMWQ0MDMyYTQxNDIzYTJhOTQxMjY1.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/multik",
+          "https://www.origo.hu/belpol/2026/12/koztarsasagi-elnok-torveny-alairasa-gyengeseg-alkotmany",
+          "https://www.origo.hu/belpol/2026/11/tiszas-adocsomag-kormany-szakerto-vallalkozas-adoteher",
+          "https://www.origo.hu/belpol/2026/11/autos-tisza-kormany-ket-uj-energiaado-fogyaszto"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c89ff3778b5e7db16e3232304d79d809cad80a3c30e0915efcd6f0ff6649997e",
+        "variants": {
+          "original": {
+            "body": "Palóc André, a Fidesz országgyűlési képviselője sajtótájékoztatón jelentette be, hogy a Tisza-kormány intézkedései és költségvetése hátrányos helyzetbe hozzák a magyar vállalkozásokat a külföldi multikkal szemben. A kormányváltás óta több mint 500 milliárd forintnyi megrendelés ment magyar cégek helyett külföldi multik irányába, ráadásul a Tisza 26 új adót vagy adóemelést vezetett be, köztük a társasági adó 9-ről 15 százalékra emelését és a kiskereskedelmi adó háromszorosára növelését az 1–50 milliárd forintos sávban. A gyakorlatban ez óriási versenyhátrányt jelent a magyar cégeknek, ami béremelések elmaradásához, elbocsátásokhoz és akár cégbezárásokhoz vezethet, miközben az osztrák cégek és a külföldi multik kiváló pénzügyi lehetőségekhez jutnak. A képviselő arra hívta fel a figyelmet, hogy a Tisza-többség a Fidesz módosító javaslatait – amelyek megvédték volna többek között a 3 százalékos Otthon Start Programot, a kétgyermekes édesanyák szja-mentességét, a 14."
+          },
+          "tolkien": {
+            "title": "A Kincsek Elrablásának Krónikája és az Idegenek Árnyéka",
+            "body": "Íme, az időknek napján a Tisza hatalma és a Tisza kormánya uralkodni kezdett a magyar földön, ahol a hazai céhek míves munkáját adóterhek sújtják, míg a külföldi multik és osztrák urak kincstárába teli kézzel hull a gazdagság. A kormányváltás óta több mint ötszázmilliárd forintnyi megrendelés vándorolt el a magyar mesterek keze alól az idegenek birodalmába, miközben huszonhat új adó és sarc nehezedik a népre, köztük a kilencszázalékos társasági adó tizenöt százalékra való emelése. E sötét és könyörtelen intézkedések miatt a hazai vállalkozások elvéreznek a versenyben, béremelés helyett csendes pusztulás, elbocsátás és a porták bezárása köszönt rájuk. A tiszás urak pedig kevélyen elutasítottak minden jobboldali könyörgést, így veszendőbe ment az Otthon Start Program kamattámogatása, az édesanyák felmentése, a tizennegyedik havi adomány és az igazságos teherviselés is."
+          },
+          "reito": {
+            "title": "Több mint ötszázmilliárdos feketeöves multi-menet: amikor a hazai cég csak nézi a külföldi bankót",
+            "body": "Palóc André fideszes képviselő egy hangos sajtótájékoztatón rántotta le a leplet arról, hogy a Tisza-kormány alatt a magyar vállalkozásokra terhelt adók és a külföldi multik kénye-kedve hogyan jár kéz a kézben. A kormányváltás óta szép csendben több mint 500 milliárd forintnyi megrendelés vándorolt el a magyar cégektől a külföldi óriásokhoz, miközben a Tisza 26 vadonatúj adót vagy adóemelést zúdított a nyakunkba. A társasági adót 9-ről 15 százalékra srófolták fel, a kiskereskedelmi adót pedig az 1 és 50 milliárd forint közötti sávban azonnal a háromszorosára növelték. A gyakorlatban ez annyit tesz, hogy a magyar vállalkozóknak a bérfejlesztés helyett a lakat betételével kell szembenézniük, míg az osztrák multi-küldöttek elégedetten dőlhetnek hátra a pénzeszsákjaikon."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -7930,7 +8199,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796305574-temp-4n5fk4tunoim4nahmll_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796305574-temp-4n5fk4tunoim4nahmll_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -7950,7 +8224,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796304824-temp-ppc83sgketpecnjfghl_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796304824-temp-ppc83sgketpecnjfghl_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -7992,7 +8271,12 @@
       "categories": [
         "films"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796282580-temp-ei2mnekintb60ljjjgg_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796282580-temp-ei2mnekintb60ljjjgg_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -8012,7 +8296,12 @@
       "categories": [
         "technology"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796299987-temp-bbpnucknko60egdjeom_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796299987-temp-bbpnucknko60egdjeom_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -8065,7 +8354,12 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796299044-temp-76hoal11vsl4dbpiaim_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796299044-temp-76hoal11vsl4dbpiaim_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -8220,7 +8514,12 @@
         "technology",
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2fc60368-f9db-471c-9735-c1a485d3266f.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2fc60368-f9db-471c-9735-c1a485d3266f.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -8261,7 +8560,12 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/64c60469-c3e4-4ab2-b29c-0719c6158c94.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/64c60469-c3e4-4ab2-b29c-0719c6158c94.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -8290,7 +8594,12 @@
       "categories": [
         "environment"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7443ce91-7a20-4b98-8d89-bc5b96fd6667.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7443ce91-7a20-4b98-8d89-bc5b96fd6667.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -8339,7 +8648,12 @@
       "categories": [
         "technology"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d1120a10-37f8-4713-be90-b73577afae11.png"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d1120a10-37f8-4713-be90-b73577afae11.png",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -8379,7 +8693,12 @@
       "categories": [
         "technology"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/208922a8-d621-4e7d-b232-55e8e06c3f30.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/208922a8-d621-4e7d-b232-55e8e06c3f30.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -8390,7 +8709,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/59df2ac2-b79f-4c88-962c-011c6dbc015e.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/59df2ac2-b79f-4c88-962c-011c6dbc015e.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -8484,7 +8808,12 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "444.hu",
@@ -8504,7 +8833,12 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "444.hu",
@@ -8562,7 +8896,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/p/e/k/pekseg-873460.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/p/e/k/pekseg-873460.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8649,7 +8988,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/m/e/s/mesterseges-intelligencia-kockazatok-kiberbiztonsag-adatok-681135.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/m/e/s/mesterseges-intelligencia-kockazatok-kiberbiztonsag-adatok-681135.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8669,7 +9013,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/s/p/_/sp-global-875086.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/s/p/_/sp-global-875086.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8681,7 +9030,12 @@
         "technology",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1128048513-589228.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1128048513-589228.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8692,7 +9046,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/n/y/u/nyugdij-nyugdijrendszer-egyesult-kiralysag-vagyonkezeles-konszolidacio-nyugdijalap-blackroc-875064.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/n/y/u/nyugdij-nyugdijrendszer-egyesult-kiralysag-vagyonkezeles-konszolidacio-nyugdijalap-blackroc-875064.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8703,7 +9062,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/t/a/j/tajvan-kina-amerika-valasztas-eredmeny-feszultseg-osszecsapas-kampany-874710.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/t/a/j/tajvan-kina-amerika-valasztas-eredmeny-feszultseg-osszecsapas-kampany-874710.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8734,7 +9098,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-lg/r/e/v/revolut-shutter-324863.jpg"
+      "image": "https://pcdn.hu/articles/images-lg/r/e/v/revolut-shutter-324863.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -8792,7 +9161,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/H3PDu6mUmiLgrVgeLJzo504_LVVCZJmrGoLtYZKrF5g/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi9lOTIyNjQ5NjdkNDc5NjRmM2FhNDA3MzZhYjk0MWQwNTlmMDI1NDc4YTlhOWZmNjA2NjI5Yzk5NjQzZmZkMTE4.jpg"
+      "image": "https://cdn.origo.hu/2026/12/H3PDu6mUmiLgrVgeLJzo504_LVVCZJmrGoLtYZKrF5g/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi9lOTIyNjQ5NjdkNDc5NjRmM2FhNDA3MzZhYjk0MWQwNTlmMDI1NDc4YTlhOWZmNjA2NjI5Yzk5NjQzZmZkMTE4.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -8812,7 +9186,12 @@
       "categories": [
         "environment"
       ],
-      "image": "https://cdn.origo.hu/2026/12/lsY6YMGPiOgip1W43kgSOiq-FaC_QCwnfw3c4yFrupE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9lN2ZlNTg1M2JkYzU2MzcxNDJiYWFjOWJlOWU4ZGUwNzFiZTUzMjY3NTIyNzVjNGQ5ZTEyNTc1MGUwNjU5MGI1.jpg"
+      "image": "https://cdn.origo.hu/2026/12/lsY6YMGPiOgip1W43kgSOiq-FaC_QCwnfw3c4yFrupE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9lN2ZlNTg1M2JkYzU2MzcxNDJiYWFjOWJlOWU4ZGUwNzFiZTUzMjY3NTIyNzVjNGQ5ZTEyNTc1MGUwNjU5MGI1.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -8925,7 +9304,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796305730-temp-58se2m92jopmbanfgll_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796305730-temp-58se2m92jopmbanfgll_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -8937,7 +9321,12 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796312700-temp-kivqld9qgdpj0ffaocc_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796312700-temp-kivqld9qgdpj0ffaocc_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -8957,7 +9346,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796312061-temp-co691e0n4dkh1ehokln_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796312061-temp-co691e0n4dkh1ehokln_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -8968,7 +9362,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796308930-temp-i43kts63h41g3ofblok_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796308930-temp-i43kts63h41g3ofblok_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -9033,7 +9432,12 @@
       "categories": [
         "technology"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/827dec27-e3c1-4cd8-8f96-84dbcc75cfd0.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/827dec27-e3c1-4cd8-8f96-84dbcc75cfd0.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -9044,7 +9448,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/59c93505-83b9-4316-b465-28727f2f9b43.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/59c93505-83b9-4316-b465-28727f2f9b43.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -9055,7 +9464,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c2cdcfb8-0be9-40bf-8b51-3aaffab61ca5.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c2cdcfb8-0be9-40bf-8b51-3aaffab61ca5.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -9113,7 +9527,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/aa0652c1-8798-48b4-8654-0714e0abbee8.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/aa0652c1-8798-48b4-8654-0714e0abbee8.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -9133,7 +9552,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/70000d0d-36ed-496e-9932-450a02bc409f.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/70000d0d-36ed-496e-9932-450a02bc409f.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -9306,7 +9730,12 @@
         "man-city",
         "champions-league"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/akjnFOtRyuIFiWYSvtOmEkMW3jDqXYYOjg8Ckb_IrO0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDMvZmE1MzlmMmVlNDBjZTRmMTExODk2MzI5NTg0NDI4YmMzN2FkYmE0ZDVlYzQ5YTM4NWRhMmQyZjkxZWNkNWRiZQ.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/akjnFOtRyuIFiWYSvtOmEkMW3jDqXYYOjg8Ckb_IrO0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDMvZmE1MzlmMmVlNDBjZTRmMTExODk2MzI5NTg0NDI4YmMzN2FkYmE0ZDVlYzQ5YTM4NWRhMmQyZjkxZWNkNWRiZQ.webp",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -9355,7 +9784,12 @@
       "categories": [
         "nba"
       ],
-      "image": "https://nbanews.hu/wp-content/uploads/2026/11/wemby-1.webp"
+      "image": "https://nbanews.hu/wp-content/uploads/2026/11/wemby-1.webp",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "444.hu",
@@ -9366,7 +9800,12 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "444.hu",
@@ -9435,7 +9874,12 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2251447523-brsg-br-tlet-brsgi-tlet-igazsgszolgltats-igazs-865362.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2251447523-brsg-br-tlet-brsgi-tlet-igazsgszolgltats-igazs-865362.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9446,7 +9890,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-lg/o/l/a/olasz-zaszlo-359074.jpg"
+      "image": "https://pcdn.hu/articles/images-lg/o/l/a/olasz-zaszlo-359074.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9507,7 +9956,12 @@
         "technology",
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2249559336-1-akkumulatorgyar-napelem-gyar-ipari-ingatlan-ipar-napenergia-megujulo-874578.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2249559336-1-akkumulatorgyar-napelem-gyar-ipari-ingatlan-ipar-napenergia-megujulo-874578.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9518,7 +9972,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/r/a/d/radovan-jelasity-875144.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/r/a/d/radovan-jelasity-875144.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9529,7 +9988,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/n/c/h/nch-2060-danish-ship-triton-patrols-greenland-221534-875164.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/n/c/h/nch-2060-danish-ship-triton-patrols-greenland-221534-875164.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9542,7 +10006,12 @@
         "world-market",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1196086986-666619.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1196086986-666619.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9591,7 +10060,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/e/v/deviza-forint-valuta-euro-unios-forras-unios-tamogatas-keszpenz-775716.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/e/v/deviza-forint-valuta-euro-unios-forras-unios-tamogatas-keszpenz-775716.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9612,7 +10086,12 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/p/e/t/petrik-bela-875150.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/p/e/t/petrik-bela-875150.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9623,7 +10102,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2211325619-803286-kocsis-mate-fidesz-frakcio-kormanypart-politikus-kepviselo-poli-805390.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2211325619-803286-kocsis-mate-fidesz-frakcio-kormanypart-politikus-kepviselo-poli-805390.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -9769,7 +10253,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://cdn.origo.hu/2026/12/-XhQVFBjTMUoxmFVLBbSDoRYc7ESbFu4jeF6esq8aaM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy84ZDFhZmEwMjJiODlkZTZkNzkwODY4MjNhNTI4ZjAxYTdlMzM4OTcxZDU3MGU0NjhmYzk4YmEzMmI2YWQ5Yzk4.jpg"
+      "image": "https://cdn.origo.hu/2026/12/-XhQVFBjTMUoxmFVLBbSDoRYc7ESbFu4jeF6esq8aaM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy84ZDFhZmEwMjJiODlkZTZkNzkwODY4MjNhNTI4ZjAxYTdlMzM4OTcxZDU3MGU0NjhmYzk4YmEzMmI2YWQ5Yzk4.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
