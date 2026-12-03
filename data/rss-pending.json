@@ -408,7 +408,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_P%C3%A9nz%C3%BCgyminiszt%C3%A9rium_budav%C3%A1ri_%C3%A9p%C3%BClete_%282023%29_%28cropped%29.jpg/960px-A_P%C3%A9nz%C3%BCgyminiszt%C3%A9rium_budav%C3%A1ri_%C3%A9p%C3%BClete_%282023%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:A_P%C3%A9nz%C3%BCgyminiszt%C3%A9rium_budav%C3%A1ri_%C3%A9p%C3%BClete_(2023)_(cropped).jpg",
+        "author": "Carl Ha",
+        "credit": "Own work",
+        "title": "A Pénzügyminisztérium budavári épülete (2023) (cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "79789cb7ea076262"
+      }
     },
     {
       "source": "HVG",
@@ -7400,7 +7411,38 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "New Orleans Pelicans – Los Angeles Lakers élő",
+        "url": "https://nbanews.hu/new-orleans-pelicans-los-angeles-lakers-elo/",
+        "published": "Thu, 03 Dec 2026 00:30:00 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/new-orleans-pelicans-los-angeles-lakers-c7qxjnmo9os/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "76eca86ddb12788384422fb309a3add1a0b211c426b1b25a5ebac7d765642663",
+        "variants": {
+          "original": {
+            "body": "A New Orleans Pelicans és a Los Angeles Lakers mérkőzésén, amelyet a New Orleans-i Smoothie King Centerben rendeznek, az NBA-ben szereplő hazai csapat 92–84-re vezet a harmadik negyed közepén, miután a vendégek a felzárkózásért küzdenek, és Dončić már huszonkilenc pontnál jár. A mesterséges intelligencia segítségével, automatikusan frissülő élő szöveges közvetítés adatai szerint a legutolsó, 2026. december 3-án 03:48-kor rögzített frissítés idején Murphy büntetője állította be a nyolcpontos különbséget 3:09-cel a negyed vége előtt. A mérkőzés gyakorlati következménye, hogy a Pelicans folyamatos nyomás alatt tartja a Lakerst a mérkőzés ezen szakaszában."
+          },
+          "tolkien": {
+            "title": "A pelicansi csarnok vihara",
+            "body": "A sors könyvéből való krónika szerint a New Orleans Pelicans és a Los Angeles Lakers viadalán, amely a Smoothie King Center szentélyében esik meg, a hazai nép fiai 92–84 arányban vezetik a csatát a harmadik negyed derekán az NBA porondján. Dončić kardja már huszonkilenc dicső pontot számlál, míg a lángoló Lakers serege szívósan küzd a lemaradás eltörléséért ezen az automatikus igézetből táplálpkozó napon, melynek utolsó bélyegét 2026. december 3-án 03:48 órakor ütötték rá. A küzdelem ezen fázisában Murphy büntetője pecsételi meg a nyolcpontos rést 3:09 hátralévő idővel a harcmező homályában."
+          },
+          "reito": {
+            "title": "Kosarak cirkusza a delta vidéken",
+            "body": "A New Orleans Pelicans és a Los Angeles Lakers összecsapásán a Smoothie King Center parkettáján az NBA porondján a hazaiak 92–84-re vezetnek a harmadik negyed derekán, miközben Dončić már huszonkilenc pontnál tart, és a vendégek kétségbeesetten üldözik az eredményt. A mesterséges intelligencia által vezérelt élő krónika legfrissebb, 2026. december 3-án 03:48-kor rögzített állása szerint 3:09-cel a negyed vége előtt Murphy büntetője biztosítja a nyolcpontos fórulást. A harc sava-borsa az, hogy a Pelicans ezzel a lépéssel folyamatos tűz alatt tartja a Lakerst, miközben az óra könyörtelenül ketyeg."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
