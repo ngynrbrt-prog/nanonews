@@ -117,7 +117,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "bf8201059ae8c022"
+      }
     },
     {
       "source": "Telex",
@@ -177,7 +182,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -436,7 +446,82 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2b307dc4-9899-4bb4-bc78-1e2a812c32ff.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2b307dc4-9899-4bb4-bc78-1e2a812c32ff.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Algoritmusok a falon, avagy mikor indulhat meg a hajsza a magyar háztartások áramáért?",
+        "url": "https://hvg.hu/gazdasag/20261203_aram-energia-algoritmus-haztartas-szaldo-rezsi-akku-ai",
+        "published": "Thu, 03 Dec 2026 05:33:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2b307dc4-9899-4bb4-bc78-1e2a812c32ff.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/cimke/energiatarolas",
+          "https://hvg.hu/cimke/akkumulator",
+          "https://hvg.hu/cimke/napelem",
+          "https://www.precisionreports.co/market-reports/domestic-energy-storage-power-market-603452",
+          "https://www.giiresearch.com/report/imarc2032924-residential-energy-storage-system-market-size.html",
+          "https://hvg.hu/360/20260120_akku-bess-akkumulator-orban-kormany-energia-tarolas-halozat",
+          "https://www.solarwirtschaft.de/2026/10/22/batteriespeicher-zubau-in-deutschland-steigt-um-91-prozent/",
+          "https://extensio-projektentwicklung.de/en/battery-storage-as-a-catalyst-for-the-energy-transition-what-a-new-kfw-study-on-large-scale-storage-reveals/",
+          "https://www.ise.fraunhofer.de/de/presse-und-medien/presseinformationen/2022/fraunhofer-ise-kurzstudie-batteriegrossspeicher-an-ehemaligen-kraftwerksstandorten-sinnvoll.html",
+          "https://www.mordorintelligence.com/industry-reports/residential-battery-energy-storage-systems-market",
+          "https://optiononesolar.com/blog/nem-3",
+          "https://energy-optima.com/blog/residential-battery-attach-rate-40-percent-oct-2026.html",
+          "https://www.ess-news.com/2026/08/25/japans-battery-buyers-rank-savings-above-disaster-prep/",
+          "https://mybroadband.co.za/news/industrynews/636447-south-africans-still-lose-power-6-9-times-a-month-even-without-load-shedding.html",
+          "https://www.pveurope.eu/solar-storage/ukraines-blackouts-have-built-europes-fourth-largest-battery-market",
+          "https://huaweiblog.hu/uj-szintre-lep-az-otthoni-energiagazdalkodas-megerkezett-a-huawei-luterra-s2/",
+          "https://hvg.hu/gazdasag/20261130_energiahatekonysag-csaladihazak-kozoskoltseg-szigeteles-rezsicsokkentes-wekerle-plusz",
+          "https://hvg.hu/elet/20261203_hogyan-osszuk-be-a-karacsony-elotti-heteket",
+          "https://hvg.hu/tudomany/20261202_okos-haztartasi-gepek",
+          "https://hvg.hu/elet/20261202_tel-pihenes-visszavonulas-advent-karacsony-katherine-may-ut-a-telbe",
+          "https://pulzus.hvg.hu/pszichologia/20261202_z-generacio-karacsony-unnep-twixmas-ajandek-posztolas-csalad",
+          "https://hvg.hu/elet/20261203_karacsony-hal-ponty-csehorszag-allatvedok",
+          "https://hvg.hu/elet/20261202_last-christmas-ritmus-ujraelesztes-szivmasszazs",
+          "https://hvg.hu/360/20261203_kozos-kepviselo-levaltasa-jogai-tarsashazi-jog-vita",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg",
+          "https://hvg.hu/itthon/20261203_nyomozas-nav-kina-tularazott-kontenerkazan",
+          "https://hvg.hu/itthon/20261203_fejes-peter-costopulos-orestis-legfobb-ugyeszseg-sajtotajekoztato-ebx",
+          "https://hvg.hu/itthon/20261203_magyar-peter-vizsgalatot-inditott-az-allami-szamvevoszek-a-tavaszi-szel-miatt",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/kultura/20261203_feuer-yvette-lathataron-csoport-nagy-ervin-kulturalis-allamtitkar-tamogatasok-botrany",
+          "https://hvg.hu/gazdasag/20261203_magyar-labdarugo-szovetseg-allami-tamogatas-csokkenes-tao",
+          "https://hvg.hu/itthon/20261202_fellazad-biro-varga-zs-andras-baka-andras-kezdemenyezes-elmozditas",
+          "https://hvg.hu/itthon/20261203_borton-bvop-felulvizsgalat-vezetoszar-ebreszto",
+          "https://hvg.hu/cimke/lapszemle",
+          "https://hvg.hu/360/20261203_spiegel-visszateroben-van-a-demokracia",
+          "https://pulzus.hvg.hu/cimke/egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_szaunazas-longevity-hormezis-hosszu-elet-egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_hvg-gyogyszerek-rejtett-mellekhatasai-ai-kutatas-beszelgeteselemzes",
+          "https://hvg.hu/360/20261202_orszagepitesi-alap-magyar-peter-unios-tamogatas-vagyonvisszaszerzes-hitel-kamat",
+          "https://hvg.hu/360/20261202_itt-az-elso-repedes-a-liberalis-ertelmiseg-es-a-tisza-kozott",
+          "https://hvg.hu/szerzok/hamvay-peter",
+          "https://hvg.hu/gazdasag/20261203_aram-energia-algoritmus-haztartas-szaldo-rezsi-akku-ai",
+          "https://hvg.hu/360/20261202_nav-drog-dohany-penzkereso-kutya-kutyakikepzes-csempeszet",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "813f67c4dd14813139178b3f099de416d0b64366f920f47bd0092d4dd3188b20",
+        "variants": {
+          "original": {
+            "body": "A Huawei november közepén Mallorcán mutatta be új generációs, Luterra S2 nevű lakossági energiatároló rendszerét, amellyel a korábbi Luna S0 és S1 modelleket váltja. A moduláris, 5–20 kW teljesítményig skálázható berendezés az év végével jelenik meg az európai kereskedőknél, a Wattkrafttal kötött megállapodás értelmében pedig a szállítások 2027 első negyedévében indulnak. A hazai piacon az NVSolar Energia Kft. és a Wagner Solar képviselői szerint a lakossági felhasználók körében egyre nagyobb igény mutatkozik az olyan integrált, okos rendszerekre, amelyek a napelem mellett a hőszivattyút és az autótöltőt is közös vezérlés alatt tartják."
+          },
+          "tolkien": {
+            "title": "A villámok új kelyhei és a hazai tájak várakozása",
+            "body": "Ítéletidők csendjéből emelkedik ki a Huawei új nemzetsége, a Luterra S2 névre hallgató otthoni energiatár, mely Mallorcán mutatkozott be a világ urainak, leváltva a Luna S0 és S1 korábbi tornyait. A hűvös, ötfázisú erővel és szilícium-karbid pajzzsal vértezett, Lego-módra összeilleszthető kincsek 2027 első negyedévében indulnak útnak Hannover felől, hogy a Wattkraft és más céhek révén hódítsák meg a földrészeket. A magyar föld rögös mezőin e technológia még csak hajnali pirkadatként derengett, miközben a Wekerle Plusz elnevezésű, 2027 februárjában nyíló királyi ajándék és a Wagner Solar meg az NVSolar portái által kovácsolt rendszerek várják, hogy a napfény erejét örökre megzabolázzák."
+          },
+          "reito": {
+            "title": "A Mallorcán leporolt akkumulátorcsoda és a magyar dugók",
+            "body": "A Huawei a napfényes Mallorcán rántotta le a leplet a Luterra S2 nevű, Lego-stílusú energiatárolójáról, amely a Luna S0 és S1 modellek nyugdíjazásával három perc alatt telepíthetővé teszi a villámokat. A német Wattkraft pedig nem aprózta el a dolgot, gyárilag rögtön 100 ezer darabot rendelt ebből a prémium csodából a 2027 első negyedévében induló rohamra. Közben odahaza a magyar ugaron az NVSolar és a Wagner Solar szakemberei nézik ámulva a hőszivattyúkkal és autótöltőkkel összeházasított rendszereket, miközben mindenki a kormány 2027 februárjára ígért Wekerle Plusz csomagjára les, mint majom a tabellára."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -1093,7 +1178,96 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/e/v/deviza-forint-valuta-euro-unios-forras-unios-tamogatas-keszpenz-775716.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/e/v/deviza-forint-valuta-euro-unios-forras-unios-tamogatas-keszpenz-775716.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "21 havi csúcsra lőtt ki a dollár, sorsdöntő lépés határozhatja meg a forint sorsát",
+        "url": "https://www.portfolio.hu/deviza/20261203/21-havi-csucsra-lott-ki-a-dollar-sorsdonto-lepes-hatarozhatja-meg-a-forint-sorsat-880940",
+        "published": "Thu, 03 Dec 2026 09:51:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/e/v/deviza-forint-valuta-euro-unios-forras-unios-tamogatas-keszpenz-775716.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/percrol-percre/880940/gyengul-a-forint-1069330",
+          "https://www.portfolio.hu/arfolyam/EURHUF/EUR/HUF",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/miert-velunk",
+          "https://www.portfolio.hu/arfolyam/USDHUF/USD/HUF",
+          "https://www.portfolio.hu/percrol-percre/880940/21-havi-csucsra-lott-ki-a-dollar-sorsdonto-lepes-hatarozhatja-meg-a-forint-sorsat-1069328",
+          "https://www.portfolio.hu/gazdasag/20261201/kirobbano-formaban-az-amerikai-feldolgozoipar-880550",
+          "https://www.portfolio.hu/arfolyam/EURUSD/EUR/USD",
+          "https://www.portfolio.hu/arfolyam/USDJPY/USD/JPY",
+          "https://www.portfolio.hu/arfolyam/CHFUSD/CHF/USD",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/beszerzésimenedzser-index",
+          "https://www.portfolio.hu/cimke/kamatemelés",
+          "https://www.portfolio.hu/cimke/devizapiac",
+          "https://www.portfolio.hu/cimke/devizaárfolyam",
+          "https://www.portfolio.hu/cimke/japán jen",
+          "https://www.portfolio.hu/cimke/pénzváltás",
+          "https://www.portfolio.hu/cimke/dollárindex",
+          "https://www.portfolio.hu/cimke/scott bessent",
+          "https://www.portfolio.hu/cimke/forint",
+          "https://www.portfolio.hu/cimke/forintárfolyam",
+          "https://www.portfolio.hu/global/20261203/kuszobon-a-csillagok-haboruja-elkezdtek-felfegyverezni-a-vilagurt-a-szuperhatalmak-880958",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261203/a-bmw-tol-az-airbusig-osszefognak-az-europai-nagyvallalatok-felvennek-a-versenyt-amerikaval-es-kinaval-880962",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261203/ezt-mar-szeretjuk-evi-30-szazalekot-is-hozhatott-az-egyik-legegyszerubb-magyar-befektetes-880766",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261203/ujrainditja-a-nyomozast-a-legfobb-ugyesz-az-orban-viktor-vejehez-kotheto-ugyben-880956",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261203/meghalt-glatz-ferenc-880954",
+          "https://www.portfolio.hu/befektetes/20261203/ujabb-utest-kapott-a-bitcoin-egyre-nagyobb-a-felelem-a-kriptopiacon-880950",
+          "https://www.portfolio.hu/uzlet/20261203/itt-a-bejelentes-igy-alakul-a-benzin-es-a-dizel-ara-880942",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/global/20261203/egyre-sulyosabb-a-helyzet-hormuznal-folyamatosan-lovi-egymast-iran-es-amerika-15-hajot-ert-tamadas-880946",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/gazdasag/20261203/bemondtak-meddig-erosodhet-a-forint-es-mikor-jon-a-dragulas-880990",
+          "https://www.portfolio.hu/gazdasag/20261203/tisza-kormany-asz-vizsgalat-indult-a-tisza-ellen-az-ugyeszseg-nyomoz-tiborcz-istvan-ugyeben-880948",
+          "https://www.portfolio.hu/gazdasag/20261203/elkaszalta-a-tisza-torvenymodositasat-az-alkotmanybirosag-880992",
+          "https://www.portfolio.hu/uzlet/20261203/javul-a-hangulat-a-tozsdeken-de-mar-gyulekeznek-a-viharfelhok-880928",
+          "https://www.portfolio.hu/bank/20261203/leptek-a-hatosagok-a-tortenelmi-lepteku-tamadasok-utan-veszhelyzeti-tervek-kidolgozasat-kerik-a-bankoktol-880980",
+          "https://www.portfolio.hu/befektetes/20261203/rendkivuli-figyelmeztetest-adtak-ki-a-technologiai-gigacegek-nagy-baj-johet-az-interneten-880988",
+          "https://www.portfolio.hu/global/20261203/minden-vadat-tagad-a-korrupcios-botranyba-keveredett-bukott-europai-vezeto-880972",
+          "https://www.portfolio.hu/gazdasag/20261203/hivatalos-vizsgalatot-inditott-az-asz-a-tiszarol-keszult-dokumentumfilm-miatt-eros-uzenetet-kuldott-magyar-peter-880982",
+          "https://www.portfolio.hu/gazdasag/20261203/sokan-nem-is-tudnak-rola-komoly-osszegeket-bukhatnak-a-magyar-cegek-az-ejszaka-kozepen-879020",
+          "https://www.portfolio.hu/gazdasag/20261203/a-tiszaban-egyszer-magyar-peter-egyedul-ment-szembe-a-frakciojaval-minden-otodik-szavazasnal-megosztott-a-fidesz-880542",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261203/oveket-becsatolni-most-jon-a-mikulas-rali-880488",
+          "https://www.portfolio.hu/podcast/20261202/ezt-erdemes-megtanulni-warren-buffet-tol-minden-idok-legnagyobb-befektetojetol-880808",
+          "https://www.portfolio.hu/podcast/20261202/van-egy-agazata-a-turizmusnak-amiben-magyarorszag-nagyhatalom-lehetne-877456",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9e520cecb04c4a4b71bce5ccb298658e82024f5f7f10ba9da964fa6d42a6a78d",
+        "variants": {
+          "original": {
+            "body": "A dollár árfolyama 341,09 forintra emelkedett a nemzetközi devizapiacon, miután a főbb devizákkal szembeni indexe csütörtök hajnalban 105,09 pontig kúszva 21 havi csúcsot ért el. Ezzel párhuzamosan az euró 368,69 forinton, míg a svájci frank 0,8522 frankos dollárjegyzéssel húszhavi mélypontra süllyedt a dollárral szemben. A dollár erősödését és a forint árfolyamának alakulását a makacs amerikai infláció, a gazdaság lendülete, a Fed jövő hétre várt legalább 25 bázispontos kamatemelése, valamint a részvénypiaci bizonytalanság okozta. A devizapiaci mozgások során az euró 1,0812 dollárig gyengült (ez 2025 áprilisa óta a legalacsonyabb szint), a jen pedig 160,90-es árfolyamon forgott egy esetleges devizapiaci beavatkozás kilátása mellett, miközben Katayama Szacuki japán pénzügyminiszter és Scott Bessent amerikai kollégája magyar idő szerint délután három óra körül egyeztetett."
+          },
+          "tolkien": {
+            "title": "A zöldövezetű papírok trónusán: 21 havi csúcsra hágott a dollár",
+            "body": "A csillagok szerencsétlen járása és a makacs tengerentúli infláció tüze nyomán a dollár hatalmas birodalmi ereje 105,09 pontig szökött, elhozva a húsz- és huszonegy havi mélységekbe taszított frank és euró sötét óráját. Az európai fizetőeszköz eközben 368,69 forintos rögön pihent meg, míg a dollár árfolyama 341,09 forintra hágott a magyar devizát is érintő északi szelekben. A hatalmasok csarnokában a piac már bizonyossággal várja a Fed jövő heti, legkevesebb 25 bázispontos kamatemelését, miközben a biztonságra áhítozó vándorok serege a dollár pajzsa mögé menekül a részvénypiacok viharai elől. Miközben az óceán túlpartján a jen is megacélozódott a napfény birodalmának védelmében, Katayama Szacuki és Scott Bessent urak délután három óra tájban összehozzák hatalmas tanácskozásukat a devizapiac viharos tengerén."
+          },
+          "reito": {
+            "title": "Zöldhasú szárnyalás: huszonegy hónapos csúcson a dollár",
+            "body": "A dollár úgy lőtt ki a nemzetközi porondon, mint a rakéta, és 105,09 pontos indexével pezsgőt bonthatott a 21 havi csúcsán, miközben a frank csendesen huszadvonalbeli mélypontra süllyedt. Hazaúton a magyar fronton sem unatkoztak: az euró 368,69 forinton tanyázott, a dollár pedig 341,09 forintos cetlivel vigyorgott a kereskedőkre. A Wall Streeten már tényként kezelik, hogy a Fed jövő héten legalább 25 bázispontos kamatemeléssel borítja majd a bilit, miután a makacs amerikai infláció és a gazdasági lendület ezt diktálja. A brókerek a biztonság kedvéért a dollár szoknyája mögé bújtak a részvénypiaci káosz elől, miközben Japánban a jen is visszatért 160,90-re, és Katayama Szacuki meg Scott Bessent délután három órakor pontban összeül, hogy megbeszéljék a békét vagy a háborút."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1191,7 +1365,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1202,7 +1381,121 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1196086986-666619.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1196086986-666619.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Javul a hangulat a tőzsdéken, de már gyülekeznek a viharfelhők",
+        "url": "https://www.portfolio.hu/uzlet/20261203/javul-a-hangulat-a-tozsdeken-de-mar-gyulekeznek-a-viharfelhok-880928",
+        "published": "Thu, 03 Dec 2026 10:16:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1196086986-666619.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/percrol-percre/880928/kis-pluszok-europaban-1069338",
+          "https://www.portfolio.hu/arfolyam/BGER40/baha germany 40",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/tanacsado-kozpont",
+          "https://www.portfolio.hu/befektetes/20261203/rendkivuli-figyelmeztetest-adtak-ki-a-technologiai-gigacegek-nagy-baj-johet-az-interneten-880988",
+          "https://www.portfolio.hu/percrol-percre/880928/felfele-kapaszkodik-a-magyar-piac-1069322",
+          "https://www.portfolio.hu/befektetes/20261203/a-bmw-tol-az-airbusig-osszefognak-az-europai-nagyvallalatok-felvennek-a-versenyt-amerikaval-es-kinaval-880962",
+          "https://www.portfolio.hu/befektetes/20261203/ujabb-utest-kapott-a-bitcoin-egyre-nagyobb-a-felelem-a-kriptopiacon-880950",
+          "https://www.portfolio.hu/befektetes/20261203/ujabb-nagy-emelkedesre-szamit-az-amerikai-tozsden-a-citigroup-880938",
+          "https://www.portfolio.hu/befektetes/20261203/kiszallt-az-agrolooppal-kotott-megallapodasbol-az-ubm-880936",
+          "https://www.portfolio.hu/befektetes/20261203/harom-evtized-utan-uj-gyarat-nyitott-a-hyundai-del-koreaan-880934",
+          "https://www.portfolio.hu/befektetes/20261203/elarasztottak-a-linkedint-a-mesterseges-intelligenciaval-irt-bejegyzesek-egyre-tobb-felhasznalonak-van-elege-880932",
+          "https://www.portfolio.hu/percrol-percre/880928/vegyes-mozgasok-a-tozsdeken-1069296",
+          "https://www.portfolio.hu/uzlet/20180528/olaszorszag-aggasztja-a-befektetoket-286930",
+          "https://www.portfolio.hu/podcast/20261202/van-egy-agazata-a-turizmusnak-amiben-magyarorszag-nagyhatalom-lehetne-877456",
+          "https://www.portfolio.hu/befektetes/20261123/black-friday-a-tozsdeken-reg-voltak-ilyen-olcsok-a-reszvenyek-878464",
+          "https://www.portfolio.hu/befektetes/20261202/hiaba-a-jo-gyorsjelentes-beszakadt-az-amerikai-szoftverorias-reszvenye-880904",
+          "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/tőzsde",
+          "https://www.portfolio.hu/cimke/hang seng",
+          "https://www.portfolio.hu/cimke/CSI 300",
+          "https://www.portfolio.hu/cimke/FTSE MIB",
+          "https://www.portfolio.hu/cimke/IBEX",
+          "https://www.portfolio.hu/cimke/PX",
+          "https://www.portfolio.hu/cimke/10 éves német állampapírhozam",
+          "https://www.portfolio.hu/cimke/10 éves magyar állampapírhozam",
+          "https://www.portfolio.hu/cimke/mol",
+          "https://www.portfolio.hu/cimke/otp",
+          "https://www.portfolio.hu/cimke/richter",
+          "https://www.portfolio.hu/cimke/euró",
+          "https://www.portfolio.hu/cimke/font",
+          "https://www.portfolio.hu/cimke/dollár",
+          "https://www.portfolio.hu/cimke/arany",
+          "https://www.portfolio.hu/cimke/brent",
+          "https://www.portfolio.hu/cimke/wti",
+          "https://www.portfolio.hu/cimke/Nikkei",
+          "https://www.portfolio.hu/cimke/Nasdaq",
+          "https://www.portfolio.hu/cimke/BUX",
+          "https://www.portfolio.hu/cimke/magyar telekom",
+          "https://www.portfolio.hu/cimke/bitcoin",
+          "https://www.portfolio.hu/cimke/dow jones",
+          "https://www.portfolio.hu/cimke/s&p 500",
+          "https://www.portfolio.hu/cimke/eurusd",
+          "https://www.portfolio.hu/cimke/dax",
+          "https://www.portfolio.hu/cimke/ftse",
+          "https://www.portfolio.hu/cimke/cac",
+          "https://www.portfolio.hu/cimke/gbpusd",
+          "https://www.portfolio.hu/cimke/usdjpy",
+          "https://www.portfolio.hu/cimke/atx",
+          "https://www.portfolio.hu/global/20261203/kuszobon-a-csillagok-haboruja-elkezdtek-felfegyverezni-a-vilagurt-a-szuperhatalmak-880958",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261203/ezt-mar-szeretjuk-evi-30-szazalekot-is-hozhatott-az-egyik-legegyszerubb-magyar-befektetes-880766",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261203/ujrainditja-a-nyomozast-a-legfobb-ugyesz-az-orban-viktor-vejehez-kotheto-ugyben-880956",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261203/meghalt-glatz-ferenc-880954",
+          "https://www.portfolio.hu/uzlet/20261203/itt-a-bejelentes-igy-alakul-a-benzin-es-a-dizel-ara-880942",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/global/20261203/egyre-sulyosabb-a-helyzet-hormuznal-folyamatosan-lovi-egymast-iran-es-amerika-15-hajot-ert-tamadas-880946",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/gazdasag/20261203/bemondtak-meddig-erosodhet-a-forint-es-mikor-jon-a-dragulas-880990",
+          "https://www.portfolio.hu/gazdasag/20261203/tisza-kormany-asz-vizsgalat-indult-a-tisza-ellen-az-ugyeszseg-nyomoz-tiborcz-istvan-ugyeben-880948",
+          "https://www.portfolio.hu/gazdasag/20261203/elkaszalta-a-tisza-torvenymodositasat-az-alkotmanybirosag-880992",
+          "https://www.portfolio.hu/uzlet/20261203/javul-a-hangulat-a-tozsdeken-de-mar-gyulekeznek-a-viharfelhok-880928",
+          "https://www.portfolio.hu/bank/20261203/leptek-a-hatosagok-a-tortenelmi-lepteku-tamadasok-utan-veszhelyzeti-tervek-kidolgozasat-kerik-a-bankoktol-880980",
+          "https://www.portfolio.hu/global/20261203/minden-vadat-tagad-a-korrupcios-botranyba-keveredett-bukott-europai-vezeto-880972",
+          "https://www.portfolio.hu/gazdasag/20261203/hivatalos-vizsgalatot-inditott-az-asz-a-tiszarol-keszult-dokumentumfilm-miatt-eros-uzenetet-kuldott-magyar-peter-880982",
+          "https://www.portfolio.hu/gazdasag/20261203/sokan-nem-is-tudnak-rola-komoly-osszegeket-bukhatnak-a-magyar-cegek-az-ejszaka-kozepen-879020",
+          "https://www.portfolio.hu/gazdasag/20261203/a-tiszaban-egyszer-magyar-peter-egyedul-ment-szembe-a-frakciojaval-minden-otodik-szavazasnal-megosztott-a-fidesz-880542",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261203/oveket-becsatolni-most-jon-a-mikulas-rali-880488",
+          "https://www.portfolio.hu/podcast/20261202/ezt-erdemes-megtanulni-warren-buffet-tol-minden-idok-legnagyobb-befektetojetol-880808",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "26907d184cfdffe153b78dcbae960e5afe6dd4822da77a7e12449101b4817515",
+        "variants": {
+          "original": {
+            "body": "Mérsékelt emelkedés tapasztalható a vezető nyugat-európai tőzsdéken, ahol a gépgyártók és az energiacégek részvényei teljesítenek jól, míg a hazai BUX index 0,7 százalék pluszba lendült a nyitás után. A növekedési kilátásokat az amerikai jegybank várható kamatcsökkentései is támogathatják az év második felében. Ezzel párhuzamosan több amerikai technológiai cég, köztük az OpenAI, az Anthropic, a Google, a Microsoft és az Apple közös figyelmeztetést adott ki a kvantumszámítógépekkel szemben ellenálló titkosítási eljárásokra való mielőbbi áttérésről. A részvénypiaci folyamatok mellett az UBM Feed felmondta az Agroloop Hungaryvel kötött szerződését, a Hyundai pedig kétmilliárd dolláros beruházással új gyárat nyitott Dél-Koreában."
+          },
+          "tolkien": {
+            "title": "A Kvantum Árnyéka és a Nyugati Piacok Ébredése",
+            "body": "Ím, a nyugati tartományok grémiumaiban mérsékelt lánggal ég a kereskedés tüze, míg a gépkovácsok és az energia uraik ércpénzei büszkén fénylenek. Ám a horizont alól sötét fellegek gomolyognak fel: az OpenAI, az Anthropic, a Google, a Microsoft és az Apple tornyainak urai rendkívüli üzenetet menesztettek, sürgetve a népeket a kvantumok viharainak is ellenálló, titkos rúnák védelmének felöltésére. E baljós idők szelében a kripták kincsei, a bitcoin birodalmának érméi mély zuhanásba kezdtek az 57 ezer dolláros határ alá, miközben a déli tájakon a Hyundai vezérei kétmilliárd aranydolláron emeltek új fémgyárat a nehézségek árnyékában. A krónikák szerint e napokban dől el, mely birodalmak bírják ki a jövő fagyos viharait."
+          },
+          "reito": {
+            "title": "Kvantummal bélelt pánik a tőzsdék cirkuszában",
+            "body": "Míg a nyugat-európai tőzsdén a gépgyártók és az energiacégek osztják a pofonokat a szerény, 0,1-0,2 százalékos pluszban, addig az amerikai technológiai óriások – név szerint az OpenAI, az Anthropic, a Google, a Microsoft és az Apple – hirtelen nagyon megijedtek a jövőtől, és azonnali kvantum-biztos titkosítást követelnek mindenkitől. A kriptopiacon eközben olyan nagytakarítás ment végbe, hogy a bitcoin 57 ezer dollár alá zakatolt, mintha valaki elfelejtette volna befújni a fékeket. Dél-Koreában a Hyundai sem bízta a véletlenre, és kétmilliárd dollárért nyomott egy új autós gyárat a tájba, dacára annak, hogy a piaci szélirány épp szembe fúj."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1594,7 +1887,101 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2269824003-874866.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2269824003-874866.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "NATO-tagállam partjainál akciózhatott Ukrajna, visszakaphatja a sztárfegyvert Kijev - Háborús híreink csütörtökön",
+        "url": "https://www.portfolio.hu/global/20261203/nato-tagallam-partjainal-akciozhatott-ukrajna-visszakaphatja-a-sztarfegyvert-kijev-haborus-hireink-csutortokon-880922",
+        "published": "Thu, 03 Dec 2026 09:44:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2269824003-874866.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/percrol-percre/880922/beerettek-a-berlini-orosz-nagykovetet-1069342",
+          "https://www.portfolio.hu/percrol-percre/880922/jelentett-az-ukran-legvedelem-1069324",
+          "https://www.portfolio.hu/percrol-percre/880922/jonnek-az-elso-jelentesek-ukrajnabol-1069318",
+          "https://www.portfolio.hu/percrol-percre/880922/orosz-szal-miatt-utasitottak-ki-diplomatakat-koszovobol-1069310",
+          "https://www.portfolio.hu/global/20261203/megszolalt-washington-eros-embere-semmi-baj-nincs-azzal-ha-a-nato-lelovi-az-orosz-fegyvereket-880926",
+          "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/",
+          "https://www.portfolio.hu/global/20261203/oroszorszag-sulyos-vaddal-allt-elo-egy-balkani-allam-teruleterol-indithattak-drontamadast-880924",
+          "https://kyivindependent.com/russia-claims-ukraine-attacked-ships-from-albanian-ports-summons-ambassadors/",
+          "https://www.portfolio.hu/percrol-percre/880922/rekordkozeli-dron-leloveserol-szamolt-be-moszkva-1069292",
+          "https://www.portfolio.hu/percrol-percre/880922/orizetbe-vettek-az-orosz-allami-televizio-tudositojat-az-egyesult-allamokban-1069290",
+          "https://www.portfolio.hu/percrol-percre/880922/nato-tagallam-partjainal-akciozhatott-ukrajna-visszakaphatja-a-sztarfegyvert-kijev-haborus-hireink-csutortokon-1069288",
+          "https://www.portfolio.hu/global/20261202/gripeneket-kap-ukrajna-kezdodik-druzskivka-ostroma-hireink-az-orosz-ukran-haborurol-szerdan-880628",
+          "https://www.portfolio.hu/global/20261202/elarulta-rubio-egyetlen-aprosag-kell-mar-csak-ahhoz-hogy-ukrajna-hasznalhassa-a-hon-ahitott-katonai-eszkozt-880898",
+          "https://www.portfolio.hu/global/20261202/kiderult-mi-tortenne-az-europa-elleni-orosz-invazio-elso-72-orajaban-a-nato-meg-sulyos-aldozatok-aran-sem-tudna-megvedeni-a-balti-orszagot-880874",
+          "https://www.portfolio.hu/global/20261202/teljesen-kipucolta-a-raktarait-az-europai-unio-az-egesz-vilagon-kilincsel-csak-hogy-kapjon-nehany-darab-raketat-880868",
+          "https://www.portfolio.hu/cimke/oroszország",
+          "https://www.portfolio.hu/cimke/lengyelország",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/líbia",
+          "https://www.portfolio.hu/cimke/albánia",
+          "https://www.portfolio.hu/cimke/dróntámadás",
+          "https://www.portfolio.hu/cimke/marco rubio",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/cimke/kramatorszk",
+          "https://www.portfolio.hu/cimke/zaporizzsja",
+          "https://www.portfolio.hu/global/20261203/kuszobon-a-csillagok-haboruja-elkezdtek-felfegyverezni-a-vilagurt-a-szuperhatalmak-880958",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261203/a-bmw-tol-az-airbusig-osszefognak-az-europai-nagyvallalatok-felvennek-a-versenyt-amerikaval-es-kinaval-880962",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261203/ezt-mar-szeretjuk-evi-30-szazalekot-is-hozhatott-az-egyik-legegyszerubb-magyar-befektetes-880766",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261203/ujrainditja-a-nyomozast-a-legfobb-ugyesz-az-orban-viktor-vejehez-kotheto-ugyben-880956",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261203/meghalt-glatz-ferenc-880954",
+          "https://www.portfolio.hu/befektetes/20261203/ujabb-utest-kapott-a-bitcoin-egyre-nagyobb-a-felelem-a-kriptopiacon-880950",
+          "https://www.portfolio.hu/uzlet/20261203/itt-a-bejelentes-igy-alakul-a-benzin-es-a-dizel-ara-880942",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/global/20261203/egyre-sulyosabb-a-helyzet-hormuznal-folyamatosan-lovi-egymast-iran-es-amerika-15-hajot-ert-tamadas-880946",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/gazdasag/20261203/bemondtak-meddig-erosodhet-a-forint-es-mikor-jon-a-dragulas-880990",
+          "https://www.portfolio.hu/gazdasag/20261203/tisza-kormany-asz-vizsgalat-indult-a-tisza-ellen-az-ugyeszseg-nyomoz-tiborcz-istvan-ugyeben-880948",
+          "https://www.portfolio.hu/gazdasag/20261203/elkaszalta-a-tisza-torvenymodositasat-az-alkotmanybirosag-880992",
+          "https://www.portfolio.hu/uzlet/20261203/javul-a-hangulat-a-tozsdeken-de-mar-gyulekeznek-a-viharfelhok-880928",
+          "https://www.portfolio.hu/bank/20261203/leptek-a-hatosagok-a-tortenelmi-lepteku-tamadasok-utan-veszhelyzeti-tervek-kidolgozasat-kerik-a-bankoktol-880980",
+          "https://www.portfolio.hu/befektetes/20261203/rendkivuli-figyelmeztetest-adtak-ki-a-technologiai-gigacegek-nagy-baj-johet-az-interneten-880988",
+          "https://www.portfolio.hu/global/20261203/minden-vadat-tagad-a-korrupcios-botranyba-keveredett-bukott-europai-vezeto-880972",
+          "https://www.portfolio.hu/gazdasag/20261203/hivatalos-vizsgalatot-inditott-az-asz-a-tiszarol-keszult-dokumentumfilm-miatt-eros-uzenetet-kuldott-magyar-peter-880982",
+          "https://www.portfolio.hu/gazdasag/20261203/sokan-nem-is-tudnak-rola-komoly-osszegeket-bukhatnak-a-magyar-cegek-az-ejszaka-kozepen-879020",
+          "https://www.portfolio.hu/gazdasag/20261203/a-tiszaban-egyszer-magyar-peter-egyedul-ment-szembe-a-frakciojaval-minden-otodik-szavazasnal-megosztott-a-fidesz-880542",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261203/oveket-becsatolni-most-jon-a-mikulas-rali-880488",
+          "https://www.portfolio.hu/podcast/20261202/ezt-erdemes-megtanulni-warren-buffet-tol-minden-idok-legnagyobb-befektetojetol-880808",
+          "https://www.portfolio.hu/podcast/20261202/van-egy-agazata-a-turizmusnak-amiben-magyarorszag-nagyhatalom-lehetne-877456"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "2c684f80cd00474fdee53b0f35aee5d5762ff3ce1a214ca2f211c61face8cf6e",
+        "variants": {
+          "original": {
+            "body": "A német külügyminisztérium bekérette a berlini orosz nagykövetet, Szergej Necsajevet, mert dróntámadás ért egy kijevi épületet, miközben Marco Rubio amerikai külügyminiszter nyitottnak mutatkozott a lengyel javaslatra, hogy a NATO már Ukrajna felett megsemmisítse a szövetség légterébe tartó orosz rakétákat és drónokat. A diplomáciai feszültségek részeként Moszkva bekérette az albán és a líbiai nagykövetet is egy november végi földközi-tengeri támadás miatt, emellett Koszovó nemkívánatos személlyé nyilvánított három külföldi tisztviselőt, az USA-ban pedig őrizetbe vették Mihail Akincsenkót, az orosz Pervij Kanal tudósítóját. A külpolitikát és a nemzetközi biztonságot érintő fejlemények a Külföld rovat híreiként kaptak helyet. A gyakorlatban ezek a lépések és javaslatok közvetlen diplomáciai konfliktusokhoz, kiutasításokhoz és a légvédelmi együttműködési stratégiák átalakulásához vezetnek."
+          },
+          "tolkien": {
+            "title": "A sötét égbolt haragja és a száműzött követek sorsa",
+            "body": "Íme a Külföld rovat krónikája: drónok tüzes serege csapott le a kijevi német követség ódon falaira, míg északon Varsó bátor hadműveletet sürgetett, hogy a NATO védelmező pajzsmandátuma már az ellenséges határokon túl, az ukrán égbolton megsemmisítse a zuhanó rúnákat. Délen, a Földközi-tenger habjai felett elsüllyedt egy hajó, és e viharos esemény miatt Moszkva trónusára idézte Albánia és Líbia követeit. Ugyanebben az órában Koszovó bástságaiból 48 órán belül kiűztek három idegent, Washington kőművesei pedig rabságba vetették a Pervij Kanal hírvivőjét. E döntések nyomán a birodalmak közötti feszültség fémjelezte utak végleg elvávódnak, és új viharok árnyéka borul a bizonytalan határokra."
+          },
+          "reito": {
+            "title": "Diplomáciai pofonok és zuhanó drónok vására",
+            "body": "A Külföld rovat hírfolyamában Berlin hirtelen bekérette az orosz nagykövetet, miután egy szárnyas szerkezet kicsit átalakította a kijevi nagykövetség homlokzatát, Marco Rubio pedig megvillantotta a kedvét a lengyel ötletre, hogy a NATO-nak talán Ukrajna felett kéne vadásznia a közeledő rakétákra. Koszovóban sem unatkoztak: három nemkívánatos diplomatának nyomban csomagolniuk kellett, és 48 órájuk maradt a távozásra, míg Washingtonban letartóztatták az orosz Pervij Kanal stábjának tudósítóját. Moszkva sem maradt adós, hiszen az albán és a líbiai nagykövetet is berendelték egy tengeri affér miatt, ahol egy orosz hadihajó búcsúzott el a felszíntől. Ennek eredményeként a nagykövetek most sorra koptatják a külügyminisztériumok szőnyegeit, miközben a légvédelem és a hírszerzés ügynökei kétszer is meggondolják, merre kávézzanak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1905,7 +2292,12 @@
       "categories": [
         "environment"
       ],
-      "image": "https://assets.telex.hu/images/20261201/1796138876-temp-p52rl1gtjqv16pogbjn_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261201/1796138876-temp-p52rl1gtjqv16pogbjn_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -1925,7 +2317,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261202/1796222574-temp-frffu90unn5g5pehnkm_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261202/1796222574-temp-frffu90unn5g5pehnkm_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Az Orbán-kormány nem nyilvános kormányhatározatokkal adott tízmilliárdokat városligeti építkezésekre",
+        "url": "https://telex.hu/belfold/2026/12/03/varosliget-zrt-varosligeti-epitkezesek-muzeumok-orban-kormany-liget-projekt",
+        "published": "Thu, 03 Dec 2026 10:43:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261202/1796222574-temp-frffu90unn5g5pehnkm_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/weiler-vilmos",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "cbed9328bda00c706c3f5b544cbfa20428d9973a250bab4dd19cdb5429cf5a0c",
+        "variants": {
+          "original": {
+            "body": "Az Orbán-kormány 2019 augusztusában egy nem nyilvános kormányhatározatban 65 milliárd forintot, majd 2021 decemberében további 32,2 milliárd forintot biztosított a budapesti Városligetben zajló építkezésekre és előkészületekre. Ezekkel a titkos döntésekkel részben az Új Nemzeti Galériát, a Fővárosi Városligeti Színházat és a Magyar Innováció Házát készítették elő, amelyek megvalósítására a 2026-os választás után bejelentett új kormányzati döntés értelmében végül nem kerül sor. A forrásokból 62,86 milliárd forintot Bártfai-Mager Andrea nemzeti vagyon kezeléséért felelős miniszter, 2,2 milliárd forintot pedig az Emberi Erőforrások Minisztériuma kapott a 2021-es költségvetés terhére, míg a 2022-es forrást később, 2022 márciusában 17,6 milliárd forintra csökkentették. A fővárosi belföldi helyszíneken a tervek szerint lebontják az építési kordonokat, parkosítják a helyüket, zöldfelületeket hoznak létre a Hősök terén, és korlátozzák a Kós Károly sétány autóforgalmát."
+          },
+          "tolkien": {
+            "title": "A Liget Titkos Kamrái és a Kőbe Vésetlen Paloták Krónikája",
+            "body": "Az Orbán-kormány rémúltbeli, rejtett akaratából, a nyilvánosság szeme elől elzárt határozatok pecsétje alatt áradtak ki a milliárdok a főváros szívébe: 2019 augusztusában 65 milliárd, majd 2021 telén további 32,2 milliárd ezüstpénz áramlott a Városliget földjére. E titkos kincsekből épültek volna fel a dicső csarnokok – az Új Nemzeti Galéria, a Fővárosi Városligeti Színház és a Magyar Innováció Háza –, ám a sors kerekei és az idő múlása más ösvényt szabott. A hatalom végül megrostálta a javakat, s a 2022-es esztendő tavaszán 17,6 milliárdraapasztotta a szántóföldekre szánt adományt, míg végül a 2026-os új hajnal elhozta a végső parancsot: a tornyok helyén csupán fák zöldülnek, a kordonok leomlanak, és zöld mező borítja a Hősök terének kövezetét."
+          },
+          "reito": {
+            "title": "Hogyan tűntek el milliárdok a Liget árnyékában, és mi maradt helyettük?",
+            "body": "Az Orbán-kormány 2019 augusztusában egy szigorúan titkos kormányhatározattal rögtön 65 milliárd forintot gurított át a budapesti Városliget építkezési gödrébe, majd 2021 decemberében még rátesznek egy lapáttttal 32,2 milliárdnyi közpénzzel a 2022-es költségvetésből. Ebből a pénzesőből akarták tető alá hozni az Új Nemzeti Galériát, a Fővárosi Városligeti Színházat meg a Magyar Innováció Házát, csakhogy a pénz útján hamar homokszem akadt a gépezetbe: 2022 márciusában ezt a 32,2 milliárdot óriási ívben lefelezték, és 17,6 milliárdra csökkentették. A belföldi nagyüzem végül ott tart, hogy a 2026-os választások utáni új kormány bejelentette: galéria, színház és innováció helyett inkább lebontják a kordonokat, parkosítják a helyüket, zöldítik a Hősök terét, és lefékezik a Kós Károly sétány autósait."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1946,7 +2369,39 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796288937-temp-k8tibifaid8sfcpohjj_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796288937-temp-k8tibifaid8sfcpohjj_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Elbukott a lex MBH–4iG az Alkotmánybíróságon, újra a parlament elé kerül a törvény",
+        "url": "https://telex.hu/belfold/2026/12/03/alkotmanybirosag-kozpenz-kontroll-normakontroll-torveny-baka-andras",
+        "published": "Thu, 03 Dec 2026 10:19:32 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261203/1796288937-temp-k8tibifaid8sfcpohjj_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/kovacs-pal",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0a3deac6870502fe7824d47dd7569fc0e73bf881db7f83dabd8c38fca2a7782c",
+        "variants": {
+          "original": {
+            "body": "Az Alkotmánybíróság helyt adott Baka András köztársasági elnök normakontrolljának, és Alaptörvény-ellenesnek minősítette a lex MBH–4iG néven ismert, az állami vagyon kontrolljáról szóló, november 3-án az Országgyűlés által elfogadott törvénymódosítást, amely így ismét a parlament elé kerül. A jogszabály elsősorban az MBH bankot, a 4iG Nyrt.-t, valamint tulajdonosaikat célozza, és megszünteti az Integrált Hitelintézetek Központi Szervezetét (SZHISZ), amelynek vagyona az államra száll, míg a tulajdonosi jogokat a Magyar Nemzeti Vagyonkezelő Zrt. gyakorolja. Baka november 9-én jelzett kifogásai alapján a testület indokoltnak tartotta az állami vagyonellenőrzési célt, de kifogásolta, hogy a törvény nem gondoskodott a felkészülési időről vagy az alapkezelés átruházása miatt meg nem térült indokolt költségek kompenzációjáról."
+          },
+          "tolkien": {
+            "title": "Az Állam kincstárának árnyéka és a Magas Tanács csarnoka",
+            "body": "Az Alkotmánybíróság igazságmérlege a november 3-án a belföldi parlament falai között kivételes eljárásban, mindössze 26 óra alatt elfogadott, lex MBH–4iG néven emlegetett törvénymódosítás ellen döntött, így az a jogszabály Baka András köztársasági elnök indítványára visszatér az Országgyűlés elé. Az éles kardként a pénzvilágba sújtó rendelkezés fő célpontjai az ország második legnagyobb bankja, az MBH, valamint a korábbi csúcshajó, a 4iG Nyrt. és azok urai voltak, miközben a SZHISZ négy tagintézményének – az MBH Jelzálogbanknak, az MBH Duna Banknak, a Takarék Egyesült Szövetkezetnek és a KMF Közép-magyarországi Fejlesztési Zrt.-nek – szövetsége végleg eloszlik, és minden vagyona a Magyar Nemzeti Vagyonkezelő Zrt. kezére száll."
+          },
+          "reito": {
+            "title": "Bankköltség a levesben: amikor az Alkotmánybíróság keresztbe tesz a gyorsvonati törvénynek",
+            "body": "Az Alkotmánybíróság csütörtöki közleménye szerint Baka András köztársasági elnök fellebbezése telibe talált, így a lex MBH–4iG néven emlegetett, az állami vagyon kontrolljáról szóló törvény csúfosan elbukott, és visszakerül a belföldi parlament porondjára. A november 3-án, villámgyorsan, mindössze 26 óra alatt átnyomott jogszabály az MBH bankot és a 4iG Nyrt.-t vette célba, egyúttal örökre lehúzza a rolót az SZHISZ-nek, amelynek négy tagja (az MBH Jelzálogbank, az MBH Duna Bank, a Takarék Egyesült Szövetkezet és a KMF Közép-magyarországi Fejlesztési Zrt.) búcsút inthet a közös szervezetnek, a vagyont pedig a Magyar Nemzeti Vagyonkezelő Zrt. gyűjti be. Bár a testület szerint az állami felügyelet szép gondolat, a törvényhozók apró hibája – nevezetesen, hogy kifelejtették a jogszabályból a felkészülési időt és a magánbefektetők meg nem térült költségeinek kompenzációját – elegendő volt ahhoz, hogy a köztársasági elnök által november 9-én támadott papírt Alaptörvény-ellenesnek nyilvánítsák."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1984,7 +2439,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261202/1796230948-temp-mmkrdvk583ii6ihoeab_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261202/1796230948-temp-mmkrdvk583ii6ihoeab_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Aggódnak a dél-koreai akkuipari cégek a sok magyarországi bírság miatt",
+        "url": "https://telex.hu/g7/vallalat/2026/12/03/del-koreai-akkuipari-cegek-szabalyozas-birsagok-szigoritas",
+        "published": "Thu, 03 Dec 2026 09:09:31 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261202/1796230948-temp-mmkrdvk583ii6ihoeab_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/stubnya-bence"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "e8470c0f935c6cee65edbeeb22a6454ece93b5f13b5bddc7bfcfbbd43857f6ba",
+        "variants": {
+          "original": {
+            "body": "A dél-koreai akkumulátoripari cégeket és a magyarországi üzemek beruházásait súlyosan érintik az utóbbi időben megszaporodott hazai hatósági bírságok és a szigorodó környezetvédelmi szabályok. A szabályozási bizonytalanság miatt elmaradhatnak a további hazai beruházások, miután a választások óta legalább 14 vizsgálat indult, nyolc esetben pénzbírságot szabtak ki, ötször pedig részben vagy teljesen leállították a termelést. A helyzet rendezésére november elején magas rangú dél-koreai kereskedelmi delegáció érkezett Budapestre Pak Csongszong miniszterhelyettes vezetésével, tárgyalásokat folytatva Orbán Anita külügyminiszterrel és Kapitány István gazdasági és energetikai miniszterrel. Emellett 2027-től feláll az Országos Élőkörnyezet-felügyeleti Főhatóság, amely egységes szakmai irányítás alatt fogja felügyelni és ellenőrizni az akkumulátoripari üzemeket."
+          },
+          "tolkien": {
+            "title": "A tűz kohóinak árnyéka és a messze földről jött követek",
+            "body": "A távoli Dél-Korea földjéről származó, tüzes akkumulátorgyártó nemzetségek és a magyar birodalom földjén épülő üzemek sorsát rengetik meg a hirtelen szaporodó, súlyos pénzbírságok és a szigorodó törvények bilincsei. Ha ez a viharos és bizonytalan idők járása megmarad, a jövő gazdagságát hozó újabb építkezések magvai el sem hullanak e tájon, miután a választások hajnala óta tizennégyszer lendült fegyverre a vizsgálat keze, nyolc alkalommal sújtott le a bírság vasökle, ötször pedig magának a munkának a lángját is elfojtották. E sötét napokban, november első napjaiban magas rangú kereskedelmi követek – élükön Pak Csongszong miniszterhelyettessel – keltek át a távolból Budapestre, hogy Orbán Anita külügyminiszterrel és Kapitány István gazdasági miniszterrel egyeztessenek a gyárak sorsáról. Az idők végezetén pedig, 2027 esztendejétől egy új, hatalmas fellegvár, az Országos Élőkörnyezet-felügyeleti Főhatóság emelkedik majd fel, hogy egységes kézzel és szigorú szemmel tartsa féken a föld gyomrában izzó akkumulátorgyárak birodalmát."
+          },
+          "reito": {
+            "title": "Ammumulátor-blues a Dunamentén: milliárdos csekkek és miniszteri kávézások",
+            "body": "A dél-koreai akkumulátorgyártók és a magyarországi pénztárcák egyaránt izgatottan figyelik az utóbbi idők rekordsebességgel szaporodó hazai bírságait és a szigorodó szabályokat, amelyek alaposan felkavarták a hazai gazdaság állóvizét. Ha a „szabályozási bizonytalanságnak” nevezett hullámvasút így folytatódik, a koreai nagytőke hamar becsukja a pénztárcáját, hiszen a választások óta már 14 vizsgálat indult, nyolc üzem fizetett bírságot, öt helyen pedig a termelést is leállították pihenőképpen. A feszültség enyhítésére november elején Pak Csongszong miniszterhelyettes vezetésével egy megtermett kereskedelmi küldöttség látogatott Budapest mezőire, hogy Orbán Anita külügyminiszterrel és Kapitány István gazdasági miniszterrel beszélje át a túlélési esélyeket. A hab a tortán pedig az lesz, hogy 2027-től megérkezik az Országos Élőkörnyezet-felügyeleti Főhatóság nevű új nagymester, amely egyetlen központi főhadiszállásról vezényelve veszi górcső alá az összes renitens akkumulátorgyárat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -2006,7 +2491,40 @@
         "belfold",
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796282984-temp-hjr1shqotopfboikkgg_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796282984-temp-hjr1shqotopfboikkgg_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Rengeteg az ellentmondás az Nvidia-vezér és a jogi igazgató nyilatkozatában, állítják az amerikai képviselők a meghallgatások után",
+        "url": "https://telex.hu/kulfold/2026/12/03/rengeteg-az-ellentmondas-az-nvidia-vezer-nyilatkozataban-allitjak-az-ot-meghallgato-kepviselok",
+        "published": "Thu, 03 Dec 2026 09:01:49 +0100",
+        "categories": [
+          "parliament",
+          "belfold",
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261203/1796282984-temp-hjr1shqotopfboikkgg_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/kovacs-pal",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a8ca60dbb1072d88cf2f54912e9f0c9cfd407d3fa8471d72c4814d2b59008a04",
+        "variants": {
+          "original": {
+            "body": "Az amerikai képviselőházban kedden a 12 órás meghallgatáson részt vevő Jensen Huang Nvidia-vezérigazgató, valamint szerdán a több mint 9 órán át kérdezett Tim Teter jogi igazgató vallomása között súlyos ellentmondások merültek fel a washingtoni Capitol Hillen zajló amerikai törvényhozási vizsgálaton az Nvidia ügyében. Brian Mast külügyi bizottsági elnök, John Moolenaar Kínára szakosodott bizottsági elnök és Gregory Meeks vezető demokrata tag szerint Teter válaszai alapján az Nvidiának fogalma sem volt az ügyfeleiről, nem érzékelte a kínai hírszerzés veszélyeit, és az ellenőrzések is elégtelenek voltak. A vizsgálat közvetlen gyakorlati következménye, hogy a képviselőknek még össze kell vetniük az ügyvéd és a vezérigazgató verzióit a biztonsági kérdéseket felvető Megaspeed ügyéről, amelynek szingapúri vezetőjével, Alice Huanggal Jensen Huangnak viszonya volt. A botrány és november közepi lemondása után az igazgatótanács november végén egyhangúlag visszahelyezte Jensen Huangot az Nvidia élére – akinek visszatérését Donald Trump amerikai elnök személyesen közbenjárva üdvözölte –, miközben a novemberi részvényárfolyam csaknem 33 százalékot esett."
+          },
+          "tolkien": {
+            "title": "A csipmester árnyai és a washingtoni csarnokok vihara",
+            "body": "A washingtoni Capitol Hill hatalmas csarnokaiban az amerikai képviselőház törvényhozói kedden Jensen Huangot, az Nvidia vezérigazgatóját, szerdán pedig Tim Teter jogi igazgatót idézték zárt ajtók mögé, hogy vallomást tegyenek a birodalmat megrázó botrányról. Brian Mast és John Moolenaar bizottsági elnökök a több órás kihallgatások után úgy találták, hogy a vezérigazgató emlékezetének homálya és az ügyvéd szavai sötét ellentmondásban állnak egymással, és a csipgyártó sötétben tapogatózott a kínai hírszerzés veszedelmei közepette. A vizsgálat következményeként a törvényhozók most kénytelenek összevetni a két vezető tanúvallomását az Alice Huanghoz és a Megaspeed nevű céghez fűződő, birodalmi biztonságot fenyegető titkok ügyében. Miközben az Nvidia részvényei novemberben harminchárom százalékot zuhantak a mélybe, a november végén egyhangúlag újra trónra emelt vezér visszatérését maga Donald Trump elnök egyengette, bár a vizsgálati eljárássorozat viharai még csak most kezdetüket vették."
+          },
+          "reito": {
+            "title": "Kilenc óra jogi szonett és a csipkirály visszatérése",
+            "body": "A washingtoni Capitol Hill parlamenti porondján kedden a tizenkét órán át faggatott Jensen Huang, az Nvidia vezérigazgatója, szerdán pedig a több mint kilenc órán át nyilatkozó Tim Teter jogi igazgató szolgáltatott fejtörést a képviselőknek. Brian Mast külügyi bizottsági elnök és John Moolenaar Kína-szakértő elnök az amerikai törvényhozás előtt kiderítette, hogy az ügyvéd őszinte vallomása homlokegyenest ellenkezik a főnök korábbi „nem emlékszem” válaszaival, és a cégnek gőze sem volt arról, kiknek adja el a csipeket. A helyzet gyakorlati szépsége, hogy a törvényhozók most bújhatják a jegyzőkönyveket, hogy kihámozzák, ki mit tudott a kínai kémkedéssel gyanúsított Alice Huangról és a Megaspeed csempészésgyanús ügyeiről. A novemberi harminchárom százalékos részvényzuhanást és a rövid ideig tartó november közepi lemondást követően a vezért Trump elnök személyes közbenjárásával és az igazgatótanács egyhangú áldásával máris visszaültették a székébe, holott a kongresszusi vizsgálatsorozatnak ez még csak a bevezető fejezete."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -2017,7 +2535,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796282742-temp-sbaagka614c54gjnlpk_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796282742-temp-sbaagka614c54gjnlpk_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Összefogott nyolc európai nagyvállalat, hogy felvegyék az MI-versenyt az USA-val és Kínával",
+        "url": "https://telex.hu/gazdasag/2026/12/03/mesterseges-intelligencia-verseny-nyolc-europai-ceg-kina-egyesult-allamok",
+        "published": "Thu, 03 Dec 2026 08:48:49 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261203/1796282742-temp-sbaagka614c54gjnlpk_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/pupli-anna-sara",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "31b933306fcfc65156bb0f61e9a736318d39e29f67a6fd874ebf77f074197f76",
+        "variants": {
+          "original": {
+            "body": "Nyolc európai nagyvállalat – az Airbus, az ASML, a BMW, az Ericsson, a Mistral AI, a Nokia, az SAP és a Siemens – fogott össze Emmanuel Macron francia elnök és Rob Jetten holland miniszterelnök csütörtöki bejelentése alapján, hogy projektek megvalósításával felvegyék a mesterségesintelligencia-versenyt az Egyesült Államokkal és Kínával a külföldi technológiai korlátozások ellenére. A kezdeményezés keretében a Mistral AI és az ASML európai számítási kapacitást fejleszt ki a legkorszerűbb MI-modellek működtetésére és a kritikus infrastrukturális alapok megteremtésére, míg az Airbus, az ASML, a BMW és a Siemens chiptervező központokat hoz létre nagy teljesítményű félvezetők fejlesztésére a jármű-, repülőgép- és robotikai ipar számára. Emellett az Airbus és a Mistral alacsony kibocsátású repülőgépek fejlesztésén, a BMW, a Mistral és a Siemens pedig járműtervezési, -tesztelési és biztonsági szimulációs MI-modelleken dolgozik. A francia elnök számításai szerint a projektek 2030 és 2035 között évente legfeljebb 150 milliárd euró többlet-GDP-t generálhatnak Európában."
+          },
+          "tolkien": {
+            "title": "A Nyolc Nagy Céh Szövetsége a Határok Túlsó Oldaláról Jövő Árnyék Ellen",
+            "body": "Nyolc európai óriáscég – az Airbus, az ASML, a BMW, az Ericsson, a Mistral AI, a Nokia, az SAP és a Siemens – lépett szövetségre Emmanuel Macron francia elnök és Rob Jetten holland miniszterelnök csütörtöki hirdetménye nyomán, hogy közös nagyszabású műhelyekkel szálljanak síkra az Egyesült Államok és Kína ellen az MI mezsgyéjén, megvédve a kontinenst a távoli birodalmak technológiai korlátozásaitól. Az új szövetség munkája gyümölcseként a Mistral AI és az ASML olyan európai számítási bázist emel, amely a legfényesebb elméjű mesterséges intelligenciák igavonója és a kritikus infrastruktúrák tartópillére lesz, míg az Airbus, az ASML, a BMW és a Siemens hatalmas félvezető-tervező csarnokokat alapít a járművek, a szárnyas gépek és a fémtestű szolgálók számára. A mesterek hálójában az Airbus és a Mistral a szárnyaló, tiszta lélegzetű égi hajók megújításán fáradozik, a BMW, a Mistral és a Siemens pedig a vasparipák rajzolását, próbáit és acélbiztos szimulációit vezérli. A királyok és tanácsadók számítása szerint e gigászi művek gyümölcseként 2030 és 2035 esztendei között akár évi 150 milliárd aranytallérnak (eurónak) megfelelő többlet-haszon áradhat szét Európa határein belül."
+          },
+          "reito": {
+            "title": "Nyolc óriás bérel kártyaasztalt, hogy átvigye a bábukat az óceánon",
+            "body": "Nyolc európai nagyvállalat – az Airbus, az ASML, a BMW, az Ericsson, a Mistral AI, a Nokia, az SAP és a Siemens – állt össze egy csapásra Emmanuel Macron francia elnök és Rob Jetten holland miniszterelnök csütörtöki, párizsi bejelentése után, hogy az USA és Kína fojtogató technológiai korlátozásaira válaszul saját pályát építsenek a mesterséges intelligencia birodalmában. A nagyszabású osztozkodásban a francia Mistral AI és a holland ASML saját európai számítási központot ránt elő a kalapból a legfrissebb MI-modellek futtatására, míg a BMW, a Siemens, az Airbus és az ASML svájci órás pontosságú chiptervező központokat hoz tető alá a jármű-, repülőgép- és robotikai ipar számára. Nem maradt üresen a műhely többi sarka sem: az Airbus és a Mistral a jövő alacsony kibocsátású repülőgépeit pakolja tele mesterséges intelligenciával, a BMW, a Mistral és a Siemens triója pedig a járművek tervezését, tesztelését és biztonsági szimulációit vezérli ugyanezzel a technológiával. A francia elnök számtana szerint ez a nagyüzemi összefogás 2030 és 2035 között évi 150 milliárd eurós extra GDP-t hozhat a konyhára Európában."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -2028,7 +2577,39 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796285399-temp-02foe6snv3rlbhncdml_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796285399-temp-02foe6snv3rlbhncdml_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "A Legfőbb Ügyészség újraindítja a nyomozást az Elios-ügyben",
+        "url": "https://telex.hu/belfold/2026/12/03/a-legfobb-ugyeszseg-ujrainditja-a-nyomozast-az-elios-ugyben-tiborcz-istvan",
+        "published": "Thu, 03 Dec 2026 08:46:26 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261203/1796285399-temp-02foe6snv3rlbhncdml_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/pal-tamas",
+          "https://telex.hu/szerzo/dezso-andras",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b8462e6d37d6bb92513bc7509eea979fc5c1db9c75f2b75ef2fc1eca282e8c72",
+        "variants": {
+          "original": {
+            "body": "A Legfőbb Ügyészség elrendelte az eljárások folytatását két, korábban lezárt büntetőügyben, amelyek közül az egyik az Elios Zrt.-t, a másik pedig az Országos Roma Önkormányzatot érintik, mivel új bizonyítékok merültek fel. A kecskeméti főügyészség által korábban lezárt, különösen nagy vagyoni hátrányt okozó költségvetési csalás gyanújával indult Elios-ügyben a Legfőbb Ügyészség hatályon kívül helyezte a lezáró határozatot, mert a tényállás nem kellően felderített, és vizsgálni kell a 2007–2013 közötti KEOP-záró elszámolásból való kivonást is. A Nemzeti Adó- és Vámhivatal által hétévnyi nyomozás után 2015-ben indult, a Híd a munka világába programot érintő, Országos Roma Önkormányzathoz kapcsolódó ügyben szintén új bizonyítékok és körülmények merültek fel a szociális szövetkezetek pályázatával kapcsolatban, ami miatt szintén folytatják a nyomozást a belföldi események keretében. A magyar kormány által kivont, OLAF által vitatott projekteknél a 2014-ig Tiborcz István érdekeltségébe tartozó Elios Zrt."
+          },
+          "tolkien": {
+            "title": "A sötét lámpák és a Híd árnyai: Újraindul a vizsgálat a bírák csarnokában",
+            "body": "A Legfőbb Ügyészség Markó utcai kőcsarnokában Costopulos Orestis legfőbbügyész-helyettes egy csütörtök reggeli órán bejelentette, hogy a homályba merült, korábban lezárt két büntetőügyben új bizonyítékok tüze lobbant fel, így elrendelték az eljárások folytatását a belföldi rögös utakon. Az Elios Zrt. sötét ösvényein, ahol a 2014-ig Tiborcz István érdekeltségébe tartozó cég egykor a közvilágítás fáklyáit gyújtotta, a Kecskeméti Főügyészség lezáró határozatát hatályon kívül helyezték, mert a tényállás még nem kellően felderített, és vizsgálni kell a KEOP záró elszámolásából való kivonást is, miközben az OLAF 35-ből 17 pályázatnál szervezett csalási mechanizmust és irányított közbeszerzéseket talált. A másik oldalon az Országos Roma Önkormányzat Híd a munka világába nevű programja éled újjá a NAV hétévnyi nyomozását követően, miután a szociális szövetkezetek pályázatával kapcsolatban olyan új körülmények és bizonyítékok bukkantak elő, amelyek miatt a felek ismét a nyomozás ösvényére lépnek."
+          },
+          "reito": {
+            "title": "Ahol a lámpák fénye alatt az ügyészség ismét felkapcsolja a nyomozást",
+            "body": "A Legfőbb Ügyészség csütörtök reggeli sajtótájékoztatóján Costopulos Orestis bejelentette, hogy két, korábban már kényelmesen lezárt büntetőügyben – amelyek az Elios Zrt.-t és az Országos Roma Önkormányzatot érintik – új bizonyítékok miatt folytatják a nyomozást a belföldi porondon. Az Elios Zrt. körül, amely 2014-ig Tiborcz István érdekeltségébe tartozott, a Kecskeméti Főügyészség határozatát dobták a kukába, mivel a tényállás nem elég felderített, és vizsgálni kell, miért is húzták ki a vitatott projektet a 2007–2013-as KEOP záró elszámolásából az OLAF által feltárt, 35-ből 17 irányított pályázatos csalási mechanizmus után. A másik fronton a NAV hétévnyi nyomozás után lezárt Híd a munka világába nevű programja is kapott egy váratlan pofont: az Országos Roma Önkormányzathoz kapcsolódó szociális szövetkezetek pályázatánál felmerült új bizonyítékok miatt az eljárást simán újraindítják."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -2066,7 +2647,66 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4d7dea89-b08b-4f02-9fe0-0a8627d66966.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4d7dea89-b08b-4f02-9fe0-0a8627d66966.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Erste: A kormány idei gazdasági terve megvalósulhat, a nagy kérdés az lesz, meddig tart ki a fegyelmezettség",
+        "url": "https://hvg.hu/gazdasag/20261203_erste-elemzes-gdp-novekedes-inflacio-arfolyam",
+        "published": "Thu, 03 Dec 2026 09:48:28 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4d7dea89-b08b-4f02-9fe0-0a8627d66966.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/gazdasag/20261201_aszaly-gdp-ksh-novekedes-gazdasag-ipar",
+          "https://hvg.hu/elet/20261203_hogyan-osszuk-be-a-karacsony-elotti-heteket",
+          "https://hvg.hu/tudomany/20261202_okos-haztartasi-gepek",
+          "https://hvg.hu/elet/20261202_tel-pihenes-visszavonulas-advent-karacsony-katherine-may-ut-a-telbe",
+          "https://pulzus.hvg.hu/pszichologia/20261202_z-generacio-karacsony-unnep-twixmas-ajandek-posztolas-csalad",
+          "https://hvg.hu/elet/20261203_karacsony-hal-ponty-csehorszag-allatvedok",
+          "https://hvg.hu/elet/20261202_last-christmas-ritmus-ujraelesztes-szivmasszazs",
+          "https://hvg.hu/360/20261203_kozos-kepviselo-levaltasa-jogai-tarsashazi-jog-vita",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg",
+          "https://hvg.hu/itthon/20261203_nyomozas-nav-kina-tularazott-kontenerkazan",
+          "https://hvg.hu/itthon/20261203_fejes-peter-costopulos-orestis-legfobb-ugyeszseg-sajtotajekoztato-ebx",
+          "https://hvg.hu/itthon/20261203_magyar-peter-vizsgalatot-inditott-az-allami-szamvevoszek-a-tavaszi-szel-miatt",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/kultura/20261203_feuer-yvette-lathataron-csoport-nagy-ervin-kulturalis-allamtitkar-tamogatasok-botrany",
+          "https://hvg.hu/gazdasag/20261203_magyar-labdarugo-szovetseg-allami-tamogatas-csokkenes-tao",
+          "https://hvg.hu/itthon/20261202_fellazad-biro-varga-zs-andras-baka-andras-kezdemenyezes-elmozditas",
+          "https://hvg.hu/itthon/20261203_borton-bvop-felulvizsgalat-vezetoszar-ebreszto",
+          "https://hvg.hu/cimke/lapszemle",
+          "https://hvg.hu/360/20261203_spiegel-visszateroben-van-a-demokracia",
+          "https://pulzus.hvg.hu/cimke/egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_szaunazas-longevity-hormezis-hosszu-elet-egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_hvg-gyogyszerek-rejtett-mellekhatasai-ai-kutatas-beszelgeteselemzes",
+          "https://hvg.hu/360/20261202_orszagepitesi-alap-magyar-peter-unios-tamogatas-vagyonvisszaszerzes-hitel-kamat",
+          "https://hvg.hu/360/20261202_itt-az-elso-repedes-a-liberalis-ertelmiseg-es-a-tisza-kozott",
+          "https://hvg.hu/szerzok/hamvay-peter",
+          "https://hvg.hu/gazdasag/20261203_aram-energia-algoritmus-haztartas-szaldo-rezsi-akku-ai",
+          "https://hvg.hu/360/20261202_nav-drog-dohany-penzkereso-kutya-kutyakikepzes-csempeszet",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1d361e2b32bbc473a9adb9e181a0d97d4856e89d564c27066d1bcd8f07dd6993",
+        "variants": {
+          "original": {
+            "body": "Az Erste friss előrejelzése szerint idén 1,7 százalékkal nőhet a magyar gazdaság, ami azt jelenti, hogy valóra válhat a kormány idei gazdasági terve. A gyakorlati következmény az, hogy a növekedés eléréséhez a stabil fogyasztói keresletre és az ipar jó teljesítményére van szükség a negyedévben, míg az infláció idén 1,8 százalékos lehet, jövőre pedig 3,2 százalékosra gyorsulhat. A külföldi gazdasági folyamatok és a hazai makrogazdasági adatok terén a bank elemzői kiemelték, hogy a beruházások szintje alacsony maradt, a globális kockázatok miatt nagy a bizonytalanság, az állampapírok tízéves hozama alapján pedig már Csehországgal versengünk a régióban. Az euróbevezetés érdekében ambiciózus hiánycélt fogalmaztak meg, az MNB inflációs céljának eléréséhez pedig 355 környéki euróárfolyamra lenne szükség."
+          },
+          "tolkien": {
+            "title": "A gazdaság sztyeppéin felhangzó ígéret és a fegyelem próbája",
+            "body": "Az Erste jelei szerint idén 1,7 százalékkal növekedhet a magyar gazdaság, megidézve a kormány 2026-os terveinek valóra válását a nehézségek ellenére is. A sorsfordító következményként az ipar erős pajzsa és a nép stabil fogyasztása mentheti meg az évet a mezőgazdaság viharai után, míg az infláció fagyos lehelete idén 1,8, jövőre pedig 3,2 százalékra hág. A külső tartományok viharai és a beruházások alacsony lángja mellett a királyság tízéves állampapírjainak hozuma már a cseh bércsúcsok felé tör a bizalom ösvényén. Az euró kapujának áttöréséhez és az árfolyam szelídítéséhez 355-ös eurónkénti rúnára lenne szükség a jövő ködös útjain."
+          },
+          "reito": {
+            "title": "Ahol a GDP megindul, a fegyelem meg a pénztárcánkban kotorászik",
+            "body": "Az Erste friss leltára szerint idén 1,7 százalékkal lódul meg a magyar gazdaság, így a kormány idei terve akár még papírformára is válhat. A gyakorlatban ez azt jelenti, hogy az ipar pörgése és a lakosság stabil vásárlási kedve tartja felszínen a hajót, miközben az infláció idén 1,8-ról jövőre 3,2 százalékra ugrzik a dráguló energia és adók hátán. A nemzetközi porondon a beruházások ugyan mélyrepülésben vannak, de az állampapírok hozamversenyében már a csehek sarkát tapossuk a régiós futóversenyben. Az MNB áhított inflációs céljához pedig nem kell más, mint egy csinos, 355-ös euróárfolyam, ha a csillagok és az energiaárak is úgy akarják."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2086,7 +2726,67 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/fc449ef9-2c52-4515-9ea1-ec2f35dbd24a.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/fc449ef9-2c52-4515-9ea1-ec2f35dbd24a.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A revolutosok késve kapták meg a családi pótlékot, nyugdíjat és egyéb ellátásokat",
+        "url": "https://hvg.hu/gazdasag/20261203_revolut-allamkincstar-nyugdij-csaladi-potlek-ellatasok-hiba",
+        "published": "Thu, 03 Dec 2026 09:23:59 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/fc449ef9-2c52-4515-9ea1-ec2f35dbd24a.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://revb.hu/gyorsan-elharitott-technikai-hiba-miatt-kestek-a-mak-atutalasok-a-revoluton/",
+          "https://hvg.hu/kkv/20260519_revolut-magyar-szamlak-athelyezes-dijak",
+          "https://hvg.hu/elet/20261203_hogyan-osszuk-be-a-karacsony-elotti-heteket",
+          "https://hvg.hu/tudomany/20261202_okos-haztartasi-gepek",
+          "https://hvg.hu/elet/20261202_tel-pihenes-visszavonulas-advent-karacsony-katherine-may-ut-a-telbe",
+          "https://pulzus.hvg.hu/pszichologia/20261202_z-generacio-karacsony-unnep-twixmas-ajandek-posztolas-csalad",
+          "https://hvg.hu/elet/20261203_karacsony-hal-ponty-csehorszag-allatvedok",
+          "https://hvg.hu/elet/20261202_last-christmas-ritmus-ujraelesztes-szivmasszazs",
+          "https://hvg.hu/360/20261203_kozos-kepviselo-levaltasa-jogai-tarsashazi-jog-vita",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg",
+          "https://hvg.hu/itthon/20261203_nyomozas-nav-kina-tularazott-kontenerkazan",
+          "https://hvg.hu/itthon/20261203_fejes-peter-costopulos-orestis-legfobb-ugyeszseg-sajtotajekoztato-ebx",
+          "https://hvg.hu/itthon/20261203_magyar-peter-vizsgalatot-inditott-az-allami-szamvevoszek-a-tavaszi-szel-miatt",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/kultura/20261203_feuer-yvette-lathataron-csoport-nagy-ervin-kulturalis-allamtitkar-tamogatasok-botrany",
+          "https://hvg.hu/gazdasag/20261203_magyar-labdarugo-szovetseg-allami-tamogatas-csokkenes-tao",
+          "https://hvg.hu/itthon/20261202_fellazad-biro-varga-zs-andras-baka-andras-kezdemenyezes-elmozditas",
+          "https://hvg.hu/itthon/20261203_borton-bvop-felulvizsgalat-vezetoszar-ebreszto",
+          "https://hvg.hu/cimke/lapszemle",
+          "https://hvg.hu/360/20261203_spiegel-visszateroben-van-a-demokracia",
+          "https://pulzus.hvg.hu/cimke/egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_szaunazas-longevity-hormezis-hosszu-elet-egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_hvg-gyogyszerek-rejtett-mellekhatasai-ai-kutatas-beszelgeteselemzes",
+          "https://hvg.hu/360/20261202_orszagepitesi-alap-magyar-peter-unios-tamogatas-vagyonvisszaszerzes-hitel-kamat",
+          "https://hvg.hu/360/20261202_itt-az-elso-repedes-a-liberalis-ertelmiseg-es-a-tisza-kozott",
+          "https://hvg.hu/szerzok/hamvay-peter",
+          "https://hvg.hu/gazdasag/20261203_aram-energia-algoritmus-haztartas-szaldo-rezsi-akku-ai",
+          "https://hvg.hu/360/20261202_nav-drog-dohany-penzkereso-kutya-kutyakikepzes-csempeszet",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "2b0650d2b4e41bab1c8dec9aa6bfc52903d73cf1ba3ae203ee9bd12d0cfeef46",
+        "variants": {
+          "original": {
+            "body": "Technikai hiba miatt nem érkeztek meg időben a Magyar Államkincstárból a Revolut Magyarországi Fióktelepe ügyfeleinek utalásai, így a családi pótlék, a nyugdíj, a táppénz és az egyéb állami ellátások késve érkeztek el a felhasználókhoz. A problémát a Revolut még december 2-án, az adott napon megoldotta. A fintech cég 2026 májusában kezdte el a magyarországi felhasználók áthelyezését a Magyar Fióktelep alá, aminek köszönhetően több mint 2 millió magyar felhasználó kapott magyar bankszámlaszámot, és már kérhetik az állami ellátások ide utalását. A Revolut Magyarországi Fióktelepének ügyfeleit érintő hazai belföldi pénzügyi tranzakciók és a számladíjak is módosulnak a magyar banki szabályozással összhangban."
+          },
+          "tolkien": {
+            "title": "A Kincstár Ezüstjének Késése a Revolut Birodalmában",
+            "body": "Technikai sötétség borult a Magyar Államkincstár és a Revolut Magyarországi Fióktelepe közötti ösvényekre, így a nyugdíjak, a táppénz, a családi pótlék és egyéb állami ellátások nem érkeztek meg idejében a magyar felhasználókhoz. A balsejtelem azonban gyorsan foszlott, mert még ugyanazon a napon, december 2-án eloszlatták a gátat, és a pénzáramlat utat talált a számlákra. Azon birodalmi polgárok, akiket 2026 májusától kezdve a Magyar Fióktelep alá tereltek – s kiknek száma már a kétmilliót is meghaladja e hazai földön –, immár e szentelt magyar számlaszámokra kérhetik az állami kincsek juttatását. E belföldi pénzügyi áramlatok rendje és a számladíjak is átalakulnak, hogy egybehangzóak legyenek a magyar birodalom törvényes szabályozásával."
+          },
+          "reito": {
+            "title": "A Revolut-kanyar: Amikor a nyugdíj és a családi pótlék vett egy kört",
+            "body": "Technikai baki akasztotta meg a Magyar Államkincstár utalásait, így a Revolut Magyarországi Fióktelepe ügyfelei – a nyugdíjasoktól a táppénzen és családi pótlékon lévőkön át a többi állami ellátottig – váratlanul késve kapták meg a pénzüket. A pénzügyi tűzoltás azonban gyorsan lezajlott, és a hibát még december 2-án, azaz ugyanazon a napon kigyomlálódtak. Mivel a Revolut 2026 májusában elkezdte átültetni a népet a Magyar Fióktelep alá, már több mint 2 millió magyar felhasználó büszkélkedhet magyar bankszámlaszámmal, ahová hivatalosan is bekérhetik az állami juttatásokat. Az említett belföldi számlák díjai ráadásul idomulnak a magyar banki szabályokhoz, hogy a pénzmozgás ne vesszen el a bürokrácia sűrűjében."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2115,7 +2815,73 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b7810782-3bdd-443f-babc-3eee9215e062.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b7810782-3bdd-443f-babc-3eee9215e062.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Beolvasták a Xerox nyomtatón lévő QR-kódot, nagy meglepetés lett belőle",
+        "url": "https://hvg.hu/tudomany/20261203_xerox-nyomtato-qr-kod-beolvasas",
+        "published": "Thu, 03 Dec 2026 09:03:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b7810782-3bdd-443f-babc-3eee9215e062.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+          "https://hvg.hu/tudomany/20260817_qr-kod-mp3-zene-tomorites",
+          "https://www.facebook.com/hvg.tech",
+          "https://hvg.hu/tudomany/20261203_ai-cegek-kozos-nyilatkozat-figyelmeztetes-titkositas-fejlesztesek",
+          "https://hvg.hu/tudomany/20261202_chatgpt-adatkozpont-rendelet-kingsland",
+          "https://hvg.hu/360/20261202_ai8-munkaeropiac-allaskereses-hr-ai-trukkok-cv-munkaadok",
+          "https://hvg.hu/tudomany/20261202_google-kereso-mesterseges-intelligencia-ugynok-kepessegek",
+          "https://hvg.hu/tudomany/20261202_google-deepmind-cellgemma-daganatos-sejt-gyogyszer",
+          "https://hvg.hu/elet/20261203_hogyan-osszuk-be-a-karacsony-elotti-heteket",
+          "https://hvg.hu/tudomany/20261202_okos-haztartasi-gepek",
+          "https://hvg.hu/elet/20261202_tel-pihenes-visszavonulas-advent-karacsony-katherine-may-ut-a-telbe",
+          "https://pulzus.hvg.hu/pszichologia/20261202_z-generacio-karacsony-unnep-twixmas-ajandek-posztolas-csalad",
+          "https://hvg.hu/elet/20261203_karacsony-hal-ponty-csehorszag-allatvedok",
+          "https://hvg.hu/elet/20261202_last-christmas-ritmus-ujraelesztes-szivmasszazs",
+          "https://hvg.hu/360/20261203_kozos-kepviselo-levaltasa-jogai-tarsashazi-jog-vita",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg",
+          "https://hvg.hu/itthon/20261203_nyomozas-nav-kina-tularazott-kontenerkazan",
+          "https://hvg.hu/itthon/20261203_fejes-peter-costopulos-orestis-legfobb-ugyeszseg-sajtotajekoztato-ebx",
+          "https://hvg.hu/itthon/20261203_magyar-peter-vizsgalatot-inditott-az-allami-szamvevoszek-a-tavaszi-szel-miatt",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/kultura/20261203_feuer-yvette-lathataron-csoport-nagy-ervin-kulturalis-allamtitkar-tamogatasok-botrany",
+          "https://hvg.hu/gazdasag/20261203_magyar-labdarugo-szovetseg-allami-tamogatas-csokkenes-tao",
+          "https://hvg.hu/itthon/20261202_fellazad-biro-varga-zs-andras-baka-andras-kezdemenyezes-elmozditas",
+          "https://hvg.hu/itthon/20261203_borton-bvop-felulvizsgalat-vezetoszar-ebreszto",
+          "https://hvg.hu/cimke/lapszemle",
+          "https://hvg.hu/360/20261203_spiegel-visszateroben-van-a-demokracia",
+          "https://pulzus.hvg.hu/cimke/egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_szaunazas-longevity-hormezis-hosszu-elet-egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_hvg-gyogyszerek-rejtett-mellekhatasai-ai-kutatas-beszelgeteselemzes",
+          "https://hvg.hu/360/20261202_orszagepitesi-alap-magyar-peter-unios-tamogatas-vagyonvisszaszerzes-hitel-kamat",
+          "https://hvg.hu/360/20261202_itt-az-elso-repedes-a-liberalis-ertelmiseg-es-a-tisza-kozott",
+          "https://hvg.hu/szerzok/hamvay-peter",
+          "https://hvg.hu/gazdasag/20261203_aram-energia-algoritmus-haztartas-szaldo-rezsi-akku-ai",
+          "https://hvg.hu/360/20261202_nav-drog-dohany-penzkereso-kutya-kutyakikepzes-csempeszet",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c02b4ce8fdfe7586c4964f12fdcc67ef5cf7ea9af5f41518eeed1ccb41920cc7",
+        "variants": {
+          "original": {
+            "body": "Egy brit irodában üzemelő Xerox nyomtatókon elhelyezett QR-kódok beolvasásakor a felhasználók a Xerox hibaelhárító oldala helyett egy kínai, felnőttfilmeket tartalmazó oldalra jutottak. A váratlan helyzetet az okozta, hogy a matricákon szereplő, az Arena Grouphoz köthető régi webcím regisztrációja lejárt, így a domain új, ismeretlen tulajdonoshoz került. A vállalat szóvivője megerősítette, hogy a belföldi és külföldi irodai eszközöket érintő hiba nem a rendszerek feltöréséből fakad, hanem a domain lejártából. A cég arra kéri az ügyfeleket, hogy ne használják a régi címkéken lévő QR-kódokat, emellett programot indított a címkék cseréjére, és a támogatást a szokásos szervizcsatornákon keresztül biztosítja."
+          },
+          "tolkien": {
+            "title": "A holt betűk árnyéka és a tiltott ösvények",
+            "body": "A brit birodalom irodáiban álló Xerox nyomtatók testén ékeskedő rúnák, a QR-kódok bűvös jelei megzavarodtak, amikor a dolgos képek beolvasták azokat. A segítő útvesztők helyett a vándorokat egy messzi, kínai földről való, tiltott gyönyöröket rejtő birodalom kapujába sodorta a szél. Ez a csalfa ösvény azért nyílt meg, mert az Arena Group régi pecsétje, a domain feletti uralom idejét múlt, s a lakatlanul maradt kaput egy ismeretlen idegen bitorolta el. A céhek uraiként szólaló szóvivők megvallották, hogy nem a rendszerek falait döntötték le sötét erők, hanem a lejárt idők szorították sarokba a nyomdákat."
+          },
+          "reito": {
+            "title": "Ahol a hibaelhárítás végállomása egy kínai felnőttoldal",
+            "body": "Nagy volt a meglepetés egy brit irodában, amikor a Xerox nyomtatókra ragasztott QR-kódok beolvasásával a dolgozók nem a gyártó szervizoldalára, hanem egy kínai felnőttfilmes portálra csöppentek. Az apró bibit az okozta, hogy az Arena Group régi webcíme kikerült a cég kezéből a regisztráció lejárta miatt, az új, vállalkozó szellemű tulajdonos pedig azonnal meg is töltötte a felületet pikáns videókkal. A cég belföldi irodákat is érintő szóvivője gyorsan tisztázta, hogy szó sincs rendszerfeltörésről, szimplán csak elfelejtettek időben áldozni a múlt emlékeire. Most azt kérik az ügyfelektől, hogy írják fel a gyanús kódokat a feketelistára, miközben elindítják a fizikai matricacserét, a segítségért pedig továbbra is a jól bevált, hagyományos csatornákhoz kell fordulni."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2145,7 +2911,70 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d830aa64-6ed3-41d6-854d-f4c574aeab9e.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d830aa64-6ed3-41d6-854d-f4c574aeab9e.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Göröghné Bocskai Éva sajnálja, ha félreérthető volt, amikor az óvodákba érkező „kis Mauglikról” beszélt",
+        "url": "https://hvg.hu/elet/20261203_goroghne-bocskai-eva-parlament-iskolaerettseg-maugli",
+        "published": "Thu, 03 Dec 2026 08:39:03 Z",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d830aa64-6ed3-41d6-854d-f4c574aeab9e.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.facebook.com/tisza.hajdubiharmegye.06oevk/posts/pfbid0w1vD5VCBCSocpZfeMqi5CUAtusMaYKy8wyZ44GJrBSVxk9ZHKVJStxceXCY2tGZjl",
+          "https://www.facebook.com/reel/1619003652841202",
+          "https://www.facebook.com/1magyarorszagkezdemenyezes/posts/pfbid0C3XPGxzY7PTQRyEtUi2kjAdXQExgfjrh7exDyoAftCSYKSv2e38xpZq1gxbdo62jl",
+          "https://hvg.hu/itthon/20261201_goroghne-bocskai-eva-orszaggyules-videk-es-telepulesfejlesztesi-bizottsag-elnok",
+          "https://hvg.hu/elet/20261203_hogyan-osszuk-be-a-karacsony-elotti-heteket",
+          "https://hvg.hu/tudomany/20261202_okos-haztartasi-gepek",
+          "https://hvg.hu/elet/20261202_tel-pihenes-visszavonulas-advent-karacsony-katherine-may-ut-a-telbe",
+          "https://pulzus.hvg.hu/pszichologia/20261202_z-generacio-karacsony-unnep-twixmas-ajandek-posztolas-csalad",
+          "https://hvg.hu/elet/20261203_karacsony-hal-ponty-csehorszag-allatvedok",
+          "https://hvg.hu/elet/20261202_last-christmas-ritmus-ujraelesztes-szivmasszazs",
+          "https://hvg.hu/360/20261203_kozos-kepviselo-levaltasa-jogai-tarsashazi-jog-vita",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg",
+          "https://hvg.hu/itthon/20261203_nyomozas-nav-kina-tularazott-kontenerkazan",
+          "https://hvg.hu/itthon/20261203_fejes-peter-costopulos-orestis-legfobb-ugyeszseg-sajtotajekoztato-ebx",
+          "https://hvg.hu/itthon/20261203_magyar-peter-vizsgalatot-inditott-az-allami-szamvevoszek-a-tavaszi-szel-miatt",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/kultura/20261203_feuer-yvette-lathataron-csoport-nagy-ervin-kulturalis-allamtitkar-tamogatasok-botrany",
+          "https://hvg.hu/gazdasag/20261203_magyar-labdarugo-szovetseg-allami-tamogatas-csokkenes-tao",
+          "https://hvg.hu/itthon/20261202_fellazad-biro-varga-zs-andras-baka-andras-kezdemenyezes-elmozditas",
+          "https://hvg.hu/itthon/20261203_borton-bvop-felulvizsgalat-vezetoszar-ebreszto",
+          "https://hvg.hu/cimke/lapszemle",
+          "https://hvg.hu/360/20261203_spiegel-visszateroben-van-a-demokracia",
+          "https://pulzus.hvg.hu/cimke/egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_szaunazas-longevity-hormezis-hosszu-elet-egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_hvg-gyogyszerek-rejtett-mellekhatasai-ai-kutatas-beszelgeteselemzes",
+          "https://hvg.hu/360/20261202_orszagepitesi-alap-magyar-peter-unios-tamogatas-vagyonvisszaszerzes-hitel-kamat",
+          "https://hvg.hu/360/20261202_itt-az-elso-repedes-a-liberalis-ertelmiseg-es-a-tisza-kozott",
+          "https://hvg.hu/szerzok/hamvay-peter",
+          "https://hvg.hu/gazdasag/20261203_aram-energia-algoritmus-haztartas-szaldo-rezsi-akku-ai",
+          "https://hvg.hu/360/20261202_nav-drog-dohany-penzkereso-kutya-kutyakikepzes-csempeszet",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f5821193d795b80c59707a31c72881ab6c1ee0d5a0ec84c44486c91546ed1c8d",
+        "variants": {
+          "original": {
+            "body": "Göröghné Bocskai Éva tiszás országgyűlési képviselő a szerdai parlamenti vita során az iskolaérettség megállapításáról és az óvodákba érkező, alapvető készségek híján lévő gyerekekről beszélt, amiért a bírálatok után közösségi oldalán kifejezte sajnálatát és elnézését kérte a félreérthető kijelentéséért. A politikus korábbi, „kis Mauglikról” szóló szavai komoly vitát váltottak ki az Országgyűlésben, miután több ellenzéki képviselő sértőnek nevezte a hasonlatot, és az 1 Magyarország Egyesület nevű roma civil szervezet is tiltakozott a megbélyegzésnek tartott kifejezés miatt. A parlamentben elhangzott vita során Göröghné Bocskai Éva hangsúlyozta, hogy óvodavezetőként tapasztalta: a gyerekek egy része nem szobatiszta, nem tud önállóan étkezni, vagy még nem indult meg a beszédfejlődése, de szerinte mindez bántó szándék nélkül, a pedagógusok segítségével és türelemmel kezelendő. A képviselő hozzátette, hogy a szülők és az óvodapedagógusok alkalmasabbak az iskolaérettség eldöntésére, mint a ritkábban vizsgáló döntéshozók, és korábbi, múlt heti parlamenti események kapcsán a Tisza-frakció is védelmébe vette."
+          },
+          "tolkien": {
+            "title": "A Tisza Hírnökének Szavai és a Parlamenti Mezőség Viharai",
+            "body": "A törvényhozás csarnokában, az iskolaérettség sorsfordító vitájának napján Göröghné Bocskai Éva tiszás országgyűlési képviselő emelte szavát az óvodák küszöbét átlépő, magatehetetlen gyermekek sorsáért, ám a vadon fiairól szóló hasonlata vihart kavart a politikusok és a népek rendje között. A parlament falai között kitört zivatarban több ellenzéki képviselő sértésként bélyegezte meg a szavakat, és az 1 Magyarország Egyesület nevű roma civil szervezet is pajzsot emelt a megbélyegzés ellen, mire a képviselő szerda este a közösségi hálón bántó szándék nélkül kért bocsánatot, Maugli mesebeli, ártatlan alakjára hivatkozva. A törvényhozás porondján elhangzottak szerint e gyermekek nem ismerik még az evés, a beszéd és a tisztaság törvényeit, ám a korábbi óvodavezető hite szerint ezeket a harcokat türelemmel, szeretettel és közös munkával kell megvívni a szülőkkel vállvetve. A nép küldötte eközben a korábbi viharok után, Magyar Péter és a Tisza-frakció védelmező pajzsa alatt hirdette igazát az iskolaérettségi döntések és a múlt heti könnyek mezején."
+          },
+          "reito": {
+            "title": "Hogyan lett egy kis Maugli a törvényhozás legfőbb vendége?",
+            "body": "A parlamenti patkó porondján Göröghné Bocskai Éva tiszás országgyűlési képviselő ejtett el egy olyan mondatot az iskolaérettségről és az óvodákba érkező „kis Mauglikról”, amelyre azonnal lecsapott a politikai ellenzék és az 1 Magyarország Egyesület nevű roma civil szervezet is. A képviselő a fergeteges parlamenti vita után gyorsan ujjat nyújtott a békéért a közösségi oldalán, mondván, hogy Maugli nála csak egy ártatlan mesebeli gyermek, ő pedig csupán arra akart utalni, hogy sokan még nem tudnak kanállal enni vagy beszélni. A törvényhozás üléstermében eközben a szülők és az óvodapedagógusok kompetenciája került terítékre a ritkán látogató döntéshozókkal szemben, miközben a múlt heti sírós epizód után a Tisza-frakció és Magyar Péter is beszaladott a pályára, hogy fedezetet nyújtson a megtámadott képviselőnek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2157,7 +2986,66 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e4a1f473-5506-4ea0-a8d6-253b6c314b6e.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e4a1f473-5506-4ea0-a8d6-253b6c314b6e.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Gyilkos társasházi csaták, behálózott idős lakók: miért olyan nehéz leváltani egy dörzsölt közös képviselőt?",
+        "url": "https://hvg.hu/360/20261203_kozos-kepviselo-levaltasa-jogai-tarsashazi-jog-vita",
+        "published": "Thu, 03 Dec 2026 08:30:33 Z",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e4a1f473-5506-4ea0-a8d6-253b6c314b6e.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/elet/20261203_hogyan-osszuk-be-a-karacsony-elotti-heteket",
+          "https://hvg.hu/tudomany/20261202_okos-haztartasi-gepek",
+          "https://hvg.hu/elet/20261202_tel-pihenes-visszavonulas-advent-karacsony-katherine-may-ut-a-telbe",
+          "https://pulzus.hvg.hu/pszichologia/20261202_z-generacio-karacsony-unnep-twixmas-ajandek-posztolas-csalad",
+          "https://hvg.hu/elet/20261203_karacsony-hal-ponty-csehorszag-allatvedok",
+          "https://hvg.hu/elet/20261202_last-christmas-ritmus-ujraelesztes-szivmasszazs",
+          "https://hvg.hu/360/20261203_kozos-kepviselo-levaltasa-jogai-tarsashazi-jog-vita",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg",
+          "https://hvg.hu/itthon/20261203_nyomozas-nav-kina-tularazott-kontenerkazan",
+          "https://hvg.hu/itthon/20261203_fejes-peter-costopulos-orestis-legfobb-ugyeszseg-sajtotajekoztato-ebx",
+          "https://hvg.hu/itthon/20261203_magyar-peter-vizsgalatot-inditott-az-allami-szamvevoszek-a-tavaszi-szel-miatt",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/kultura/20261203_feuer-yvette-lathataron-csoport-nagy-ervin-kulturalis-allamtitkar-tamogatasok-botrany",
+          "https://hvg.hu/gazdasag/20261203_magyar-labdarugo-szovetseg-allami-tamogatas-csokkenes-tao",
+          "https://hvg.hu/itthon/20261202_fellazad-biro-varga-zs-andras-baka-andras-kezdemenyezes-elmozditas",
+          "https://hvg.hu/itthon/20261203_borton-bvop-felulvizsgalat-vezetoszar-ebreszto",
+          "https://hvg.hu/cimke/lapszemle",
+          "https://hvg.hu/360/20261203_spiegel-visszateroben-van-a-demokracia",
+          "https://pulzus.hvg.hu/cimke/egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_szaunazas-longevity-hormezis-hosszu-elet-egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_hvg-gyogyszerek-rejtett-mellekhatasai-ai-kutatas-beszelgeteselemzes",
+          "https://hvg.hu/360/20261202_orszagepitesi-alap-magyar-peter-unios-tamogatas-vagyonvisszaszerzes-hitel-kamat",
+          "https://hvg.hu/360/20261202_itt-az-elso-repedes-a-liberalis-ertelmiseg-es-a-tisza-kozott",
+          "https://hvg.hu/szerzok/hamvay-peter",
+          "https://hvg.hu/gazdasag/20261203_aram-energia-algoritmus-haztartas-szaldo-rezsi-akku-ai",
+          "https://hvg.hu/360/20261202_nav-drog-dohany-penzkereso-kutya-kutyakikepzes-csempeszet",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0c015835e58ddeca6221533b4c7fdf6536d2390a2e7d31c9de39417cefe0769d",
+        "variants": {
+          "original": {
+            "body": "A HVG cikke szerint egy zuglói, közel százlakásos fővárosi társasházban a lakóközösség több tagja azzal szembesült, hogy a dörzsölt közös képviselő gyakorlatilag átvette a hatalmat a ház felett, és idős, valamint külföldi tulajdonosok behálózásával, illetve meghatalmazásokkal rendre biztosítja a többséget a közgyűléseken. A helyzet gyakorlati következménye, hogy a képviselő minden akaratát át tudja vinni, és leveri a valódi ellenőrzését, számonkérését vagy leváltását célzó kezdeményezéseket, miközben az ellenzéki lakók egy táblázatban követik az erőviszonyokat. A belföldi helyzetbemutatás és az ellenzéki lakók küzdelme rávilágít arra, hogyan működik egy fővárosi lakóközösségben a közös képviselő hatalma, amely ellen a parlament jogszabályi keretei között próbálnak fellépni a lakók. A cikk emellett kitekintést ad a karácsonyi készülődésre is, ahol Hegyi-Nagy Lívia otthonszervezési tanácsadó mutatja be a nyugodt ünnep előtti időszak feltételeit."
+          },
+          "tolkien": {
+            "title": "A százak tornya és a hatalom árnyéka",
+            "body": "Egy zuglói, közel százlakásos fővárosi társasház belső falai között a lakóközösség több tagja vallott arról, hogy a dörzsölt közös képviselő hatalmába kerítette a lakóközösséget, idős és külföldi tulajdonosok bizalmát elnyerve és meghatalmazásokat gyűjtve. Ennek súlyos következménye, hogy a közgyűléseken minden az ő akarata szerint formálódik, miközben a leváltására és számonkérésére irányuló minden kísérlet porrá zúzódik a védőbástyák mögött. A belföldi fővárosi színtéren kibontakozó hatalmi harc és az ellenzéki lakók által vezetett táblázat a parlament által szabályozott lakóközösségek árnyoldalait vetíti elénk. A krónika végül az ünnepi készülődés békés ösvényére tereli a figyelmet, ahol Hegyi-Nagy Lívia otthonszervezési tanácsadó vezetésével keresik a nyugalom tiszta forrását."
+          },
+          "reito": {
+            "title": "A zuglói teljhatalom és a meghatalmazások cirkusza",
+            "body": "Egy zuglói, közel százlakásos fővárosi társasházban a dörzsölt közös képviselő annyira kézbe vette az irányítást, hogy a lakóközösség több tagja szerint gyakorlatilag egyeduralkodóvá vált az idős és a külföldi tulajdonosok behálózásával. Ennek az lett a sima gyakorlati eredménye, hogy a közgyűléseken mindig az ő fütyülésére táncolnak, és a leváltására vagy számonkérésére irányuló próbálkozások rendre elbuknak, miközben a belső ellenzék külön táblázatban vezeti a frontvonalakat. Ez a belföldi kisvilág hűen mutatja, hogyan működik egy lakóközösség a parlament által is keretek közé szorított valóságban, ahol a papírok és pecsétek úrként döntnek. A káosz elkerülése végett a cikk végén még Hegyi-Nagy Lívia otthonszervezési tanácsadó is beszáll a buliba, hogy megmutassa, hogyan kell túlélni a karácsonyi készülődést."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2177,7 +3065,66 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/00c1c532-2ae5-4b57-bd76-c613b38b6d96.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/00c1c532-2ae5-4b57-bd76-c613b38b6d96.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Már több mint tízhavi átlagfizetésbe kerül egy használt autó Magyarországon",
+        "url": "https://hvg.hu/cegauto/20261203_hasznalt-auto-atlagar-tizhavi-fizetes-magyarorszag-2026",
+        "published": "Thu, 03 Dec 2026 07:58:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/00c1c532-2ae5-4b57-bd76-c613b38b6d96.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/cegauto/20261015_durvan-dragulnak-a-regi-kisautok-a-suzuki-swift-viszi-a-primet",
+          "https://hvg.hu/elet/20261203_hogyan-osszuk-be-a-karacsony-elotti-heteket",
+          "https://hvg.hu/tudomany/20261202_okos-haztartasi-gepek",
+          "https://hvg.hu/elet/20261202_tel-pihenes-visszavonulas-advent-karacsony-katherine-may-ut-a-telbe",
+          "https://pulzus.hvg.hu/pszichologia/20261202_z-generacio-karacsony-unnep-twixmas-ajandek-posztolas-csalad",
+          "https://hvg.hu/elet/20261203_karacsony-hal-ponty-csehorszag-allatvedok",
+          "https://hvg.hu/elet/20261202_last-christmas-ritmus-ujraelesztes-szivmasszazs",
+          "https://hvg.hu/360/20261203_kozos-kepviselo-levaltasa-jogai-tarsashazi-jog-vita",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg",
+          "https://hvg.hu/itthon/20261203_nyomozas-nav-kina-tularazott-kontenerkazan",
+          "https://hvg.hu/itthon/20261203_fejes-peter-costopulos-orestis-legfobb-ugyeszseg-sajtotajekoztato-ebx",
+          "https://hvg.hu/itthon/20261203_magyar-peter-vizsgalatot-inditott-az-allami-szamvevoszek-a-tavaszi-szel-miatt",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/kultura/20261203_feuer-yvette-lathataron-csoport-nagy-ervin-kulturalis-allamtitkar-tamogatasok-botrany",
+          "https://hvg.hu/gazdasag/20261203_magyar-labdarugo-szovetseg-allami-tamogatas-csokkenes-tao",
+          "https://hvg.hu/itthon/20261202_fellazad-biro-varga-zs-andras-baka-andras-kezdemenyezes-elmozditas",
+          "https://hvg.hu/itthon/20261203_borton-bvop-felulvizsgalat-vezetoszar-ebreszto",
+          "https://hvg.hu/cimke/lapszemle",
+          "https://hvg.hu/360/20261203_spiegel-visszateroben-van-a-demokracia",
+          "https://pulzus.hvg.hu/cimke/egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_szaunazas-longevity-hormezis-hosszu-elet-egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261203_hvg-gyogyszerek-rejtett-mellekhatasai-ai-kutatas-beszelgeteselemzes",
+          "https://hvg.hu/360/20261202_orszagepitesi-alap-magyar-peter-unios-tamogatas-vagyonvisszaszerzes-hitel-kamat",
+          "https://hvg.hu/360/20261202_itt-az-elso-repedes-a-liberalis-ertelmiseg-es-a-tisza-kozott",
+          "https://hvg.hu/szerzok/hamvay-peter",
+          "https://hvg.hu/gazdasag/20261203_aram-energia-algoritmus-haztartas-szaldo-rezsi-akku-ai",
+          "https://hvg.hu/360/20261202_nav-drog-dohany-penzkereso-kutya-kutyakikepzes-csempeszet",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "7b81b81a2b34b89d033a4185394a197631851cb7106de92dbc1075089130e307",
+        "variants": {
+          "original": {
+            "body": "Magyarországon a KSH szeptemberi, 517 700 forintos nettó átlagkeresetével számolva a használtautó.hu-n 5,475 millió forintra emelkedett átlagáron meghirdetett gépkocsik megvásárlásához csaknem tizenegy havi teljes fizetésre van szükség az országos belföldi piacon. A hazai hirdetésekben szereplő, átlagosan több mint 12 éves és 168 ezer kilométert futott járművek ára egy év alatt mintegy 200 ezer forinttal nőtt, miközben a novemberi, mintegy 96 ezres változatlan kínálat mellett az érdeklődések száma összességében több mint 14 százalékkal visszaesett. A hazai járműpiacon a dízeleknél 23, a benzineseknél 14 százalékot meghaladó csökkenést mértek az érdeklődésben, a hibridek iránt 19, az elektromos autók iránt pedig 6 százalékot meghaladó mértékben nőtt a kereslet. A használt villanyautók átlagos hirdetési ára 11,255 millió forintra emelkedett, ami csaknem 22 havi nettó átlagkeresetnek felel meg, a hibridekhez pedig átlagosan 19 havi fizetés szükséges."
+          },
+          "tolkien": {
+            "title": "A hazai utak vasparipáinak drága sorsa",
+            "body": "Magyarországon az országos belföldi piacon a használtautó.hu portálján a vaskos árak fohásza száll fel, miután a hirdetett autók átlagára 5,475 millió forintra hágott, ami a KSH szeptemberi, 517 700 forintos nettó keresetével mérve tizenegy holdtöltényi teljes fizetés elrablását követeli. A vándorok által kínált portékák korosak, hiszen átlagosan több mint 12 telet megért, 168 ezer kilométert porladt gépezetekről szól a krónika, amelyek ára egy esztendő alatt mintegy 200 ezer forinttal gyarapodott. Novemberben a porták kínálata 96 ezer portékánál maradt némán, ám a nép érdeklődése több mint 14 százalékkal elapadt; a dízeleknél 23, a benzineseknél 14 százalékos lett a zuhanás, miközben a hibridek 19, a villanyhajtású vasak szekere pedig 6 százalékot meghaladó éhséggel vonzották a tekinteteket. Az elektromos paripák ára 11,255 millió ezüstre, azaz csaknem 22 havi bérre hágott, a hibridek pedig 19 havi verejtéket emésztenek fel."
+          },
+          "reito": {
+            "title": "Tízhavi bér a rozsdás csodákért a hazai utakon",
+            "body": "Magyarországon a hazai használtautó-piacon a használtautó.hu portál hirdetéseiben az átlagár 5,475 millió forintra kúszott fel, ami a KSH szeptemberi, 517 700 forintos nettó átlagkeresetével számolva csinos kis tizenegy havi teljes fizetést emészt fel. Ezért az aprópénzért a vevők egy átlagosan több mint 12 éves, 168 ezer kilométert gurult veterán büszke tulajdonosai lehetnek, miközben a kínálat makacsul 96 ezer autónál ragadt, az érdeklődés pedig méltatlankodva, több mint 14 százalékkal esett vissza. A benzinesek és a dízelek síínylik meg a leginkább a kedvetlenséget 14, illetve 23 százalék feletti mínusszal, míg a hibridek 19, a villanyautók pedig 6 százalékos plusz érdeklődéssel vigasztalódnak. A hálózati árammal etetett kocsikért cserébe átlagosan 11,255 millió forintot, azaz csaknem 22 havi fizetést kérnek, a hibridek pedig 19 havi bérbe kerülnek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2269,7 +3216,35 @@
       "categories": [
         "man-united"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/IXXRyQQxq_4wQMktstmdTpIs89YLYjQ9Y0N51HBvoyM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2FlZTJlMmEyYmVkOTQ2MjE4MjE4MDdjMzgwYjUyOGQ1.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/IXXRyQQxq_4wQMktstmdTpIs89YLYjQ9Y0N51HBvoyM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2FlZTJlMmEyYmVkOTQ2MjE4MjE4MDdjMzgwYjUyOGQ1.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Pochettino 105 év alatt az első Manchester United-edző, aki három vereséggel kezdett",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2026/12/pochettino-105-ev-alatt-az-elso-manchester-united-edzo-aki-harom-vereseggel-kezdett",
+        "published": "Thu, 03 Dec 2026 09:26:48 +0000",
+        "categories": [
+          "man-united"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/IXXRyQQxq_4wQMktstmdTpIs89YLYjQ9Y0N51HBvoyM/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2FlZTJlMmEyYmVkOTQ2MjE4MjE4MDdjMzgwYjUyOGQ1.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "2d385ffb6fa3184871c5e8831c6236546b1a67f27b6157ef84f0e04ac1330a06",
+        "variants": {
+          "original": {
+            "body": "Mauricio Pochettino, a Manchester United vezetőedzője lett az első tréner John Chapman 1921-es debütálása óta, azaz 105 év alatt, aki három vereséggel kezdte pályafutását a Premier League-ben. Emiatt a csapat a szerdai, Newcastle United elleni 2–1-es idegenbeli vereséget követően immár 11 bajnoki kör óta nyeretlen, és továbbra is kieső helyen áll a tabellán. Az argentin szakember irányításával az MU mindhárom bajnokiját elveszítette a 13. fordulóig, összesen legalább kilenc gólt kapva (1–10-es gólkülönbséggel), emellett a Bajnokok Ligájában egy 2-2-es döntetlent játszott a Sporting CP vendégeként."
+          },
+          "tolkien": {
+            "title": "A Vörös Ördögök sötét napjai és a balsors szorítása",
+            "body": "Mauricio Pochettino, a Manchester United uraként John Chapman 1921-es időközétől számítva, mintegy 105 év után az első vezetőedzővé vált, aki három elbukott ütközttel nyitotta meg útját a Premier League vérmezőjén. A Vörös Ördögök serege a szerdai napon a Newcastle United otthonában 2–1 arányban maradt alul, így immár tizenegy viharos kör óta nem ízlelte a győzelem édes nektárját, és a táblázat legalján, a mélybe húzó helyeken rekedt. Az argentin vezér harminc naphoz sem mérhető hajnalán mind a három bajnoki csatáját elveszítette, míg a Bajnokok Ligája kapujában a portugál Sporting CP vendégeként 2-2-es döntetlennel osztozott a zsákmányon. E sötét napok krónikájában a csapat legalább kilenc sebet kapott a birodalom falain rajtaütő ellenfelektől, s a hűségeseknek most a kemény tél szorításában kell megállniuk a helyüket."
+          },
+          "reito": {
+            "title": "Három meccs, tíz gól és egy évszázapos rekord a Manchester Unitednél",
+            "body": "Mauricio Pochettino, a Manchester United új kormányosa John Chapman 1921-es debütálása óta az első olyan tréner lett, aki három vereséggel indította a Premier League-beli pályafutását. A Newcastle United elleni, szerdai 2–1-es vereség pecsételte meg a sorsukat, így a Vörös Ördögök már 11 kör óta képtelenek nyerni, és továbbra is a kieső zónában tanyáznak. Az argentin mester eddigi mérlege három vereség a bajnokságban 1–10-es gólkülönbséggel, kiegészülve a Sporting CP elleni 2-2-es BL-döntetlennel. Ezzel Pochettino beírta magát a történelemkönyvbe mint a bajnokság negyedike, akinek csapata legalább kilenc gólt kapott az első három meccsén."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2307,7 +3282,35 @@
       "categories": [
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/GqGINIXGFx3XQ0SBZa68XAgbsmVeaAKhctZO7h1IGKI/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzZlOGIwNGM4YTJkZTQ4ZThiZjdkMDdmZjhlNzJjYzUz.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/GqGINIXGFx3XQ0SBZa68XAgbsmVeaAKhctZO7h1IGKI/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzZlOGIwNGM4YTJkZTQ4ZThiZjdkMDdmZjhlNzJjYzUz.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Darts: tábla elé áll Csajbók Zsolt a WDF-vb-n",
+        "url": "https://nemzetisport.hu/egyeb-egyeni/2026/12/darts-tabla-ele-all-csajbok-zsolt-a-wdf-vb-n",
+        "published": "Thu, 03 Dec 2026 09:11:06 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/GqGINIXGFx3XQ0SBZa68XAgbsmVeaAKhctZO7h1IGKI/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzZlOGIwNGM4YTJkZTQ4ZThiZjdkMDdmZjhlNzJjYzUz.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "643377c05a8235b1ea35283477e71fb6733a9943cd3468b9d9bf4a39cbdb244f",
+        "variants": {
+          "original": {
+            "body": "A WDF-vb-n Csajbók Zsolt ifjúsági open kategóriájában Kaya Baysal megüresedett helyét kapta meg a világranglista legjobb nem kijutójaként. Új sorsolást nem készítettek, így a magyar játékos az első kört kihagyva csütörtök délután a negyeddöntőben az északír Christian Ennisszel játszik. Ez a darts esemény közvetlen gyakorlati következménye, hogy Csajbók mérkőzés nélkül jutott túl a nyitányon, és pihenten léphet tábla elé a csütörtöki nap folyamán. A szervezők döntése értelmében a verseny ezen ága a megadott program szerint halad tovább."
+          },
+          "tolkien": {
+            "title": "A dárda vetése és Csajbók Zsolt viadala a WDF birodalmában",
+            "body": "A WDF-vb viadalán Csajbók Zsolt lép a dárda vetésének szentelt tábla elé az ifjúsági open kategóriában, miután Kaya Baysal helye megüresedett, őt pedig a rangsor legjobb ki nem jutott harcosaként hívták el. Új sorsolás tekercsét nem rótták, így a magyar vitéz az első küzdelmet elkerülve a negyeddöntő rítusában csatlakozik, csütörtök délután pedig az északír Christian Ennisszel ütközik meg. E fegyverforgatás gyümölcseként a sors akaratából kihagyja a nyitó kört, és friss erővel ront neki a csütörtöki ütközetnek. A bajnokság mély vizein így dől el a dárda mestereinek sorsa."
+          },
+          "reito": {
+            "title": "A célzóvíz csodája: Csajbók Zsolt nyeretlen kétévesként is negyeddöntős a darts-vb-n",
+            "body": "A WDF-vb ifjúsági open kategóriájában Csajbók Zsolt csap le a megüresedett Kaya Baysal-féle helyre, mivel ő volt a világranglista legmagasabb polcon porosodó, még ki nem jutott vándora. Mivel újsütetű sorsolást nem firkantottak össze a fejesek, a magyar játékos elegánsan átugorja az első kört, és csütörtök délután már a negyeddöntőben feszül neki az északír Christian Ennisnek. Ennek a papírmunkának köszönhetően az első körös izzadást megússza, és kényelmesen, munka nélkül masírozhat a csütörtöki csatáig. A darts tábla előtt így egyetlen mozdulattal máris a legjobb nyolc között találja magát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2399,7 +3402,54 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Maxey és Edgecombe vezetésével három sztárja nélkül is legyőzte a Denvert a Philadelphia",
+        "url": "https://nbanews.hu/philadelphia-76ers-denver-nuggets-maxey-edgecombe-gyozelem/",
+        "published": "Thu, 03 Dec 2026 09:25:45 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/team/philadelphia-76ers-37u1ow755/",
+          "https://nbanews.hu/basketball/game/philadelphia-76ers-denver-nuggets-c7qxl1p4tym/",
+          "https://nbanews.hu/basketball/player/maxey-tyrese-skcsfpjejv/",
+          "https://nbanews.hu/basketball/player/vj-edgecombe-1eqhwx2rx5j/",
+          "https://nbanews.hu/basketball/player/nikola-jokic-lcx0faq4lm/",
+          "https://nbanews.hu/basketball/player/murray-jamal-m4vp4u8u0w/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://nbanews.hu/wp-content/uploads/2026/12/Kepernyokep-2026-12-03-095604.png",
+          "https://nbanews.hu/basketball/player/caldwell-pope-kentavious-lcr14dfrwp/",
+          "https://nbanews.hu/basketball/player/justin-edwards-15t3qcsbtnz/",
+          "https://t.co/zPYKuaqmDo",
+          "https://x.com/sixers/status/2128309357809115292",
+          "https://nbanews.hu/basketball/game/atlanta-hawks-philadelphia-76ers-ctd4taxaodi/",
+          "https://nbanews.hu/meccsek/",
+          "https://nbanews.hu/luka-doncic-tortenelmi-tripla-dupla-lakers-pelicans/",
+          "https://nbanews.hu/szerzo/fodor-mate/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fc2ab4cc88b8eeada6a45bbc3cfb8fcaf974aabfe5feb0cc412adc79cfde5952",
+        "variants": {
+          "original": {
+            "body": "A Philadelphia 76ers hazai pályán 119–103-ra legyőzte a Denver Nuggetset az NBA-ben, miután Tyrese Maxey és VJ Edgecombe is egyaránt 26 ponttal járult hozzá a sikerhez LeBron James, Joel Embiid, Jaylen Brown, Dominick Barlow és Dean Wade hiánya ellenére. A két egymást követő napon is győző Philadelphia csapata ezzel a sikerrel a háta mögött készül az NBA-kupa elődöntőjére, amelyet magyar idő szerint szombaton hajnali 1 órakor vív az Atlanta Hawks otthonában, míg a Denver legközelebb hétfőn hajnali 3 órakor a Sacramento Kings ellen lép pályára. A találkozó részletes statisztikái az NBANews.hu Meccsek menüpontjában érhetők el."
+          },
+          "tolkien": {
+            "title": "A Philadelphiai Had Delcegei a Denveri Vihar Ellen",
+            "body": "Az NBA porondján LeBron James, Joel Embiid, Jaylen Brown, Dominick Barlow és Dean Wade távollétében a Philadelphia 76ers serege 119–103 arányú diadalt aratott a Denver Nuggets ellen, miközben Tyrese Maxey és VJ Edgecombe egyaránt huszonhat pontú fénnyel ragyogott. A hazaiak csapata küzdelmes napokon át kovácsolta győzelmét, s e fegyverropogás után a 76ers méltán léphet az NBA-kupa elődöntőjének küszöbére, hogy magyar idő szerint szombaton hajnali 1 órakor az Atlanta Hawks otthonában vívja meg csatáját. A legyőzött denveri sereg hétfőn hajnali 3 órakor a Sacramento Kings ellen keresi a megváltást, miközben e gigászi küzdelem minden titkos száma az NBANews.hu Meccsek menüpontjában kereshető."
+          },
+          "reito": {
+            "title": "Fél csapattal is átgázoltak a denveri medvéken",
+            "body": "A Philadelphia 76ers anélkül, hogy LeBron James, Joel Embiid, Jaylen Brown, Dominick Barlow vagy Dean Wade akár egyetlen percet is a parketten töltött volna, 119–103-ra elkalapálta a Denver Nuggetset az NBA-ben, hála Tyrese Maxey és VJ Edgecombe egyaránt 26 pontos termésének. Nick Nurse legényei a hátuk mögött két győztes nappal most az NBA-kupa elődöntőjéért szállnak harcba, amikor magyar idő szerint szombaton hajnali 1 órakor az Atlanta Hawks vendégei lesznek, míg a bukdácsoló Denver hétfőn hajnali 3 órakor a Sacramento Kings ellen vigasztalódhat hazai pályán. A részletes statisztikai kincstárat a haladók az NBANews.hu Meccsek menüpontjában bújhatják."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "NBAnews.hu",
@@ -2410,7 +3460,57 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Luka Dončić történelmi tripla duplával vezette győzelemre a Lakerst",
+        "url": "https://nbanews.hu/luka-doncic-tortenelmi-tripla-dupla-lakers-pelicans/",
+        "published": "Thu, 03 Dec 2026 08:46:58 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/new-orleans-pelicans-los-angeles-lakers-c7qxjnmo9os/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://nbanews.hu/basketball/player/trey-murphy-tmxf81nlc6/",
+          "https://nbanews.hu/basketball/player/bryce-mcgowens-uugwurirf5/",
+          "https://t.co/Lxzd8dkoQ2",
+          "https://x.com/PelicansNBA/status/2128317326059532635",
+          "https://nbanews.hu/basketball/player/doncic-luka-mipd1kbjx9/",
+          "https://nbanews.hu/basketball/player/williams-ziaire-tn0wavf8jh/",
+          "https://nbanews.hu/basketball/player/reaves-austin-tl90wzomqh/",
+          "https://t.co/DPZPi7rEsc",
+          "https://x.com/Lakers/status/2128331711507550379",
+          "https://nbanews.hu/basketball/player/jeremiah-fears-1f7vn77frgu/",
+          "https://nbanews.hu/basketball/player/zion-williamson-pti48ih9lq/",
+          "https://www.nba.com/news/luka-doncic-continues-historic-hot-start-to-2026-27-season",
+          "https://t.co/GvhVIbnxEE",
+          "https://x.com/Lakers/status/2128344594622656603",
+          "https://nbanews.hu/meccsek/",
+          "https://nbanews.hu/new-orleans-pelicans-los-angeles-lakers-elo/",
+          "https://nbanews.hu/szerzo/fodor-mate/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ef232b928ae1cd4fb2de80041d259370837604e2a57614709a4322c99f65e0f9",
+        "variants": {
+          "original": {
+            "body": "Luka Dončić történelmi tripla duplájával a Los Angeles Lakers 13 pontos hátrányból fordítva 129–123-ra győzött a New Orleans Pelicans otthonában az NBA-ben. A gyakorlati következmény az, hogy a Houston Rockets elleni vereség után javító Lakers 49 pontos kispadi hozzájárulással és a zsinórban nyolcadik, Oklahoma City Thunder elleni hajnali 1 órás hétfői mérkőzésre készülve lépett tovább, míg Dončić 45 pontos, 12 lepattanós, 11 gólpasszos, 5 labdaszerzéses és 7 hárompontos teljesítménnyel ligatörténelmet írt, valamint 26. legalább 40 pontos Lakers-meccsével utolérte Shaquille O’Nealt a klubörökranglista negyedik helyén. A mérkőzésen a New Orleans oldalán Trey Murphy III, Bryce McGowens és a négy húszpontos játékos, köztük a 18 pontot és 5 blokkot jegyző Zion Williamson, valamint a 10 gólpasszos Jeremiah Fears remekelt, miközben a Lakersnél Matisse Thybulle a harmadik játékrészben bordasérülés miatt hagyta el a pályát, Ziaire Williams pedig 20, Austin Reaves pedig 19 ponttal segítette a csatot."
+          },
+          "tolkien": {
+            "title": "A szlovén bajnok vihara és a pelikánok vára",
+            "body": "Luka Dončić hatalmas diadalt aratott az NBA arénájában, miközben a Los Angeles Lakers tizenhárom pontos sötét mélységből felemelkedve, 129–123 arányban győzedelmeskedett a New Orleans Pelicans földjén. A csata legfőbb következményeként a diadalmas sereg a Houston Rockets elleni vereség hamvaiból éledt újjá, és a negyvenkilenc pontos pad-erőre támaszkodva már a hétfő hajnali egy órakor esedékes, Oklahoma City Thunder elleni újabb viharra szegezi tekintetét. A szlovén hős negyvenöt ponttal, tizenkét lepattanóval, tizenegy gólpasszal, öt labdaszerzéssel és hét messzire szálló lövéssel soha nem látott csodát vitt véghez a liga krónikáiban, amivel huszonhatodik alkalommal érte el a negyven pontos határt a Lakers mezében, beérve Shaquille O’Neal dicső nevét. A pelikánok seregéből Trey Murphy III, Bryce McGowens, valamint a tizennyolc pontot és öt blokkot szerző Zion Williamson és a tíz gólpasszos Jeremiah Fears is hősiesen küzdött, míg a lángoló ütközetben Ziaire Williams húsz, Austin Reaves pedig tizenkilenc ponttal segített, és Matisse Thybulle is megsérült a harmadik játékrész sötét órájában."
+          },
+          "reito": {
+            "title": "Dončić nagy dobása: tizenhárom pontos gödörből a csúcsra",
+            "body": "Luka Dončić egy soha nem látott tripla duplával rázta meg az NBA-t, amikor a Los Angeles Lakers 13 pontos lemaradást ledolgozva 129–123-ra kiütötte a New Orleans Pelikánokat az idegenbeli prérin. Ennek kézzelfogható eredménye, hogy a Houston elleni pofon után eszmélő Lakers kispadja összesen 49 pontot lapátolt össze, és már készíti a hátizsákját a hétfő hajnali 1 órakor kezdődő, Oklahoma City Thunder elleni túrára. A szlovén fenegyerek 45 ponttal, 12 lepattanóval, 11 gólpasszal, 5 labdaszerzéssel és 7 triplával írt történelmet, miközben beérte Shaquille O’Nealt a klub 40 pontos meccseinek örökranglistáján. A New Orleans sem adta olcsón a bőrét, hiszen Trey Murphy III, Bryce McGowens, a 18 pontos és 5 blokkos Zion Williamson, valamint a 10 gólpasszos Jeremiah Fears is osztotta a húszpontos adagokat, de a Lakersnél a sérülés miatt leköszönő Matisse Thybulle helyett Ziaire Williams 20, Austin Reaves pedig 19 egységgel húzta ki a bajból a csapatot."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2421,7 +3521,35 @@
       "categories": [
         "films"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Magyar Péter az Állami Számvevőszék elnökének: Vergődés helyett inkább az önéletrajzomat frissíteném",
+        "url": "https://444.hu/2026/12/03/magyar-peter-az-allami-szamvevoszek-elnokenek-vergodes-helyett-inkabb-az-oneletrajzomat-frissitenem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Thu, 03 Dec 2026 10:37:37 +0100",
+        "categories": [
+          "films"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "9542709237527902f644afedf0184c1eef4a9f52319d81be5f9c954a9bf56691",
+        "variants": {
+          "original": {
+            "body": "Az Állami Számvevőszék vizsgálatot indított a Tavaszi szél című, magánpénzből készült, a mozikban ma debütáló dokumentumfilm készítése és költségvetése miatt, amely Magyar Péter emberi arcát és emberfeletti harcát hívatott bemutatni a rajongóknak. Magyar Péter a Facebookon kritizálta Windisch László elnököt, amiért az szerinte még nem vizsgálta Hankó Balázsék 17 milliárd forintos tiltott kampányfinanszírozási ügyét. Az ÁSZ dörgedelmes levelében a film készítőitől a költségvetési dokumentumok mellett a film készítői és a TISZA Párt közötti egyeztetések iratainak átadását is követeli. A Tavaszi szél producere Sümeghy Claudia, aki azóta a miniszterelnök kabinetfőnöke lett, míg a hatóság elnöke Windisch László, aki évek óta Varga Judit új párja."
+          },
+          "tolkien": {
+            "title": "A Tavaszi Szél Krónikája és a Számvevők Paizsa",
+            "body": "Az Állami Számvevőszék hatalmas palotája vizsgálatot indított a Tavaszi szél nevű, magánaranyból kovácsolt, ma a mozivárak kapuin megjelent dokumentumfilm ügyében, mely Magyar Péter harcait hivatott a rajongók elé tárni. Magyar Péter a hírhedt Facebook rováson keresztül rontott neki Windisch László elnöknek, mert a férfi még nem fordította tekintetét Hankó Balázsék tizenhét milliárdos tiltott kincseinek birodalmára. A Számvevőszék tornyaiból küldött dörgedelmes levelek a film iratait és a TISZA Párt küldötteivel váltott titkos üzeneteket követelik. A mozgóképek ezen krónikájának egykori mestere, Sümeghy Claudia azóta a miniszterelnök főkabinetesévé emelkedett, míg a vizsgálatot vezérlő Windisch László éveken át Varga Judit oldalán küzdött."
+          },
+          "reito": {
+            "title": "A kamatos dokumentumfilm esete a számvevőszéki nyomozóval",
+            "body": "Az Állami Számvevőszék hivatalos papírokat követelve rontott rá a Tavaszi szél című, magánpénzből összehozott dokumentumfilm készítőire, amely a mozikba kerülve Magyar Péter arcát és küzdelmeit vetíti a rajongók elé. Magyar Péter a közösségi oldalon tálalt be Windisch László elnöknek, mondván, a leendő volt vezető a film költségvetését túrja ahelyett, hogy Hankó Balázsék 17 milliárdos kampánypénzeit vizsgálná. A hatóság dörgedelmes levele nemcsak a film iratait, de a TISZA Párttal folytatott egyeztetések dokumentumait is követeli a filmalkotóktól. A történet pikantériája, hogy a film egykori producere, Sümeghy Claudia időközben miniszterelnöki kabinetfőnök lett, az ÁSZ elnöke pedig évek óta Magyar Péter volt feleségének, Varga Juditnak a párja."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2432,7 +3560,35 @@
       "categories": [
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Meghalt Glatz Ferenc",
+        "url": "https://444.hu/2026/12/03/meghalt-glatz-ferenc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Thu, 03 Dec 2026 10:34:07 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "4badbc83411a184a96c1989d624296e2ab37c339f3dbb844f898c36b09a12c4e",
+        "variants": {
+          "original": {
+            "body": "Életének 86. évében elhunyt Glatz Ferenc Széchenyi-díjas történész, akadémikus, volt miniszter, a Magyar Tudományos Akadémia egykori elnöke – tudatta a HUN-REN Bölcsészettudományi Kutatóközpont az MTI-vel. Ezzel a gyászhírrel egy olyan meghatározó életút zárult le a külföldi és hazai tudományos életben, amelynek során az elhunyt akadémikus évtizedeken át formálta a magyar történettudományt, az oktatást és a művelődéspolitikát. A budapesti születésű, 1941-es évjáratú történész 1996 és 2002 között vezette az MTA-t, 1989 és 1990 között pedig művelődési miniszterként is dolgozott Németh Miklós kormányában."
+          },
+          "tolkien": {
+            "title": "A kék és zöld vizektől a magasságos akadémia csarnokaiig – Lehullt a tudás nagy fája",
+            "body": "Életének 86. évében elhunyt Glatz Ferenc Széchenyi-díjas történész, akadémikus, volt miniszter, a Magyar Tudományos Akadémia egykori elnöke – tudatta a HUN-REN Bölcsészettudományi Kutatóközpont az MTI-vel. E sötét órában csend borult a krónikák őrzőinek csarnokára, mikor a Magyar Tudományos Akadémia egykori fejedelme lehunyta szemét az örök sötét előtt. Az 1941-ben Budapesten szárba szökkent életút a kották és számok világából lépett a századok nagy folyójába, hogy éveken át őrködjön a múlt parazsasa felett."
+          },
+          "reito": {
+            "title": "A miniszter, aki nemcsak a múltat rendezte, de még a naptárat is átszabta",
+            "body": "Életének 86. évében elhunyt Glatz Ferenc Széchenyi-díjas történész, akadémikus, volt miniszter, a Magyar Tudományos Akadémia egykori elnöke – tudatta a HUN-REN Bölcsészettudományi Kutatóközpont az MTI-vel. Ezzel a váratlanul komoly utolsó fejezettel zárult le annak a professzornak a pályája, aki zenésznek és matematikusnak indult, hogy aztán végleg a történelem sűrűjében kössön ki. A budapesti illetőségű polihisztor nem cicózott: alapított múzeumi szakot, lapot indított, minisztersége alatt pedig egy tollvonással eltörölte a kötelező orosznyelv-oktatást, miközben még a magyar tudománynak is kinevezett egy külön napot a naptárban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2444,7 +3600,36 @@
         "parliament",
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Elkaszálta az Alkotmánybíróság a NER-cégek miatt született vagyonvédelmi törvényt",
+        "url": "https://444.hu/2026/12/03/elkaszalta-az-alkotmanybirosag-a-ner-cegek-miatt-szuletett-vagyonvedelmi-torvenyt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Thu, 03 Dec 2026 10:21:38 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "e549af7f2bb2d0503d62212f3d4c68e0731d4a42679a3e7902c6c0da2371aed7",
+        "variants": {
+          "original": {
+            "body": "Az Alkotmánybíróság a köztársasági elnök indítványa alapján alaptörvény-ellenessé nyilvánította az államhoz kapcsolódó vagyon és az állami hátterű finanszírozás védelméről és megerősítéséről szóló törvény több rendelkezését, ami a NER-cégek miatt született vagyonvédelmi jogszabályt érinti. A gyakorlati következmény az, hogy az állam nem terjesztheti ki a befektetési alapkezelők leváltásának szabályait azokra az alapokra, amelyekben nincs többségi tulajdona, és a kisebbségi befektetők jogait, valamint a leváltott alapkezelő indokolt költségeit is tiszteletben kell tartani. A parlament által elfogadott törvénymódosítás ellen korábban a kisbefektetők is tiltakoztak, akik az államfőhöz fordultak, mivel érdekvédelmi szövetségük szerint a szabályozással vége lett volna a legfontosabb kisbefektető-védelmi előírásnak. A testület döntése így világos határt szabott az állami vagyonkezelési törekvéseknek a belföldi parlament által megalkotott jogszabály terén."
+          },
+          "tolkien": {
+            "title": "A Legfelsőbb Bírák ítélete a Vagyon és a Korona láncai felett",
+            "body": "Az Alkotmánybíróság a köztársasági elnök indítványára kimondta szigorú ítéletét, alaptörvény-ellenesnek nyilvánítva az államhoz kapcsolódó vagyon és az állami hátterű finanszírozás védelméről és megerősítéséről szóló törvény több rendelkezését, amely a NER-cégek sorsát és a belföldi parlament törvényhozását formálta. E szentencia nyomán a törvény nem hatalmazhatja fel az államot arra, hogy a befektetési alapkezelőket a kisebbségi befektetők beleegyezése vagy kötelező vételi ajánlat nélkül váltsa le azokban a birodalmakban, ahol a koronának nincsen többségi tulajdona. Mielőtt e fenséges ítélet megszületett, a kisbefektetők serege is hallatta panaszát az államfő trónja előtt, mert érdekvédelmi szövetségük félelme szerint e jogszabály sötét árnyként vetült volna a legfontosabb kisbefektető-védelmi előírásokra. Így a bírák mérlege elválasztotta egymástól az állami kincstár birtokait a magánkézben lévő alapoktól, védelmezve a tulajdon szent határait."
+          },
+          "reito": {
+            "title": "Amikor a bíróság keresztbe húzta a vagyonvédelmi törvényt",
+            "body": "Az Alkotmánybíróság a köztársasági elnök indítványa nyomán nagy duzzogva, de kaszabolva alaptörvény-ellenesnek nyilvánította az államhoz kapcsolódó vagyon és az állami hátterű finanszírozás védelméről és megerősítéséről szóló törvény több rendelkezését, ami a NER-cégek körüli gazdasági manővereket érintette. A gyakorlatban ez azt jelenti, hogy az állam nem cserélgetheti csak úgy a befektetési alapkezelőket a kisebbségi befektetők megkérdezése nélkül ott, ahol a többségi tulajdon nem az övé, ráadásul a leváltott kezelők indokolt költségeiről is gondoskodnia kell. A belföldi parlament által hozott jogszabály ellen korábban a kisbefektetők is hangosan tiltakoztak az államfőnél, mert érdekvédelmi szövetségük szerint ezzel a húzással a legfontosabb kisbefektető-védelmet lőtték volna holdfénybe. Most viszont az Alkotmánybíróság húzta meg a vészféket, megálljt parancsolva a korlátlan alapkezelő-cserélgetésnek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2455,7 +3640,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Magyar Péter az Elios-nyomozás újraindításáról: Lámpáról lámpára, milliárdról milliárdra, bűnözőről bűnözőre",
+        "url": "https://444.hu/2026/12/03/magyar-peter-az-elios-nyomozas-ujrainditasarol-lamparol-lampara-milliardrol-milliardra-bunozorol-bunozore?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Thu, 03 Dec 2026 10:20:56 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "6f6ab7eab5fe4a8fc68c4acf25dab10b60c7eaf58d6cb4e587f4bd61d393f14f",
+        "variants": {
+          "original": {
+            "body": "A Legfőbb Ügyészség kezdeményezésére a Pest Megyei Főügyészség hatályon kívül helyezte az Elios-nyomozás lezárásáról szóló egykori határozatát, és intézkedett a belföldi közéletet is érintő ügy folytatásáról. Costopulos Orestis legfőbbügyész-helyettes rendkívüli sajtótájékoztatón közölte, hogy különösen nagy vagyoni hátrányt okozó költségvetési csalás bűntette és más bűncselekmények miatt indul újra az eljárás. A Legfőbb Ügyészség indoklása szerint a korábbi, 2015-ös és 2018-as lezárt eljárások során nem derítették fel kellően a tényállást. Az Orbán Viktor volt miniszterelnök vejéhez, Tiborcz Istvánhoz kötődő Elios-ügyben az Európai Csalás Elleni Hivatal korábbi vizsgálatai is súlyos szabálytalanságokat tártak fel."
+          },
+          "tolkien": {
+            "title": "A sötét lámpások árnyéka újra alábbhagy",
+            "body": "A Legfőbb Ügyészség intésére a Pest Megyei Főügyészség hatályon kívül helyezte a belföldi földeket éveken át kísértő Elios-nyomozás lezárásának pecsétjét, hogy fényt derítsen a régóta homályban rejtőző titkokra. Costopulos Orestis legfőbbügyész-helyettes a rendkívüli taútéka küszöbén hirdette ki, hogy különösen nagy vagyoni hátrányt okozó költségvetési csalás bűntette és más bűncselekmények súlyos vádja miatt éled újjá a vizsgálat. A feledésbe merültnek hitt idők hálójában Orbán Viktor volt miniszterelnök veje, Tiborcz István neve fonódik össze a korabeli birodalmi korrupció viharaival, miközben az Európai Csalás Elleni Hivatal egykori fáklyás emberei is súlyos szabálytalanságokról tettek bizonyságot. A birodalom legfőbb őrei most úgy határoztak, hogy a korábbi, elhamarkodott lezárások idején nem mérték fel kellő pontossággal a sötétség mélységeit."
+          },
+          "reito": {
+            "title": "Fények, milliárdok, újrainduló körök",
+            "body": "A Legfőbb Ügyészség alaposnak szánt puskalövésére a Pest Megyei Főügyészség elegáns mozdulattal hatályon kívül helyezte az Elios-nyomozás lezárásáról szóló egykori határozatot, zöld utat adva az otthoni bűnügyi gépezet pörgésének. Costopulos Orestis legfőbbügyész-helyettes egy rendkívüli sajtótájékoztató díszletei között tiszta vizet öntött a pohárba: különösen nagy vagyoni hátrányt okozó költségvetési csalás bűntette és más bűncselekmények miatt indítják újra a számlálókat. A korábbi, 2015-ös és 2018-as gyors lezárások után most derült ki a hivatalos indoklásból, hogy a tényállást annak idején egyszerűen nem derítették fel kellően. Az ügy szálai ezúttal is oda futnak, ahol Orbán Viktor volt miniszterelnök veje, Tiborcz István nevére emlékeznek, miközben az Európai Csalás Elleni Hivatal korábbi vizsgálatai is épp elég súlyos szabálytalanságot lapátoltak össze."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2493,7 +3706,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Újraindult a nyomozás a Tiborcz Istvánhoz kötődő Elios-ügyben, amit még a 2010-es évek végén szabotáltak el",
+        "url": "https://444.hu/2026/12/03/ujraindult-a-nyomozas-a-tiborcz-istvanhoz-kotodo-elios-ugyben-amit-meg-a-2010-es-evek-vegen-szaboltaltak-el?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Thu, 03 Dec 2026 09:31:26 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "84fb9515eab49f4773a5f6ea2093d38b1fd768db428b4da3a077bd6d580d4148",
+        "variants": {
+          "original": {
+            "body": "Újraindult a nyomozás a még 2018-ban lezárt, a Tiborcz Istvánhoz kötődő Elios-ügyben a Pest Megyei Főügyészség határozata nyomán, miután Fejes Péter legfőbb ügyész és Costopulos Orestis büntetőjogi helyettes ezt bejelentette. A Costopulos által különösen nagy vagyoni hátrányt okozó költségvetési csalás és más bűncselekmények miatt elrendelt eljárás folytatása arra irányul, hogy felderítsék a korábban lezárt, uniós forrásból finanszírozott közvilágítás-korszerűsítési projektek körüli visszásságokat. Az ügy a belföldi közéletben azért kap kiemelt figyelmet, mert a hatóságok korábbi lépései és az OLAF-jelentések alapján szervezett csalási mechanizmus, valamint a nyomozás akkori szabotálásának gyanúja is felmerült a 2007–2013-as uniós ciklus projektjénél. A Legfőbb Ügyészség emellett bejelentette a Fővárosi Főügyészségnél az Országos Roma Önkormányzathoz kötődő Híd a munka világába projekt támogatási pályázatainak újraindítását is, ahol szintén új bizonyítékok merültek fel."
+          },
+          "tolkien": {
+            "title": "A fény sötét útjai: Újraéled az Elios mélyén eltemetett vád",
+            "body": "Újraindult a vizsgálat a Tiborcz István nevéhez köthető Elios sötétbe vesző ügyében, miután Fejes Péter legfőbb ügyész és Costopulos Orestis helyettes a nyilvánosság elé tárta a Pest Megyei Főügyészség határozatát. A megújult eljárás fáklyája a különösen nagy vagyoni hátrányt okozó költségvetési csalás és más bűncselekmények homályos ösvényeit kutatja, hogy feltárja az uniós aranyból emelt közvilágítási hálózat sötét titkait. Ez a belföldi krónikákba égett, az OLAF által is vizsgált korrupciós vihar a 2010-es évek óta kísért, s most a korábban elhantolt bizonyítékok sírját ássák fel újra. A hatalom csarnokaiban eldöntött határozat nyomán a Híd a munka világába nevű, 1,3 milliárdos kárt hozó szövetkezeti üggyel együtt e sorok sorsa is új fordulatot vesz az igazságszolgáltatás mérlegén."
+          },
+          "reito": {
+            "title": "Fényt gyújtanak a ködben: Megint nyomoznak az Elios körül",
+            "body": "Újraindult a nyomozás a 2018-ban elegánsan lezárt Elios-ügyben, miután Fejes Péter legfőbb ügyész és Costopulos Orestis helyettes rendkívüli tájékoztatón rántotta le a leplet a Pest Megyei Főügyészség friss határozatáról. Costopulos különösen nagy vagyoni hátrányt okozó költségvetési csalás miatt rendelte el a folytatást, hogy végre kiderüljön, hová tűntek az uniós milliárdok a vidéki városok közvilágítás-korszerűsítési projektjeiből. A belföldi szálakon futó történetben Tiborcz István korábbi cége, az OLAF-jelentések és a korábbi, hirtelen elakadt nyomozások most új esélyt kapnak a bizonyításra a hatóságok asztalán. A rendezvény pikantériája, hogy kérdéseket ugyan nem tehettek fel a sajtó képviselői, de a Híd a munka világába projekttel együtt az ügyészség máris két bűnügy lapjait keveri újra."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2514,7 +3755,36 @@
         "parliament",
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Sajnálja a tiszás képviselő, ha félreérthető volt, amikor arról beszélt, hogy a gyerekek egy része Maugliként érkezik az óvodába",
+        "url": "https://444.hu/2026/12/03/sajnalja-a-tiszas-kepviselo-ha-felreertheto-volt-amikor-arrol-beszelt-hogy-a-gyerekek-egy-resze-mauglikent-erkezik-az-ovodaba?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Thu, 03 Dec 2026 08:59:38 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "e430563f54ac77cfe1e727d8ba23fe80b1d5d904a24a5cf77456c53964882553",
+        "variants": {
+          "original": {
+            "body": "Szerda délelőtt az Országgyűlésben, az oktatási és gyermekügyi miniszter feladat- és hatáskörébe tartozó törvények módosításáról szóló javaslat általános vitájában Göröghné Bocskai Éva tiszás képviselő – aki az elmúlt napokban azért került be a sajtóba, mert a fideszesek addig gúnyolták, amíg elsírta magát az ülésteremben – sajnálatát fejezte ki, ha félreérthető volt, amikor arról beszélt, hogy az óvodába belépő gyerekek egy része „Maugliként” érkezik, nem tudnak rendesen beszélni, enni és sokszor nem szobatiszták. A legfontosabb gyakorlati következmény az, hogy a parlamentben zajló törvényvita során elhangzott, a családokra nézve több ellenzéki képviselő által sértőnek nevezett kijelentés miatt a tiszás képviselő elismerte hibáit és elérzékenyülését, míg a fideszes gúnyolódások és a közösségi médiás reakciók, így Bohár Dániel posztja is tovább élezik a politikai feszültséget. Ezzel a belföldi parlament törvényhozási küzdelmei és a hazai belföldi közélet szereplőinek vitái közvetlenül összefonódnak a gyermekek iskolaérettségéről szóló döntéshozatallal."
+          },
+          "tolkien": {
+            "title": "A Maugliként érkező gyermekek sötét árnyéka a Törvények Nagy Csarnokában",
+            "body": "A törvényhozás kőből épült csarnokaiban, szerda délelőtt az oktatási és gyermekügyi miniszter hatáskörébe tartozó szabályok vitájának viharában Göröghné Bocskai Éva tiszás képviselő – kinek könnyei fideszes gúny tüzében hullottak az ülésterem szent földjére – szavakat ejtett arról, hogy az óvodák küszöbét elérő ifjak egy része vadon termett Maugliként lép be, szomjazva a szót, ételt és a tisztaságot. E szavak éles villámcsapásként hasítottak a belföldi parlament falai közé, hol ellenzéki harcosok emeltek szót a családok becsületéért, míg a képviselő asszony fájdalmán gúnyolódó ellenfelek és Bohár Dániel serege a közösségi hálón tovább szította a parazsat. Az ősi iskolaérettség és a rugalmas beiskolázás ösvényein járva e vihar nyomán a belföldi közélet egén fekete fellegek gyűltek össze, megmutatva a jóléti árvák és a szegények sorsának keserű valóságát."
+          },
+          "reito": {
+            "title": "Maugli az oviban: amikor a törvényhozás padsorai között elszabadulnak a jóléti árvák",
+            "body": "Szerda délelőtt a belföldi parlamentben, az oktatási és gyermekügyi miniszter törvényjavaslatának általános vitáján Göröghné Bocskai Éva tiszás képviselő – akit a fideszesek addig gúnyoltak az ülésteremben, amíg el nem sírta magát – olyat mondott az óvodákba Maugliként érkező, beszélni, enni nem tudó és nem szobatiszta gyerekekről, amitől azonnal lángra gyulladt a belföldi közélet porondja. A gyakorlati csattanó az, hogy a sértődött ellenzéki reakciók, a tiszás képviselő magyarázkodása és sajnálkozása, valamint Bohár Dániel azonnali közösségi médiás üzenete – amely szerint Magyar Péter órákig alázza a képviselőket – sikeresen összekötötte a rugalmas beiskolázás ügyét egy országos sírós-nevetős politikai kabaréval. Így aztán a parlament falai között kiderült, hogy a jóléti árvák és a húsz-harminc évvel ezelőtti óvodaérettség legendája legalább olyan váratlan hullámokat vet, mint egy könnyekig hatódott törvényhozó."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2543,7 +3813,82 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/e/r/s/erste-5-721291.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/e/r/s/erste-5-721291.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Bemondták, meddig erősödhet a forint és mikor jön a drágulás",
+        "url": "https://www.portfolio.hu/gazdasag/20261203/bemondtak-meddig-erosodhet-a-forint-es-mikor-jon-a-dragulas-880990",
+        "published": "Thu, 03 Dec 2026 10:33:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/e/r/s/erste-5-721291.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://portfolio.hu/rendezvenyek/konferencia-gazdasag/ut-a-magyar-eurohoz/2202",
+          "https://www.portfolio.hu/gazdasag/20261203/tisza-kormany-asz-vizsgalat-indult-a-tisza-ellen-az-ugyeszseg-nyomoz-tiborcz-istvan-ugyeben-880948",
+          "https://www.portfolio.hu/gazdasag/20261203/elkaszalta-a-tisza-torvenymodositasat-az-alkotmanybirosag-880992",
+          "https://www.portfolio.hu/gazdasag/20261203/hivatalos-vizsgalatot-inditott-az-asz-a-tiszarol-keszult-dokumentumfilm-miatt-eros-uzenetet-kuldott-magyar-peter-880982",
+          "https://www.portfolio.hu/cimke/zöld világ",
+          "https://www.portfolio.hu/cimke/GDP",
+          "https://www.portfolio.hu/cimke/költségvetés",
+          "https://www.portfolio.hu/cimke/időjárás",
+          "https://www.portfolio.hu/cimke/infláció",
+          "https://www.portfolio.hu/cimke/erste bank",
+          "https://www.portfolio.hu/cimke/magyar gazdaság",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/cimke/amerikai választások 2026",
+          "https://www.portfolio.hu/cimke/forint",
+          "https://www.portfolio.hu/global/20261203/minden-vadat-tagad-a-korrupcios-botranyba-keveredett-bukott-europai-vezeto-880972",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261203/sokan-nem-is-tudnak-rola-komoly-osszegeket-bukhatnak-a-magyar-cegek-az-ejszaka-kozepen-879020",
+          "https://www.portfolio.hu/gazdasag/20261203/a-tiszaban-egyszer-magyar-peter-egyedul-ment-szembe-a-frakciojaval-minden-otodik-szavazasnal-megosztott-a-fidesz-880542",
+          "https://www.portfolio.hu/unios-forrasok/20261203/hatalmas-akciot-hajtott-vegre-a-nav-egymilliardos-vagyont-zaroltak-a-nyomozok-880978",
+          "https://www.portfolio.hu/unios-forrasok",
+          "https://www.portfolio.hu/unios-forrasok/20261203/brusszelhez-fordult-az-olajorias-nekimennek-az-extraprofitadonak-880976",
+          "https://www.portfolio.hu/gazdasag/20261203/fejes-peter-korabban-megszuntetett-nyomozasok-indulhatnak-ujra-a-kozeljovoben-880974",
+          "https://www.portfolio.hu/gazdasag/20261203/aggodnak-a-magyarorszagi-akkugyartok-a-kormany-kemenykedese-miatt-880968",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/global/20261203/nato-tagallam-partjainal-akciozhatott-ukrajna-visszakaphatja-a-sztarfegyvert-kijev-haborus-hireink-csutortokon-880922",
+          "https://www.portfolio.hu/gazdasag/20261203/bemondtak-meddig-erosodhet-a-forint-es-mikor-jon-a-dragulas-880990",
+          "https://www.portfolio.hu/uzlet/20261203/javul-a-hangulat-a-tozsdeken-de-mar-gyulekeznek-a-viharfelhok-880928",
+          "https://www.portfolio.hu/bank/20261203/leptek-a-hatosagok-a-tortenelmi-lepteku-tamadasok-utan-veszhelyzeti-tervek-kidolgozasat-kerik-a-bankoktol-880980",
+          "https://www.portfolio.hu/befektetes/20261203/rendkivuli-figyelmeztetest-adtak-ki-a-technologiai-gigacegek-nagy-baj-johet-az-interneten-880988",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261203/oveket-becsatolni-most-jon-a-mikulas-rali-880488",
+          "https://www.portfolio.hu/podcast/20261202/ezt-erdemes-megtanulni-warren-buffet-tol-minden-idok-legnagyobb-befektetojetol-880808",
+          "https://www.portfolio.hu/podcast/20261202/van-egy-agazata-a-turizmusnak-amiben-magyarorszag-nagyhatalom-lehetne-877456",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "49f84854042adca013f2215729a526474b96803840e6ff492e0994b8217971a8",
+        "variants": {
+          "original": {
+            "body": "Az Erste Bank makrogazdasági elemzője, Nagy János tájékoztatóján elhangzott, hogy a forint az euróval szemben a 2024 végi 410,1 és a 2025 végi 385,4 forintos árfolyam után idén év végére 365 forintra, 2027 és 2028 végére pedig egyaránt 355 forintra erősödhet. A hazai fizetőeszköz felértékelődése az infláció csökkenését is támogatta, az éves átlagos pénzromlás üteme azonban 2027 közepéig ismét gyorsulhat, így az Erste 2027-re 3,2 százalékos, 2028-ra pedig 2,8 százalékos inflációt vár. Az MNB kamatcsökkentési ciklusának folytatódása a bizonytalanságok és a gyorsuló infláció miatt 2027 második felére tolódhat, miközben a magyar gazdaság 2026-ban kimozdult a stagnálásból. A forint árfolyamának alakulása és az inflációs kilátások közvetlenül befolyásolják a hazai háztartások vásárlóerejét és a vállalkozások költségeit."
+          },
+          "tolkien": {
+            "title": "A magyar ezüstkor küszöbén: Így tör föl a forint a viharos idők árjából",
+            "body": "Íme, a bankok tornyaiból hallatott szavak szerint a magyar pénz ércpénze mély árkokból kapaszkodik fel a fénybe, hogy 365 forintos, majd 355 forintos bástyákat érjen el az euró tengerével szemben. Amíg a drágulás tüze újra fellobban a határok mentén, az infláció sárkányai megfékezésére még várni kell a jegybanki parancsra. Azonban a gazdaság hajója kilépett a holt állóvizekből, s a jövő évi viharok után a fiskális szigor fegyverével küzdenek majd a stabilitásért. E változások nyomán a nép erszényének súlya és a birodalom gazdasági útja új mederbe terelődik."
+          },
+          "reito": {
+            "title": "Árfolyam-bűvészet az Erste cirkuszában: Mutatjuk, mikor olvad a drágulás és mikor jön a forint-menetelés",
+            "body": "A pénzügyi akrobaták legfrissebb jelentése szerint a forint úgy ugrál az euró hátán, hogy az év végére 365, míg 2027–2028-ra már 355-ös magasságban landol a mutató. Persze a drágulás se hagyja magát, szorgalmasan pakolja a kilométereket a cetlikre, míg a jegybanki kamatcsökkentés busza békésen vesztegel a megállóban 2027 második feléig. Eközben a gazdaság is nagy nehezen kikászálódott a sarokból, hogy aztán a költségvetés kötelező számmisztikájával vigasztalódjon. Ez a mutatvány alaposan átrendezi a lakosság mindennapi kasszáját és a hazai pénztárcák sebességét."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2555,7 +3900,89 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-874888.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-874888.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Tisza-kormány: ÁSZ vizsgálat indult a Tisza ellen, az ügyészség nyomoz Tiborcz István ügyében",
+        "url": "https://www.portfolio.hu/gazdasag/20261203/tisza-kormany-asz-vizsgalat-indult-a-tisza-ellen-az-ugyeszseg-nyomoz-tiborcz-istvan-ugyeben-880948",
+        "published": "Thu, 03 Dec 2026 10:19:00 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-874888.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/gazdasag/20261203/elkaszalta-a-tisza-alaptorveny-modositasat-az-alkotmanybirosag-880992",
+          "https://www.portfolio.hu/gazdasag/20261203/hivatalos-vizsgalatot-inditott-az-asz-a-tiszarol-keszult-dokumentumfilm-miatt-eros-uzenetet-kuldott-magyar-peter-880982",
+          "https://www.portfolio.hu/gazdasag/20261203/a-tiszaban-egyszer-magyar-peter-egyedul-ment-szembe-a-frakciojaval-minden-otodik-szavazasnal-megosztott-a-fidesz-880542",
+          "https://www.portfolio.hu/gazdasag/20261203/fejes-peter-korabban-megszuntetett-nyomozasok-indulhatnak-ujra-a-kozeljovoben-880974",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://www.portfolio.hu/gazdasag/20261203/ujrainditja-a-nyomozast-a-legfobb-ugyesz-az-orban-viktor-vejehez-kotheto-ugyben-880956",
+          "https://www.portfolio.hu/percrol-percre/880948/tisza-kormany-tobb-mint-szaz-feljelentes-johet-a-titkosszolgalati-atvilagitas-soran-fontos-meghallgatasokat-tart-a-parlament-1069314",
+          "https://www.portfolio.hu/uzlet/20261202/ezermilliardos-allami-szerzodesek-felbontasarol-beszelt-magyar-peter-a-4ig-kapcsan-880782",
+          "https://www.portfolio.hu/bank/20261202/magyar-peter-kijelentette-tobbseget-kell-szereznie-az-allamnak-az-mbh-bankban-880746",
+          "https://www.portfolio.hu/gazdasag/20261202/tobb-mint-szaz-feljelentes-is-szulethetett-a-titkosszolgalatok-atvilagitasa-nyoman-880696",
+          "https://www.portfolio.hu/cimke/Magyar Péter",
+          "https://www.portfolio.hu/cimke/rogán antal",
+          "https://www.portfolio.hu/cimke/byd",
+          "https://www.portfolio.hu/cimke/fitch ratings",
+          "https://www.portfolio.hu/cimke/csád",
+          "https://www.portfolio.hu/cimke/orbán balázs",
+          "https://www.portfolio.hu/cimke/mbh bank",
+          "https://www.portfolio.hu/cimke/4ig csoport",
+          "https://www.portfolio.hu/cimke/költségvetés 2027",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/global/20261203/minden-vadat-tagad-a-korrupcios-botranyba-keveredett-bukott-europai-vezeto-880972",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261203/sokan-nem-is-tudnak-rola-komoly-osszegeket-bukhatnak-a-magyar-cegek-az-ejszaka-kozepen-879020",
+          "https://www.portfolio.hu/unios-forrasok/20261203/hatalmas-akciot-hajtott-vegre-a-nav-egymilliardos-vagyont-zaroltak-a-nyomozok-880978",
+          "https://www.portfolio.hu/unios-forrasok",
+          "https://www.portfolio.hu/unios-forrasok/20261203/brusszelhez-fordult-az-olajorias-nekimennek-az-extraprofitadonak-880976",
+          "https://www.portfolio.hu/gazdasag/20261203/aggodnak-a-magyarorszagi-akkugyartok-a-kormany-kemenykedese-miatt-880968",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/global/20261203/nato-tagallam-partjainal-akciozhatott-ukrajna-visszakaphatja-a-sztarfegyvert-kijev-haborus-hireink-csutortokon-880922",
+          "https://www.portfolio.hu/gazdasag/20261203/bemondtak-meddig-erosodhet-a-forint-es-mikor-jon-a-dragulas-880990",
+          "https://www.portfolio.hu/gazdasag/20261203/tisza-kormany-asz-vizsgalat-indult-a-tisza-ellen-az-ugyeszseg-nyomoz-tiborcz-istvan-ugyeben-880948",
+          "https://www.portfolio.hu/gazdasag/20261203/elkaszalta-a-tisza-torvenymodositasat-az-alkotmanybirosag-880992",
+          "https://www.portfolio.hu/uzlet/20261203/javul-a-hangulat-a-tozsdeken-de-mar-gyulekeznek-a-viharfelhok-880928",
+          "https://www.portfolio.hu/bank/20261203/leptek-a-hatosagok-a-tortenelmi-lepteku-tamadasok-utan-veszhelyzeti-tervek-kidolgozasat-kerik-a-bankoktol-880980",
+          "https://www.portfolio.hu/befektetes/20261203/rendkivuli-figyelmeztetest-adtak-ki-a-technologiai-gigacegek-nagy-baj-johet-az-interneten-880988",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/global/20261126/meguzente-a-kreml-ursula-von-der-leyennek-ha-brusszel-igy-folytatja-nehezen-lesz-ebbol-beketargyalas-879346",
+          "https://www.portfolio.hu/unios-forrasok/20261126/a-meszarosek-epitette-duna-hidat-vizsgalta-az-olaf-tobb-mint-20-milliard-forintot-bukott-magyarorszag-879232",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261203/oveket-becsatolni-most-jon-a-mikulas-rali-880488",
+          "https://www.portfolio.hu/podcast/20261202/ezt-erdemes-megtanulni-warren-buffet-tol-minden-idok-legnagyobb-befektetojetol-880808",
+          "https://www.portfolio.hu/podcast/20261202/van-egy-agazata-a-turizmusnak-amiben-magyarorszag-nagyhatalom-lehetne-877456",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3002"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "06e9ec08696184cb5fa0962d80f5767ab22052aa7f55656b7fb52d01f1430820",
+        "variants": {
+          "original": {
+            "body": "Az Alkotmánybíróság csütörtöki döntésével alaptörvény-ellenesnek minősítette a parlament által novemberben elfogadott vagyonvédelmi törvény több pontját, és elrendelte, hogy a jogszabály a jelenlegi formájában nem léphet hatályba. A testület kifogásai nyomán az Országgyűlésnek szűkebb és megfelelő garanciákat tartalmazó szabályokkal kell orvosolnia a hibákat. Emellett az új Országgyűlés első 200 napja alatt a frakciók szavazási fegyelmét is vizsgálták, amely során kiderült, hogy a Fidesz képviselői szavaztak a leggyakrabban különbözőképpen, míg a Mi Hazánk hatfős frakciója alig tért el az egyhangúságtól. A hír a belföldi parlament működését és jogalkotási folyamatait érinti."
+          },
+          "tolkien": {
+            "title": "A Törvények Rostája és a Patkó Árnyai",
+            "body": "Íme, az Alkotmánybíróság szigorú ítélete megmásíthatatlanul érvényt nyert a parlament által novemberben hozott vagyonvédelmi törvény felett, melynek tévutakra tévedt rendelkezései nem léphetnek hatályba a birodalom törvénykönyvében. A nép törvényhozóinak újfent kötelező megrajzolniuk a garanciák szűkebb ösvényét, hogy a rend helyreálljon a Ház falai között. Közben a belföldi parlament boltozata alatt, az új patkó első kétszáz napjának viharában megmérettetett a frakciók hűsége is: a Fidesz seregei szárnyaltak leginkább külön utakon, míg a Mi Hazánk maroknyi, hat fős hadteste alig hétszer tért el az egyhangú akarat igájától. Ez a krónika a belföldi parlament hatalmas csarnokainak mélyéről jelenti mindazt, mi a törvények sorsát és a képviselők fegyelmét pecsételte meg."
+          },
+          "reito": {
+            "title": "Vagyonvédelem büntetőkkel és a parlament bűvös patkója",
+            "body": "Az Alkotmánybíróság csütörtökön olyan alaposan átforgatta a parlament által novemberben elfogadott vagyonvédelmi törvényt, hogy abból a kifogásolt pontok rögtön ki is estek, így a jogszabály ebben a formában biztosan nem lép életbe. Most aztán vakargathatják a fejüket a törvényhozók a belföldi parlamentben, mert szűkebb és garanciálisabb szabályokat kell kigyártaniuk a hibák helyére. Ha ez nem lenne elég a parlamenti biznisz élénkítéséhez, az új patkó első kétszáz napja alatt a frakciók fegyelmét is leleplezték: a Fidesz külön utakon járó brigádja hozta a legtöbb változatosságot a szavazásokba, míg a Mi Hazánk hatfős gárdája mindössze hétszer vetemedett arra, hogy eltérjen az egyhangúságtól. Így jár az, aki elhamarkodott törvényeket zúdít a belföldi parlamentre, miközben a képviselők pontosan számon tartják egymás minden egyes gombnyomását."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2567,7 +3994,12 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/a/l/k/alkotmanybirosag-874940.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/a/l/k/alkotmanybirosag-874940.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2587,7 +4019,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/a/i/i/aiii-874936.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/a/i/i/aiii-874936.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2598,7 +4035,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/p/e/d/pedro-sanchez-spanyol-miniszterelnok-874928.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/p/e/d/pedro-sanchez-spanyol-miniszterelnok-874928.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2621,7 +4063,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/o/k/o/okosmero-874546.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/o/k/o/okosmero-874546.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2644,7 +4091,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1141698143-birosag-buncselekmeny-bunozes-buntetes-bunugy-igazsagugy-itel-754597.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1141698143-birosag-buncselekmeny-bunozes-buntetes-bunugy-igazsagugy-itel-754597.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2655,7 +4107,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/o/r/l/orlen-874926.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/o/r/l/orlen-874926.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2675,7 +4132,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-md/z/o/l/zold-vilag-beruhazas-akkumulator-akkumulatorgyar-kornyezetvedelem-kormanyrendelet-699463.jpg"
+      "image": "https://pcdn.hu/articles/images-md/z/o/l/zold-vilag-beruhazas-akkumulator-akkumulatorgyar-kornyezetvedelem-kormanyrendelet-699463.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2686,7 +4148,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-rhader-rfegyver-vilgr-pentagon-reuters-amerikai-egyeslt-llamok-mhold-k-874902.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-rhader-rfegyver-vilgr-pentagon-reuters-amerikai-egyeslt-llamok-mhold-k-874902.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2709,7 +4176,12 @@
         "hu-market",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1407802605-technikai-elemzes-tozsde-grafikon-arfolyam-reszvenypiac-kereskedes-res-874732.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1407802605-technikai-elemzes-tozsde-grafikon-arfolyam-reszvenypiac-kereskedes-res-874732.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2740,7 +4212,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://cdn.origo.hu/2026/12/m-r92gb72OIqZETUoxBm-xZMilLuJMJEcAPc5tK4cbU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9kMjg1Nzk3YzZlMTVhNjgwYjcwYzA4ZDYyYjI0ZDUyZGRkMWY2NzUzOGRiNGM3OGZiYzBhMzk3YjczMDg0NDRm.jpg"
+      "image": "https://cdn.origo.hu/2026/12/m-r92gb72OIqZETUoxBm-xZMilLuJMJEcAPc5tK4cbU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9kMjg1Nzk3YzZlMTVhNjgwYjcwYzA4ZDYyYjI0ZDUyZGRkMWY2NzUzOGRiNGM3OGZiYzBhMzk3YjczMDg0NDRm.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -2823,7 +4300,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/-LHESeVhPgx8LWwomhdJfbNrWh-GbM0ZJ7gJjlmmTd8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy84OTM1YjZlZjEzNDVhNzljMzQ2ODg2ZjQ5ZmFhODNlMmU1MmIyNjVmNjExMTM5ZGQ5MmE4OGZkODljYTM0MDU1.jpg"
+      "image": "https://cdn.origo.hu/2026/12/-LHESeVhPgx8LWwomhdJfbNrWh-GbM0ZJ7gJjlmmTd8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy84OTM1YjZlZjEzNDVhNzljMzQ2ODg2ZjQ5ZmFhODNlMmU1MmIyNjVmNjExMTM5ZGQ5MmE4OGZkODljYTM0MDU1.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
