@@ -13,9 +13,27 @@
       ],
       "image": "https://assets.telex.hu/images/20261203/1796305574-temp-4n5fk4tunoim4nahmll_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "07a916b04b419d441034d5c5666f6edfdade4908abe3767c1afb5ccb4578e7a5",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "December 13-tól megváltozik a MÁV-csoport részeként működő Volánbusz helyközi autóbuszainak menetrendje, ami egyes térségekben új járatok indítását, sűrűbb közlekedést és a vonatokkal való jobb összehangolást hoz a belföldi közlekedésben. A gyakorlati következmény az, hogy egyes térségekben sűrűbben járnak majd a buszok és új járatok is indulnak, míg január 1-től egyes távolsági buszokon kötelezővé válik a helyjegy. Január 1-től az utazás előtti napig 650 forint, az utazás napján pedig 990 forint lesz a helyjegy ára a Volánbusz érintett távolsági járatain. Vitézy Dávid közlekedési és beruházási miniszter jelentette be a változásokat egy Facebook-posztban, amelyek a vasúti menetrend mellett a hazai helyközi autóbuszos közlekedést is érintik."
+        },
+        "tolkien": {
+          "title": "A kerék vándorlása: Út a decemberi fagyban",
+          "body": "December tizenharmadikának napján megújul a MÁV-csoport részeként működő Volánbusz helyközi autóbuszainak menetrendje a belföldi rögökön, Vitézy Dávid közlekedési és beruházási miniszter hírnöki szózata szerint. E változás révén egyes hazai tájakon új utakon indulnak a járatok, sűrűbb ütemben járnak, és pontosabban simulnak hozzá a vonatok vasútvonalainak rendjéhez. Az utazók számára e döntés azt hozza, hogy egyes vidékeken gyakrabban érkeznek a járművek, míg az új esztendő első napjától a távolsági buszok birodalmában kötelezővé válik a helyjegy megváltása. Január elsejétől ezen papíros ára az utazást megelőző napig hatszázötven ezüsttallér – azaz forint –, míg magán a napon kilencszázkilencven forint terheli az utasok erszényét."
+        },
+        "reito": {
+          "title": "Buszcsata decemberre: Menetrend, helyjegy és a volán mögötti igazság",
+          "body": "December 13-tól alaposan átíródik a MÁV-csoport részeként működő Volánbusz helyközi autóbuszainak menetrendje hazai pályán, miután Vitézy Dávid közlekedési és beruházási miniszter megnyomta a képzeletbeli indítógombot a Facebookon. A gyakorlatban ez azt jelenti, hogy bizonyos útvonalakon sűrűbb menetrenddel és új járatokkal találkoznak az utasok, ráadásul a buszokat pontosabban összehangolják a vonatokkal. Aki pedig távolsági buszra száll, az új év első napjától ne is reménykedjen helyjegy nélkül: január 1-től ez kötelező lesz. A büntetés – vagyis a helyjegy ára – az utazás előtti napig 650 forint, maga a nap pedig 990 forintba fog kerülni a belföldi utazóknak."
+        }
+      },
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "444.hu",
@@ -59,6 +77,11 @@
               "title": "Ahol a lámpák fénye alatt az ügyészség ismét felkapcsolja a nyomozást",
               "body": "A Legfőbb Ügyészség csütörtök reggeli sajtótájékoztatóján Costopulos Orestis bejelentette, hogy két, korábban már kényelmesen lezárt büntetőügyben – amelyek az Elios Zrt.-t és az Országos Roma Önkormányzatot érintik – új bizonyítékok miatt folytatják a nyomozást a belföldi porondon. Az Elios Zrt. körül, amely 2014-ig Tiborcz István érdekeltségébe tartozott, a Kecskeméti Főügyészség határozatát dobták a kukába, mivel a tényállás nem elég felderített, és vizsgálni kell, miért is húzták ki a vitatott projektet a 2007–2013-as KEOP záró elszámolásából az OLAF által feltárt, 35-ből 17 irányított pályázatos csalási mechanizmus után. A másik fronton a NAV hétévnyi nyomozás után lezárt Híd a munka világába nevű programja is kapott egy váratlan pofont: az Országos Roma Önkormányzathoz kapcsolódó szociális szövetkezetek pályázatánál felmerült új bizonyítékok miatt az eljárást simán újraindítják."
             }
+          },
+          "commonsPhoto": {
+            "unavailable": true,
+            "version": 5,
+            "queryKey": "b06ae2f0008ddcec"
           }
         },
         {
@@ -76,7 +99,12 @@
           "sourceHash": "3942348f29584b0942dc968d64e6b7b7623734e6c46db0938decf6a1d0422b56",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -88,9 +116,27 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/p/e/k/pekseg-873460.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "ca3eba22770c0f436cd77440aac487ad8da60c1468f00548ab184a86b2bb7856",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Magyar Energiakereskedők Szövetségének adatai szerint a 2027-es leszállításra vonatkozó villamos energia megawattóránkénti nagykereskedelmi ára a februári 95 euróról november elejére 190 euróra emelkedett, ami miatt a hazai vállalkozások későbbre tolták energiabeszerzési döntéseiket. A döntéshozatal halogatása azt eredményezte, hogy a szokásosnál is több ellátási szerződés vár még megkötésre a jövő évre, miközben az év végi decemberi időszakban már jóval kevesebb idő marad a helyzet rendezésére. Nagy Zsuzsa elnökhelyettes tájékoztatása alapján ez a folyamat érinti a magyar vállalatokat, amelyeknek a fix és indexált konstrukciók közötti választás során a megemelkedett költségekkel és a szűkülő határidőkkel kell szembenézniük. Az energiapiaci bizonytalanságot és a hálózati szűk keresztmetszeteket is jelző folyamat a belföldi gazdasági szereplők működési tervezését nehezíti meg."
+        },
+        "tolkien": {
+          "title": "A Sötét Árnyak Vására és a Megfogyatkozott Órák",
+          "body": "A magyar föld fáinál és vaspántos céheinél az év napjain az iráni háborúk szele, a fejedelmi választások tüze és az új tanácsosok léptei nyomán sötét árny borult a jövő terheire, miközben a nagykereskedés ércárai a februári 95 aranytallérról november elejére 190 aranytallérra szöktek fel a megawattokon. Nagy Zsuzsa, a Magyar Energiakereskedők Szövetségének főembere által feltárt krónika szerint a belföldi népek és gazdák halogatása miatt a következő esztendő ellátási szerződéseinek nehéz tekercsei még mind otthon hevernek, s a decemberi tél kapujában már nem maradt idő a tétovázásra. A fagyos piac bizonytalanságában a fix árú és az indexált rúnák közötti vándorlás útvesztője vár a cégekre, hol a magaslatokról aláhulló villamos energia és a messzi földek hálózati korlátai sújtják a hazai földek birtokosait. Az idő homokórája gyorsan pereg, s a döntés hiánya miatt a talaj mindinkább elfogy a vállalkozások lába alól."
+        },
+        "reito": {
+          "title": "Ki hitte volna, hogy a megawatt is tud árat duplázni?",
+          "body": "A magyar cégek idén annyi mindenre fogták a várakozást az iráni konfliktustól kezdve a választásokon át az új kormányig, hogy mire ésbe kaptak, a 2027-es áram megawattóránkénti ára februári 95 euróról november elejére szép csendben pont megduplázódott, vagyis elérte a 190 eurót. Nagy Zsuzsa, a Magyar Energiakereskedők Szövetségének elnökhelyettese szerint a belföldi vállalkozások ezt látva inkább bedugták a fejüket a homokba, és decemberre hagyományosan azzal a lendülettel várták a csodát, hogy talán majd magától megoldódik a jövő évi szerződések sorsa is. A fix árak és az indexált csodák közötti vergődés közepette a hazai cégek most ott tartanak, hogy sem az ár nem csökken, sem az idő nem áll meg, miközben a határokon túl torlódó hálózati akadályok miatt a kedvezőbb energia is nehezen talál utat idehaza. Aki eddig ült a babérjain, az most garantáltan megnézheti magát a decemberi hajrában."
+        }
+      },
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "04ffca5e61c744b6"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -103,8 +149,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-874888.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "890c390587012f7085a6503cff843f374188b417634c7f5bcc8b00c866d30356",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -474,7 +520,20 @@
           "sourceHash": "08a9ec0c5f193fe98c02aeb560040c6a8118f4c6afa1fd058f66e523b4aef2e6",
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Állami Számvevőszék vizsgálatot indított a Tavaszi szél – Az ébredés című, magánpénzből készült, a Tisza Párt felemelkedését bemutató dokumentumfilm ügyében, amelyet a miniszterelnök az Országgyűlésben a kampányfinanszírozás kapcsán említett. Az eljárás során a hivatal bekérte a film költségvetésével kapcsolatos dokumentumokat, valamint az alkotók és a Tisza Párt közötti egyeztetések iratait. A vizsgálat közvetlen következményeként politikai vita alakult ki a kampányfinanszírozási ellenőrzésről és a Tisza Pártot érintő dokumentumok átvilágításáról. A belföldi parlamentben zajló közéleti események és a kormányzati szereplők megszólalásai hűen tükrözik a hazai politikai élet feszültségeit."
+        },
+        "tolkien": {
+          "title": "A Számvevő Tekercsei és a Tisza Dokumentumának Árnyéka",
+          "body": "Íme, a Tisza felemelkedéséről szóló, rejtett kincsekből font mozgóképes krónika, a Tavaszi szél – Az ébredés sorskönyve ellen vizsgálatot hirdetett az Állami Számvevőszék a belföldi parlament és a hatalom csarnokai között. A szigorú őrzők kikövetelték a drága tekercseket, hogy megvizsgálják a mű költségeit és az alkotók rejtett kötelékeit a Tisza uraival. E büszke okiratok feltárása éles vihart kavart a birodalom politikai csarnokaiban, ahol a kormányzati erők és a számvevők kardjai feszülnek egymásnak. E mélyen belföldi küzdelmek sötét viharfelhőkként borulnak a törvényhozás bérceire, jelezvén, hogy a múlt titkai hamarosan napvilágra törnek."
+        },
+        "reito": {
+          "title": "Akik a filmtekercset is megszámolják: ÁSZ-vizsgálat a Tisza nyomában",
+          "body": "A belföldi parlament falai között hirtelen meleg lett a levegő, miután az Állami Számvevőszék hivatalosan is górcső alá vette a Tisza Párt születését bemutató, magánpénzből forgatott Tavaszi szél – Az ébredés című dokumentumfilmet. A revizorok azonnal bekértek minden költségvetési számlát és az alkotók meg a párt közötti levelezést, nehogy valami rejtve maradjon a szigorú szemek elől. Az akció nyomán azonnal megkezdődött a politikai adok-kapok, mert a számvevők most a film forjtatásának pénzügyi kulcsait keresik. Ez a kis tényfeltáró kaland garantáltan izgalmasabbá teszi a belföldi politikai élet mindennapjait, mint egy délutáni krimi."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -487,8 +546,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/w/i/n/windisch-875132.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "6684aeec598edd7888fc426aaf61ac8af6675e4937add67532be23fb928f9590",
       "relatedStories": [
         {
           "source": "Telex",
@@ -500,8 +559,21 @@
           ],
           "image": "https://assets.telex.hu/images/20261203/1796303398-temp-ho810jabd9n8eaghinj_cimlap-normal.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "971bf8697570df46eb3b6595b174623a98c7e549e4b481805fa1f81a136c1c01",
+          "variants": {
+            "original": {
+              "body": "Az Állami Számvevőszék elnöke, Windisch László egy keleti bölcsességet és a „Ez is elmúlik” feliratú gyűrű történetét idézte fel Facebook-posztjában, válaszul Magyar Péter azon bejelentésére és kijelentéseire, amelyekben a Tisza választási kampányáról szóló, Tavaszi szél című dokumentumfilm vizsgálatáról írt, és Windisvet „leendő volt elnökként” emlegette. A filmek rovatához kapcsolódó kampányfinanszírozási ellenőrzés keretében az ÁSZ már adatbekérő levelet küldött a Tavaszi szél készítőinek. A számvevőszék közleménye szerint részrehajlás nélkül minden releváns pártnál vizsgálódnak, így a filmkészítők mellett adatbekérő levelet kapott a Digitális Demokráciafejlesztési Alapítvány, a Digitális Demokráciafejlesztési Ügynökség és a CÖF-COKA is. Ez a gyakorlati következménye annak, hogy a hatóság kompromisszumok nélkül ellenőrzi a kampányokat."
+            },
+            "tolkien": {
+              "title": "A gyűrű szava és a hatalom múlandó árnyai",
+              "body": "Az Állami Számvevőszék feje, Windisch László egy keleti uralkodó ősi bölcsességét – a gyűrűbe vésett „Ez is elmúlik” igéjét – hívta tanúul a Facebook mezsgyéjén, miután Magyar Péter a Tavaszi szél című dokumentumfilm vizsgálata ürügyén a trónját vesztő és „leendő volt elnökként” emlegette őt. A filmek rovatának sorsát is érintő vizsgálat viharában az ÁSZ tüstént elküldte adatbekérő leveleit a Tavaszi szél alkotóinak. A birodalom számvevői kompromisszumok és részrehajlás nélkül kutatnak minden titok után, így a filmkészítők mellett a Digitális Demokráciafejlesztési Alapítvány, a Digitális Demokráciafejlesztési Ügynökség és a CÖF-COKA is megkapta a hivatalos menlevelet. E szigorú vizsgálatok nyomán az érintettek írnokainak most felelniük kell a kampány minden rejtett ösvényéről."
+            },
+            "reito": {
+              "title": "A keleti gyűrű és a filmes elszámolás vihara",
+              "body": "Windisch László, az Állami Számvevőszék elnöke egy keleti uralkodó örökérvényű gyűrűs történetével válaszolt Magyar Péternek, aki a Tavaszi szél című dokumentumfilm vizsgálata miatt azon nyomban „leendő volt elnökként” temette őt a közösségi oldalon. A filmek rovatát közvetlenül is érintő pénzügyi ügynökösdi részeként az ÁSZ már ki is postázta az első adatbekérő leveleket a Tavaszi szél készítőinek. A hivatalos menetrend szerint kompromisszumok nélkül, mindenkit górcső alá vesznek, így a filmeseken kívül a Digitális Demokráciafejlesztési Alapítvány, a Digitális Demokráciafejlesztési Ügynökség, valamint a CÖF-COKA is megkapta a maga hivatalos kérdőívét. Ezzel a lendülettel a kampányfinanszírozás minden részlete terítékre kerül, akár tetszik ez az érintetteknek, akár nem."
+            }
+          }
         },
         {
           "source": "Origo.hu",
@@ -513,8 +585,21 @@
           ],
           "image": "https://cdn.origo.hu/2026/12/493qtyEMUHAqshNsJy_zwHbihocCWJ0NDRaz1LJISQw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy81YTEzYzYxZTdkMGMxYmZkODZlMGJlYjZjNjBlNTYwMTgwYzEwNWZmNTEzNzAwNDZiZGVlOTJmOGUwZDBhNmFl.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "68e205ab5d91924340e1b8ecac0a5e90510fd2fd8dd710122602516d950dc1c2",
+          "variants": {
+            "original": {
+              "body": "A Fidesz közleményben reagált Magyar Péter Facebook-bejegyzésére, amelyben a politikus a Tavaszi szél című dokumentumfilm vizsgálatát és a Hankó Balázsékhoz köthető, 17 milliárd forintos tiltott kampányfinanszírozási ügyet említette. A Fidesz közölte, hogy a számvevőszék a kampányt követően mindig vizsgálja a pártokat, jelenleg a Fideszt is, de ők nem fenyegetnek senkit emiatt, miközben a törvények mindenkire vonatkoznak, a választópolgárokat pedig megilleti a nyilvánosság. A kormánypárt szerint nincs ok a feszültségre vagy az alkotmányos szervek elleni kirohanásokra, ha minden rendben van a film finanszírozása és a párt gazdálkodása körül."
+            },
+            "tolkien": {
+              "title": "A Számvevőszék Árnyéka és a Fidesz Üzenete a Politika Végtelen Mezején",
+              "body": "A Fidesz felemelte szavát a belföldi közélet porondján, amikor Magyar Péter Facebook-bejegyzésére válaszolva felszólította őt a Tavaszi szél című dokumentumfilm vizsgálata és a Hankó Balázsékhoz köthető, 17 milliárd forintos tiltott kampányfinanszírozási ügy emlegetése miatt. A kormánypárt büszkén hirdette, hogy a számvevőszék viharos szelei minden pártot utolérnek a kampány után, mint égi igazság, és jelenleg a Fidesz hajóját is mérik, ám ők nem fenyegetnek senkit a vizsgálat miatt. A törvények vaspántja minden emberre rákerül, a magyar népet pedig megilleti a tiszta forrású átláthatóság és az elszámoltathatóság szent joga. Ha a film pénzei és a párt kincstára tiszta, akkor semmi ok nincs a feszültség fellegeire vagy az alkotmányos bástyák elleni dühös rohamokra."
+            },
+            "reito": {
+              "title": "Tizenhét milliárdos vihar egy pohár számvevőszéki teában",
+              "body": "A Fidesz nyilvános üzenetben küldött belföldi fejtágítást Magyar Péternek, miután a politikus a Facebookon a Tavaszi szél című dokumentumfilm vizsgálatáról és a Hankó Balázsék nevéhez kapcsolt 17 milliárd forintos tiltott kampányfinanszírozási ügyről értekezett. A kormánypárt közölte, hogy a kampány után a számvevőszék kötelező körként mindig átvizsgálja a pártokat – ahogy most a Fideszt is –, de ebből a mezőnyből csak ők nem fenyegetőznek. A törvények hálója senkit sem kerüli el, a választópolgároknak pedig kijár a nyílt kártyák játéka, meg az elszámolás öröme. Ha a film finanszírozása és a kassza rendben van, akkor felesleges a feszültség és az alkotmányos szervek elleni kardcsörtetés."
+            }
+          }
         },
         {
           "source": "Portfolio.hu",
@@ -1373,7 +1458,20 @@
           "sourceHash": "f0cc805eaeb94ab9f2733495a9db664251de81169889c7082cd6d6caadd2105e",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Windisch László, az Állami Számvevőszék elnöke válaszolt Magyar Péternek, aki az ÁSZ leendő volt elnökének nevezte őt a Tisza Párt választási kampányáról szóló Tavaszi szél című dokumentumfilm ellenőrzése és a film készítőitől bekért adatok miatt. A belföldi politikai vitában a számvevőszék elnöke a Facebookon egy keleti uralkodó történetével és egy gyűrűbe vésett mondattal reagált. A kormányfő kifogásolta a magánfinanszírozású film vizsgálatát és Windisch távozását sürgette, miközben az ÁSZ több más szervezetet, így a Digitális Demokráciafejlesztési Alapítványt, a Digitális Demokráciafejlesztési Ügynökséget, a Megafont és a CÖF–CÖKA-t is megkereste a kampányfinanszirozás ellenőrzése során. Windisch László korábban kijelentette, hogy nem kíván lemondani, és Baka András köztársasági elnök közbenjárását is kérte az intézményi függetlenség védelmében."
+        },
+        "tolkien": {
+          "title": "A gyűrűbe vésett bölcsesség és a hatalom viharai",
+          "body": "Az Állami Számvevőszék trónusán ülő Windisch László felelt Magyar Péter szavaira, aki a birodalom mindent látó számvevőjének távozását követelte. A belföldi hatalmi csatározás és a Tavaszi szél című dokumentumfilm körüli vizsgálatok viharában az elnök egy keleti király ősi példázatával és egy gyűrűbe vésett felirattal üzent vissza a miniszterelnöknek. Miközben a film iratai és a kampány pénzei miatt vadul csaptak össze a hullámok, az ÁSZ seregei más szervezeteket, így a Megafont és a CÖF–CÖKA-t is nyomozás alá vonták. Az intézmény vezére ellenállt a viharnak, és a függetlenség pajzsát emelve a köztársasági elnök közbenjárását kérte a fékek és ellensúlyok védelmében."
+        },
+        "reito": {
+          "title": "Gyűrűs körhintázás: amikor a számvevő elnök keleti mesékkel felel",
+          "body": "Windisch László, az Állami Számvevőszék főnöke egy keleti uralkodó bölcsességével és egy gyűrűbe vésett mondattal reagált Magyar Péter beszólására, aki máris leendő volt elnökként temette az ÁSZ vezetőjét. A belföldi csatározás fő oka a Tavaszi szél című dokumentumfilm, amelynek költségvetését és a Tisza Párttal kapcsolatos iratait éppen most világítják át a számvevők. A kormányfő legnagyobb bánatára a hivatal nemcsak a film készítőit, hanem a Megafont, a CÖF–CÖKA-t és más alapítványokat is megkereste a kampányfinanszirozás ürügyén. Windisch közben határozottan jelezte, hogy esze ágában sincs távozni, sőt, már a köztársasági elnök ajtaján is kopogtatott az intézményi függetlenség ügyében."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1386,8 +1484,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/b/o/n/bona-res-875106.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "cb491af9a4f36b4e02af6e5af5b6d75f3998476bc0fb95c6f194403aaeb0ff18",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -1504,7 +1602,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Bóna Szabolcs agrár- és élelmiszergazdasági miniszter az Alapvetés podcastban bejelentette, hogy 2026 végére az aszály, a tavaszi fagyok, a természeti károk és a piaci veszteségek együttes összege elérheti az ezermilliárd forintot a magyar agráriumban. Ez a soha nem látott mértékű, ezermilliárd forintos kár és az olcsó takarmánybázis megszűnése új helyzet elé állítja a takarmánygyártókat, az állattartókat és a feldolgozóipart. A mezőgazdaságot sújtó természeti csapások és piaci nehézségek közvetlenül kapcsolódnak a környezetvédelemhez az aszály, a fagyok és a vízgazdálkodás kérdésein keresztül, miközben a hazai agrárium helyzete a belföldi gazdaság alapvető ágazatát érinti. A KSH részletes adatai szerint a harmadik negyedéves növekedést éppen a mezőgazdaság visszaesése tompította."
+        },
+        "tolkien": {
+          "title": "A mezőgazdaság pusztulásának krónikája",
+          "body": "Bóna Szabolcs agrár- és élelmiszergazdasági miniszter szavai nyomán kiderült, hogy 2026 végére az aszály, a fagyok és a piaci veszteségek viharai érik el a magyar agráriumot, és ezermilliárd forintos pusztítást hagynak maguk után. E sötét mérleg és az olcsó takarmány kútba hullása kényszeríti új útra a takarmánygyártók, az állattartók és a feldolgozóipar népét. A természeti csapások és a föld rabigája a környezetvédelem birodalmát és a belföldi határokat egyaránt megrengetik, miközben a KSH krónikája szerint a mezőgazdaság hanyatlása árnyékolja be a hazai növekedést. A fagyok fegyvere és az aszály szárazsága mindent felprédál, ami az élők kenyerét adná."
+        },
+        "reito": {
+          "title": "Ezermilliárdos fejtörő a magyar határ mentén",
+          "body": "Bóna Szabolcs agrár- és élelmiszergazdasági miniszter az Alapvetés podcastban terítette a kártyákat: 2026 végére kerek ezermilliárd forintos számlát nyújtanak be a magyar agráriumnak az aszály, a fagyok és a piaci veszteségek. Ez a csinos összeg és az olcsó takarmány búcsúja garantálja, hogy a takarmánygyártók, az állattartók és a feldolgozóipar sem unja majd az elkövetkező időszakot. Az időjárás viszontagságai a környezetvédelem asztalára pakolják a számlát, míg a hazai mezőgazdaság vesszőfutása a belföldi gazdaság statisztikáit is alaposan megkavarja a KSH jelentése szerint. A természeti csapások így igazságosan osztják el a fejfájást a szektor szereplői között."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -1516,9 +1627,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261203/1796304824-temp-ppc83sgketpecnjfghl_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "8abcc6bc37a2187a8156ae402a49c308b91ef659f5f2d73240672f2195ff20f6",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Csütörtökön a Kreml és az orosz védelmi minisztérium Franciaországot és Nagy-Britanniát, valamint a Nyugatot vádolta meg atomháborús tervekkel és Kalinyingrád blokád alá vonásának, illetve megszállásának szándékával egy külföldi vonatkozású hír részeként. A vádak alapjául egy ismeretlen eredetű, blogokon és a közösségi médiában terjedő dokumentum szolgál, amely szerint az október 16-i telefonos megbeszélésen Andy Burnham brit miniszterelnök és Emmanuel Macron francia elnök 2029-ig elhúzódó háborút és provokációkat tervezett. Az orosz hivatalos szervek tényként kezelik a leiratot, míg a védelmi minisztérium közölte, hogy minden eszközzel biztosítani fogják Kalinyingrád szabad hajózási összeköttetését."
+        },
+        "tolkien": {
+          "title": "A keleti birodalom vádjai és a nyugati fejedelmek titkos tekercsei",
+          "body": "Csütörtökön a Kreml ura és a keleti hadak minisztériuma súlyos vádakkal sújtotta Franciaország és Nagy-Britannia földjét, valamint a nyugati birodalmakat, mondván, hogy azok atomháborút és Kalinyingrád várának elestét készítik elő a külföldi csatatereken. E sötét jóslatok alapja egy homályos eredetű, hálókon futótűzként terjedő tekercs volt, mely szerint Emmanuel Macron francia elnök és Andy Burnham brit miniszterelnök egy október 16-i titkos tanácskozáson 2029-ig szóló háborút szőtt. A moszkvai udvar tényként hirdeti e szavak valódiságát, míg a hadvezetés ígéretet tett arra, hogy minden fegyverrel megvédik Kalinyingrád kapuit a tengeri utakon."
+        },
+        "reito": {
+          "title": "Telefonhívás a semmiből: mikor a Kreml atomháborút lát egy Medium-fiókban",
+          "body": "Csütörtökön a Kreml és az orosz védelmi minisztérium nyomban a Nyugatra, valamint Franciaországra és Nagy-Britanniára mutatott egy külföldi esemény kapcsán, atomháborút és Kalinyingrád megszállását vizionálva. Az egész balhé egy gyanús, ismeretlen Medium-fiókból előbányászott, közösségi oldalakon keringő iraton alapul, amely szerint Emmanuel Macron francia elnök és Andy Burnham brit miniszterelnök október 16-án egy titkos telefonbeszélgetésben 2029-ig nyújtaná a háborút. Moszkvában ezt szentírásnak veszik a „jól ismert európai hangulat” miatt, a védelmi minisztérium pedig már be is lengette, hogy minden erővel védeni fogják Kalinyingrád hajózási útvonalait."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1629,9 +1753,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/k/r/e/kreml-oroszorszag-moszkva-439466.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "2cb2fa9be4f1a9d43a8c6c330e65096d1b1088d13813581c5118978463e610d8",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Dieter Romann, a német szövetségi rendőrség elnöke az orosz Szövetségi Biztonsági Szolgálat (FSZB) képviselőivel egyeztetett Moszkvában, amivel ő lett a legmagasabb rangú német tisztviselő, aki Oroszországba látogatott az Ukrajna elleni teljes körű invázió kezdete óta. A találkozó közvetlen előzménye az volt, hogy a német vámhatóság lefoglalta az orosz árnyékflottához tartozó Eventin nevű tartályhajót, a megbeszélések elsődleges célja pedig egy olyan közvetlen kommunikációs csatorna kialakítása volt, amellyel megelőzhető, hogy a tengeri incidensek katonai konfliktussá fajuljanak. A külföldi kapcsolatokat is érintő esemény hátterében az áll, hogy a német hatóságok idén, 2026 eleje óta már húsz, az árnyékflottához köthető hajónak tiltották meg a belépést az ország felségvizeire. A német kormányon belül ugyanakkor továbbra sincs egyetértés arról, hogy milyen szigorúan ellenőrizzék az orosz tankereket, mivel a külügyminisztérium, a védelmi tárca és a kancellária a határozottabb fellépést szorgalmazza, míg a belügyminisztérium és a szövetségi rendőrség vezetése ellenzi a keményebb intézkedéseket."
+        },
+        "tolkien": {
+          "title": "A birodalom követe a fagyos északi csarnokok felé tart",
+          "body": "A messzi földek hírhedt viharai közepette Dieter Romann, a szövetségi rendőrség fejedelme titkos ösvényeken az orosz Szövetségi Biztonsági Szolgálat uraihoz utazott az orosz fővárosba, így ő lett a legmagasabb rangú német tisztségviselő, aki az ukrajnai háború teljes körű kezdete óta e földre tette a lábát. E veszélyes küldetés árnyékában a német vámhatóság korábban már hatalmába kerítette az árnyékflottához tartozó Eventin nevű óriási tartályhajót, a moszkvai tanácskozás legfőbb célja pedig egy olyan törékeny híd megteremtése volt, amely megfékezi, hogy a háborgó tengerek hullámai pusztító katonai háborúvá fajuljanak. A küldetés napjaiban a külföldi vizek viharos határein a német őrök 2026 eleje óta már húsz alkalommal zárták el az utat az árnyékflotta hajói elől a birodalom felségvizein. Ám a belső várak tanácstermében még nem ébredt egyhangú akarat: míg a kancellária és a külü titkos szobái vaskosabb pajzsokat kívánnak, addig a belügy és a rend éber őrzői idegenkednek a keményebb fegyverek forgatásától."
+        },
+        "reito": {
+          "title": "Olajfoltok és titkos kézfogások: amikor a német rendőrfőnök Moszkvába kopogtatott",
+          "body": "A Der Spiegel jelentése szerint Dieter Romann szövetségi rendőrfőnök nem a piros betűs ünnepkiosztás miatt ugrott át Moszkvába az FSZB embereihez, hanem azért, mert ő lett a legelőkelőbb német tisztviselő, aki az ukrajnai invázió startpisztolya óta Oroszország felé vette az irányt. A diplomatáskodás nem a béke vágyából, hanem tiszta kényszerből született, miután a német vámhivatali fiúk nyakon csípték az orosz árnyékflotta Eventin nevű tartályhajóját, a tárgyalások fő száma pedig egy forró drót kiépítése volt, nehogy a tengeri csetepatékból harmadik világháború kerekedjen. A külföldi vizek körüli csetepatéban a németek 2026 eleje óta már húsz gyanús ladiknak mutatták meg a stop-táblát a felségvizeiken, miközben Berlinben a kancellária és a külügy a szigorúbb gyeplőt rángatná, a belügy és a rendőrség szürke eminenciásai viszont hallani sem akarnak a keményebb ökölcsapásokról."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1643,8 +1780,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/k/a/p/kapitany-istvan-875102.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c925d3a79ee05ba13b1525fb3c1950967c6e848c8abdb6e3519e7ea2377c880e",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -2160,7 +2297,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Kapitány István gazdasági és energetikai miniszter az uniós Versenyképességi Tanács ülése előtt, a Közép-európai C5 országok munkavacsora kapcsán tárgyalt Magyarország földgáz- és kőolajellátásának diverzifikációjáról, az energiaintenzív iparágak támogatásáról és a regionális gazdasági együttműködés erősítéséről. A belföldi energiárak csökkentése érdekében a miniszter szerint elengedhetetlen a logisztikai és tranzitköltségek mérséklése, mivel jelenleg a szállítási tarifák miatt drágul meg például a Lengyelországban vagy Németországban vásárolt cseppfolyósított földgáz (LNG), mire Magyarországra ér. Az ellátásbiztonság erősítésére a kormány a horvátországi Krk szigeti LNG-terminál kapacitásainak növelését, a 2027 végén termelésbe álló romániai Neptun Deep gázmezőről való vásárlást, valamint az osztrák importlehetőség fenntartását tervezi. Magyarország a gáz területén jövő év novemberére olyan helyzetben szeretne lenni, hogy minden eshetőségre felkészülve el tudja látni az országot."
+        },
+        "tolkien": {
+          "title": "A gazdaság krónikája: Az energia ösvényei és a birodalmi határok",
+          "body": "Így szól a feljegyzés arról, miként gyűlt össze Kapitány István gazdasági és energetikai miniszter a C5 szövetséges fejedelmeivel az uniós tanács kapui előtt, hogy megvédjék Magyarország földgáz- és kőolajellátásának szent ösvényeit, valamint az energiaintenzív céhek műhelyeit. A messzi földről érkező rakományokat súlyos bilincsként terhelik a tranzitútvonalak árai, mert a német kikötők hűvöséből Budapestre vonszolt cseppfolyósított kincs drágán éri el a hazai kapukat. Ám a magyar uraságok új utakat törnek: a Krk szigetének sziklái között lévő kapukon át, a 2027 végén ébredező romániai Neptun Deep mező kincseiből és az osztrák bástyák tartalékából kovácsolnak pajzsot. Jövő év novemberének sorsvetésére a birodalom gazdái olyan bőséges gáztárakat és vasbilincsként fonódó interkonnektorokat építenek, melyek oltalmában az ország minden vészt és ostromot elvisel."
+        },
+        "reito": {
+          "title": "A drága tranzit átka: Így vadászik energiára a magyar gazdaság",
+          "body": "Kapitány István gazdasági és energetikai miniszter az uniós Versenyképességi Tanács csúcsértekezlete előtt ült le a C5-ök asztalához, hogy rendet tegyen Magyarország földgáz- és kőolajellátásának ügyében. A belföldi energiapiac legnagyobb ellensége jelenleg a méregdrága logisztika, hiszen mire a Németországban vett cseppfolyósított földgáz (LNG) megérkezik Budapestre, a szállítási tarifák miatt az ára az egekbe szökik. Hogy ne járjanak rosszul, a magyarok gyorsan új források után néznek: növelik a lekötött kapacitásokat a horvátországi Krk szigeti terminálnál, bevásárolnak a 2027 végén induló romániai Neptun Deep gázmezőböl, és még az osztrák importlehetőséget is zsebben tartják. A cél egyszerűen az, hogy jövő év novemberére olyan vaskos gáztartalékokkal és vezetékrendszerrel feszítsenek, amivel minden hirtelen jött krízist hideg vérrel átvészel az ország."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2172,9 +2322,27 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/m/e/s/mesterseges-intelligencia-kockazatok-kiberbiztonsag-adatok-681135.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "44123ec0295a02dcbc3c1d92774073ce4fe5c329bab918308a86e61c3c250bca",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A spanyol jegybank félévente megjelenő elemzése és az amerikai technológiai óriások – az OpenAI, az Anthropic és a Cloudflare – közös felhívása szerint a kritikus pénzügyi infrastruktúrát és a globális fizetési rendszereket érő kvantumtechnológián alapuló támadások veszélyeztethetik a jelenlegi titkosításokat. Ennek gyakorlati következménye, hogy a pénzügyi rendszerek megbénulásának és a bizalom aláásásának elkerülése érdekében mielőbb fejlett, kvantumálló titkosítási módszereket kell bevezetni, míg a spanyol pénzügyi felügyelet szerint a jegybankoknak szabályozási eszközeikkel kell mérsékelniük ezeket a rendszerszintű kockázatokat. A folyamatban a mesterséges intelligenciához kapcsolódó veszélyeket is szoros megfigyelés alatt kell tartani a következő negyedévekben. A külföldi pénzügyi piacok stabilitását közvetlenül érintő globális kockázatok miatt a nemzetközi technológiai cégek és a spanyol intézmények együttesen sürgetik a védelmi rendszerek átalakítását."
+        },
+        "tolkien": {
+          "title": "A Titkos Páncélok Repedései és a Jövő Árnyai",
+          "body": "A spanyol jegybank éles szemmel őrzött, féléves krónikája és az amerikai föld tágas csarnokaiból felemelkedő OpenAI, Anthropic és Cloudflare hatalmasságai közhírré tették, hogy a kvantumtechnológia sötét erejéből fakadó támadások fenyegetik a globális fizetési rendszereket és a bankokat védő ősi titkosításokat. E veszedelem nyomán a pénzügyi birodalmak békéje és a világ bizalma omladozhat, hacsak a népek fel nem öltik a jövő ellenálló, fejlett vértjeit. A spanyol pénzügyi felügyelet intelemként hirdeti, hogy a felügyeleti eszközök szigorú pajzsával kell megfékezni e rendszerszintű viharokat, miközben a mesterséges intelligencia rejtélyes útjait is szüntelen éberséggel kell vizsgálni a következő negyedévek során. E messze földről gyűrűző pénzügyi és technológiai fenyegetések sora köti össze a külföldi birodalmak sorsát a közelgő veszedelmek elleni harccal."
+        },
+        "reito": {
+          "title": "Kvantumkód a brókerek feje felett",
+          "body": "A spanyol jegybank friss jelentése és az OpenAI, az Anthropic meg a Cloudflare triója egyszerre rántotta meg a vészcsengőt, miután kiderült, hogy a kvantumszámítógépekkel felszerelt hackerek szétcincálhatják a globális fizetési rendszereket védő, eddig kikezdhetetlennek hitt titkosításokat. A poén az, hogy ha a bankok nem váltanak gyorsan kvantumálló titkosításra, a pénzforgalom egy szempillantás alatt lehúzhatja a rolót, és az egész rendszer bizalma kártyavárként dől össze. A spanyol pénzügyi felügyelet szerint a jegybankoknak most szabályozási cölöpöket kell verniük a kockázatok megfékezésére, ráadásul a mesterséges intelligencia bajkeverőit is árgus szemmel kell kísérniük a következő negyedévekben. Ez a nemzetközi pénzügyi forgatókönyv pont olyan, mint egy külföldi akciófilm, ahol a technológiai óriások és a bankárok versenyt futnak az idővel, mielőtt a titkos kódok végleg megadják magukat."
+        }
+      },
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2347,8 +2515,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261203/1796303326-temp-r8q1leabnavf9hkicfn_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c95f448bd75a0c4bd7cdbb1a99206ba5efdb068e75417ccb8149a3082ec84dbc",
       "relatedStories": [
         {
           "source": "HVG",
@@ -2528,7 +2696,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Legfőbb Ügyészség újraindította a miniszterelnök, Orbán Viktor vejéhez, Tiborcz Istvánhoz köthető Elios Zrt. ügyében korábban lezárt nyomozást, amely a közvilágítási közbeszerzések szabálytalanságait és a kormány elszámolási döntéseit érinti. Az ügyészség indoklása szerint a tényállást nem vizsgálták elég alaposan, és azt is vizsgálni kell, hogy a kormány miért zárta ki a vitatott projektet a 2007–2013-as Környezet és Energia Operatív Program (KEOP) végső elszámolásából. Az Elios Innovatív Zrt."
+        },
+        "tolkien": {
+          "title": "A fények árnyéka és a Legfőbb Ügyészség mélységei",
+          "body": "Újraéled a múlt sötét krónikája, miután a Legfőbb Ügyészség parancsára újrakezdődik a vizsgálat az Elios Zrt. ügyében, amely Orbán Viktor miniszterelnök rokonának, Tiborcz Istvánnak a nevét viseli a közvilágítási megbízások viharában. A korábbi években a fáklyák fénye helyett a gyanú árnyéka vetült a közbeszerzésekre, miközben az uniós kincsekből táplálkozó vállalat hatalmas gazdagságra tett szert Hódmezővásárhelytől kezdve tizenkilenc diadalon át. Az Európai Csalás Elleni Hivatal őrei egykor tizenhárom milliárd forint visszakövetelését sürgették a feltárt csalások hálójában, ám a birodalom akkori urai elkerülték a bírák haragját, és a nyomozást gyors ütemben lezárták."
+        },
+        "reito": {
+          "title": "Ahol a lámpafény is drága: újabb kör az Elios-futamon",
+          "body": "A Legfőbb Ügyészség úgy döntött, hogy mégiscsak érdemes leporolni a miniszterelnök vejéhez, Tiborcz Istvánhoz köthető Elios Zrt. dossziéját, mert a korábbi nyomozók valahogy átsiklottak a lényeg felett. Pedig a cég 2010 és 2015 között pontosan 19 közvilágítási megbízást húzott be, nem egyszer egyedüli indulóként, aminek a vége az lett, hogy a kezdeti 700 milliós bevétel tizenegyszeresére duzzadt, a profit pedig súrolta az 1.9 milliárd forintot. Az Európai Csalás Elleni Hivatal (OLAF) korábban huszonkromból tizenhét pályázatnál szervezett csalási sémát szimatolt, és 13 milliárd forint uniós támogatás visszatérítését követelte, ám a magyar kormány ezt az összeget elegánsan elengedte a KEOP-elszámolásban, a belföldi hatóság meg pedig rekordgyorsasággal lezárta az aktát."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3099,9 +3280,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/s/p/_/sp-global-875086.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "d4111c4564d1d5f53b5c31bba4897d44772be6d173a628c4fee409f6f99b37c4",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az S&P Global Ratings december 3-án megerősítette az MVM Magyar Villamos Művek Zrt. hosszú távú, BBB- szintű adósbesorolását, valamint a kilátást negatívról stabilra javította a belföldi belföldi gazdasági szereplőt érintő döntés keretében. A hitelminősítő lépésének köszönhetően a hazai energiapiaci kulcsvállalat stabilabb kilátásokkal nézhet szembe a jövőbeni gazdasági környezetben. Az S&P az MVM százszázalékos állami tulajdonára és nemzetgazdasági jelentőségére hivatkozva határozta meg a besorolást, figyelembe véve a villamosenergia-termelésben, -átvitelben, a földgáztárolásban és az egyetemes szolgáltatásban betöltött szerepét."
+        },
+        "tolkien": {
+          "title": "A Fény és Energia Birodalmának Megerősítése a Végtelen Idők Vízözönében",
+          "body": "Az S&P Global Ratings december harmadik napján kinyilatkoztatva megerősítette a belföldi földek legfőbb energiahordozójának, az MVM-nek BBB- szintű adósbesorolását, míg a sötét árnyakból a kilátást a stabil béke mezsgyéjére emelte. E nemes döntés által az ország lángoszlopa és a villamos fáklyák őrzője új erőre kaphat a viharos idők tengerén. A hitelminősítő tekintélyes ítéletében méltatta a nemzet szívében dobogó óriás százszázalékos koronás birtokát és a föld alatti gázkamrák, valamint a szent erőművek feletti uralmát. Járjon bár rögös ösvényen a nyájak és a csarnokok gazdája, a királyi kéz oltalma és a jövő épülő bástcái megőrzik a birodalom kincseit."
+        },
+        "reito": {
+          "title": "Ahol a kilowattóra is megnyugszik: Az MVM stabil pályára áll",
+          "body": "December harmadikán az S&P Global Ratings hivatalosan is hátba veregette a belföldi energiaszektor feje felett lebegő MVM-et, amikor a cég hosszú távú BBB- besorolása mellett a kilátást a morcos negatívból átbillentette a derűs stabilba. Ettől a pillanattól kezdve a gáztárolók és a feszülő drótok birodalma nyugodtabban aludhat, még akkor is, ha a kasszában idén csörrenés helyett némi apadás várható. A hitelminősítő okos emberei pontosan tudják, hogy egy százszázalékosan állami tulajdonú energetikai mindenes mögött ott áll a nemzetgazdaság súlya, mint egy betonkeverő. Így aztán hiába esik vissza az EBITDA a tavalyi 805 milliárdról éppen 647 milliárdra, a paksi atomreaktor nyári pancsolása és a tarifák hullámzása ellenére a számlák végén mégiscsak ki jön a nagypolitikai matek."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -3130,7 +3324,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -3144,7 +3343,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -3159,7 +3363,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -3352,7 +3561,12 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3366,7 +3580,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3380,7 +3599,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -3510,6 +3734,11 @@
               "title": "A gyepszőnyeg árnyoldala: nyolcmilliárddal kevesebb gurul a fociba",
               "body": "A belföldi focipályák világában roppan össze a büdzsé, miután jövőre nyolcmilliárd forinttal kevesebb állami támogatás jut a labdarúgásra az MLSZ adatai szerint. A pénzügyi zuhanórepülést az MLSZ elnöksége saját tartalékok bevetésével próbálja ellensúlyozni, hogy az amatőr és utánpótlás-nevelő csapatok se maradjanak szárazon, a mentőöv részleteit pedig jövő év elején rajzolják majd ki. A látvány-csapatsportágak mezőnyében a focinak jutott a legkeserűbb pirula, hiszen a hat sportágból négyet érintő apadás ellenére a jégkorong és a vízilabda bástyái sértetlenül tartják eddigi összegeiket az idei 45,7 milliárdos taós alap után. A kassza ráadásul még csilingelhet 9,25 milliárd forinttal, ha az akadémiai rendszer átalakulása az MLSZ felügyelete alá gyűri az intézményeket, miközben a Sportért Felelős Államtitkársággal is megy a sakkjátszma a 2027-es klubtámogatások sorsáról."
             }
+          },
+          "commonsPhoto": {
+            "unavailable": true,
+            "version": 5,
+            "queryKey": "4f53cda18c2baa0c"
           }
         },
         {
@@ -3660,7 +3889,12 @@
           "sourceHash": "71fe71fc501121be30ddd113e02c04320e28bd373b53b67075fedfae7d489831",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3720,7 +3954,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -3734,7 +3973,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -3748,7 +3992,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -3824,7 +4073,12 @@
           },
           "archiveDate": "2026. 12. 01."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -3839,7 +4093,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "444.hu",
@@ -4229,7 +4488,12 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -4846,7 +5110,12 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -4860,7 +5129,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -8800,7 +9074,12 @@
           "body": "Csütörtök délelőtt hirtelen turbulenciával indult a nemesfémek ralija a külföldi porondon, ahol az arany árfolyama 2,4 százalékos, az ezüsté pedig közel 5 százalékos pluszban feszít. Különösen pikáns fordulat ez a nemzetközi piacon, mivel a dollár keményen áll a lábán, a tízéves amerikai állampapír hozama pedig makacsul az 5 százalékos határ felett tanyázik. A fémek így a gravitációt meghazudtolva törnek előre, miközben az elemzők még vakargatják a fejüket, hogy ez valódi fordulat vagy csak egy gyors korrekciós ugrás. A végső szó jogát a pénteki amerikai munkaerőpiaci adatközlés kapja meg, amely alaposan megkeverheti a lapokat a decemberi Fed-döntés előtt."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8814,7 +9093,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -8828,7 +9112,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -8842,7 +9131,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "444.hu",
@@ -9426,9 +9720,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/11/bIrNcPfQab0T0neQnGvkw9ZlroFHy0VuDFFo8DEWPd8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8wOS85N2Q4YjIzZGRmMDdlZDM3ODBkYjk0NDRkZDcwOWRiODk1OWRhNjFiZmU4ZmM3N2MzMjQ0OTc3YTk3ZmYzODgw.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "1d0623a44efaf694863984706f1ea08cbd15d37a2d5900aac10d998e95f04278",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az OpenAI, a Google, a Apple, a Microsoft, az Amazon, az Anthropic, a Cloudflare és az Oracle december 2-át követően közösen hívta fel a figyelmet az internetes bankolást, a kártyás fizetéseket és a WhatsApp üzeneteket is védő titkosítási rendszerek veszélyeire, miután az NSA és az AI-fejlesztők új felfedezései megkérdőjelezhetik a jelenlegi védelmet. A gyakorlati következmény az, hogy a bankoknak, technológiai szolgáltatóknak, állami intézményeknek és a kritikus infrastruktúrát üzemeltető vállalatoknak mielőbb át kell térniük a posztkvantum-titkosításra, miközben a felhasználóknak a telefonok és a számítógépek frissítésével, valamint a kétlépcsős azonosítás bekapcsolásával kell védekezniük a mindennapokban. Az amerikai hatóságok hangsúlyozták, hogy a felfedezések jelenleg nem jelentenek közvetlen fenyegetést, és Magyarországon is a 2024. évi LXIX."
+        },
+        "tolkien": {
+          "title": "A Titkosíró Rúnák Alkonyának Krónikája",
+          "body": "Az OpenAI, a Google, az Apple, a Microsoft, az Amazon, az Anthropic, a Cloudflare és az Oracle nemesei emelték fel szavukat az internetes bankolás és a WhatsApp rejtett üzeneteinek kapuit védő óvó falak megingása miatt, miután a mesterséges intelligencia hajnala és az NSA december 2-i intése sötét árnyat vetett a régi titkosítási varázslatokra. E fenséges figyelmeztetés arra intette a bankokat, a technológiai urakat és a bástyákat őrző állami intézményeket, hogy haladéktalanul kovácsolják át pajzsaikat a posztkvantum-idők ellenállóbb titkos rúnáira. Bár a hatóságok szava szerint a veszély még nem tört át a kapukon, és a Magyarország kiberbiztonságáról szóló 2024. évi LXIX."
+        },
+        "reito": {
+          "title": "A nagy adattitok, avagy hogyan rázta meg a bankszámlákat a jövő árnyéka",
+          "body": "Az OpenAI, a Google, az Apple, a Microsoft, az Amazon, az Anthropic, a Cloudflare és az Oracle összeborult, hogy megkongassa a vészharangot az internetes bankolás, a webáruházas kártyás fizetések és a WhatsApp üzenetek felett, miután az NSA december 2-án bejelentette: a mesterséges intelligencia bizony túl okos lett a régi titkosításokhoz. A bankszámlák, a technológiai czégek, az állami intézmények és a kritikus infrastruktúrák most azonnali hatállyal kénytelenek átállni a posztkvantum-titkosításra, mielőtt a jövő kvantumszámítógépei kinyitnának minden digitális trezort. A hatóságok persze megnyugtattak mindenkit, hogy közvetlen katasztrófa még nincs, ráadásul Magyarországon a 2024. évi LXIX."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9517,7 +9824,12 @@
           "body": "Magyarországon most annyira megéri lakást kiadni, hogy egy átlagos budapesti ingatlan vételárából lecsipegetett 5 százalékos bruttó, illetve 4 százalékos nettó hozam simán alulmarad a lakossági állampapírok adómentes, 5-6 százalékos kamatfuttatásával szemben. Egy csinos, 70 millió forintos befektetésnél ez a kis különbség azt jelenti, hogy az állampapír évi egymillió forinttal többet hoz a konyhára tiszta haszonként, mint egy bérlő. A lakásvásárlás ezentúl csak akkor lenne főnyeremény, ha az ingatlanárak makacsul évi másfél százalékkal kúsznának felfelé, de a jegybank és a Portfolio hangulatfelmérése szerint ez az ütem most éppen megállapodott ezen a 1,5%-os szinten. A hazai befektetők nagy bánatára így őszre Budapesten már csak minden ötödik vevő bízott a bérbeadásban, miközben az eladók tömegesen próbálnak megszabadulni a korábbi portékájuktól."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9598,7 +9910,12 @@
           "body": "Aki eddig azt hitte, hogy a pénztárcája csak kifelé tömődik, az most figyeljen: a személyi jövedelemadóból lecsippentett, legfeljebb 150 ezer forintos adójóváírás Magyarországon azoknak ad esélyt, akik eddig is befizetett adóval bűvölték a kasszát. A bűvös 150 ezres prémiumhoz az egyéni és munkáltatói betéteknek közösen el kell érniük a 750 ezer forintos határt, de ha valaki az összes nyugdíjbiztosítási kártyát kijátssza, akár 280 ezer forintot is visszakurjanthat. Nincs idő a kávézgatásra, mert az utalásoknak december 31-ig be kell csúszniuk a számlákra, mint egy utolsó perces gól a belföldi bajnokságban. Azt meg, hogy melyik pénztár nyelje el a visszatérítést, majd jövő tavasszal, az szja-bevallás kanyarjában dönti el a dörzsölt adófizető."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -9788,9 +10105,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/qbxfiAAYeOnPnrTY1ZVSNppNWIf6X7cG_7lITjEb8UU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy82NWFiMmYyZjBhMzM5NDY5NmVhY2Y1NzE4N2I5ZmZiYTRjM2EzY2I0ZGZiYjI2YmYwZTVkZjRkY2U3MGM3YzZk.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "9a01c551868a9b0af2a2c9a6bc1298ebfd13bf711e936c53dc163fd1c8d4fb75",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Csütörtök délelőtt, a szezonzáró Abu Dhabi Nagydíj előtt jelentette be Max Verstappen négyszeres Forma-1-es világbajnok és barátnője, Kelly Piquet a közösségi médiában, hogy Lily nevű kislányuk után második közös gyermeküket várják. A baba érkezésének pontos idejét egyelőre nem hozták nyilvánosságra. A pár 2020 óta van együtt, kapcsolatukat 2021 új napján vállalták fel, kislányuk, Lily pedig 2025. május 2-án született."
+        },
+        "tolkien": {
+          "title": "Új élet hajnala a sebesség birodalmában",
+          "body": "A szezonzáró Abu Dhabi Nagydíj küszöbén, csütörtök délelőtt hirdette meg a négyszeres Forma-1-es világbajnok Max Verstappen és nemes társa, Kelly Piquet, hogy gyarapodni fog a nemzetségük. A sebesség e kiváltságos harcosa és választottja a közösségi hálók mezején adta hírül, hogy Lily nevű leányuk után újabb gyermek ébredését várják, bár az érkezés óráját még homály fedi. Miként a 2020 óta szövődött és 2021 új napján napvilágra lépett frigyük gyümölcse, a 2025. május 2-án született Lily is, úgy a mostani öröm is a gyorsaság e nagy viadalának napjaiban érkezett el."
+        },
+        "reito": {
+          "title": "Bokszutca a babaszobáig: Verstappenék újra építik a családi flottát",
+          "body": "A szezonzáró Abu Dhabi Nagydíj csütörtöki délelőttjén Max Verstappen négyszeres Forma-1-es világbajnok és barátnője, Kelly Piquet a közösségi médián keresztül rántotta le a leplet arról, hogy Lily után újabb utóddal bővül a családi alakulat. A pontos menetrendet és a baba érkezésének dátumát egyelőre hétpecsétes titokként kezelik, azt viszont tudni, hogy a 2020 óta se veled, se nélküled alapokon 2021 újévén felvállalt kapcsolat már egy 2025. május 2-án született kislánnyal, Lilyvel is büszkélkedhet. Míg a családi garázs hamarosan újabb lakóval bővül, a pályán élesedik a tempó: szombaton 15 órakor az időmérővel, vasárnap 14 órakor pedig a futammal lezárul a szezonzáró Abu Dhabi Nagydíj."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -9957,7 +10287,12 @@
           "body": "Egy év alatt pontosan 1561-szer vetítettek karácsonyi filmet 21 magyar tévécsatornán, ami a Filmek rovat számtana szerint olyan ütemet hozott, mintha a Linkcsomag.hu elemzése alapján az év minden egyes napján több mint 4 ünnepi mozi pörgött volna a képernyőkön. A gyakorlati következmény az, hogy a nézőknek nem kellett decemberig fagyoskodniuk, mert ezek a filmek már november 1-jén vagy a legforróbb júliusi napokon is gondoskodtak a téli hangulatról. A Filmek rovat adatai szerint ráadásul nem a poros klasszikusok uralták a mezőnyt, hanem a friss hús: az ismétlések 79 százaléka 2015 utáni gyártású, a csúcstartó pedig a 2024-es Karácsonyi szívfelújítás lett 53 adással. A legszorgalmasabb mikulásgyár a Mozi Klub volt a maga 713 vetítésével, miközben a Grincs 34 vetítéséből egyetlenegy sem jutott az ünnepi szezonra, és csak a Reszkessetek, betörők!, a Sissi-trilógia meg a Jégvarázs ragaszkodott hűségesen a december 20."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -10058,9 +10393,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-lg/v/e/r/versenypalya-autoverseny-aszfalt-kanyar-601564.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "1b87561f78ce437fa55efad0ee2ff90f6a20b9a646f5b3b6b465faab97fee76a",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Belföld rovat híreként ismertetett gazdasági elemzés szerint a magyar gazdaság növekedése az idei 1,8%-ról 2027-ben 2,4%-ra gyorsulhat az MBH Elemzési Centrum előrejelzése alapján. Az ipari teljesítményt néhány nagy gyár – nevezetesen a BMW, a Foxconn és a Mercedes – húzza, miközben a beruházások területén az év eleji várakozásokkal ellentétben erőteljes visszaesés tapasztalható, amelyen csak az uniós források segíthetnek enyhe pluszt hozva. A foglalkoztatásban minimális növekedés várható 2027-ben, a bérnövekedés üteme pedig a korábbi kétszámjegyű emelkedés után jövőre 6,5%-ra lassulhat, míg az infláció az idei 1,8%-ról 2027-ben 3,1%-ra emelkedhet, majd 2028-ban 2,5%-ra csökkenhet vissza. Az év végén 370-es szint körül alakuló euróárfolyam 2027-ben 360-ig erősödhet, az MNB pedig az 5,5%-os alapkamatból összesen 50 bázispontnyi lazítást hajthat végre, a költségvetés hiánya pedig a GDP 7,2%-áról 2025-re várt szintről jövőre 5,1%-ra, 2028-ban pedig 4,3%-ra csökkenhet."
+        },
+        "tolkien": {
+          "title": "A rögös ösvényről felkapaszkodó forint krónikája és a magyar föld várt ébredése",
+          "body": "A magyar belföld rögös földjén az MBH Elemzési Centrum tudósai fejtették meg az eljövendő esztendők titkait, jelölve, hogy a gazdaság gyarapodása az idei 1,8%-ról 2027-ben 2,4%-ra gyorsulhat. Az ipar hatalmas csarnokaiban csupán néhány büszke vár – a BMW, a Foxconn és a Mercedes – tartja ébren a tüzet, miközben a beruházások viharos visszaesése árnyékot vetett a vidékre, melyet csupán a távoli unió kincsei menthetnek meg az enyhe gyarapodás útjára. A bérek áradása az elmúlt évek sebes folyásából éven túl 6,5%-os lankára szelídül, az árak dühösebbé válva az idei 1,8%-ról 2027-re 3,1%-ra emelkednek, hogy aztán 2028-ban 2,5%-ra csillapodjanak. Ám a magyar deviza pajzsa megtöretik a jelenlegi 370-es rögön, hogy aztán 2027 fagyos hajnalán elérje a hőn áhított 360-as csúcsot, miközben a jegybank ura az 5,5%-os alapkamat kútjából 50 bázispontnyi aranyat enged majd szabadon."
+        },
+        "reito": {
+          "title": "Háromszázhatvanas céllövölde: amikor a Mercedes és a Foxconn rántja ki a belföldi szekeret",
+          "body": "Az MBH Elemzési Centrum szakemberei rántották le a leplet a hazai belföldi valóságról, megállapítva, hogy a magyar gazdaság idei 1,8%-os növekedése 2027-re 2,4%-ra sebességet válthat. Az ipari motorokat persze nem a kollektív lelkesedés, hanem néhány nehézsúlyú óriás – a BMW, a Foxconn és a Mercedes – pörgeti, miközben a beruházások terén az év eleji optimizmust alaposan elverte a valóság, és csak az uniós pénzeső mentheti meg a rendszert egy enyhe plusz erejéig. A munkavállalók sem ússzák meg túl olcsón: a korábbi kétszámjegyű béremelkedés jövőre egy barátságosabb, 6,5%-os tempóra lassul, az infláció pedig az idei 1,8%-ról 2027-ben 3,1%-ra ugrik, hogy aztán 2028-ban visszaessen 2,5%-ra. A forint dolgai sem unalmasak, hiszen az év végi 370-es euró után 2027-ben máris a bűvös 360-as szint köszönt be, miközben az MNB az 5,5%-os alapkamatból 50 bázispontot elmorzsol, a költségvetési hiány pedig a GDP 5,1%-ára olvad le jövőre."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -10290,8 +10638,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261203/1796291038-temp-9q4bj01lsvl03ippbik_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "cefeb20e6ceff867da2865e8c41e8ec58617637d75be3f13161cad63b3563aa6",
       "relatedStories": [
         {
           "source": "HVG",
@@ -10823,7 +11171,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Alkotmánybíróság csütörtöki bejelentése szerint Alaptörvény-ellenes az állami vagyon kontrolljáról szóló, lex MBH–4iG-nek is nevezett törvénymódosítás, ami elsősorban az MBH-t, a 4iG Nyrt.-t, valamint azok tulajdonosait érinti, ezáltal a jogszabály újra a parlament elé kerül. A november elején elfogadott, Baka András által alá nem írt és előzetes normakontrollra küldött törvényjavaslatnál az AB a kezelőváltás költségeiről való rendelkezés hiányát kifogásolta, miközben a Sándor-palota úgy reagált, hogy „a jogállam így működik”. A hírre reagálva Magyar Péter a Telex cikkének kommentjében úgy fogalmazott, hogy pár napon belül pontot tesznek az ügyre, és nem hagyják széthordani az állami vagyont."
+        },
+        "tolkien": {
+          "title": "A birodalmi kincstár őrzői és az Alkotmánybíróság ítélete",
+          "body": "Az Alkotmánybíróság csütörtöki végzése nyomán Alaptörvény-ellenesnek találtatott a lex MBH–4iG néven emlegetett, az állami vagyon feletti rendelkezést szabályozó törvény, amely az MBH bankját és a 4iG Nyrt. birtokosait sújtja, s így a jogszabály visszatér a parlament falai közé. E sorsfordító ítélet elhozta azt a következményt, hogy a novemberben elfogadott, Baka András köztársasági elnöki hivatala által megállított normakontrollra küldött irat hiányosnak bizonyult a kezelőváltás terheinek elosztásában, miközben a Sándor-palota bástyája úgy nyilatkozott, a jogállam malmai így őrölnek. Az események sodrában Magyar Péter a Telex hasábjain felemelte szavát, kijelentve, hogy az oligarchák hálóját átvágva hamarosan pontot tesznek e küzdelem végére, megvédve a közös kincset a széthordástól."
+        },
+        "reito": {
+          "title": "Az oligarchák hálója és a parlamentbe visszatérő törvény",
+          "body": "Az Alkotmánybíróság csütörtöki bejelentése menten Alaptörvény-ellenesnek minősítette a lex MBH–4iG névre keresztelt államivagyon-törvényt, amely kifejezetten az MBH-t, a 4iG Nyrt.-t és azok tulajdonosait veszi célba, így a jogszabály zökkenőmentesen visszavándorol a parlament elé. Ez a gyakorlatban azt eredményezi, hogy a november elején átnyomott, de Baka András által alá nem írt, majd előzetes normakontrollra küldött irat megakadt a kezelőváltás költségeinek hiányán, mire a Sándor-palota lapos mosollyal csak annyit üzent a Facebookon, hogy „a jogállam így működik”. A porondra lépő Magyar Péter a Telex kommentmezejében nem sokat szaporította a szót, megjegyezve, hogy az oligarchák mindenhol jelenlévő lobbitevérkedése ellenére pár napon belül pontot tesznek az ügy végére, és nem hagyják széthordani a kasszát."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -10903,8 +11264,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261203/1796291694-temp-c43quj0chtsrfggghkj_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "6b35066beab90c76556c28572b58178a61939d08d173e2591b2cb88056960379",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -11651,7 +12012,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Magyar Péter miniszterelnök arról posztolt, hogy az Állami Számvevőszék vizsgálja a róla és a Tisza Párt kampányáról szóló Tavaszi szél című film készítését és költségvetését. A Windisch László vezette hatóság levelet küldött az alkotóknak, amelyben a gyártási iratok mellett a film készítői és a Tisza Párt közötti egyeztetések dokumentumainak átadását is kérték. Magyar Péter posztjában kritizálta az ÁSZ-t, amiért szerinte még nem vizsgálták a Hankó Balázs volt miniszterhez kapcsolódó, 17 milliárd forintos ügyet. Az április 12-i választások előtt, a bemutatót követő négy napban több mint 36 ezren megnézett magánpénzből készült dokumentumfilm producer, Sümeghy Claudia a választás után a miniszterelnök kabinetfőnökeként kezdett dolgozni."
+        },
+        "tolkien": {
+          "title": "A Tavaszi szél krónikája és a Számvevőszék vizsgálata",
+          "body": "Íme a nap, mikor az Állami Számvevőszék hatalma kiterjedt a Tavaszi szél néven emlegetett, magánpénzből szőtt, valaha volt legnézettebb magyar dokumentumfilm és a Tisza Párt kampányának dolgaira. Windisch László uralkodása alatt a szigorú számvevők levelet menesztettek az alkotók felé, hogy átadják a film készítésének, költségvetésének és a párttal való egyeztetéseknek minden drága dokumentumát. Eközben Magyar Péter a szavak kardjával bírált, hívván a főszámvevőt leendő volt elnöknek, ki még nem fordította tekintetét a Hankó Balázs nevéhez tapadó, tizenhét milliárdos ügy sötét vermére. E mozgóképes krónika, mely az április 12-i választások kapuja előtt négy nap alatt harminchatezer lelket vonzott a vásznak elé, most a hatóságok éles fényébe került, míg a film alkotói közül Sümeghy Claudia a hatalmas kabinetjében kezdte szolgálatát."
+        },
+        "reito": {
+          "title": "A Tavaszi szél ellenhadjárata és a papírok nyomában",
+          "body": "A Windisch László vezette Állami Számvevőszék hivatalos papírlapokkal rontott rá a Tavaszi szél című, magánpénzből emelt, valaha volt legnézettebb magyar dokumentumfilm stábjára. Az ÁSZ tüstént követelte az alkotóktól a film költségvetését, a gyártási iratokat, sőt még a Tisza Párttal folytatott titkosnak sem mondható egyeztetések dokumentumait is. Magyar Péter miniszterelnök erre egy poszttal felelt, amelyben a számvevőszéki vezért röviddel távozó, leendő volt elnökként emlegette, miközben a Hankó Balázs-féle 17 milliárdos ügy hiányolt vizsgálata miatt osztotta az észt. Így esett, hogy az április 12-i választások előtt négy nap alatt 36 ezer nézőt számláló film producere, Sümeghy Claudia már a választások után a miniszterelnök kabinetfőnökeként tejelte le a napjait."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -11663,9 +12037,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261201/1796138876-temp-p52rl1gtjqv16pogbjn_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "8a76ca7b98261c310f711a2e484eac6ba2941b653d682a16ed9717a97701cdff",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Soproni Egyetem ErdőLab projektjének eredményei az aktív erdőgazdálkodás és a faipar klímavédelmi szerepét érintik, rávilágítva, hogy a fakitermelés teljes megszüntetése növelheti az erdők szén-dioxid-kibocsátását. Ez a gyakorlatban azt jelenti, hogy az adaptív erdőkezelés, a faanyag innovatív feldolgozása, valamint a szárazságtűrő fafajok bevezetése elengedhetetlen az erdők ellenálló képességének és szénmegkötő kapacitásának megőrzéséhez. A vizsgálatok során három erdőkezelési forgatókönyvet elemeztek, emellett bemutatták a Káld közeli 30 éves kísérletet, a törökszentmiklósi mezővédő erdősávot, valamint a Soproni Egyetem Fusion Kreatív Műtermének épületét. A Soproni Egyetem által megrendelt, TKP2021-NKTA-43 azonosítószámú projekt keretében végzett kutatás hangsúlyozza a CRCF-rendszer alkalmazását és a modern faipari technológiák, például az LSL és a TimberPlus rendszerek integrálását."
+        },
+        "tolkien": {
+          "title": "A zöld korona őrzői és a fa mély lélegzete",
+          "body": "A Soproni Egyetem ErdőLab projektjének fényes tanulságai az élőlények zöld birodalmát és a szén-dioxid láthatatlan áramlását érintik, megmutatva, hogy az erdők nem holt múzeumok, hanem lüktető, dinamikus rendszerek. A mindent lezáró tétlenség és a fák érintetlenül hagyása a megfutamodás útja, amely végül a természet pusztulásához és mérgezett kipálláshoz vezetne. A Vas megyei Káld titkos ligeteiben és Törökszentmiklós védelmező sorain túl a Soproni Egyetem Fusion Kreatív Műtermének falai is hirdetik a fával való építkezés dicsőségét. A TKP2021-NKTA-43 jelű hadjáratban a CRCF-rendszer bűvös igéivel mérhetővé vált a fák évezredes ereje, hogy a faipar a jövő pörölyeként védje meg a hazai rögöket."
+        },
+        "reito": {
+          "title": "Erdőt a fa helyett, szént a raktárba: így zöldül a hazai rög",
+          "body": "A Soproni Egyetem ErdőLab projektjének vadonatúj megállapításai a hazai erdőket és a faipart érintik, bizonyítva, hogy a fák megóvásának legjobb módja éppen a megfontolt ritkításuk. A gyakorlatban ez azt jelenti, hogy ha békén hagyjuk a rengeteget, az öngólként hulleszt ki több szén-dioxidot, mint amennyit befogad. A Káld melletti harmincéves kísérletben, a törökszentmiklósi fásításban és a Soproni Egyetem Fusion Kreatív Műtermének faépületében mind kiderült, hogy az LSL technológia és a CRCF-rendszer pénzt is hoz a konyhára. A TKP2021-NKTA-43 számú, Soproni Egyetem által finanszírozott projekt végre rendet vág a szemléleti rengetegben, hogy a fa ne csak a tüzelőben, de a zsebünkben is szupervaluta legyen."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -11679,7 +12066,12 @@
       "summaryVersion": "short-v2.1-3-4",
       "contentBasis": "title",
       "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -12643,7 +13035,12 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -13592,8 +13989,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/M49FV6AT5MCndy4d5Nguef2qA5lxp14ZWFlx-kv6ssQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9lNjI4YTVkYjZjNGU4MzhhNGIwNDQ5ODU0ZjEyOWU4ZGNiOGUwNTY2NGVhMWQ0MDMyYTQxNDIzYTJhOTQxMjY1.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c89ff3778b5e7db16e3232304d79d809cad80a3c30e0915efcd6f0ff6649997e",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -14054,7 +14451,20 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Tisza-kormány intézkedései és adópolitikája nyomán a kormányváltás óta több mint 500 milliárd forintnyi megrendelés ment magyar cégek helyett külföldi multik irányába. A gyakorlatban ez azt jelenti, hogy a magyar tulajdonú vállalkozásokat sokkal nagyobb mértékben adóztatják meg, míg a külföldi hátterű versenytársaknak nem kell szembenézniük ilyen jelentős terhekkel. A Fidesz országgyűlési képviselője, Palóc André sajtótájékoztatóján rámutatott, hogy a 26 új adó vagy adóemelés – köztük a társasági adó 9-ről 15 százalékra emelése, valamint a kiskereskedelmi adó megemelése az 1-től 50 milliárd forintig terjedő sávban – óriási versenyhátrányt jelent a hazai cégeknek. Ennek közvetlen következményeként a magyar vállalkozások nem tudnak majd bért emelni, elbocsátások kezdődhetnek, végül pedig cégbezárások is történhetnek, ami utat takarít a külföldi multik előtt."
+        },
+        "tolkien": {
+          "title": "A Kincsek Vándorlása és a Koronás Terhek Krónikája",
+          "body": "Íme, a nap nap után gyülekező fellegek sötét árnyéka vetül a hazai földre, hol a Tisza-kormány rendeletei által több mint 500 milliárd forintnyi megrendelés vándorolt el a magyar nemzetség cégeitől a külföldi birodalmak és osztrák nagyságok udvaraiba. Nem a szorgos kezek munkáját áldják meg e törvények, hanem huszonhat új adóval és teherrel – köztük a kilencről tizenöt százalékra szökő társasági adó súlyával – sújtják a hazai gazdák birtokait, míg a messziről jött seregek akadálytalanul aratnak. Ez a könyörtelen szorítás arra kárhoztatja a helyi vállalkozásokat, hogy ne adhassanak méltó bért népüknek, s a fagyos ínség napjaiban elbocsátások sötét éjszakája, valamint a cégek pusztulása nyissa meg az utat a hatalmas multik diadalmas vonulásának."
+        },
+        "reito": {
+          "title": "Ötszázmilliárdos balhé: így lett a magyar cégekből préda a multik asztalán",
+          "body": "A Tisza-kormány gazdasági mesterművének köszönhetően a kormányváltás óta szép csendben több mint 500 milliárd forintnyi megrendelés intett búcsút a magyar cégeknek, hogy aztán boldogan kikössön a külföldi multik zsebében. Palóc André Fidesz-képviselő szerint a 26 új adó és adóemelés – mint a 9-ről 15 százalékra tornázott társasági adó vagy a kiskereskedelmi adó háromszorosára hízott sávja – olyan fergeteges versenyhátrányt hozott a hazai vállalkozásoknak, mint jégcsap a forró teának. A gyakorlatban ez a bravúros adópolitika azt eredményezi, hogy a magyar cégeknek nem marad pénzük fizetésemelésre, így a büszke vállalkozók hamarosan elbocsátásokkal vagy éppen cégbezárással ünnepelhetik az új rendet, miközben az osztrák vendégek vigyorogva számolják az uniós milliókat."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -15034,7 +15444,12 @@
           "body": "Csehországban a parlamenti képviselők pénteken tárgyalják azt az állatvédők által benyújtott törvénymódosítást, amely betiltaná a fogyasztásra szánt élő halak lakossági értékesítését. Ha átmegy a javaslat, a kádakban pancsoló karácsonyi pontyok korszaka leáldozik: a vásárló ugyan kiválaszthatja a példányt az árusnál, de a kereskedőnek a helyszínen kell elintéznie a kegyelemdöfést, miközben a cseh, lengyel és szlovák asztalok sztárja, a rántott ponty burgonyasalátával hivatalosan is átalakul. A Compassion in World Farming (CIWF) nevű szervezet az állatok kínjait akarja így spórolni, míg Michal Kratochvíl, a Cseh Haltermelők Szövetségének igazgatója attól retteg, hogy a tiltás miatt még annyi friss hal sem fogy majd az évi 19 ezer tonnás – aminek 85 százaléka ponty – hazai felhozatalból, mint a mostani, csupán egyötödös lakossági arány. Ondřej Slavík prágai egyetemi szakértő ráadásul azon a véleményen van, hogy a műanyag zacskós utazás, a fürdőkádi klór és a hőmérséklet-sokk miatt az a divat sem életbiztosítás a halaknak, amikor a családok karácsony után hálából visszaengedik őket a természetbe."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -15142,6 +15557,11 @@
               "title": "Ammumulátor-blues a Dunamentén: milliárdos csekkek és miniszteri kávézások",
               "body": "A dél-koreai akkumulátorgyártók és a magyarországi pénztárcák egyaránt izgatottan figyelik az utóbbi idők rekordsebességgel szaporodó hazai bírságait és a szigorodó szabályokat, amelyek alaposan felkavarták a hazai gazdaság állóvizét. Ha a „szabályozási bizonytalanságnak” nevezett hullámvasút így folytatódik, a koreai nagytőke hamar becsukja a pénztárcáját, hiszen a választások óta már 14 vizsgálat indult, nyolc üzem fizetett bírságot, öt helyen pedig a termelést is leállították pihenőképpen. A feszültség enyhítésére november elején Pak Csongszong miniszterhelyettes vezetésével egy megtermett kereskedelmi küldöttség látogatott Budapest mezőire, hogy Orbán Anita külügyminiszterrel és Kapitány István gazdasági miniszterrel beszélje át a túlélési esélyeket. A hab a tortán pedig az lesz, hogy 2027-től megérkezik az Országos Élőkörnyezet-felügyeleti Főhatóság nevű új nagymester, amely egyetlen központi főhadiszállásról vezényelve veszi górcső alá az összes renitens akkumulátorgyárat."
             }
+          },
+          "commonsPhoto": {
+            "unavailable": true,
+            "version": 5,
+            "queryKey": "4f53cda18c2baa0c"
           }
         },
         {
@@ -15228,7 +15648,12 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -17697,7 +18122,12 @@
           "body": "A pénzemberek és bankári kaszt tagjai most már biztosak benne, hogy a kamatok nem fognak holnap sem olcsóbbodni, úgyhogy kénytelenek együtt élni a meglévő tényekkel. Lengyelországban a swapkamatok ugrását elegánsan ellensúlyozta a banki marzsok zsugorodása, mintha csak egy jól irányzott vigyorgással ütnék el a drágulást. Hitelből nincs hiány, mert a nyugati bankok úgy vetik rá magukat a régiós üzletekre, mintha szabad préda lenne, csakhogy mindenki ugyanarra a néhány makulátlan portfólióra utazik. A vevők olyan óvatosan számolnak, hogy a bérlési kockázatot és a felújítási számlákat már előre lefaragják a vételárból, mielőtt bárki kinyitná a pezsgőt."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -17756,7 +18186,12 @@
           "body": "Magyarországon a hazai használtautó-piacon a használtautó.hu portál hirdetéseiben az átlagár 5,475 millió forintra kúszott fel, ami a KSH szeptemberi, 517 700 forintos nettó átlagkeresetével számolva csinos kis tizenegy havi teljes fizetést emészt fel. Ezért az aprópénzért a vevők egy átlagosan több mint 12 éves, 168 ezer kilométert gurult veterán büszke tulajdonosai lehetnek, miközben a kínálat makacsul 96 ezer autónál ragadt, az érdeklődés pedig méltatlankodva, több mint 14 százalékkal esett vissza. A benzinesek és a dízelek síínylik meg a leginkább a kedvetlenséget 14, illetve 23 százalék feletti mínusszal, míg a hibridek 19, a villanyautók pedig 6 százalékos plusz érdeklődéssel vigasztalódnak. A hálózati árammal etetett kocsikért cserébe átlagosan 11,255 millió forintot, azaz csaknem 22 havi fizetést kérnek, a hibridek pedig 19 havi bérbe kerülnek."
         }
       },
-      "relatedStories": []
+      "relatedStories": [],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
