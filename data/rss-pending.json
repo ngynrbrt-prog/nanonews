@@ -229,7 +229,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Viktor_Orb%C3%A1n.png/960px-Viktor_Orb%C3%A1n.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Viktor_Orb%C3%A1n.png",
+        "author": "Romiro",
+        "credit": "Own work",
+        "title": "Viktor Orbán.png",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "2716a580363a4ba4"
+      }
     },
     {
       "source": "HVG",
@@ -307,7 +318,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Viktor_Orb%C3%A1n_2016-02-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Viktor_Orb%C3%A1n_2016-02-17.jpg",
+        "author": "Kremlin.ru",
+        "credit": "http://kremlin.ru/events/president/news/51348/photos",
+        "title": "Viktor Orbán 2016-02-17.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "version": 5,
+        "queryKey": "7f80424272eb6375"
+      }
     },
     {
       "source": "HVG",
@@ -5917,7 +5939,35 @@
       "categories": [
         "como"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/3lkrTardQv-3O3sgSU8CKVD4F151bSnkpB-Af4mOM9I/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2Q1YWQ1MDU2ZjE4ZjQ1MTBhMDJiZjgxNjA5ZmJjZjE0.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/3lkrTardQv-3O3sgSU8CKVD4F151bSnkpB-Af4mOM9I/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2Q1YWQ1MDU2ZjE4ZjQ1MTBhMDJiZjgxNjA5ZmJjZjE0.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "A Como 70 méterről kapott gólt, kiesett az Olasz Kupából – videó",
+        "url": "https://nemzetisport.hu/olasz-labdarugas/2026/12/a-como-70-meterrol-kapott-golt-kiesett-az-olasz-kupabol",
+        "published": "Wed, 02 Dec 2026 22:19:33 +0000",
+        "categories": [
+          "como"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/3lkrTardQv-3O3sgSU8CKVD4F151bSnkpB-Af4mOM9I/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50L2Q1YWQ1MDU2ZjE4ZjQ1MTBhMDJiZjgxNjA5ZmJjZjE0.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "fb0401e21c243ba567992e9d1e39c8d2e0b6d5e09dcfe0485df379a93d63c355",
+        "variants": {
+          "original": {
+            "body": "Az Olasz Kupa nyolcaddöntőjében a Como 0–2-re kikapott a Serie B-s Cremonesétől, így kiesett a sorozatból. A vereség következtében a hazai csapat számára véget ért a kupaszereplés, miután a 70. percben Fellipe Jack 70 méterről, míg a 88. percben Tommasso Berti 15 méterről talált be a kapuba."
+          },
+          "tolkien": {
+            "title": "A hetven öl mélységből fakadó végzet",
+            "body": "Az Olasz Kupa nyolcaddöntőjének szent mezején a Como csapata elbukott a Serie B-s Cremonese ellen, miután 0–2 arányban alulmaradt, s így kardját megtörve kiesett a viadalból. A sorsfordító pillanatban, a hetvenedik perc homokóráján Fellipe Jack elé pattanó labda hetven méterről szállva lelte meg a hálót, míg a kapus hiába kereste a helyét az árnyékban. A kegyelemdöfést a nyolcvannyolcadik perc hozta el, mikor Tommasso Berti tizenöt méterről a bal sarokba lőtt, lezárva a hazaiak küzdelmét. Ezen a napon a Como támadói hiába keresték a rést a pajzson, gól nélkül maradtak, míg az ellenfél diadalmasan masírozott tovább."
+          },
+          "reito": {
+            "title": "Hetven méter a tévedés ára: a Como búcsúja a kupától",
+            "body": "Az Olasz Kupa nyolcaddöntőjében a Como saját pályáján 0–2-es vereséget szenvedett a Serie B-s Cremonesétől, így csomagolhat a sorozatból. A találkozó legbizarrabb pillanatában, a 70. percben Fellipe Jack egyenesen 70 méterről lőtt a hálóba, miközben Robert Sánchez kapus épp rossz helyen állt. A kegyelemdöfést a 88."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -6095,7 +6145,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6301,7 +6356,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6847,7 +6907,39 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261202/1796245721-temp-507fijeguk8qbnhkkfl_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261202/1796245721-temp-507fijeguk8qbnhkkfl_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Duda Évának elege lett abból, ami a parlamentben zajlik, ahol „férfiak vitatkoznak arról, hogy melyik nő kihez tartozik”",
+        "url": "https://telex.hu/belfold/2026/12/02/duda-eva-tancmuveszet-nagy-ervin-kulturalis-tamogatasok",
+        "published": "Wed, 02 Dec 2026 22:49:31 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261202/1796245721-temp-507fijeguk8qbnhkkfl_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/szalma-baksi-ferenc",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b20a20a7a982b33c9fee57d473804d71d77803671bcc3269bc28c20c29167c76",
+        "variants": {
+          "original": {
+            "body": "Duda Éva táncművész és koreográfus a parlamentben zajló kulturális vitákra és a minisztérium tervezett hárommilliárd forintos támogatási elosztása körül felmerült személyeskedésekre reagált nyilvános Facebook-posztjában. A Harangozó Gyula-díjjal kitüntetett művész kijelentette, hogy már hetekkel korábban lemondott a kulturális minisztérium javaslattevő táncbizottsági tagságáról, mielőtt a társulatát érintő kérdések felmerültek volna, és kikérte magának, hogy a parlamentben férfiak vitatkozzanak arról, melyik nő kihez tartozik. Az eset előzményeként Nagy Ervin kulturális államtitkár november 20-án jelentette be a 3 milliárd forintos támogatás szétosztását színházi, tánc- és cirkuszművészeti szervezetek között még idén, amellyel kapcsolatban Tarr Zoltán minisztériuma bejelentette a kulturális válságkezelési támogatás elosztására indult eljárás leállítását és egy 2027-es pályázat kiírását. A közéleti feszültséget tovább fokozta, hogy a parlamentben éles vita alakult ki a kulturális támogatások szétosztásáról, Magyar Péter nem fogadta el Nagy Ervin lemondását, Szentkirályi Alexandra, a Művelődési Bizottság fideszes elnöke feljelentést helyezett kilátásba hűtlen kezelés vagy tiltott pártfinanszírozás miatt, valamint Molnár Áron, Lengyel Tamás és Rainer-Micsinyei Nóra hírelemző beszélgetése is megszakadt egy vitatott kritika miatt."
+          },
+          "tolkien": {
+            "title": "A hárommilliárd arany árnyéka és a táncosnő haragja",
+            "body": "A parlament csarnokában, hol férfiak emeltek szót egymás ellen a kulturális kincsek és a hárommilliárd forintos juttatások sorsa felett, Duda Éva táncművész és koreográfus emelte fel szavát a méltatlan gyanusítások ellen. A Harangozó Gyula-díjjal ékesített asszony, ki már napokkal azelőtt elhagyta a minisztérium javaslattevő táncbizottságának székét, mielőtt a vihar elérte volna társulatát, büszkén utasította vissza a megalázó beszédeket, melyekben hovatartozását firtatták. Miközben a hatalom palotájában Nagy Ervin államtitkár terve és Magyar Péter döntése borzolta a kedélyeket, s Szentkirályi Alexandra, a Művelődési Bizottság fideszes elnöke hűtlen kezelés miatt bírósági pallossal fenyegetőzött, a minisztérium leállította a kulturális válságkezelési támogatás elosztását, hogy majd csak 2027-ben nyissanak új utat a pályázóknak. E fojtogató légkörben még a reggeli krónikások, Molnár Áron és Lengyel Tamás szókimondó gyűlése is megszakadt az éles viták viharában, miközben az ország népe ezen osztozott."
+          },
+          "reito": {
+            "title": "Hárommilliárdos pofonok és a parlamenti bál",
+            "body": "A parlamentben kitört kultúrharc közepette Duda Éva táncművész és koreográfus elégelte meg végérvényesen, hogy a törvényhozás asztalánál nem a művészetről, hanem arról megy a huzavona, ki kinek a jobbkeze vagy épp ex-felesége. A Harangozó Gyula-díjjal kitüntetett művész nyers őszinteséggel tisztázta, hogy egy fillért sem kapott a tervezett hárommilliárdos büdzséből, sőt, a minisztérium táncbizottságából is kilépett hetekkel azelőtt, hogy a neve egyáltalán előkerült volna. Amíg Nagy Ervin államtitkár november 20-án bejelentett pénzosztása miatt Szentkirályi Alexandra fideszes bizottsági elnök már a hűtlen kezelés papírjait lobogtatva helyezett kilátásba feljelentést, Tarr Zoltán minisztériuma gyorsan behúzta a kéziféket, leállította az eljárást, és kitűzte a célsalagot 2027-re. A cirkuszt csak tetézte, hogy Magyar Péter állta Nagy Ervin lemondását, Molnár Áronék reggeli műsora pedig a belső viták súlya alatt adáshibával leállt, mielőtt bárki kifújhatta volna magát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6867,7 +6959,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261202/1796219457-temp-lgg3usbk3dp39dadeka_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261202/1796219457-temp-lgg3usbk3dp39dadeka_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Kínai kémkedés, légyottok, bálterem – 12 órán át izzasztották az Nvidia-vezért, és ez csak a bemelegítés volt",
+        "url": "https://telex.hu/kulfold/2026/12/02/jensen-huang-kongresszus-meghallgatas-kepviselohaz-nvidia-kina-trump",
+        "published": "Wed, 02 Dec 2026 22:28:47 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261202/1796219457-temp-lgg3usbk3dp39dadeka_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/ignacz-peter",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "7f8c615e30e46929da46eb288a25bf4287052cbce3b33fdba5dfb31da547eb46",
+        "variants": {
+          "original": {
+            "body": "Jensen Huang, az Nvidia nemrég visszatért vezérigazgatója kedden közel 12 órás zárt ajtós meghallgatáson vett részt a washingtoni képviselőházban, csütörtökön pedig a szenátus előtt kell felelnie a Kínába irányuló csipcsempészettel és a kínai hírszerzéssel kapcsolatban álló korábbi szeretőjével kapcsolatos ügyekben. A kongresszusi képviselők elégedetlenek voltak a válaszaival, és a demokraták mellett több republikánus is súlyos nemzetbiztonsági kockázatnak, valamint vizsgálatra érdemes botránynak tartja az Nvidia és a Fehér Ház kapcsolatát. Az Nvidia a történtek hatására hétfőn bejelentette, hogy új, magas rangú pozíciókat hoz létre az exporttörvények szigorúbb betartására, miközben a kongresszusban akár már idén törvénybe iktathatják az Nvidia csipjeinek exporttilalmát."
+          },
+          "tolkien": {
+            "title": "A szilícium trónus árnyéka és a washingtoni torony kihallgatása",
+            "body": "A birodalom legfőbb mestere, Jensen Huang, ki nem rég tért vissza az Nvidia trónusára a Fehér Ház urának támogatásával, tizenkét hosszú órán át állt a kongresszusi bírák tüzes kérdéseinek gyűrűjében Washington márványcsarnokaiban. A mélyből feltörő vádak szerint a mesterséges intelligencia tiltott kövei és titkos kedvesek hálói révén csipek áramlottak a keleti birodalom titkos kamráiba, megidézve a nemzetbiztonság legsötétebb viharait. Csütörtökön a szenátus véneinek színe előtt is meg kell alkudnia az igazsággal, míg a törvényhozás küldöttei új láncokat kovácsolnak, hogy megfékezzék a birodalmi portékák áramlását. E hatalmas vihar elől az Nvidia seregvezérei új védműveket emelnek, de a krónikák szerint ez a kihallgatás még csak a kezdet volt a hatalom csarnokában."
+          },
+          "reito": {
+            "title": "Tizenkét óra felejtés: mikor a vezérigazgató leteszi a lantot és a memóriáját",
+            "body": "Jensen Huang, az Nvidia nemrég diadalmasan visszalökdösött vezérigazgatója kedden egy tizenkét órás, izzasztó maratonon vett részt a washingtoni képviselőház zárt ajtajai mögött, csütörtökön pedig a szenátus vendége lesz. A kongresszus feketeöves kérdezői attól a nőtől kezdve, aki mellesleg a kínai hírszerzéssel ápolt kapcsolatot, egészen a Fehér Ház báltermébe vándorolt adományokig mindent firtattak, de Huang nyolc ügyvédje hathatós támogatásával leginkább a „nem emlékszem” elegáns válaszával operált. A törvényhozók szerint a cégvezető ritka naivitással kezelt milliárdos csipüzleteket és magánszobákat, míg az Nvidia gyorsan új belső posztokat alapított, hogy túlélje a politikusi össztüzet. A politikusok mindenesetre jelezték, hogy ez a kör csupán a bemelegítés volt a washingtoni cirkuszban, és Huangnak érdemes lehet berendezkednie a fővárosban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6887,7 +7010,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261202/1796244221-temp-dhcb83dp0a8sdljgkie_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261202/1796244221-temp-dhcb83dp0a8sdljgkie_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "„Fideszest győzött le” – így ment az óvodai támogatások elbírálása Hankóék alatt",
+        "url": "https://telex.hu/belfold/2026/12/02/kincses-kulturovoda-program-magyar-peter-hanko-balazs-fidesz",
+        "published": "Wed, 02 Dec 2026 21:47:17 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261202/1796244221-temp-dhcb83dp0a8sdljgkie_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/mizsur-andras",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d2211a804a95e82274e4371ffe97b84aac921c12faca6419710fbfe2243ff459",
+        "variants": {
+          "original": {
+            "body": "A 2025-ös Kincses Kultúróvoda program pályázatainak elbírálása során a Kulturális és Innovációs Minisztérium politikai hovatartozás alapján is minősítette az intézményeket, ami miatt több magas pontszámot elért, ellenzéki vezetésű településen működő óvoda – köztük a maximális 100 pontot kapott Apró Csodák Töki Református Óvoda – nem részesült támogatásban. A 65 millió forintos keretösszegű programban 160 pályázatot bíráltak el, és a miniszter, Hankó Balázs által aláírt végső döntések szerint a 90 pont feletti, pirossal jelölt ellenzéki pályázatok fele semmilyen pénzt nem kapott, míg mások csak részösszeget, sőt volt olyan fideszes vezetésű településen lévő intézmény is, amely 50 pont alatti értékeléssel is kapott támogatást. Magyar Péter az ügyben vizsgálatot és jogi lépéseket ígért, míg a Fidesz közleménye szerint a botrány csak figyelemelterelés a Nagy Ervin-ügyről."
+          },
+          "tolkien": {
+            "title": "A pecsételt tekercsek árnyéka és a paloták kegyének titka",
+            "body": "Íme, a 2025-ös esztendőben a Kincses Kultúróvoda nevével díszített kincstár kapui megnyíltak, ám a hatvanötmillió ezüstpénzre rúgó keretből a hatalom urai nem csupán mérlegre tették a mesterek műveit, hanem titkos pecsétekkel jelölték meg a városok hűségét is. A Tök földjén épült Apró Csodák református szentélye s más dicső hajlékok bár száz aranyat érdemlő, kiváló programot tettek le a bölcsek asztalára, Hankó Balázs miniszter pecsétjével hitelesített végzése nyomán üres kézzel, nulla garassal távoztak. Míg a korbáccsal és piros tintával ellenzékinek bélyegzett vidékek legfényesebb portái közül sokan semmit sem kaptak – vagy csupán alamizsnát –, addig a tornyosuló narancsszínű várak gyengébb sarjai alacsony pontszámmal is bőséges zsákmányhoz jutottak. A trónkövetelő Magyar Péter e rejtett táblák felett harcra hívott, míg a birodalom védelmezői uzsorás porták üzelmeivel és Nagy Ervin nevének viharával válaszoltak e sötét napon."
+          },
+          "reito": {
+            "title": "Ahol a száz pontos óvoda is csak egy üres kasszát kap jutalmul",
+            "body": "A 2025-ös Kincses Kultúróvoda programban a Kulturális és Innovációs Minisztérium szakemberei pontozással indítottak, a végén pedig a politikai ízlés vágta át a gordiuszi csomót, így a Tökön lévő Apró Csodák református óvoda hiába kapta meg a maximális 100 pontot a szakmai bizottságtól, a kassza tabelláján pont nullára vizsgázott a 2 milliós álmukhoz képest. A 65 milliós tortából a Hankó Balázs aláírásával ellátott pecsétes papírok szerint a pirossal kihúzott, „fideszest győzött le” feliratú települések legjobbjai – mint Ráckeve vagy Nagykanizsa – hol semmit, hol legfeljebb aprópénzt kaptak, miközben a Szerencsi Óvoda és Bölcsőde egyenesen 48 pontos karrierrel is zsebre vághatott egymilliót. Magyar Péter a nyilvánosság elé tárta a színes táblázatokat, mire a Fidesz hirtelen egy teljesen másik moziba, nevezetesen Nagy Ervin milliós ügyei felé terelte a nagyérdemű figyelmét."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -6899,7 +7053,36 @@
         "champions-league",
         "belfold"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/LlkRXyZPlC9pU7tMRmw8Fw_LFBQoLjwAPMUlYqICS1M/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzgzYzk1MzNkZGEyNTQ0NWZiOGM5YWQ2Y2RkMzQzMmFj.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/LlkRXyZPlC9pU7tMRmw8Fw_LFBQoLjwAPMUlYqICS1M/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzgzYzk1MzNkZGEyNTQ0NWZiOGM5YWQ2Y2RkMzQzMmFj.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Csütörtöki sportműsor: Montenegró ellen kezdünk a női kézi Eb-n, FTC–Honvéd az NB I-ben",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2026/12/csutortoki-sportmusor-montenegro-ellen-kezdunk-a-noi-kezi-eb-n-ftc-honved-az-nb-i-ben",
+        "published": "Wed, 02 Dec 2026 23:11:44 +0000",
+        "categories": [
+          "champions-league",
+          "belfold"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/LlkRXyZPlC9pU7tMRmw8Fw_LFBQoLjwAPMUlYqICS1M/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzgzYzk1MzNkZGEyNTQ0NWZiOGM5YWQ2Y2RkMzQzMmFj.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "aeca8d31ad35392fb5fe0d976d71924cfd5358cc103953cec84d0ac29fe5d540",
+        "variants": {
+          "original": {
+            "body": "A Nemzeti Sport csütörtöki sportműsorában a hazai labdarúgásban az NB I 5. fordulójából elhalasztott Ferencvárosi TC–Kispest-Honvéd FC mérkőzés érintett 17.45-kor az M4 Sport közvetítésével, a nemzetközi mezőnyben pedig a férfi Bajnokok ligája 2. csoportkörének 3. fordulója szerepel a Füchse Berlin–Paris Saint-Germain HB (18.45, Sport1) és a Sporting CP–Barca (20.45, Sport1) összecsapásokkal."
+          },
+          "tolkien": {
+            "title": "A csillagok és stadionok viadala: Így csapnak össze a bajnokok",
+            "body": "A zöld gyepszőnyegek és csarnokok szent csarnokában megvirradt a csütörtöki viadal napja, mikor is a Ferencvárosi TC és a Kispest-Honvéd FC feszül egymásnak az NB I 5. elhalasztott fordulójában, míg a Férfi Bajnokok Ligája porondján a Füchse Berlin és a Paris Saint-Germain HB, valamint a Sporting CP és a Barca seregei vívják harcukat az M4 Sport és a Sport1 lángoló tévéképernyőin keresztül. E jeles napon a magyar asszonyok seregcsapata is fegyvert ragad Nagyvárad kapui előtt, ugyanis a női kézilabda Európa-bajnokság nyitányán Montenegró ellen kezdenek 20.00 órakor. A tüzes küzdelmek seregében angol, spanyol és olasz földkerekség kupái, valamint jég, hó és víz hullámain zajló viadalok hirdetik a bajnokok dicsőségét."
+          },
+          "reito": {
+            "title": "Zöld-fehér roham és európai cirkusz: Csütörtöki sportrandevú",
+            "body": "A csütörtöki sportműsor gyorstalpalóján a Ferencvárosi TC és a Kispest-Honvéd FC csap össze az NB I 5. elhalasztott fordulójában 17.45-kor az M4 Sport és az NSO árgus szüntelen figyelmétől kísérve, míg a Férfi Bajnokok Ligája porondján a Füchse Berlin–Paris Saint-Germain HB (18.45) és a Sporting CP–Barca (20.45) gigászai izzasztják a gyepet a Sport1 jóvoltából. Közben a magyar női kézilabda-válogatott is leteszi a névjegyét Nagyváradon, miközben 20.00 órakor Montenegróval kezdi meg a csoportkört az Európa-bajnokságon. A kanapén terpeszkedő sportrajongók legnagyobb örömére a brorsodi jégpályáktól a pekingi medencékig és a szaúdi homoktól a genfi sakktáblákig mindenki osztja a lapokat a tévéképernyők előtt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -6928,7 +7111,35 @@
       "categories": [
         "sports-business"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Amiről nem beszélünk, az – van – Malonyai Péter publicisztikája",
+        "url": "https://nemzetisport.hu/kezilabda/2026/12/amirol-nem-beszelunk-az-van-malonyai-peter-publicisztikaja",
+        "published": "Wed, 02 Dec 2026 22:48:50 +0000",
+        "categories": [
+          "sports-business"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "93f3d132c69dca9e7e249d8ba53b3fa74c92d153a59625b3faa96b246964dfa6",
+        "variants": {
+          "original": {
+            "body": "Malonyai Péter publicisztikája a sportgazdaság világát érintve a pénz uralmáról, a győri női kézilabdacsapat csődközeli helyzetéről, a Győri ETO Kft. 2022 és 2025 közötti 739.8 millió forintos adózott veszteségéről, valamint a szegedi férfi kézilabdacsapatot és a Ferencvárost érintő finanszírozási változásokról ír. A legfontosabb gyakorlati következmény, hogy a Győr 100 millió forintos egyszeri támogatást kap a várostól szigorú szponzorációs garanciákkal, távozott a győri vezetőség és a szegedi edző, Michael Apelgren, miközben az MVM lemondta a Ferencvárossal tervezett tárgyalását a 2018 óta nyújtott 35.9 milliárd forintos támogatás jövőjéről. A sportgazdaság rovat szemléletéhez híven a cikk részletesen elemez pénzügyi adatelemzéseket, adózott veszteségeket, támogatási összegeket, valamint a városi költségvetések és az állami vállalatok szerepvállalásának gazdasági hatásait."
+          },
+          "tolkien": {
+            "title": "A Pénz Árnyéka a Játék Szentélyén",
+            "body": "Malonyai Péter krónikája a sportgazdaság birodalmáról szól, ahol a győri női kézilabdacsapat romhalmaza és a Győri ETO Kft. 2022 és 2025 közötti 739.8 millió forintos vesztesége keserű örökségként nehezedik a mezőkre. A legfontosabb gyakorlati következmény, hogy a város 100 millió forintos egyszeri segítséget nyújt szigorú láncra vert garanciákkal, míg a szegedi férfiaknál Michael Apelgrennek kell távoznia, az MVM pedig hirtelen elnémulva lemondta a Ferencvárossal tervezett tárgyalását a 2018 óta folyósított 35.9 milliárd forintos kincsek sorsáról. E bizonytalan időkben a sportgazdaság mély kútjaiból feltörő adatok – a győri 673 milliós büdzsé és a megcsappant kereskedelmi megtérülések – mind arról tanúskodnak, hogyan roppannak meg a gazdasági alapok."
+          },
+          "reito": {
+            "title": "Üzlet az Arénán Túl: Amikor a Kincstár Kulcsa Elvész",
+            "body": "Malonyai Péter írása a sportgazdaság színpadáról tudósít, ahol a győri női kézilabdások csődközeli ügyletei és a Győri ETO Kft. 2022 és 2025 közötti 739.8 millió forintos mínusza szolgáltatják a fekete humorú alaphangot. A legfontosabb gyakorlati következmény, hogy a város gyorsan kitalált egy 100 millió forintos mentőövet szigorú elszámolási kitételekkel, Szeged elköszönt Michael Apelgren edzőtől a BL-kiesés után, az MVM pedig elegánsan jegelte a Ferencvárossal a 2018 óta pumpált 35.9 milliárd forint jövőjéről szóló egyeztetést. A sportgazdaság körhintáján a 673 milliós győri sportköltségvetés, a külföldi tévécsatornáktól megszerzett hírek a fizetéscsökkentésekről, valamint a vállalati adószabályok átalakulása mind abba az irányba mutatnak, hogy a pénz nemcsak beszél, hanem most éppen csomagol is."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -6948,7 +7159,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Az ötödik kezdő irányítóját fogyaszthatja a Cardinals",
+        "url": "https://fuzovelkifele.com/2026/12/az-otodik-kezdo-iranyitojat-fogyaszthatja-a-cardinals/?utm_source=rss&utm_medium=rss&utm_campaign=az-otodik-kezdo-iranyitojat-fogyaszthatja-a-cardinals",
+        "published": "Wed, 02 Dec 2026 23:43:14 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/arizona-cardinals/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "524073e54d03f6f67ef40ea4b8fea5a38e3423f0bee562c8e36d2142839c3208",
+        "variants": {
+          "original": {
+            "body": "Az Arizona Cardinals az idei szezonban már az ötödik különböző kezdő irányítóját is bevetheti, mivel a Philadelphia Eagles elleni vasárnapi mérkőzésen – a hátproblémákkal küzdő Carson Beck orvosi engedélyének hiányában – Kedon Slovis kezdhet. A gyakorlati következmény az, hogy a várakozások szerint Slovis vezetheti a támadósort, miután Josh Johnson gyenge teljesítménye miatt lecserélték, így Slovis csatlakozhat a Jacoby Brissett, Gardner Minshew, Carson Beck és Josh Johnson nevével fémjelzett idei listához. A Baltimore Ravens által elküldött, az előző héten waiverről megszerezett Slovis tavaly pályára lépett már két mérkőzésen az Arizona színeiben, de alapszakasz-mérkőzésen még soha nem kezdett az NFL-ben. Beck az elmúlt két találkozót kihagyta, és mindkétszer Johnson helyettesítette, aki a Washington Commanders elleni vereség negyedik negyedében gyenge játéka miatt lekerült a pályáról, miközben Slovis 11 passzkísérletéből nyolcat teljesített, 98 yardot és egy TD-t passzolt, egy interception mellett."
+          },
+          "tolkien": {
+            "title": "A változó sorsú hadvezérek krónikája az aridi síkságon",
+            "body": "Az Arizona Cardinals táborában az ötödik különböző harcos léphet elő kezdő irányítóként az idei hadjáratban, amennyiben a hátgyötrelemtől sújtott Carson Beck nem kapja meg a gyógyulás pecsétjét a Philadelphia Eagles elleni vasárnapi viadalra. Ez a sorsfordító helyzet arra kénreti a sereget, hogy a nemrég még a Ravens kapujából elűzött, majd waiver útján behívott Kedon Slovisra bízza a csapat irányítását a közelgő ütközetben. Slovis ezzel a viharos felemelkedéssel csatlakozik Jacoby Brissett, Gardner Minshew, Carson Beck és Josh Johnson nevének hosszú sorához, noha alapszakasz-csatában még soha nem feszült neki a kezdő vonalnak az NFL porondján. A múlt viharaiban Beck már két ütközetet mulasztott, és bár Josh Johnson próbált a helyére lépni, gyatra teljesítménye miatt a Washington Commanders elleni vereség alkonyán lecsatolták a mezét, míg Slovis 11 próbálkozásából 8-at célba juttatott, 98 yardot és egy Touchdown-dicsőséget szerzett egyetlen interception árán."
+          },
+          "reito": {
+            "title": "Irányító-hulladékhasznosítás Arizonában",
+            "body": "Az Arizona Cardinals idén már az ötödik különböző kezdő irányítóját fogyaszthatja el, miután a hátfájós Carson Beck esetlegesen elbukja az orvosi engedélyt, így a Philadelphia Eagles elleni vasárnapi bajnokin Kedon Slovis ugorhat be a mélyvízbe. A gyakorlatban ez azt jelenti, hogy a Baltimore Ravens által nemrég lapátra tett, waiverről igazolt Slovis kapja meg a karmesteri pálcát, feliratkozva ezzel a Jacoby Brissett, Gardner Minshew, Carson Beck és Josh Johnson fémjelezte, balsorsú névsorra. Mivel a Becket kétszer is helyettesítő veterán, Josh Johnson a Washington Commanders elleni vereség negyedik negyedére olyan mélyrepülést mutatott be, hogy le kellett cserélni, a helyére küldött Slovis 11-ből 8 passzt pontosan juttatott célba 98 yardért, egy touchdownért és egy interceptionért. Bár az új reménység tavaly már játszott két meccsen az Arizonának, az NFL alapszakaszában eddig még soha nem mondhatta magáénak a kezdő státuszt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6959,7 +7207,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Chuba Hubbard olyan formában van, hogy Jahmyr Gibbs is csak csettintene rá",
+        "url": "https://fuzovelkifele.com/2026/12/chuba-hubbard-olyan-formaban-van-hogy-jahmyr-gibbs-is-csak-csettintene-ra/?utm_source=rss&utm_medium=rss&utm_campaign=chuba-hubbard-olyan-formaban-van-hogy-jahmyr-gibbs-is-csak-csettintene-ra",
+        "published": "Wed, 02 Dec 2026 23:30:28 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/carolina-panthers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "dcb7cd0c6b98f8b58bc986810eb49340cd67976d551cfa093b0350d8b438424a",
+        "variants": {
+          "original": {
+            "body": "A Carolina Panthers futója, Chuba Hubbard az elmúlt három mérkőzésén összesen 512 yardot és hét touchdownt szerzett futásokból és elkapásokból az NFL-ben, míg a csapat 6–5-ös mérleggel vezeti az NFC Southot. A 27 éves játékos a Tampa Bay elleni hétfő esti mérkőzésen 25 futásból 198 yardot ért el, ezzel hozzásegítve a Carolinát, hogy 2017 óta először nyerjen idegenben a Buccaneers ellen. Hubbard az idényben már 1029 futott yardnál és 12 futott touchdownnál tart, aminek több mint felét az utolsó három találkozón gyűjtötte be. Teljesítménye alapján a szezon végén akár All-Pro elismerést is kaphat."
+          },
+          "tolkien": {
+            "title": "A Fekete Párduc diadalútja az NFL mezőin",
+            "body": "Az NFL küzdőterén a Carolina Panthers futója, Chuba Hubbard hatalmas erővel tört előre, amikor az elmúlt három összecsapáson összesen 512 yardot és hét touchdownt aratott le futásokból és elkapásokból, míg csapata 6–5-ös mérleggel uralja az NFC South tartományát. A 27 éves harcos a Tampa Bay elleni hétfő éji viadalban 25 rohammal 198 yardot szakított ki a földből, megpecsételve a sorsot, hogy a Carolina 2017 óta először diadalmaskodjon idegenben a Buccaneers ellen. Ezen a fénylő ösvényen haladva a bajnok idénybeli mérlege már 1029 futott yardra és 12 futott touchdownra szökött fel, miközben e zsákmány felénél is többet a legutóbbi három csatában gyűjtötte be. Ha az égi jelek nem csalnak, e félelmetes menetelés végén akár az All-Pro babérokat is homlokára illesztheti."
+          },
+          "reito": {
+            "title": "Yardhegyek és touchdown-eső: Hubbard nem kér engedélyt az NFL-ben",
+            "body": "Az NFL porondján a Carolina Panthers futója, Chuba Hubbard olyan elemi erővel robbant be, hogy az elmúlt három mérkőzésén simán összehozott 512 yardot és hét touchdownt futásokból és elkapásokból, míg csapata 6–5-ös mutatóval ül az NFC South trónján. A 27 éves sportoló a Tampa Bay elleni hétfő esti bálon 25 futásból 198 yardot préselt ki magából, végrehajtva a bravúrt, amellyel a Carolina 2017 óta először győzött idegenben a Buccaneers ellen. Ezzel a tempóval az idei termése már 1029 futott yardnál és 12 futott touchdownnál jár, aminek a dandárját – több mint a felét – az utolsó három meccsen pakolta össze. Ha ezt a formát hozza a folytatásban, a bírálóknak nem marad más választásuk, mint kikiáltani őt All-Pro nagyságnak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6970,7 +7255,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "A Titansé az NFL legrosszabb védelme",
+        "url": "https://fuzovelkifele.com/2026/12/a-titanse-az-nfl-legrosszabb-vedelme/?utm_source=rss&utm_medium=rss&utm_campaign=a-titanse-az-nfl-legrosszabb-vedelme",
+        "published": "Wed, 02 Dec 2026 23:30:27 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/tennessee-titans/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f1ebb7d8a037100b9696a4749077903b579a8bd1a08cbb2e3572693083c84bef",
+        "variants": {
+          "original": {
+            "body": "Gyakorlatilag minden fontosabb mutatóban a Tennessee Titans, azaz Robert Saleh csapata rendelkezik az NFL legrosszabb védelmével. A Titans az összes főbb statisztikai kategóriában a 32. helyen áll a ligában, mivel az ellenfelek támadósorozatainak 52,1 százaléka pontszerzéssel végződik ellenük, így ők az egyetlenek, akik a drive-ok több mint felében pontot engednek. A védelem a 10."
+          },
+          "tolkien": {
+            "title": "A Tennessee-i sáncok omlása az NFL birodalmában",
+            "body": "Az NFL birodalmában a Tennessee Titans bástyái dőltek romba, ugyanis Robert Saleh csapata viseli a leggyengébb védelem nehéz bilincsét a ligában. A védvonal minden fontosabb statisztikai mutatóban a harminckettedik, utolsó helyen ragadt, mert az ellenfelek támadásainak ötvenkét egész egy tized százaléka kegyetlen pontszerzéssel zárul náluk, egyedüliként a birodalomban a drive-ok felét túlélve ponttal. A sötét sorozat a tizedik hét utolsó öt, a tizenegyedik hét kilenc, valamint a tizenkettedik hét első öt rohamából épült fel, amikor is tizenkilenc egymást követő ellenfél-drive-ból tizennégy touchdownnal, négy mezőnygóllal, egy pedig térdeléssel pusztított. E gyászos lőlap romjai felett egy védőfelfogású főedző sem emelheti büszkén a fejét."
+          },
+          "reito": {
+            "title": "Házhoz megy a lófő: a Titans kapja a legtöbb pontot az NFL-ben",
+            "body": "Az NFL legrosszabb védelmét hozta össze a Tennessee Titans, ahol Robert Saleh csapata szinte versenyt fut a statisztikai mélyrepülés minden egyes mutatójában a harminckettedik helyen. Az ellenfelek támadósorozatainak 52,1 százaléka ponttal zárul a Tennessee ellen, így ők az egyetlenek a ligában, akik a drive-ok felénél bőséges vendéglátásban részesítik a pontvadászokat. A védelem hírnevét továbbfényezte az a bravúr, amikor a 10. hét utolsó öt, a 11."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6981,7 +7303,45 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Új időpontban játssza a Chiefs és a Bengals a 14. heti mérkőzést",
+        "url": "https://fuzovelkifele.com/2026/12/uj-idopontban-jatssza-a-chiefs-es-a-bengals-a-14-heti-merkozest/?utm_source=rss&utm_medium=rss&utm_campaign=uj-idopontban-jatssza-a-chiefs-es-a-bengals-a-14-heti-merkozest",
+        "published": "Wed, 02 Dec 2026 23:30:24 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/cincinnati-bengals/",
+          "https://fuzovelkifele.com/tag/kansas-city-chiefs/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5d3028e0df5724f60eb1c2221f273db0b386337670468ef340086286942af0aa",
+        "variants": {
+          "original": {
+            "body": "Módosította a Kansas City Chiefs és a Cincinnati Bengals 14. heti mérkőzésének kezdési időpontját az NFL, így az eredetileg magyar idő szerint 22:25-re kiírt találkozót december 13-án, vasárnap 19 órától rendezik meg. A változtatásnak köszönhetően a mérkőzés közvetítése az Egyesült Államok mintegy 80–85 százalékában lesz elérhető, míg az Egyesült Államokban a találkozót továbbra is a Fox közvetíti. A Fox a késő délutáni idősávban a Los Angeles Rams–San Francisco 49ers és a New York Giants–Seattle Seahawks mérkőzéseket is közvetíti, amelyeket a nyugati parti helyszínek miatt nem lehetett korábbi időpontra áthelyezni."
+          },
+          "tolkien": {
+            "title": "Az óraütés igazítása: Új hajnalra virrad a Chiefs és a Bengals ütközete",
+            "body": "Az amerikai futball birodalmának ura, az NFL új időpontba helyezte a Kansas City Chiefs és a Cincinnati Bengals 14. heti harcát, így a viadal a korábban elrendelt huszonkét óra huszonöt perc helyett december 13-án, vasárnap a tizenkilencedik óra harangszavakor veszi kezdetét. E nemes átrendezés révén az ország népének hatalmas serege, mintegy nyolcvan-nyolcvanöt százaléka láthatja a küzdelmet, míg a szövetség krónikája szerint a Fox marad a távoli birodalom képeinek közvetítője. A késő délutáni órák árnyékában a Fox még más viadalokat – a Los Angeles Rams és San Francisco 49ers, valamint a New York Giants és Seattle Seahawks összecsapásait – is őrzi, ám e nyugati tájakon fekvő helyszíneket nem lehetett korábbi pillanatba kényszeríteni."
+          },
+          "reito": {
+            "title": "Időzavar a pályán: Korábbi műszakba vezényelték a Chiefs–Bengals csatát",
+            "body": "Az NFL egy tollvonással átszabta a Kansas City Chiefs és a Cincinnati Bengals 14. heti meccsének naptárát, átpakolva az estére szánt, magyar idő szerint 22:25-ös kezdést december 13-án, vasárnap 19 órára. Ezzel a bűvészmutatvánnyal az Egyesült Államok lakosságának 80–85 százaléka kapja tányérra a közvetítést, miközben a Fox lánc továbbra is otthoni képernyőkre szállítja az adást. A csatorna a késő délutáni műsorblokkban még a Los Angeles Rams–San Francisco 49ers és a New York Giants–Seattle Seahawks párosokat is futtatja, amelyeket a nyugati parti helyszínek makacssága miatt nem lehetett korábbra időzíteni."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6992,7 +7352,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Ashton Jeanty teljesen egyedi teljesítményt nyújt a futók között",
+        "url": "https://fuzovelkifele.com/2026/12/ashton-jeanty-teljesen-egyedi-teljesitmenyt-nyujt-a-futok-kozott/?utm_source=rss&utm_medium=rss&utm_campaign=ashton-jeanty-teljesen-egyedi-teljesitmenyt-nyujt-a-futok-kozott",
+        "published": "Wed, 02 Dec 2026 23:27:44 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/las-vegas-raiders/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "8aa2c030688283065c9524fe03a414801837e0f80d2f345ed48c50d53b46f9d7",
+        "variants": {
+          "original": {
+            "body": "A Las Vegas Raiders futója, a tavalyi draft 1/6-os választottja, Ashton Jeanty az egyetlen játékos az NFL-ben, aki az idei szezonban futásokból és elkapásokból egyaránt átlépte az 500 yardos határt, jelenleg 501 futott és 573 elkapott yardnál járva, utóbbival vezetve a ligát a futók között. A gyakorlati következmény az, hogy Jeanty kiemelkedő elkapási mutatói és az újonc Fernando Mendoza kezdő irányítóvá válása – különösen Mendoza sack-problémái miatt – tovább növelhetik a futó szerepét a passzjátékban, miközben a földön csupán 3,4 yardos futásonkénti átlagot, 21 first downt és egyetlen futott touchdownt hozott az idényben. Jeanty különösen hatékonynak bizonyult az elmúlt három mérkőzésen, amelyeken Mendoza 15 alkalommal vette célba, és a futó 12 elkapásból 202 yardot és egy touchdownt szerzett. Ezzel a Las Vegas Raiders amerikai futballcsapatának támadójátéka egyedi kettős mérleggel bír, miközben a földön nyújtott teljesítménye továbbra is elmarad a levegőben elért dominanciájától."
+          },
+          "tolkien": {
+            "title": "A futó, kinek léptei nyomán aranyat szül a gyep és a levegő",
+            "body": "A Las Vegas Raiders népének bajnoka, a tavalyi draft 1/6-os választottja, Ashton Jeanty az egyetlen halandó az NFL birodalmában, aki az idei szezon viharaiban futásokból és elkapásokból egyaránt túllépte az 500 yardos szent határt, 501 futott és 573 elkapott yardot gyűjtve, utóbbival uralkodva a ligabeli futók felett. E felemelkedés gyümölcse, hogy Fernando Mendoza újonc irányító trónra lépte óta – ki nehezen kerüli el a sötét sackek árnyékát – Jeanty hatalma a levegő birodalmában még magasabbra hághat, miközben a föld rögös ösvényén csupán 3,4 yardos átlagot, 21 első kísérletet és egyetlen futott touchdownt mondhat magáénak. A csaták viharában, az elmúlt három összecsapás során Mendoza 15 alkalommal küldte felé a labda tüzes nyilát, melyből a hős 12 elkapással 202 yardot és egy touchdownt aratott le. Így a Las Vegas Raiders földalatti és égi ösvényein ez a másodéves vándor egyedülálló kettős pecséttel bélyegezte meg a bajnokság krónikáját."
+          },
+          "reito": {
+            "title": "A 500 yardos bűvész: mikor a föld nehéz, de a levegő tele van pénzzel",
+            "body": "A Las Vegas Raiders futója, a tavalyi draft 1/6-os választottja, Ashton Jeanty az egyetlen fickó az NFL porondján, aki idén mind a futott, mind az elkapott yardok terén átlépte az 500-as határt, 501 futott és 573 elkapott egységgel kényelmesen vezetve a ligát a futók közt. Ennek az az élénk következménye, hogy Mendoza újonc irányító csatlakozása óta – akinek a sackek elkerülése olyan fejtörést okoz, mint tüzes vasat megfogni – Jeanty még nagyobb feladatokat kaphat a levegőben, hiába botladozik a földön a maga szerény 3,4 yardos futásátlagával, 21 first downjával és egyetlen rohanásból szerzett touchdownjával. A számok makacsok: az utolsó három meccsen Mendoza 15-ször dobta fel neki a labdát, mire a futó 12 elkapásból 202 yardot és egy touchdownt préselt ki magából. Ezzel a Las Vegas Raiders gárdájában ez a másodéves fenegyerek egyszerre bizonyul a levegő királyának és a gyep szerény iparosának."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
