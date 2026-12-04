@@ -885,3 +885,63 @@ A mérési időszak budapesti idő szerint 2026-12-04 06:09:07 és 2026-12-04 15
 Az RSS-adatok utolsó elérhető mentése 2026-12-04 14:51:05. Az ezután esetleg begyűjtött vagy elkészült, még nem rögzített adatok ismeretlenek. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 témába illő rekordnál fordult elő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/ff9ec96824da75da89173dd2fe6fff9b48ec2574) · [Kiadás állapota](https://github.com/ngynrbrt-prog/nanonews/commit/ff9ec96824da75da89173dd2fe6fff9b48ec2574)
 
 Mentés indítása budapesti idő szerint 2026-12-04 15:58:26.
+
+## 16:00
+
+Mérési időszak 2026-12-04 06:10:51–2026-12-04 16:00. Mentés indítása 16:05:48. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/422803f5dee00c14c06ea995e99a3290a60af3c9) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/422803f5dee00c14c06ea995e99a3290a60af3c9/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 42 | 18 | 0 | 9 | 9 | 9 | 9 | 50,0% | 0 |
+| HVG | 88 | 31 | 0 | 17 | 17 | 17 | 17 | 54,8% | 0 |
+| Nemzeti Sport | 38 | 12 | 2 | 8 | 8 | 8 | 8 | 66,7% | 1 |
+| NBAnews.hu | 4 | 4 | 0 | 4 | 4 | 4 | 4 | 100,0% | 0 |
+| Fűzővel kifelé! | 6 | 6 | 0 | 5 | 5 | 5 | 5 | 83,3% | 0 |
+| 444.hu | 34 | 11 | 0 | 5 | 5 | 5 | 5 | 45,5% | 0 |
+| Portfolio.hu | 108 | 70 | 0 | 42 | 42 | 42 | 42 | 60,0% | 0 |
+| Origo.hu | 70 | 12 | 0 | 8 | 8 | 8 | 8 | 66,7% | 0 |
+| Összesen | 390 | 164 | 2 | 98 | 98 | 98 | 98 | 59,8% | 1 |
+
+Az 05:00-ra tervezett reggeli kiadás 06:10:51-kor jelent meg. A méréshez használt kiadási rekordokat 15:55:08-kor tették közzé. [Első közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47271847311/job/144836256500) · [A méréshez használt nyilvános verzió](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47358868852/job/145130936984)
+
+A főtábla a nyolc megadott forrást összesíti. A többi figyelt forrásból 1 további cikk illett rovatba a mérési időszakban. Az éles oszlop az adott szám saját cikkrekordjait és az azokhoz tartozó kapcsolódó cikkeket vizsgálja. A stílusellenőrzés a mérési határig mentett kiadási rekordokra vonatkozik. Az éles szám kétórás leiratpótlási időablaka 2026-12-04 08:09:07-kor lezárult. Az oszlop a fennmaradt hiányokat mutatja. Az archívumra mutató hivatkozások a korábbi kiadásokhoz tartoznak. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 rovatba sorolható jelöltnél.
+
+### A következő kiadás adatállapota
+
+A következő hivatalos kiadás tervezett ideje **2026-12-04 16:00**. Ez a kiadás a mérési határig még nem szerepelt a hivatalos kiadási adatokban. A rákövetkező rendes időpont **2026-12-05 05:00**. A mentés előzetes állapota **165 rovatba illő cikk**, közülük **98** mindhárom stílussal és **2** Commons-képpel. A kiadásig frissebb mentés érkezhet. Az utolsó RSS-gyűjtés **2026-12-04 15:51:26**, az RSS-forráscommit ideje **2026-12-04 15:54:04**, a gyűjtés kora **8 perc 33 másodperc**. A képoszlop a mentett Commons-találatokat számolja.
+
+### Rovatok a következő kiadáshoz
+
+A rovattábla a délutáni számhoz alkalmas, a reggeli szám cikkidőhatára után és a mérési határig mentett cikkeket összesíti.
+
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 0 |
+| Bayern München | 0 |
+| Manchester United | 0 |
+| Como | 0 |
+| Premier League | 1 |
+| Bajnokok ligája | 0 |
+| F1 | 2 |
+| NBA | 6 |
+| NFL | 6 |
+| Seattle Seahawks | 0 |
+| Kerékpár | 5 |
+| Darts | 0 |
+| Sportgazdaság | 1 |
+| Téli sportok | 3 |
+| Környezetvédelem | 10 |
+| Filmek | 5 |
+| Ingatlan | 1 |
+| Technológia / Fejlesztések | 11 |
+| Tenisz | 4 |
+| Belföldi parlament | 19 |
+| Belföld | 84 |
+| Külföld | 38 |
+| Belföldi tőzsde | 3 |
+| Külföldi tőzsde | 5 |
+| Tőzsde | 0 |
+
+**Összesen 169 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
