@@ -656,7 +656,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "63000e0f2e3db572"
+      }
     },
     {
       "source": "Origo.hu",
@@ -763,7 +768,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "e1f5397b64fc3ca5"
+      }
     },
     {
       "source": "Telex",
@@ -5538,7 +5548,78 @@
       "categories": [
         "parliament"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/c/s/a/csanyi-sandor-prima-gala-875614.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/c/s/a/csanyi-sandor-prima-gala-875614.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Megvannak az idei Prima Primissima díjasok",
+        "url": "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+        "published": "Fri, 04 Dec 2026 22:00:00 +0100",
+        "categories": [
+          "parliament"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/c/s/a/csanyi-sandor-prima-gala-875614.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/gazdasag/20261204/harom-a-magyar-igazsag-a-fitch-is-megajandekozott-minket-881548",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/cimke/elismerés",
+          "https://www.portfolio.hu/cimke/csányi sándor",
+          "https://www.portfolio.hu/cimke/tudomány",
+          "https://www.portfolio.hu/cimke/díjak",
+          "https://www.portfolio.hu/cimke/díjátadó",
+          "https://www.portfolio.hu/cimke/építészet",
+          "https://www.portfolio.hu/cimke/demján sándor",
+          "https://www.portfolio.hu/cimke/művészet",
+          "https://www.portfolio.hu/cimke/kultúra",
+          "https://www.portfolio.hu/cimke/prima primissima",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/global/20261204/ujabb-szankciokkal-csap-oda-oroszorszagnak-az-europai-unio-881556",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ad400235042c8ae75607ce75a606b29ca8de512a797a378c9861415e73da3672",
+        "variants": {
+          "original": {
+            "body": "A belföldi parlament részvétele mellett megtartott eseményen átadták a huszonhárom éve alapított Prima Primissima díjakat, amelyeket idén tíz kategóriában - köztük építészet, oktatás, sport, tudomány, irodalom, ismeretterjesztés, népművészet, képzőművészet, zeneművészet, valamint színház-, film- és táncművészet terén - nyertek el a kiválóságok, míg a közönségdíjat Bródy János vehette át. Az egyenként 20 millió forint pénzjutalommal járó elismeréseket a pénteki gálaesten adták át a belföldi parlament képviselőinek, köztük Forsthoffer Ágnes elnöknek a jelenlétében, miközben a huszonhárom éve alapított díjátadó ünnepségén több mint 900 jelölésből kategóriánként harminc nevet választottak ki. A belföldi parlament nyilvános eseményeihez kapcsolódó gálaesten Csányi Sándor kuratóriumi elnök köszöntötte a meghívottakat, a televíziós közvetítést követően egy órával pedig a YouTube-on is láthatóvá vált a díjátadó a belföldi parlament munkájáról tájékozódók számára."
+          },
+          "tolkien": {
+            "title": "A szellem aranyló csarnoka: kihirdettek a Prima Primissima méltóit",
+            "body": "A belföldi parlament és az ország vezetői által is látott ünnepen, a huszonhárom éve alapított Prima Primissima díjakat nyerte el tíz kiválóság - köztük Bordás Péter építész, Sándor Ildikó néprajzkutató, Kovács Ágnes úszó, Szathmáry Eörs evolúcióbiológus, Takács Zsuzsa költő, D. Tóth Kriszta újságíró, Végső Miklós néptáncművész, Pinczehelyi Sándor festőművész, Orbán György zeneszerző és Kováts Adél színművész -, míg a közönségdíjat Bródy János érdemelte ki. Az ezerarcú szellem kútjából merítő, hatalomtól független rend szerint mindegyik fődíj és a közönségdíj is egyenként 20 millió forint bőséges jutalommal ékeskedett, a belföldi parlament díszes tisztségviselőinek - így Forsthoffer Ágnes elnöknek - szeme gyűrűjében. Miközben a belföldi parlament törvényhozói is figyelték a gála cselekedeteit, Csányi Sándor kuratóriumi elnök szózattal emlékezett meg Demján Sándorral vetett hitéről, hogy a tudás és a művészet büszke ligetében több mint 900 jelölésből ragyogjon fel a harminc kiválasztott és a tíz győztes dicsősége."
+          },
+          "reito": {
+            "title": "Huszadik századi szellem, huszonegymilliós csekkek: megvannak a Prima Primissima nyertesei",
+            "body": "A belföldi parlament magas rangú képviselőinek, köztük Forsthoffer Ágnes elnöknek a jelenlétében hirdették ki a huszonhárom éve alapított Prima Primissima díjazottjait, akik között tíz kategóriában olyan arcok szerepelnek, mint Bordás Péter építészmérnök, Sándor Ildikó néprajzkutató, Kovács Ágnes úszó, Szathmáry Eörs evolúcióbiológus, Takács Zsuzsa költő, D. Tóth Kriszta újságíró, Végső Miklós néptáncművész, Pinczehelyi Sándor festőművész, Orbán György zeneszerző és Kováts Adél színművész, míg a közönségdíjat Bródy János zeneszerző vitte haza. A belföldi parlament falai között zajló állami élet peremén zajló gálán kiderült, hogy a tíz fődíj és a közönségdíj is egyenként 20 millió forintot hoz a konyhára, ami még a legszikkadtabb pénztárcát is azonnal felélénkíti. A belföldi parlament hivatalos köreit is felvonultató eseményen Csányi Sándor kuratóriumi elnök köszöntötte a publikumot, megjegyezve, hogy több mint 900 jelölésből szűrték ki a harminc döntőst, miközben a YouTube-on a televíziós közvetítés után egy órával a belföldi parlament iránt érdeklődő tömeg is csekkolhatta a győzteseket."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -6235,7 +6316,67 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/34bbe0a1-732b-4e88-bf92-cf5b32b377b1.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/34bbe0a1-732b-4e88-bf92-cf5b32b377b1.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Háromból három: a Fitch is stabilra javította Magyarország adóskilátását",
+        "url": "https://hvg.hu/gazdasag/20261204_fitch-2026-december-minosites",
+        "published": "Fri, 04 Dec 2026 22:18:56 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/34bbe0a1-732b-4e88-bf92-cf5b32b377b1.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20251214_hvg-negativ-ertekeles-hitelminosites-osztogatas-fitch-jo-rossz-csuf",
+          "https://hvg.hu/gazdasag/20261120_moodys-2026-november-stabil-negativ-ebx",
+          "https://hvg.hu/gazdasag/20261127_s-p-2026-november-minosites-hitelminosites-negativ-stabil-bovli-ertekeles-ebx",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+          "https://hvg.hu/cegauto/20261204_bkk-mikulastroli",
+          "https://hvg.hu/360/20261204_dylan-moran-interju-stand-up",
+          "https://hvg.hu/itthon/20261204_ev-szava-kifejezese-szavazas",
+          "https://hvg.hu/gazdasag/20261204_fitch-2026-december-minosites",
+          "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+          "https://hvg.hu/kkv/20261204_gyori-audi-eto-kc-ugyvezeto-sportigazgato-lemondas-gorbicz-anita",
+          "https://hvg.hu/360/20261204_magyar-peter-nemzeti-infrastruktura-alap-franciaorszag-livret-a-szabad-piac-alapitvany",
+          "https://pulzus.hvg.hu/egeszseg/20261204_tudorak-dohanyzas-legszennyezettseg-radon-genetika-diagnozis",
+          "https://hvg.hu/itthon/20261204_magyar-peter-matolcsy-adam-kiadatas-oroszorszag",
+          "https://hvg.hu/kkv/20261204_matolcsy-adam-scope-ratings-skygreen-buildings-leminosites",
+          "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet",
+          "https://hvg.hu/cegauto/20261204_elektromos-roller-maygar-kozlony-kormanyrendelet",
+          "https://hvg.hu/gazdasag/20261204_fradi-mvm-szponzor-logo-leragasztas-reakcio",
+          "https://hvg.hu/itthon/20261204_a-pofatlan-tarhalasnak-is-van-hatara-kiakadt-a-nyugdijasokra-dorgicse-polgarmestere",
+          "https://hvg.hu/360/20261204_ai8-xeropan-interju-nyelvtanulas-jovoje-appok",
+          "https://hvg.hu/itthon/20261204_baka-andras-osztrak-kozmedia-orf-jogallamisag",
+          "https://hvg.hu/vilag/20261204_donald-trump-volt-nemzetbiztonsagi-tanacsado-john-bolton-birosagi-itelet-bortonbuntetes",
+          "https://hvg.hu/elet/20261204_amig-nem-tisztazza-magat-heder-barna-nem-megy-a-tv2-hoz",
+          "https://hvg.hu/itthon/20261204_economist-magyar-peter-kormanya-elemzes-lapszemle",
+          "https://hvg.hu/itthon/20261204_vezetes-kozben-telefonalt-a-gyori-buszsofor-a-mav-csoport-vizsgalatot-inditott",
+          "https://pulzus.hvg.hu/pszichologia/20261204_ezt-tegyuk-es-ne-tegyuk-ha-depresszios-egy-szerettunk-babarczy-eszter",
+          "https://hvg.hu/360/20261204_hvg-kulturalis-ajanlo-czobel-bela-giulia-caminito-heysel-85",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d6cf061d89297b86cef40e0357f378e43b9db764225dc64767800858c72a0a2f",
+        "variants": {
+          "original": {
+            "body": "A Fitch nemzetközi hitelminősítő megerősítette Magyarország adósbesorolását a BBB szinten, és a kilátást stabilra javította a belföldi gazdasági folyamatok és reformok értékelése alapján. Ezzel a lépéssel Magyarország adóskilátása mindhárom nagy hitelminősítőnél – az S&P, a Moody's és most a Fitch értékelésében is – stabilra változott a befektetésre nem ajánlott kategória fölött. A hitelminősítő friss várakozása szerint a költségvetési hiány 2026-ban a GDP 7,1 százaléka lesz, 2027-ben 4,9 százalékra, 2030-ra pedig 3,3 százalékára mérséklődik. Az euró legkorábbi reálisan megvalósítható bevezetési időpontjaként a Fitch 2032-t jelölte meg."
+          },
+          "tolkien": {
+            "title": "A hitel bélyegén sötétlő árnyak oszlanak",
+            "body": "A Fitch nagyrabecsült mértéktartói megerősítették Magyarország országának adósbesorolását a BBB bástyáján, a bizonytalanság mélyén tátongó bóvli kategória felett. A sorsfordító ítéletben a korábbi baljós, leminősítést jövendölő sötét kilátást a stabilitás fényére javították, míg az S&P és a Moody's tornyai után a harmadik hatalmas pecsét is megköttetett. A krónikák szerint a birodalom pénzügyeinek rögös útján a hiány mértéke az eljövendő esztendőkben apadásnak indul, s az euró messzeségbe vesző ígérete legkorábban 2032 hajnalán ölthet testet. E nemes pálfordulást a kormányzat reformok iránti hűsége és a hatalom erős tartása érlelte meg az ország földjén."
+          },
+          "reito": {
+            "title": "Hármas befutó a pénzpiacon: a Fitch is rábólintott a stabil jövőre",
+            "body": "A Fitch nemzetközi hitelminősítő hivatalosan is kegyeibe fogadta Magyarországot, amikor a BBB szintű adósbesorolás mellett a korábbi sötét kilátásokat végre stabilra pofozta. Ezzel a belföldi gazdasági pályán megvan a bravúros háromból három: az S&P és a Moody's után a Fitch is zöld utat adott a befektetésre ajánlott kategóriában. A büdzsé számháborújában a hitelminősítő éleslátása szerint 2026-ban a hiány a GDP 7,1 százalékára rúg, míg az euró bevezetésének ünnepes pillanatát legkorábban 2032-re datálják. A kormány reformtörekvései így zökkenőmentesen vették az akadályt, bár a fegyelem lazulása bármikor újabb izgalmakat tartogathat a pénzpiaci porondon."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -6264,7 +6405,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Egy éve a bóvli szélére lökte az országot, most javított a magyar adósságkilátásokon a Fitch",
+        "url": "https://444.hu/2026/12/04/egy-eve-a-bovli-szelere-lokte-az-orszagot-most-javitott-a-magyar-adossagkilatasokon-a-fitch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Fri, 04 Dec 2026 23:09:17 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "ea2ab4aae4af091f7080f9758b4e05e6d1d74ba2d809e635a33c5d4c3335ffba",
+        "variants": {
+          "original": {
+            "body": "Péntek éjszaka, az amerikai tőzsdezárás után a Fitch Ratings is közzétette jelentését a magyar államadósságról, amelyben a BBB kategóriájú besorolást változatlanul hagyva, a leminősítést valószínűsítő negatívról stabilra javította az adósságbesorolás kilátásait. Ezzel a döntéssel a magyar államadósság eddig egy lépésre lévő, befektetésre már nem ajánlott, bóvli kategóriájától most már két lépésre került. A jelentés szerint idén 7,1 százalékos GDP-arányos deficit várható, az államadósság a csúcson a GDP 77,4 százalékát éri el, míg 2030-ra 75,6 százalékra csökkenhet, a 2030-as hiányt pedig 3,3 százalékra jelezték előre. A hitelminősítő várakozásai alapján az idei növekedés 1,7 százalékos lesz, a jövő évi infláció 3,2 százalékra, a 2030-as euróbevezetés feltételei pedig teljesíthetőek várhatók."
+          },
+          "tolkien": {
+            "title": "A Kilátások Változása a Pénz Birodalmában",
+            "body": "Az amerikai tőzsdezárás éjszakáján a Fitch Ratings hitelminősítő mélyreható ítéletet hozott a magyar államadósság sorsáról, rögzítve a BBB besorolást, míg a sötét leminősítést lengető negatív árnyékot stabil kilátássá szelídítette. E szentélyben a kategória határai átlódtak, s a veszélyes, bóvli szélétől a birodalom most már két lépésnyi távolságra lélegzik fel. A jövő krónikája szerint az államadósság idén éri el csúcsát a GDP 77,4 százalékán, ám 2030-ra 75,6 százalékra apad, míg a gazdaság növekedése a kezdeti 1,7 százalékról idővel feljebb hág. Az új kormány reformjainak ígérete horgonyként vetkedik a hullámok ellen, hogy a birodalom elérhesse az euró bevezetésének messzi révét."
+          },
+          "reito": {
+            "title": "A Fitch kegyei: Két lépésre a bóvli szélétől",
+            "body": "Péntek éjszaka, miután az amerikai tőzsdék lehúzták a rolót, a Fitch Ratings is terítékre tette a magyar államadósságot, és a BBB-s besorolást változatlanul hagyva, a mínuszos kilátásokat kedélyes stabilra pofozta. Ezzel a bravúrral a gazdaság ünnepélyesen visszalépett egyet a mindent elnyelő bóvli szélétől, így most már két biztonságos lépés választja el tőle. A számok nyelvén szólva: idén 7,1 százalékos hiánnyal és 77,4 százalékos adósságcsúccsal számolnak, ami 2030-ra azért 75,6 százalékra olvad majd. Ha mindez nem lenne elég, a hitelminősítő az idei 1,7 százalékos növekedés után 2030-ra még az euró bevezetésének kapuját is nyitva hagyta."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -6275,7 +6444,78 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/m/o/s/moszkva-folyo-felol-624045.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/m/o/s/moszkva-folyo-felol-624045.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Újabb szankciókkal csap oda Oroszországnak az Európai Unió",
+        "url": "https://www.portfolio.hu/global/20261204/ujabb-szankciokkal-csap-oda-oroszorszagnak-az-europai-unio-881556",
+        "published": "Fri, 04 Dec 2026 23:16:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/m/o/s/moszkva-folyo-felol-624045.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/cimke/Európai Unió",
+          "https://www.portfolio.hu/cimke/Reuters",
+          "https://www.portfolio.hu/cimke/háború",
+          "https://www.portfolio.hu/cimke/oroszország",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/szankció",
+          "https://www.portfolio.hu/cimke/béke",
+          "https://www.portfolio.hu/cimke/eu-szankciók",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/cimke/nemzetközi jog",
+          "https://www.portfolio.hu/gazdasag/20261204/harom-a-magyar-igazsag-a-fitch-is-megajandekozott-minket-881548",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/global/20261204/ujabb-szankciokkal-csap-oda-oroszorszagnak-az-europai-unio-881556",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "910d37a2c352784eb4276d0d328595880a27acbb19f5521d5b2a1dfa98ef282a",
+        "variants": {
+          "original": {
+            "body": "Az Európai Unió újabb szankciókkal sújtja Oroszországot a külföldi rovat eseményeihez kapcsolódóan, hogy fokozza a nyomást az ukrajnai háború lezárása és a tartós béke érdekében. A döntéshozók célja az is, hogy Oroszországot felelősségre vonják a nemzetközi jog megsértéséért. Ezzel a szigorítással az orosz vezetés érdemi egyeztetésekre kényszeríthető az ukrajnai konfliktus lezárásáról."
+          },
+          "tolkien": {
+            "title": "A vasba öltözött birodalom ítélete",
+            "body": "Az Európai Unió hatalmas tanácsa újabb szigorú szankciókkal sújtja Oroszországot a külső birodalmak sorsát eldöntő külföldi események sodrában, hogy az ukrajnai háború fojtogató gyűrűjéből kikényszerítse a tartós békét. A döntéshozók akaratának súlya alatt az orosz vezetésnek érdemi egyeztetésekbe kell lépnie a fegyverek elhallgattatásáról. E fegyverek nélküli vihar célja az is, hogy a birodalmat felelősségre vonják a nemzetközi törvények megtiprásáért."
+          },
+          "reito": {
+            "title": "Brüsszel megkeveri a diplomáciai kártyákat",
+            "body": "Az Európai Unió egy friss szankciócsomaggal csap oda Oroszországnak a nemzetközi diplomácia asztalán, hogy az orosz vezetés végre kénytelen legyen asztalhoz ülni az ukrajnai háború lezárásáról. A brüsszeli osztztztás tétje nem kicsi, hiszen a büntetőintézkedésekkel egy tartós béke alapjait akarják letenni. A külföldi színtéren zajló manőver célja ráadásul az is, hogy Oroszország megkapja a magáét a nemzetközi jog megsértéséért."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
