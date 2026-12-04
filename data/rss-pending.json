@@ -281,7 +281,7 @@
     },
     {
       "source": "Portfolio.hu",
-      "published": "Fri, 04 Dec 2026 07:35:00 +0100",
+      "published": "Fri, 04 Dec 2026 08:43:00 +0100",
       "observed": "2026-12-04T06:49:34.219454+01:00",
       "title": "Baj van az ukrán rakétaprogrammal, 50 éves szerződést rúgnak fel az oroszok - Híreink az orosz-ukrán háborúról pénteken",
       "link": "https://www.portfolio.hu/global/20261204/baj-van-az-ukran-raketaprogrammal-50-eves-szerzodest-rugnak-fel-az-oroszok-hireink-az-orosz-ukran-haborurol-penteken-881214",
@@ -636,7 +636,7 @@
     },
     {
       "source": "Portfolio.hu",
-      "published": "Fri, 04 Dec 2026 07:01:00 +0100",
+      "published": "Fri, 04 Dec 2026 09:04:00 +0100",
       "observed": "2026-12-04T07:46:38.414512+01:00",
       "title": "Tisza-kormány: hamarosan megszólal Magyar Péter, elkaszálta az AB a vagyonvédelmi törvény több pontját",
       "link": "https://www.portfolio.hu/gazdasag/20261204/tisza-kormany-hamarosan-megszolal-magyar-peter-elkaszalta-az-ab-a-vagyonvedelmi-torveny-tobb-pontjat-881220",
@@ -712,8 +712,553 @@
         "premier"
       ],
       "image": "https://cdn.origo.hu/2026/12/i_ihDdSjkqaaQ3wWmaDgVMQm81plD7IFDcLujFzFen4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9mOWExN2MzZDk4Y2JjMTQ1NjlhYzI5MjY1MjU0YjI2ZmEzMTAwYzg1ZjFmZmQ4ZjQ3YWMzZjk4OGViMDBjNDVh.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 04 Dec 2026 09:05:53 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Lengyelország elvesztheti, Magyarország megnyerheti az ukrán dolgozókat",
+      "link": "https://telex.hu/g7/vilag/2026/12/04/lengyelorszag-ukrajna-haboru-munkavallalok",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261203/1796294669-temp-sqnmmpkjqd517dokmjd_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 04 Dec 2026 09:03:03 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Friss adatokat közölt a KSH arról, mennyire megviselte a mezőgazdaságot a nyári aszály",
+      "link": "https://telex.hu/gazdasag/2026/12/04/mezogazdasag-aszaly-ksh",
+      "categories": [
+        "environment"
+      ],
+      "image": "https://assets.telex.hu/images/20261204/1796371347-temp-t1qkh3r4mm4i4jnlpfc_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 04 Dec 2026 08:27:41 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Államkincstár a Seszták-ügyben kiásott pénzről: Nyirkos, dohos volt a kiásott pénz, ezért összeragadtak a bankjegyek",
+      "link": "https://telex.hu/belfold/2026/12/04/nvvh-kiasott-penz-bankjegyek-tarolas-nyirkos-dohos-szennyezett",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261204/1796368849-temp-ivrbet121odg5gbafgg_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 04 Dec 2026 08:18:22 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Rendkívüli kúriai ülést hívott össze Varga Zs. András, miután több bíró a leváltását kérte az államfőtől",
+      "link": "https://telex.hu/belfold/2026/12/04/rendkivuli-ules-kuria-varga-zs-andras-elnok-orszagos-biroi-tanacs-kritikak-levaltas-kezdemenyezes-baka-andras",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261204/1796368456-temp-fs38g9svu7fb8iccbej_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 04 Dec 2026 08:16:38 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Kövér László fia után Kontrát Károlyé sincs már vezetőként a Legfőbb Ügyészségen",
+      "link": "https://telex.hu/belfold/2026/12/04/ugyeszseg-levaltas-legfobb-ugyeszseg",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261204/1796368502-temp-0itc4eh2us87dkhnhgg_cimlap-normal.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 08:08:29 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Nyirkosak voltak és összetapadtak a Seszták-ügyben lefoglalt bankjegyek az államkincstár szerint",
+      "link": "https://hvg.hu/itthon/20261204_nyirkosak-voltak-es-osszetapadtak-a-sesztak-ugyben-lefoglalt-bankjegyek-az-allamkincstar-szerint",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bdb09744-ca0c-42e0-9ebc-86e3a99d111b.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 08:06:47 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Felgyorsítja az új titkosítás bevezetését a Cloudflare, az ön adatai is nagyobb biztonságban lesznek",
+      "link": "https://hvg.hu/tudomany/20261204_cloudflare-posztkvantum-titkositas-adatvedelem",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7f08dda0-3902-4a28-99af-11c556ef304f.png"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 08:00:13 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Nemcsák Károly válaszolt Rékasi Károlynak, aki őt emberileg alacsonyrendűnek nevezte",
+      "link": "https://hvg.hu/kultura/20261204_nemcsak-karoly-valaszolt-rekasi-karolynak-aki-ot-emberileg-alacsonyrendunek-nevezte",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f589e62c-4801-49af-a679-9b6ed900620a.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 07:39:26 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Kilenc fekvőbetegosztály ápolói kérnek béremelést az Országos Baleseti Intézetben",
+      "link": "https://hvg.hu/itthon/20261204_fekvobetegosztaly-apolok-beremeles-orszagos-baleseti-intezet",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/01ea6813-26f8-4aa4-a17f-619dc95be4e9.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 07:37:23 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Most látszik igazán, mekkorát ütött az aszály a mezőgazdaságon",
+      "link": "https://hvg.hu/gazdasag/20261204_statisztika-ksh-aszaly-agrarium-teljesitmenye-kozel-otodevel-esett-vissza-tavalyhoz-kepest-mezogazdasag",
+      "categories": [
+        "environment"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2c1e4f1a-98cf-4c9c-b974-a8d6c907d068.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 07:27:42 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Európa legnagyobb töltőparkjaként nyitották meg, ma naponta két autót töltenek itt",
+      "link": "https://hvg.hu/cegauto/20261204_merklingen-elektromosauto-toltopark-259-toltopont-kihasznalatlansag",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/3b385973-fe3b-45a9-89d5-10a87c6e9956.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 07:24:53 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Síri csend volt a Heti Hetes előtt a várószobában",
+      "link": "https://hvg.hu/elet/20261204_siri-csend-volt-a-heti-hetes-elott-a-varoszobaban",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c5dfe206-22ff-4b50-adb3-244f5b90f387.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 07:20:53 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Tizenéves gyerekeire íratta két cégét is Seszták szintén gyanúsított üzlettársa",
+      "link": "https://hvg.hu/kkv/20261204_fabo-gyorgy-gyerekeire-irata-cegeit-bibor-health-kft-harsanyi-depocentrum-kft-sesztak-ugy",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b65fd023-eef5-4b62-9049-1cdf7dbd0f48.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 07:19:48 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Kapitány István szerint jövő novemberre Magyarország le tud válni az orosz gázról",
+      "link": "https://hvg.hu/gazdasag/20261204_kapitany-istvan-orosz-gaz-levalas-magyarorszag",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/790c3a67-29b6-4be0-af2e-e36b296b0754.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 07:11:38 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Korrupcióellenes világkonferenciát rendezne a kormány",
+      "link": "https://hvg.hu/itthon/20261204_korrupcioellenes-vilagkonferenciat-rendezne-a-kormany",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bdb09744-ca0c-42e0-9ebc-86e3a99d111b.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 07:07:47 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Közel 3 tonnás a legnehezebb BMW",
+      "link": "https://hvg.hu/cegauto/20261204_kozel-3-tonnas-a-legnehezebb-bmw-ix5",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b2ee0fe8-f925-4be9-9ee3-2b78b64b8b82.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 07:03:00 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Filmezős-sorozatozós szolgáltatások, amiket kevesen ismernek, pedig tele vannak jó műsorral",
+      "link": "https://hvg.hu/tudomany/20261204_minosegi-streaming-filmek-sorozatozok-ingyenes-szolgaltatas",
+      "categories": [
+        "films"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f726090f-c4eb-4769-ae54-71ff09656db0.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 04 Dec 2026 06:39:00 Z",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Átadták Románia első, hegyoldalba fúrt autópálya-alagútját",
+      "link": "https://hvg.hu/cegauto/20261204_atadtak-romania-elso-autopalya-alagutjat",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/36d7c522-5423-4645-9c82-dd5c378fdcf2.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 04 Dec 2026 08:00:23 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Gyermekdoppingolás – világszerte 10 millió kiskorút érinthet",
+      "link": "https://nemzetisport.hu/egyeb-egyeni/2026/12/gyermekdoppingolas-vilagszerte-10-millio-kiskorut-erinthet",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/jZeFseHjuzXp4kQdSR31ugKPAIkOzuTwoyZYuAPWyq0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDMvNGU5MDJlOWExMDcwMzMzZTI4ZmIxYzk3MmVjYTExZTcxYWJmM2U2NjZlODY0NTRmYTc3MDI2NWFlYzA2MDA5NQ.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 04 Dec 2026 07:27:43 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Szuzana Lazovics a mieink elleni sikerről: „Egész Montenegró büszke lehet ránk”",
+      "link": "https://nemzetisport.hu/kezilabda/2026/12/szuzana-lazovics-a-mieink-elleni-sikerrol-egesz-montenegro-buszke-lehet-rank",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/t6ZmUKIAQmVsGZ2mje204uNg1PfA-27STAUQ2V_SbaE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvMWE3YzRkNDliNThkZTE1ZTFkODdlOWU5NWY5MzIyNjE2NWMyMDg3OTlmNmY0MTNmN2IzNjNmZjczYmNhOWQ4OQ.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 04 Dec 2026 07:26:08 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Kenneth Walker visszatért, de a Chiefs védelme szállította a győzelmet a Rams otthonában – videó",
+      "link": "https://nemzetisport.hu/amerikai-sportok/2026/12/kenneth-walker-visszatert-de-a-chiefs-vedelme-szallitotta-a-gyozelmet-a-rams-otthonaban-video",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/O6H0KtHbU4mkhtZMI8J4SkswF6OVT5YTcsvFCMlVBfI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvYjM3YzRkNGUxZjgwZWJjOTY2OTQxOGFlYTM4N2RkOTY1YjlmZWMyMDY3YWI2MGQwYWRiYTMzMTkwMjA0YmQ4Nw.webp"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 04 Dec 2026 07:23:00 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "NHL: tíz gólt kaptak a Cápák New Yorkban",
+      "link": "https://nemzetisport.hu/amerikai-sportok/2026/12/nhl-tiz-golt-kaptak-a-capak-new-yorkban",
+      "categories": [
+        "winter-sports"
+      ],
+      "image": "https://cdn.nemzetisport.hu/2026/12/wjmeiNJnogNqY7Z1zjpUUIFJWhscjcgjSLMnzwPv5pg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvYjZmZTEyMzc0OTRjYTVmZjAyNzc1MmJjZmRjZTA5OTE3OWY2NDRlNzFjNjgzMDY1MDMxYTQ0ZTkwNmZmMGNmZA.webp"
+    },
+    {
+      "source": "444.hu",
+      "published": "Fri, 04 Dec 2026 09:01:26 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Visszatért Venezuelába a 2024-es elnökválasztás ellenzéki jelöltje",
+      "link": "https://444.hu/2026/12/04/visszatert-venezuelaba-a-2024-es-elnokvalasztas-ellenzeki-jeloltje?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [
+        "foreign"
+      ],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Fri, 04 Dec 2026 08:31:48 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Csak négy ország tett eleget határidőre az ételfutárok, taxisok és csomagszállítók védelmét szolgáló uniós előírásoknak",
+      "link": "https://444.hu/2026/12/04/csak-negy-orszag-tett-eleget-hataridore-az-etelfutarok-taxisok-es-csomagszallitok-vedelmet-szolgalo-unios-eloirasoknak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Fri, 04 Dec 2026 08:26:51 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Marine Le Pen, Santiago Abascal és George Simion is ott lesz Giorgia Meloni fesztiválján, az AfD és a Fidesz azonban nem",
+      "link": "https://444.hu/2026/12/04/marine-le-pen-santiago-abascal-es-george-simion-is-ott-lesz-giorgia-meloni-fesztivaljan-az-afd-es-a-fidesz-azonban-nem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [
+        "belfold"
+      ],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Fri, 04 Dec 2026 08:16:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Öt napig kórteremben műtöttek a szegedi női klinikán",
+      "link": "https://444.hu/2026/12/04/ot-napig-korteremben-mutottek-a-szegedi-noi-klinikan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Fri, 04 Dec 2026 07:47:41 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Kétszer is úgy megpakolta a faszállítót, hogy a NAV-nak kellett közbelépnie",
+      "link": "https://444.hu/2026/12/04/ketszer-is-ugy-megpakolta-a-faszallito-hogy-a-nav-nak-kellett-kozbelepnie?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [],
+      "image": ""
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 09:04:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Végleg felszámolták a milliárdos állami alapítványt: tiltott pártfinanszírozás gyanúja miatt feljelentést tett a kormány",
+      "link": "https://www.portfolio.hu/gazdasag/20261204/vegleg-felszamoltak-a-milliardos-allami-alapitvanyt-tiltott-partfinanszirozas-gyanuja-miatt-feljelentest-tett-a-kormany-881260",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-84743811-egyetem-felsooktatas-oktatas-iskola-tanulas-hallgato-diak-butor-835624.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 09:04:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Wekerle Plusz: lépett a kormány, csökkennek a közjegyzői díjak",
+      "link": "https://www.portfolio.hu/bank/20261204/wekerle-plusz-lepett-a-kormany-csokkennek-a-kozjegyzoi-dijak-881264",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1429301783-611151.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 09:00:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Nehéz versenyezni a 40%-kal olcsóbb lengyel árammal– új irányt vesz a 35 éves szarvasi pulykafeldolgozó",
+      "link": "https://www.portfolio.hu/gazdasag/20261204/nehez-versenyezni-a-40-kal-olcsobb-lengyel-arammal-uj-iranyt-vesz-a-35-eves-szarvasi-pulykafeldolgozo-880864",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/p/o/r/portfolio-talentis-agro-009-874814.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 09:00:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Mire a frontra került Magyarország legmodernebb csúcsfegyvere, teljesen megváltozott a háború",
+      "link": "https://www.portfolio.hu/global/20261204/mire-a-frontra-kerult-magyarorszag-legmodernebb-csucsfegyvere-teljesen-megvaltozott-a-haboru-881032",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/l/y/n/lynx-honvedseg-ukrajna-pancelos-875028.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 09:00:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Kármán András a magyar adórendszer egyik komoly igazságtalanságáról beszélt",
+      "link": "https://www.portfolio.hu/gazdasag/20261204/karman-andras-a-magyar-adorendszer-egyik-komoly-igazsagtalansagarol-beszelt-881258",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1151253063-forint-keszpenz-magyar-nemzeti-bank-huf-mnb-penz-penzugy-gazdasag-magya-840998.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 09:00:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Megjött a bejelentés: így változik a benzin és a dízel ára!",
+      "link": "https://www.portfolio.hu/uzlet/20261204/megjott-a-bejelentes-igy-valtozik-a-benzin-es-a-dizel-ara-881262",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/b/e/n/benzinkut-381128.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:55:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Jön a hét legfontosabb adata - Mit csinálnak a tőzsdék?",
+      "link": "https://www.portfolio.hu/uzlet/20261204/jon-a-het-legfontosabb-adata-mit-csinalnak-a-tozsdek-881230",
+      "categories": [
+        "world-market",
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2188968516-tozsde-reszvenypiac-technikai-elemzes-grafikon-arfolyam-reszveny-toke-798847.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:55:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Gyorsított eljárásban kerül be a Nasdaq indexbe az Anthropic",
+      "link": "https://www.portfolio.hu/uzlet/20261204/gyorsitott-eljarasban-kerul-be-a-nasdaq-indexbe-az-anthropic-881256",
+      "categories": [
+        "world-market",
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1462853807-nasdaq-amerikai-tozsde-tozsde-new-york-reszvenypiac-reszveny-egyesult-875246.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:48:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Eldőlt: olyan erővel tarthatnak ellen Trumpnak, amire egy emberöltő óta nem volt példa",
+      "link": "https://www.portfolio.hu/global/20261204/eldolt-olyan-erovel-tarthatnak-ellen-trumpnak-amire-egy-emberolto-ota-nem-volt-pelda-881238",
+      "categories": [
+        "parliament",
+        "belfold",
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/c/a/p/capitolium-washington-kongresszus-szenatus-kepviselohaz-amerikai-egyesult-allamok-torvenyhoz-847246.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:43:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Súlyos baleset történt az orosz nukleáris központban, azonnal a helyszínre siettek a hatóságok",
+      "link": "https://www.portfolio.hu/global/20261204/sulyos-baleset-tortent-az-orosz-nuklearis-kozpontban-azonnal-a-helyszinre-siettek-a-hatosagok-881246",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/o/r/o/oroszorszag-nuklearis-fegyver-nuklearis-baleset-incidens-atomfegyver-katasztrofavedelem-nuklea-875242.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:40:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Gyengüléssel várja az idei utolsó hitelminősítést a forint",
+      "link": "https://www.portfolio.hu/deviza/20261204/gyengulessel-varja-az-idei-utolso-hitelminositest-a-forint-881250",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/f/o/r/forint190925-325663.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:40:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Újabb célárcsökkentés jött az OTP részvényeire",
+      "link": "https://www.portfolio.hu/bank/20261204/ujabb-celarcsokkentes-jott-az-otp-reszvenyeire-881252",
+      "categories": [
+        "hu-market"
+      ],
+      "image": "https://pcdn.hu/articles/images-md/o/t/p/otp-bankfiok-belso-es-kulso-kepek-logo-499792.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:37:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Soha nem látott összegeket borít a tőzsdére a kínai befektetői kör, így állítanák meg a lejtmenetet",
+      "link": "https://www.portfolio.hu/befektetes/20261204/soha-nem-latott-osszegeket-borit-a-tozsdere-a-kinai-befektetoi-kor-igy-allitanak-meg-a-lejtmenetet-881242",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/k/i/n/kina-etf-reszvenypiac-bloomberg-bank-of-america-kinai-gazdasag-intervencio-kinai-tozsde-szuv-875234.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:35:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Új adót vetne ki az Európai Unió: azonnal össztűz alá került Ursula von der Leyen milliárdos terve",
+      "link": "https://www.portfolio.hu/unios-forrasok/20261204/uj-adot-vetne-ki-az-europai-unio-azonnal-ossztuz-ala-kerult-ursula-von-der-leyen-milliardos-terve-881248",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/e/f/d/efda9f6e-113b-4b90-9a40-adefe06d8ac7-799037.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:30:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Megtört az átok a magyar boltokban",
+      "link": "https://www.portfolio.hu/gazdasag/20261204/megtort-az-atok-a-magyar-boltokban-881236",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/k/s/h/ksh-kiskereskedelem-e-kereskedelem-uzemanyag-kiskereskedelmi-forgalom-fogyasztas-elelmiszer-kozp-875230.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:20:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Hirtelen eltűntek a NATO-katonák az orosz határról – Itt meg mi történik?",
+      "link": "https://www.portfolio.hu/global/20261204/hirtelen-eltuntek-a-nato-katonak-az-orosz-hatarrol-itt-meg-mi-tortenik-881234",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/n/a/t/nato-litvania-875226.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:19:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Váratlan megtorpanás a ChatGPT fejlesztőjénél: csúnyán elmaradnak a bevételek a várttól",
+      "link": "https://www.portfolio.hu/uzlet/20261204/varatlan-megtorpanas-a-chatgpt-fejlesztojenel-csunyan-elmaradnak-a-bevetelek-a-varttol-881232",
+      "categories": [
+        "technology",
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/m/e/t/meta-chatgpt-gemini-ai-verseny-803018.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 04 Dec 2026 08:00:00 +0100",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Kemény munka vár a magyar rabokra, tízmilliárdokat termelnek a rácsok mögött",
+      "link": "https://www.portfolio.hu/gazdasag/20261204/kemeny-munka-var-a-magyar-rabokra-tizmilliardokat-termelnek-a-racsok-mogott-880768",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-963745200-874712.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 08:11:47 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Drágult a benzin pénteken – mutatjuk, mennyiért tankolhat",
+      "link": "https://www.origo.hu/gazdasag/2026/12/uzemanyagarak-benzin-gazolaj-3",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/11/PFbBP-YF-CPVRGqC5cSDAZWZ8JVrVoOtKH2We9kIdyQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8xMS80YTBlOGU2MDdlNmQ4NzkxNDAwYzE5NmM3YTA4YWViMDRlZjc3NjA3ZDkxMmVkNzg0OWVlNTdiYzgwN2RjYTdm.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 08:00:00 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Megasztár: Szűcs Liza eltűnt pár napra, de most megszólalt a kieséséről – „Az idő majd mindent igazolni fog”",
+      "link": "https://www.origo.hu/teve/2026/12/megasztar-szucs-liza-kieses",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/0QhE4LbkMhp6HPDK7O7-wPwVCHusN4XqnaE_UWR0xwo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9mMjM2MDhkZGI1ODFkZWM5YmFlMWMwZDI1MzJhZDEzNWExN2MzN2IwOWE0MzgwNTIwMWQ4MTU4OWIyYzQ3Nzlh.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 07:56:07 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Változik az áram- és gázmérők leolvasása, sok fogyasztót érinthet az újítás",
+      "link": "https://www.origo.hu/gazdasag/2026/12/eves-leolvasas-opus-villanyora-gazora-uj-rendszer-2027",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/1TtdeKUFEE8SVRStg6VaLHQ6EplgoJ6b_mI3hRwg0hw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNC80YjA0YTVkYjJlMzJhNGUyYjk2ZGI5MWNlMDNjOGJlMDMwN2YxZWY0MDFmYmI1ZTY2MGRkYTE2NWJlMjMwOWMx.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 07:45:00 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Koncz Zsófia az Origónak: Nem jön ki a matek, és ezt a Tisza-kormány tagjai is tudják",
+      "link": "https://www.origo.hu/belpol/2026/12/koncz-zsofia-origo-magyar-peter-koltsegvetes-csaladugy",
+      "categories": [
+        "parliament",
+        "belfold"
+      ],
+      "image": "https://cdn.origo.hu/2026/11/9GC0VFzhXnTAuxN4ul2IpVCldHmOXOY6aTBWE7Oll2M/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8zMC9iNTZlZTI2NjY3MDUzNTExNTFiZjY0MDFhZTNiNmU0ZjU4NDZjNGRhZTUyNmM5OTFhMTI4MTRhZjUzOTE1MGQ3.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 07:42:03 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Már a partizános szereplései idején is a Tiszának dolgozhatott Ruff Bálint? – videó",
+      "link": "https://www.origo.hu/belpol/2026/12/ruff-balint-tisza-part-kepviselojelolt-bohar-daniel",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/LjC21YPpn652W5pSx81IcPpPBguyP-1i5zDCaiK8Tn0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi8yYWUxZTQwYjQwMmIwMmY4Yzg1MDMwZjQ5YjY5MTU4YWY4ZmFjM2E4ZDlkMWZkOWJiYTM3ZjUyNGU0ZWExYTlh.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 07:35:00 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Másodperceken múlt a tragédia: eszméletlenül feküdt egy férfi a síneken – videó",
+      "link": "https://www.origo.hu/nagyvilag/2026/12/motoros-eszmeletlen-allapot-vasuti-atjaro-vonat",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/dtteC35gKolLwLcU7ezgLR77ZuyUo3XJ3oKhzPZJqaM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNC9kYjU0YjQwOWVkNzBmNWUxMDIxZTE0YjcwZTI4ZjRjZjI1YTFjYWI4ZGM0ZTk3YzMzZjU3ZDhiM2ZiMGZiZTIx.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 07:30:00 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Külföldről rendelsz karácsonyi ajándékokat? Ha erre nem figyelsz, pórul járhatsz!",
+      "link": "https://www.origo.hu/itthon/2026/12/kulfoldi-csomagrendeles-karacsony-termekazonosito-nav",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/lQg5fQrT49pywfPexzwNvs1hX8cnXVrxXlU0NEibgVA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNC9lZmQ2MDIxYzcwNzJjZjAwNTc0ZTU0OWRkMjllNzg1ZGUxMTBlNWRkOTVmZGJkNzhiYWY0ZTE3MDNhMGYwNTJi.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 07:15:00 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Érdekes dolgot szúrtak ki Szoboszlai Dominik angliai otthonával kapcsolatban - fotók",
+      "link": "https://www.origo.hu/sport/sport-futball/2026/12/szoboszlai-dominik-divat-kifuto-otthon",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/LvtEF0qCSX29CL6UyAPeXI9YbeJo8v-qnPKkSXZtZfE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9lYmMyYmJmYWUxZTg4OTdjNDQzMTI1YjE0OTYyMDgwZTRkYjUwMmRmMjViYzMyODQzNDM4NjE0ZmJhMmZkOThm.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 07:07:00 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "Több mint 50 fokos a különbség: Magyarországon fagy, miközben Ausztráliában rendkívüli hőhullám tombol",
+      "link": "https://www.origo.hu/nagyvilag/2026/12/hohullam-homerseklet-ausztralia",
+      "categories": [
+        "environment"
+      ],
+      "image": "https://cdn.origo.hu/2026/06/pgUkhrEtFzX9XAyhOd1qKxuB_rMRk1C7-PmGYhKJ5WI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wNi8zMC80MmQ5OWNmYWRiYmQwMGMxODhlMGM1MWQyZTcyYjRjMjU4MWViMGVjODFjMjk4Y2M4Mjg0NDQ0OGMzNTk0ODY5.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 04 Dec 2026 07:00:00 +0000",
+      "observed": "2026-12-04T09:12:39.171770+01:00",
+      "title": "A vereség után még a montenegrói sajtó is belerúgott a magyar női kézilabda-válogatottba",
+      "link": "https://www.origo.hu/sport/sport-csapat/2026/12/kezilabda-eb-magyar-valogatott-montenegro-sajto",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/6waIRe7TdR8CPWY4zN5QSuL9-IA__pMNPSXbluCsBo4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNC9jZTZmYTI4OGNlNDU4YWZhODNlZTAwODA4OTYwN2NkYWVhYmQ3MjNhZjBiZThmNTNmNWYzOTc0OGJlMjJmY2E3.jpg"
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
-  "lastRssCollection": "2026-12-04T07:46:38.414512+01:00"
+  "lastRssCollection": "2026-12-04T09:12:39.171770+01:00"
 }
