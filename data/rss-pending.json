@@ -453,7 +453,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "a3ca7a18da023bd6"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2234,7 +2239,167 @@
         "world-market",
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2188968516-tozsde-reszvenypiac-technikai-elemzes-grafikon-arfolyam-reszveny-toke-798847.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2188968516-tozsde-reszvenypiac-technikai-elemzes-grafikon-arfolyam-reszveny-toke-798847.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Csúnya mínuszban a Nasdaq, de van hova menekülni",
+        "url": "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+        "published": "Fri, 04 Dec 2026 22:01:00 +0100",
+        "categories": [
+          "world-market",
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2188968516-tozsde-reszvenypiac-technikai-elemzes-grafikon-arfolyam-reszveny-toke-798847.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/percrol-percre/881230/csunya-lett-a-vege-1069776",
+          "https://www.portfolio.hu/arfolyam/BUS30/baha us 30",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/tanacsado-kozpont",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/uzlet/20261204/kiderult-amerika-legfeltettebb-titkaihoz-is-hozzaferhetett-az-nvidia-vezere-881536",
+          "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+          "https://www.portfolio.hu/befektetes/20261204/megszolalt-az-oriasbank-ez-a-ket-szektor-hajtja-majd-a-globalis-gazdasagot-881534",
+          "https://www.portfolio.hu/percrol-percre/881230/kitartanak-a-minuszok-1069764",
+          "https://www.portfolio.hu/arfolyam/BUSTECH100/baha us tech 100",
+          "https://www.portfolio.hu/befektetes/20261204/olyan-tortent-a-bitcoinnal-amire-mar-ket-eve-nem-volt-pelda-881528",
+          "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+          "https://www.portfolio.hu/percrol-percre/881230/fontos-szinthez-kozelit-az-arany-1069754",
+          "https://www.portfolio.hu/arfolyam/XAUUSD/Arany",
+          "https://www.portfolio.hu/percrol-percre/881230/nem-enyhul-a-nyomas-amerikaban-1069750",
+          "https://www.portfolio.hu/arfolyam/BUS500/baha us 500",
+          "https://www.portfolio.hu/befektetes/20261204/nagy-celaremeles-jott-az-otp-re-tobb-mint-25-szazalekkal-tobbet-erhet-a-reszveny-881502",
+          "https://www.portfolio.hu/uzlet/20261204/erik-a-hatalmas-sztrajk-europa-legerosebb-gazdasagaban-eselytelen-hogy-az-iden-megegyezzenek-a-berekrol-881508",
+          "https://www.portfolio.hu/befektetes/20261204/ujabb-veszjelzes-erkezett-az-ai-piacrol-rekordra-ugrott-az-oriasceg-csodkockazati-felara-881494",
+          "https://www.portfolio.hu/befektetes/20261204/dollarmilliardok-zudulhatnak-az-arany-piacara-mar-a-datum-is-megvan-881478",
+          "https://www.portfolio.hu/percrol-percre/881230/kisebb-pluszban-zart-a-magyar-tozsde-1069724",
+          "https://www.portfolio.hu/arfolyam/BUX/BUX",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/miert-velunk",
+          "https://www.portfolio.hu/percrol-percre/881230/melyul-az-eses-a-nasdaqon-megugrott-a-vix-1069720",
+          "https://www.portfolio.hu/uzlet/20261204/a-bank-of-america-szerint-tul-magabiztosak-a-befektetok-881468",
+          "https://www.bloomberg.com/news/articles/2026-12-04/bofa-s-hartnett-says-equity-markets-underprice-risks-to-economy",
+          "https://www.portfolio.hu/percrol-percre/881230/a-technologiai-reszvenyeket-adjak-az-amerikai-nyitasban-1069708",
+          "https://www.portfolio.hu/uzlet/20261204/fontos-hataridobol-csuszhat-ki-az-nvidia-nagyot-esett-az-arfolyam-881446",
+          "https://www.portfolio.hu/uzlet/20261204/donald-trump-beallt-jensen-huang-moge-881440",
+          "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+          "https://www.portfolio.hu/percrol-percre/881230/meglepetes-az-amerikai-munkaeropiacon-esnek-a-kotvenyhozamok-1069692",
+          "https://www.portfolio.hu/gazdasag/20261204/padlot-fogott-az-amerikai-foglalkoztatottsag-881428",
+          "https://www.portfolio.hu/uzlet/20261204/meghatralt-az-sk-hynix-megsem-epul-meg-a-gigantikus-uzem-az-egyesult-allamokban-881422",
+          "https://www.portfolio.hu/percrol-percre/881230/emelkednek-az-europai-tozsdek-1069682",
+          "https://www.portfolio.hu/uzlet/20261204/nehez-evek-varnak-a-nike-ra-leminositette-a-moodys-a-ceget-881394",
+          "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+          "https://www.portfolio.hu/uzlet/20261204/fordulat-az-amerikai-piacon-nagy-tetekkel-keszulnek-a-befektetok-egy-ev-vegi-tozsdei-szarnyalasra-881354",
+          "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+          "https://www.portfolio.hu/uzlet/20261204/tovabb-gyuruzik-a-botrany-amerikai-nuklearis-titkokhoz-is-hozzaferhetett-jensen-huang-881348",
+          "https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
+          "https://www.portfolio.hu/uzlet/20261204/komoly-veszely-fenyegeti-a-bitcoint-a-kriptoszakma-mar-egzisztencialis-kockazatrol-beszel-881332",
+          "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac",
+          "https://www.portfolio.hu/uzlet/20261204/csunyan-elszamolhatta-magat-az-openai-es-ezt-egy-egesz-szektor-megerzi-881324",
+          "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+          "https://www.portfolio.hu/percrol-percre/881230/lefordulas-a-magyar-tozsden-1069540",
+          "https://www.portfolio.hu/percrol-percre/881230/felulvizsgalja-az-otp-hitelminositeset-a-scope-1069534",
+          "https://bet.hu/site/newkib/hu/2026.12./Hitelminosites_kilatasanak_valtozasa_129583724",
+          "https://www.portfolio.hu/percrol-percre/881230/kivaras-az-europai-tozsdeken-1069528",
+          "https://www.portfolio.hu/uzlet/20261204/fordulat-az-arany-es-az-ezust-piacan-esnek-a-nemesfemek-881272",
+          "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html",
+          "https://www.portfolio.hu/uzlet/20261204/egy-kivetelevel-emelkednek-a-hazai-blue-chipek-881270",
+          "https://www.portfolio.hu/uzlet/20261204/reg-nem-latott-ijedtseg-a-kriptopiacon-folytatodik-az-eses-881268",
+          "https://www.portfolio.hu/uzlet/20261204/gyorsitott-eljarasban-kerul-be-a-nasdaq-indexbe-az-anthropic-881256",
+          "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e",
+          "https://www.portfolio.hu/uzlet/20261204/ujabb-celarcsokkentes-jott-az-otp-reszvenyeire-881252",
+          "https://www.portfolio.hu/uzlet/20261204/varatlan-megtorpanas-a-chatgpt-fejlesztojenel-csunyan-elmaradnak-a-bevetelek-a-varttol-881232",
+          "https://www.portfolio.hu/percrol-percre/881230/rossz-a-hangulat-a-tozsdeken-1069482",
+          "https://www.portfolio.hu/uzlet/20191002/tavozik-a-tesco-vezerigazgatoja-402663",
+          "https://www.portfolio.hu/uzlet/20261104/raszolgalt-az-arfolyam-a-tortenelmi-csucsra-reg-nem-latott-mertekben-nott-a-telekom-bevetele-874246",
+          "https://www.portfolio.hu/befektetes/20261106/trump-a-demokratakat-es-a-valasztokat-hibaztatja-a-tozsdei-verengzesert-874612",
+          "https://www.portfolio.hu/befektetes/20261204/bemondtak-az-elemzok-melyik-magyar-reszvenyekben-van-most-jo-lehetoseg-880970",
+          "https://www.portfolio.hu/uzlet/20261203/nagyot-estek-a-kriptok-vegyesen-zart-amerika-880928",
+          "https://www.portfolio.hu/uzlet/20261203/ne-temessuk-meg-a-ralit-ezekben-a-magyar-reszvenyekben-latnak-fantaziat-a-profik-881066",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/tőzsde",
+          "https://www.portfolio.hu/cimke/hang seng",
+          "https://www.portfolio.hu/cimke/CSI 300",
+          "https://www.portfolio.hu/cimke/FTSE MIB",
+          "https://www.portfolio.hu/cimke/IBEX",
+          "https://www.portfolio.hu/cimke/PX",
+          "https://www.portfolio.hu/cimke/10 éves német állampapírhozam",
+          "https://www.portfolio.hu/cimke/10 éves magyar állampapírhozam",
+          "https://www.portfolio.hu/cimke/mol",
+          "https://www.portfolio.hu/cimke/otp",
+          "https://www.portfolio.hu/cimke/richter",
+          "https://www.portfolio.hu/cimke/euró",
+          "https://www.portfolio.hu/cimke/font",
+          "https://www.portfolio.hu/cimke/dollár",
+          "https://www.portfolio.hu/cimke/arany",
+          "https://www.portfolio.hu/cimke/brent",
+          "https://www.portfolio.hu/cimke/wti",
+          "https://www.portfolio.hu/cimke/Nikkei",
+          "https://www.portfolio.hu/cimke/Nasdaq",
+          "https://www.portfolio.hu/cimke/BUX",
+          "https://www.portfolio.hu/cimke/magyar telekom",
+          "https://www.portfolio.hu/cimke/bitcoin",
+          "https://www.portfolio.hu/cimke/dow jones",
+          "https://www.portfolio.hu/cimke/s&p 500",
+          "https://www.portfolio.hu/cimke/eurusd",
+          "https://www.portfolio.hu/cimke/dax",
+          "https://www.portfolio.hu/cimke/ftse",
+          "https://www.portfolio.hu/cimke/cac",
+          "https://www.portfolio.hu/cimke/gbpusd",
+          "https://www.portfolio.hu/cimke/usdjpy",
+          "https://www.portfolio.hu/cimke/atx",
+          "https://www.portfolio.hu/gazdasag/20261204/baka-andras-az-elozo-rendszer-nem-jogallami-volt-881538",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/global/20261204/eletbe-lepett-a-veszhelyzeti-protokoll-az-europai-oriascegnel-881532",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261204/kozolte-a-centcom-csapast-mertek-egy-aknatelepito-dronra-881526",
+          "https://www.portfolio.hu/global/20261204/kegyetlen-pofont-kapott-a-vilag-egyik-legmereszebb-meggazdagodasi-alma-881476",
+          "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-881524",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://www.portfolio.hu/gazdasag/20261204/tisza-kormany-uj-lakossagi-megtakaritas-erkezhet-levalhatunk-az-orosz-gazrol-881220",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f20e1d77de75eb5aaf8b0fa2f93c9d2157685e617754189367ed362953f1417f",
+        "variants": {
+          "original": {
+            "body": "A TSMC 100 milliárd dolláros beruházást jelentett be az arizonai Phoenixben épülő ötödik gyárának alapkőletételén, amivel a projekt összértéke hat év alatt meghaladja a 265 milliárd dollárt a külföldi tőzsdei hírek szerint. Ez a gigantikus tőkeinjekció alapvetően rajzolja át a globális félvezetőgyártási kapacitásokat és a nemzetközi ipari beruházások térképét. A külföld területein zajló fejlemények részeként az Egyesült Államokban a novemberi mezőgazdaságon kívüli állások száma 6 ezerrel csökkent, míg a munkanélküliségi ráta 4 százalékra mérséklődött, ami közvetlenül befolyásolja a globális tőkepiacok árfolyammozgásait és a befektetői várakozásokat."
+          },
+          "tolkien": {
+            "title": "A kovácsműhelyek gigászi ébredése és a birodalmi mezők sorsa",
+            "body": "Íme, a távoli Phoenix földjén a TSMC mesterei újabb százmilliárd aranyat öntöttek a tűzbe ötödik hatalmas csarnokuk alapkövénél, így a beruházás mérlege hat hosszú esztendő alatt kétszázhatvanöt milliárdra szökött fel a külföldi tőzsde homályos krónikái szerint. E roppant kincstári áramlás áthatja a külföld birodalmainak minden szegletét, miközben az amerikai mezőkön a munkáskezek száma hatezer lélekkel apadt, a munkanélküliségi ráta pedig négy százalékra szelídült az ég alatt. Ez a mély hullámzás átformálja a piacok sorsát, s a kereskedők csarnokaiban megremegnek a trónusok, míg a számok rideg törvénye uralkodik a napokon."
+          },
+          "reito": {
+            "title": "Arizonai téglaeső és az amerikai bérszámfejtők gyásznapja",
+            "body": "A TSMC féktelen lendülettel vágott bele a phoenixi ötödik gyár építésébe újabb százmilliárd dollár elköltésével, amivel a külföldi tőzsde parkettáján forgó projekt összköltsége hat év alatt átlépte a 265 milliárdot. Ez a pénzeső alaposan felkeveri az állóvizet, miközben a külföldön zajló gazdasági adatok szerint az amerikai munkaerőpiacon a várt kilencvenezer új állás helyett hatezerrel csökkent a foglalkoztatottak száma, a munkanélküliségi ráta pedig épphogy négy százalékra esett. Ettől a bravúrtól a tőzsdei ügynökök most legalább annyira kapkodják a levegőt, mint a kezdő kártyás a rossz osztás után."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2245,7 +2410,104 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/f/o/r/forint190925-325663.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/f/o/r/forint190925-325663.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Megráncigálták a forintot is az amerikai adat hírére",
+        "url": "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+        "published": "Fri, 04 Dec 2026 21:37:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/f/o/r/forint190925-325663.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/uzlet/20261204/kiderult-mihez-kezdhet-christine-lagarde-marciustol-881520",
+          "https://www.portfolio.hu/percrol-percre/881250/lenyugodott-estere-a-forint-1069746",
+          "https://www.portfolio.hu/arfolyam/EURHUF/EUR/HUF",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/miert-velunk",
+          "https://www.portfolio.hu/percrol-percre/881250/tegnap-esti-szinten-mozog-az-euro-1069714",
+          "https://www.portfolio.hu/percrol-percre/881250/esik-a-dollar-1069696",
+          "https://www.portfolio.hu/arfolyam/USDHUF/USD/HUF",
+          "https://www.portfolio.hu/gazdasag/20261204/padlot-fogott-az-amerikai-foglalkoztatottsag-881428",
+          "https://www.portfolio.hu/percrol-percre/881250/ledolgozta-a-penteki-vesztesegeket-a-forint-1069666",
+          "https://www.portfolio.hu/gazdasag/20261204/itt-a-javaslat-amely-a-magyar-nyugdijasoknak-es-az-anyaknak-fajna-a-leginkabb-881352",
+          "https://www.portfolio.hu/percrol-percre/881250/370-felett-jar-az-euro-343-alatt-a-dollar-1069586",
+          "https://www.portfolio.hu/gazdasag/20261204/oecd-a-novekedes-kitart-de-kimerultek-a-tartalelok-881346",
+          "https://www.portfolio.hu/percrol-percre/881250/tavasz-ota-nem-volt-ilyen-gyenge-a-forint-a-dollarral-szemben-1069546",
+          "https://www.portfolio.hu/percrol-percre/881250/kicsit-korrigal-a-forint-de-meg-gyengebb-mint-tegnap-este-1069542",
+          "https://www.portfolio.hu/percrol-percre/881250/gyengulessel-varja-az-idei-utolso-hitelminositest-a-forint-1069496",
+          "https://www.portfolio.hu/arfolyam/EURUSD/EUR/USD",
+          "https://www.portfolio.hu/gazdasag/20261204/megtort-az-atok-a-magyar-boltokban-881236",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/Fed",
+          "https://www.portfolio.hu/cimke/kamatemelés",
+          "https://www.portfolio.hu/cimke/fitch",
+          "https://www.portfolio.hu/cimke/forintgyengülés",
+          "https://www.portfolio.hu/cimke/dollárindex",
+          "https://www.portfolio.hu/cimke/michigani fogyasztói bizalmi index",
+          "https://www.portfolio.hu/cimke/EUR|HUF",
+          "https://www.portfolio.hu/cimke/USD|HUF",
+          "https://www.portfolio.hu/cimke/EUR|USD",
+          "https://www.portfolio.hu/cimke/dollár",
+          "https://www.portfolio.hu/gazdasag/20261204/baka-andras-az-elozo-rendszer-nem-jogallami-volt-881538",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261204/kiderult-amerika-legfeltettebb-titkaihoz-is-hozzaferhetett-az-nvidia-vezere-881536",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/befektetes/20261204/megszolalt-az-oriasbank-ez-a-ket-szektor-hajtja-majd-a-globalis-gazdasagot-881534",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/global/20261204/eletbe-lepett-a-veszhelyzeti-protokoll-az-europai-oriascegnel-881532",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261204/olyan-tortent-a-bitcoinnal-amire-mar-ket-eve-nem-volt-pelda-881528",
+          "https://www.portfolio.hu/global/20261204/kozolte-a-centcom-csapast-mertek-egy-aknatelepito-dronra-881526",
+          "https://www.portfolio.hu/global/20261204/kegyetlen-pofont-kapott-a-vilag-egyik-legmereszebb-meggazdagodasi-alma-881476",
+          "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-881524",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://www.portfolio.hu/gazdasag/20261204/tisza-kormany-uj-lakossagi-megtakaritas-erkezhet-levalhatunk-az-orosz-gazrol-881220",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b9ec631275b911abbded1d40ba07ed3fabebf4209acabfc2e49ced2282961c07",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök szemléletváltásra és kamatcsökkentésre szólította fel a Federal Reserve-t (Fed). A Világgazdasági Fórum (WEF) megszavazta, hogy Christine Lagarde-nak, az Európai Központi Bank (EKB) elnökének ajánlja fel a szervezet elnöki tisztségét. A forint árfolyama a délutáni kilengések után estére stabilizálódott, mivel az euróval szembeni 369-es jegyzés és a 341 forintos dollárárfolyam egyaránt a váratlanul gyenge novemberi amerikai munkaerőpiaci jelentés hatására alakult ki. Az OECD legfrissebb előrejelzése szerint a választások előtti kiadások miatt idén a GDP 7,5 százalékára ugrik a magyar költségvetési hiány, a maastrichti módszertan szerinti államadósság-ráta pedig 2028 végére 80,3 százalékra nőhet."
+          },
+          "tolkien": {
+            "title": "A zöld arcú pénz és a jegybankok trónja",
+            "body": "Így szólítá meg Donald Trump, az Újvilág ura a Federal Reserve titkos tanácsát, követelvén tőlük a kamatok szelídítését és a gondolkodás megváltoztatását. Eközben a Világgazdasági Fórum hatalmas serege úgy határozott, hogy Christine Lagarde-nak, az EKB úrnőjének ajánlja fel birodalma trónját. A forint árfolyama viharos délután után nyugodott meg a 369-es eurónál és a 341-es dollárnál, miután a messzi északról érkező, gyenge amerikai munkaerőpiaci hír megrázta a tengereket. Az OECD krónikája szerint a magyar föld birodalmának hiánya a GDP 7,5 százalékára hág fel, az állam adósságterhe pedig idővel a nyolcvan százalékot is eléri."
+          },
+          "reito": {
+            "title": "Kamatgyilkosok és a lusta dollár esete",
+            "body": "Donald Trump finoman beintett a Fednek, hogy ideje lenne lejjebb tekerni a kamatcsapot és új alapokra helyezni a dolgokat. A WEF közben kitalálta, hogy Christine Lagarde-ot, az EKB főnökét nevezné ki a saját élére, ha a jegybanki etikusok is rábólintanak a bulira. A forint a nap végére csodás módon abbahagyta a vadászatot, így az euró 369, a dollár pedig 341 forintnál állapodott meg, miután egy váratlanul pocsék amerikai munkaerőpiaci adat padlóra küldte a zöldhasút. Az OECD friss papiroserdője szerint a választási szórás miatt a magyar hiány idén a GDP 7,5 százalékáig szárnyal, az adóssághegy pedig 2028-ra egészen 80,3 százalékig kúszik fel."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2512,7 +2774,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2607,7 +2874,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2941,7 +3213,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -2982,7 +3259,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -3399,7 +3681,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -4560,11 +4847,67 @@
         "nba"
       ],
       "image": "",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Nincs több hibalehetőség: kezdődnek az NBA-kupa negyeddöntői",
+        "url": "https://nbanews.hu/nba-kupa-negyeddontok-philadelphia-atlanta-dallas-san-antonio/",
+        "published": "Fri, 04 Dec 2026 20:12:21 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/team/philadelphia-76ers-37u1ow755/",
+          "https://nbanews.hu/basketball/team/atlanta-hawks-37xp9prmi/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://t.co/h5XfwR6eVS",
+          "https://x.com/sixers/status/2128942700779180411",
+          "https://nbanews.hu/joel-embiid-visszateres-philadelphia-brooklyn/",
+          "https://x.com/sixers",
+          "https://x.com/StateFarmArena",
+          "https://x.com/NBAonPrime",
+          "https://x.com/929TheGame",
+          "https://x.com/HarrahsCherokee",
+          "https://t.co/u1pBsCPwNO",
+          "https://t.co/QZui9LBrFa",
+          "https://x.com/ATLHawks/status/2128867184164164073",
+          "https://nbanews.hu/basketball/player/cj-mccollum-lcyx8eu9nk/",
+          "https://nbanews.hu/meccsek/",
+          "https://nbanews.hu/basketball/player/wembanyama-victor-q3pujva680/",
+          "https://nbanews.hu/basketball/player/cooper-flagg-1dvyuu8maau/",
+          "https://t.co/m6HKTbgnOw",
+          "https://x.com/hashtag/MFFL",
+          "https://t.co/0TkrAQR4QG",
+          "https://x.com/dallasmavs/status/2128912631801205050",
+          "https://nbanews.hu/basketball/player/irving-kyrie-lcwckhdxbw/",
+          "https://x.com/SelfCreditApp",
+          "https://x.com/hashtag/PorVida",
+          "https://t.co/wG7ukEFqHM",
+          "https://x.com/spurs/status/2128897106480120234",
+          "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule",
+          "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_12_30PM.pdf",
+          "https://nbanews.hu/szerzo/takacs-marcell/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "8022853f452e668ef126b06907cedda3107323d83a4442127716363e81c64a6d",
+        "variants": {
+          "original": {
+            "body": "Magyar idő szerint szombat hajnalban megkezdődik az NBA-kupa egyenes kieséses szakasza, amelyben a Philadelphia 76ers az Atlanta Hawks ellen, míg a Dallas Mavericks a San Antonio Spursszal mérkőzik meg. A negyeddöntőktől kezdve egyetlen mérkőzés határozza meg a továbbjutást, hibának nincsen helye. Az Atlanta Hawksnál CJ McCollum vádlisérülés miatt nem léphet pályára, míg a Philadelphiánál James és Embiid bevethető, de Jaylen Brown hiányzik. A Dallasnál Dereck Lively II lábműtét miatt nem játszhat, míg Cooper Flagg, Kyrie Irving és Victor Wembanyama egyaránt játékra kész állapotban van."
+          },
+          "tolkien": {
+            "title": "A Kupa kései órája: vérre menő csaták viharában a hősök",
+            "body": "Magyar idő szerint szombat hajnalban megkezdődik az NBA-kupa egyenes kieséses szakasza, hol a Philadelphia 76ers és az Atlanta Hawks csap össze a dicsőségért, míg a Dallas Mavericks és a San Antonio Spurs küzd a továbbjutásért. A tévedések ideje véget ért, egyetlen kardcsapás vagy hiba nyomán elbukhat a trónra vágyó sereg. Az atlantai seregtestből CJ McCollum hiányzik sérülés miatt, míg a Philadelphia táborában James és Embiid fegyvert ragadhat, ám Jaylen Brown otthon marad. A Dallas védelmét gyengíti Dereck Lively II hiánya, ám Cooper Flagg, Kyrie Irving és Victor Wembanyama harcra kész, hogy eldöntse a csata sorsát."
+          },
+          "reito": {
+            "title": "Kupadöntők: nincs kegyelem, csak verejték és parketta",
+            "body": "Magyar idő szerint szombat hajnalban elindul az NBA-kupa egyenes kieséses szakasza, ahol a Philadelphia 76ers az Atlanta Hawks ellen, a Dallas Mavericks pedig a San Antonio Spursszal néz farkasszemet a parkettán. Innen nincs visszaút vagy másodlagos esély, egyetlen elrontott este és a bőröndöket is lehet pakolni. Az atlantaiaknál CJ McCollum a vádlisérülése miatt legfeljebb a kispadról osztja az észt, miközben a Sixersnél James és Embiid visszatér a tűzvonalba, bár Jaylen Brown továbbra is a lelátót kénytelen koptatni. A dallasiaknál Dereck Lively II lábműtét miatt hiányzik a rotációból, de Cooper Flagg, Kyrie Irving és Victor Wembanyama egyaránt bevetésre kész állapotban várja a kezdő sípszót."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -4584,7 +4927,86 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/u/s/a/usa-zaszlo-533085.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/u/s/a/usa-zaszlo-533085.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Börtönbe küldik Trump egykori jobbkezét, akivel aztán összebalhézott",
+        "url": "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+        "published": "Fri, 04 Dec 2026 21:25:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/u/s/a/usa-zaszlo-533085.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/hírszerzés",
+          "https://www.portfolio.hu/cimke/amerikai egyesült államok",
+          "https://www.portfolio.hu/cimke/john bolton",
+          "https://www.portfolio.hu/cimke/ügyészség",
+          "https://www.portfolio.hu/cimke/szivárogtatás",
+          "https://www.portfolio.hu/cimke/nemzetbiztonság",
+          "https://www.portfolio.hu/cimke/börtönbüntetés",
+          "https://www.portfolio.hu/cimke/nemzetbiztonsági tanácsadó",
+          "https://www.portfolio.hu/cimke/hírszerzési jelentés",
+          "https://www.portfolio.hu/gazdasag/20261204/baka-andras-az-elozo-rendszer-nem-jogallami-volt-881538",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261204/kiderult-amerika-legfeltettebb-titkaihoz-is-hozzaferhetett-az-nvidia-vezere-881536",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/befektetes/20261204/megszolalt-az-oriasbank-ez-a-ket-szektor-hajtja-majd-a-globalis-gazdasagot-881534",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/global/20261204/eletbe-lepett-a-veszhelyzeti-protokoll-az-europai-oriascegnel-881532",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261204/olyan-tortent-a-bitcoinnal-amire-mar-ket-eve-nem-volt-pelda-881528",
+          "https://www.portfolio.hu/global/20261204/kozolte-a-centcom-csapast-mertek-egy-aknatelepito-dronra-881526",
+          "https://www.portfolio.hu/global/20261204/kegyetlen-pofont-kapott-a-vilag-egyik-legmereszebb-meggazdagodasi-alma-881476",
+          "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-881524",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://www.portfolio.hu/gazdasag/20261204/tisza-kormany-uj-lakossagi-megtakaritas-erkezhet-levalhatunk-az-orosz-gazrol-881220",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "03a758573df7756f5fb5b57766e848e7b215ffa572dd3eeda0734f270da8ca61",
+        "variants": {
+          "original": {
+            "body": "Az Egyesült Államokban ötévi börtönbüntetést kértek a 78 éves Boltonra, Trump volt nemzetbiztonsági főtanácsadójára az ország nemzetbiztonságának megsértése miatt. A külföldi kapcsolatokat is érintő ügyben az ügyészek arra hivatkoztak, hogy a vádlott személyes, több mint ezeroldalas naplót vezetett, amelyben hírszerzési jelentésekről, valamint magas rangú kormánytisztviselőkkel és külföldi vezetőkkel folytatott találkozókról is beszámolt. A dokumentum részleteit ráadásul megosztotta a feleségével és a lányával is. A kiszabandó büntetés közvetlen következményeként a volt amerikai tisztségviselő szabadsága veszhet el."
+          },
+          "tolkien": {
+            "title": "A birodalmi krónikás titka és a lakatlan torony árnyéka",
+            "body": "Az Óvilág és Újvilág határán, a hatalom legbelsőbb udvarában felemelkedett, majd urával összeütközésbe került hetvennyolc esztendős Bolton fejére ötesztendős börtönbüntetés súlyos igáját követelik az ügyészek, a birodalmi nemzetbiztonság megsértésének szentségtörése miatt. A férfi titkos tekercsekre, ezer oldalnál is imbolygóbb, személyes naplóba rótta a hatalom urainak titkait, hírszerzési jeleket, valamint a korona főembereivel és idegen nemzetek fejedelmeivel váltott szavait, s e szent iratokat még feleségének és leányának is megmutatta. E bűnös megosztás következményeként a birodalmi igazságosztók kemény keze sújthat le rá, elvéve tőle a szabad ég alatt járás jogát. Ez az amerikai külügyi és titkosszolgálati ügyeket érintő ítéletpecsételés végleg megpecsételi a hatalom titkait óvó törvények szigorát."
+          },
+          "reito": {
+            "title": "Naplóbejegyzések a rács mögött: Bolton és az amerikai titkok esete",
+            "body": "Az Egyesült Államokban az ügyészek öt évre börtönbe zárnák a hetvennyolc éves Boltonst, amiért egy több mint ezeroldalas, házastársával és lányával is megosztott naplóban örökítette meg a nemzetbiztonsági főtanácsadóként végzett munkáját. A külföldi vezetőkkel és kormánytisztviselőkkel folytatott találkozókról, valamint hírszerzési jelentésekről szóló feljegyzések vezetése így most egy cellaajtó nyikorgásával fenyegeti a volt magasan rangvonalú tisztségviselőt. A büntetés gyakorlati eredményeként a korábbi főtanácsadó mindennapjai jelentősen beszűkülnek, ha a bíróság helyt ad a vádhatóság követelésének. Ez a külföldi és hazai állami vezetőket érintő amerikai jogi csörte pontot tesz egy igencsak beszédes naplóvezető pályafutásának végére."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -4596,11 +5018,85 @@
         "technology"
       ],
       "image": "https://pcdn.hu/articles/images-xl/c/h/a/chatgpt-deepseek-generativ-mesterseges-intelligencia-mesterseges-intelligencia-ai-mobilalkalmaza-870812.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Lerántották a leplet az AI-modellekről: bármikor feltörhetik őket a hackerek",
+        "url": "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+        "published": "Fri, 04 Dec 2026 21:17:00 +0100",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/c/h/a/chatgpt-deepseek-generativ-mesterseges-intelligencia-mesterseges-intelligencia-ai-mobilalkalmaza-870812.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/cimke/kiberbiztonság",
+          "https://www.portfolio.hu/cimke/it-biztonság",
+          "https://www.portfolio.hu/cimke/Reuters",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/financial times",
+          "https://www.portfolio.hu/cimke/biztonság",
+          "https://www.portfolio.hu/cimke/adatbiztonság",
+          "https://www.portfolio.hu/cimke/audit",
+          "https://www.portfolio.hu/cimke/rand",
+          "https://www.portfolio.hu/cimke/MI",
+          "https://www.portfolio.hu/gazdasag/20261204/baka-andras-az-elozo-rendszer-nem-jogallami-volt-881538",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261204/kiderult-amerika-legfeltettebb-titkaihoz-is-hozzaferhetett-az-nvidia-vezere-881536",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/befektetes/20261204/megszolalt-az-oriasbank-ez-a-ket-szektor-hajtja-majd-a-globalis-gazdasagot-881534",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/global/20261204/eletbe-lepett-a-veszhelyzeti-protokoll-az-europai-oriascegnel-881532",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261204/olyan-tortent-a-bitcoinnal-amire-mar-ket-eve-nem-volt-pelda-881528",
+          "https://www.portfolio.hu/global/20261204/kozolte-a-centcom-csapast-mertek-egy-aknatelepito-dronra-881526",
+          "https://www.portfolio.hu/global/20261204/kegyetlen-pofont-kapott-a-vilag-egyik-legmereszebb-meggazdagodasi-alma-881476",
+          "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-881524",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://www.portfolio.hu/gazdasag/20261204/tisza-kormany-uj-lakossagi-megtakaritas-erkezhet-levalhatunk-az-orosz-gazrol-881220",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0cf14018b053959d25026837a9df7da6eabee50bef1d03a4b7043b622b567626",
+        "variants": {
+          "original": {
+            "body": "A Financial Times pénteki értesülései szerint biztonsági auditok tárták fel, hogy a két vezető vállalat csúcstechnológiás mesterségesintelligencia-modelljei nincsenek megfelelően védve a külső behatolásoktól, így a hackerek bármikor feltörhetik azokat. A jelentések arra figyelmeztetnek, hogy a rendszerek komoly veszélynek vannak kitéve, és illetéktelen kezekbe kerülve akár katasztrofális következményekkel járó visszaélésekre is felhasználhatók. Az élvonalbeli MI-kutatóközpontok védelmi szintje a Rand Corporation kutatóintézet által kidolgozott, ötfokozatú skálán jelenleg csupán a 3-as kategóriát éri el, vagy még az alatt marad, ami nehezíti a technológiai ágazat legújabb fejlesztéseinek biztonságos kezelését. A Reuters hírügynökség a brit gazdasági lap értesüléseit egyelőre nem tudta független forrásból megerősíteni."
+          },
+          "tolkien": {
+            "title": "Az Ércfalak Repedése és a Rejtőző Árnyak Veszélye",
+            "body": "A Financial Times pénteki krónikái hírül adák, hogy a két vezető vállalat csúcstechnológiás mesterségesintelligencia-modelljei megsemmisítő külső behatolásoktól szenvednek, mert a hackerek fegyverei bármikor áttörhetik e rendszerek kapuit. E fegyverek és gépezetek vadonatúj fejlesztései oly törékenyek, hogy illetéktelen kezekbe kerülve katasztrofális vész zúdulhat a világra. A Rand Corporation bölcsei által kovácsolt, ötfokozatú védelmi skálán ezen élvonalbeli MI-kutatóközpontok bástyái csupán a harmadik szintet érik el, avagy mélyebbre süllyednek a porba. A Reuters hírhozói e sötét jövendöléseket még nem bírták független kútból merítve megerősíteni."
+          },
+          "reito": {
+            "title": "Ahol a hackerek kávéznak: lyukas a csúcsgépészet",
+            "body": "A Financial Times pénteki pletykái szerint a két vezető vállalat csúcstechnológiás mesterségesintelligencia-modelljei úgy védekeznek a külvilág ellen, mint egy papírból épült erőd, így a hackerek gyakorlatilag nyitott kapukat találnak. Az új technológiai fejlesztések ebben az állapotban olyan veszélyesek, hogy egy rossz mozdulattal katasztrofális következményeket zúdíthatnak a nyakunkba. A Rand Corporation ötfokozatú biztonsági mércéje szerint ezek a rettegett MI-kutatóközpontok éppen csak beszenvedik magukat a hármas szintig, vagy még ott sem járnak. A Reuters hírügynökség detektívjei egyelőre csak néznek, mert független forrásból még nem tudták igazolni a britek sztoriját."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -4674,7 +5170,65 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2c2dd6ef-18a9-4e2b-b0bb-8a587dbab23d.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2c2dd6ef-18a9-4e2b-b0bb-8a587dbab23d.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Börtönre ítélték Donald Trump volt nemzetbiztonsági tanácsadóját",
+        "url": "https://hvg.hu/vilag/20261204_donald-trump-volt-nemzetbiztonsagi-tanacsado-john-bolton-birosagi-itelet-bortonbuntetes",
+        "published": "Fri, 04 Dec 2026 20:50:24 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2c2dd6ef-18a9-4e2b-b0bb-8a587dbab23d.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/vilag/20251017_john-bolton-vad-nemzetbiztonsagi-tanacsado-donald-trump",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+          "https://hvg.hu/cegauto/20261204_bkk-mikulastroli",
+          "https://hvg.hu/360/20261204_dylan-moran-interju-stand-up",
+          "https://hvg.hu/itthon/20261204_ev-szava-kifejezese-szavazas",
+          "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+          "https://hvg.hu/itthon/20261204_magyar-peter-matolcsy-adam-kiadatas-oroszorszag",
+          "https://hvg.hu/kkv/20261204_matolcsy-adam-scope-ratings-skygreen-buildings-leminosites",
+          "https://hvg.hu/kkv/20261204_gyori-audi-eto-kc-ugyvezeto-sportigazgato-lemondas-gorbicz-anita",
+          "https://hvg.hu/360/20261204_magyar-peter-nemzeti-infrastruktura-alap-franciaorszag-livret-a-szabad-piac-alapitvany",
+          "https://pulzus.hvg.hu/egeszseg/20261204_tudorak-dohanyzas-legszennyezettseg-radon-genetika-diagnozis",
+          "https://hvg.hu/cegauto/20261204_elektromos-roller-maygar-kozlony-kormanyrendelet",
+          "https://hvg.hu/gazdasag/20261204_fradi-mvm-szponzor-logo-leragasztas-reakcio",
+          "https://hvg.hu/itthon/20261204_a-pofatlan-tarhalasnak-is-van-hatara-kiakadt-a-nyugdijasokra-dorgicse-polgarmestere",
+          "https://hvg.hu/itthon/20261204_szalay-bobrovniczky-kristof-magyar-peter-veszelyezteti-magyarorszag-biztonsagi-erdekeit",
+          "https://hvg.hu/vilag/20261204_egyesult-allamok-nidal-hasan-fort-hood-tomeggyilkos",
+          "https://hvg.hu/360/20261204_ai8-xeropan-interju-nyelvtanulas-jovoje-appok",
+          "https://hvg.hu/itthon/20261204_baka-andras-osztrak-kozmedia-orf-jogallamisag",
+          "https://hvg.hu/vilag/20261204_donald-trump-volt-nemzetbiztonsagi-tanacsado-john-bolton-birosagi-itelet-bortonbuntetes",
+          "https://hvg.hu/elet/20261204_amig-nem-tisztazza-magat-heder-barna-nem-megy-a-tv2-hoz",
+          "https://hvg.hu/itthon/20261204_economist-magyar-peter-kormanya-elemzes-lapszemle",
+          "https://hvg.hu/itthon/20261204_vezetes-kozben-telefonalt-a-gyori-buszsofor-a-mav-csoport-vizsgalatot-inditott",
+          "https://pulzus.hvg.hu/pszichologia/20261204_ezt-tegyuk-es-ne-tegyuk-ha-depresszios-egy-szerettunk-babarczy-eszter",
+          "https://hvg.hu/360/20261204_hvg-kulturalis-ajanlo-czobel-bela-giulia-caminito-heysel-85",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a95fd50211cbc6f50f14210218073327ce09abae5612f4d3e8c41d262177d5c5",
+        "variants": {
+          "original": {
+            "body": "Hat hónap szövetségi börtönben letöltendő büntetésre ítélte pénteken egy szövetségi bíróság a bizalmas iratok gondatlan kezelése miatt John Boltont, Donald Trump amerikai elnök egykori nemzetbiztonsági főtanácsadóját, miközben az Egyesült Államok külpolitikai ügyeit és korábbi kormányzati iratait érintő perben az ügyészek ötévi börtönt kértek a 78 éves vádlottra. A bírósági ítélet értelmében Boltonnak le kell töltenie a hat hónapos szabadságvesztést, mivel a vád szerint személyes naplójában megosztotta a feleségével és a lányával a Trump első elnöki ciklusa alatt, 2018 és 2019 között végzett munkáját, hírszerzési jelentéseket, valamint magas rangú kormánytisztviselőkkel és külföldi vezetőkkel folytatott találkozókat. A tavaly októberben nemzetbiztonsági információk őrzése és átadása miatt vád alá helyezett volt tisztségviselő korábban tanácsadóként, később pedig az elnök hangos kritikusaként szerepelt a washingtoni közéletben."
+          },
+          "tolkien": {
+            "title": "A Hatalom Termének árnyéka: az Északi Torony egykori őrének ítélete",
+            "body": "Hat hónap szövetségi börtön sötét vermében való rabosításra ítélt pénteken egy szövetségi bíróság a bizalmas iratok gondatlan kezelése miatt John Boltont, Donald Trump amerikai elnök egykori nemzetbiztonsági főtanácsadóját, akinek sorsáról a birodalom külügyeit és titkait őrző hatalmas perben döntöttek a bírák. A királyi ügyészek öt esztendő fogságát követeltek a 78 éves Boltonra, az Egyesült Államok nemzetbiztonságának megsértésére hivatkozva, mert a férfi titkos tekercseket és saját naplóját osztotta meg családjával. Ezen ezeroldalas iratokban – melyeket az elnök első tanácsadói évei alatt, 2018 és 2019 között rótt le – birodalmi titkokról, hírszerzés szürke jelentéseiről és idegen uralkodókkal váltott szavakról írt, mielőtt a trón korábbi szolgájából annak hangos bírálójává vált volna, és akit tavaly októberben helyeztek vád alá nemzetbiztonsági információk őrzéséért."
+          },
+          "reito": {
+            "title": "Diplomáciai napló extrákkal: fél év börtön jutott a volt főtanácsadónak",
+            "body": "Hat hónap szövetségi börtönnel díjazta pénteken egy szövetségi bíróság a bizalmas iratok gondatlan kezelését John Boltonnál, Donald Trump amerikai elnök egykori nemzetbiztonsági főtanácsadójánál, akinek ügyében a tengerentúli külügyek és az államtitok-megosztás határait szabták meg. A washingtoni ügyészek kezdetben kerek öt év rács mögötti pihenőt kértek a 78 éves Boltonra az Egyesült Államok nemzetbiztonságának megsértésére hivatkozva, mondván, hogy a volt tanácsadó a feleségével és a lányával is megosztotta az első elnöki ciklusban, 2018 és 2019 között vezetett, több mint ezeroldalas naplóját. Az irat nem csupán a mindennapi munkát részletezte, de az ügyészek szerint hírszerzési jelentéseket, valamint magas rangú kormánytisztviselőkkel és külföldi vezetőkkel folytatott találkozókat is tartalmazott, ami után a tavaly októberben vád alá helyezett, egykori elnöki bizalmasból lett hangos kritikus most elsajátíthatja a fogság alapjait."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -4687,7 +5241,67 @@
         "belfold",
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/a56304c9-c82c-4953-9d4c-55692e54dc90.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/a56304c9-c82c-4953-9d4c-55692e54dc90.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A Parlamentet őrző rendőrök fogtak el egy férfit, aki kitépte egy amerikai nő kezéből a mobilját",
+        "url": "https://hvg.hu/itthon/20261204_rendorseg-parlament-rablas-elfogas",
+        "published": "Fri, 04 Dec 2026 20:47:13 Z",
+        "categories": [
+          "parliament",
+          "belfold",
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/a56304c9-c82c-4953-9d4c-55692e54dc90.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.police.hu/hu/hirek-es-informaciok/legfrissebb-hireink/szervezeti-hirek/rablot-fogtak-az-orszaghaz-orzoi",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+          "https://hvg.hu/cegauto/20261204_bkk-mikulastroli",
+          "https://hvg.hu/360/20261204_dylan-moran-interju-stand-up",
+          "https://hvg.hu/itthon/20261204_ev-szava-kifejezese-szavazas",
+          "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+          "https://hvg.hu/itthon/20261204_magyar-peter-matolcsy-adam-kiadatas-oroszorszag",
+          "https://hvg.hu/kkv/20261204_matolcsy-adam-scope-ratings-skygreen-buildings-leminosites",
+          "https://hvg.hu/kkv/20261204_gyori-audi-eto-kc-ugyvezeto-sportigazgato-lemondas-gorbicz-anita",
+          "https://hvg.hu/360/20261204_magyar-peter-nemzeti-infrastruktura-alap-franciaorszag-livret-a-szabad-piac-alapitvany",
+          "https://pulzus.hvg.hu/egeszseg/20261204_tudorak-dohanyzas-legszennyezettseg-radon-genetika-diagnozis",
+          "https://hvg.hu/cegauto/20261204_elektromos-roller-maygar-kozlony-kormanyrendelet",
+          "https://hvg.hu/gazdasag/20261204_fradi-mvm-szponzor-logo-leragasztas-reakcio",
+          "https://hvg.hu/itthon/20261204_a-pofatlan-tarhalasnak-is-van-hatara-kiakadt-a-nyugdijasokra-dorgicse-polgarmestere",
+          "https://hvg.hu/itthon/20261204_szalay-bobrovniczky-kristof-magyar-peter-veszelyezteti-magyarorszag-biztonsagi-erdekeit",
+          "https://hvg.hu/vilag/20261204_egyesult-allamok-nidal-hasan-fort-hood-tomeggyilkos",
+          "https://hvg.hu/360/20261204_ai8-xeropan-interju-nyelvtanulas-jovoje-appok",
+          "https://hvg.hu/itthon/20261204_baka-andras-osztrak-kozmedia-orf-jogallamisag",
+          "https://hvg.hu/vilag/20261204_donald-trump-volt-nemzetbiztonsagi-tanacsado-john-bolton-birosagi-itelet-bortonbuntetes",
+          "https://hvg.hu/elet/20261204_amig-nem-tisztazza-magat-heder-barna-nem-megy-a-tv2-hoz",
+          "https://hvg.hu/itthon/20261204_economist-magyar-peter-kormanya-elemzes-lapszemle",
+          "https://hvg.hu/itthon/20261204_vezetes-kozben-telefonalt-a-gyori-buszsofor-a-mav-csoport-vizsgalatot-inditott",
+          "https://pulzus.hvg.hu/pszichologia/20261204_ezt-tegyuk-es-ne-tegyuk-ha-depresszios-egy-szerettunk-babarczy-eszter",
+          "https://hvg.hu/360/20261204_hvg-kulturalis-ajanlo-czobel-bela-giulia-caminito-heysel-85",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ef1841d18346d6a3ee5608e8064dc90a3cfd02b9a1e60886ae66d0b3531b2ef6",
+        "variants": {
+          "original": {
+            "body": "November 29-én kora reggel a Parlament épületét őrző készenléti rendőrök és az erzsébetvárosi rendőrök elfogtak és megbilincseltek egy 33 éves férfit, aki rablás bűntettének gyanúja miatt indult eljárás keretében a Kossuth téri metrómegállónál kitépte egy amerikai nő kezéből a mobilját. A legfontosabb gyakorlati következmény az volt, hogy a rendőrök a gyanúsított zseben megtalált telefont rögtön visszaadták a tulajdonosának. Mivel az esemény az Országház déli oldalának lezárt területén és a Kossuth téri metrómegállónál történt, az eset közvetlenül érintette a belföldi parlament épületének őrségét, a hazai belföldi rendfenntartókat, valamint a helyszínen érintett amerikai állampolgárt. A híradás a belföldi parlament és belföldi rendőrségi intézkedések kontextusában rögzítette a fejleményeket."
+          },
+          "tolkien": {
+            "title": "A Kossuth-bástya árnyékában megkötözött fosztogató krónikája",
+            "body": "November 29-nek hajnalában a Parlament dicső falait őrző fegyveresek gyűrűjében a Ház déli kapujának zárt övezetébe tévedt egy zavarodott lélek, kit a félelem és bűn hajszolt. A sors végzéseként e férfi keze által egy északi, amerikai asszony vesztette el kincsét, a ragyogó mobiltelefont a metró kapujában, ám a rend őrzői a lencsék éles tekintetén át lekövették útját. A harcosok hálája nem maradt el, midőn a zsebek mélyéről előkerült drágaságot visszajuttatták a meggyötört tulajdonosnak, míg a rablót rabigába hajtották a belföldi parlament és a Kossuth téri metrómegállók bástyái között. E vad téli hajnalon a belföldi rendfenntartók és a külföldi vándor sorsa örökre összefonódott e rablás bűntettének nehéz árnyékában."
+          },
+          "reito": {
+            "title": "A Parlament őreinek reggeli tornája és a zsebből előkerült okostelefon esete",
+            "body": "November 29-én kora reggel a Parlament épületét őrző éber készenléti rendőrök kaptak el egy zavartan menekülő férfit, aki az Országház déli oldalának lezárt területén kötött ki, miután kitépte egy amerikai nő mobilját a Kossuth téri metrómegállónál. A gyors intézkedésnek köszönhetően a helyszínre érkező erzsébetvárosi rendőrök megbilincselték a 33 éves támadót, a zsebéből előkerült telefont pedig azonnal visszaadták az eredeti tulajdonosának. Ezzel a belföldi parlament védői és a belföldi járőrök hatékonyan zárták le a váratlan üldözést, amely rablás bűntettének gyanúja miatt indított eljárást vont maga után a külföldi áldozat legnagyobb megkönnyebbülésére."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -4725,7 +5339,35 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/iMyAZcfqmD2PBrgtFUoL9aXRVtaqQ9n-KNsKzdE_W7A/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvMWQwYTZiYmIxYWVlMDkxMTQ5NTZiMTNiMTcxZDExODM2NjdjMzJjOWYwY2E4MzMzMTQ3ODVmNGIxZGZmYTMxZA.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/iMyAZcfqmD2PBrgtFUoL9aXRVtaqQ9n-KNsKzdE_W7A/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvMWQwYTZiYmIxYWVlMDkxMTQ5NTZiMTNiMTcxZDExODM2NjdjMzJjOWYwY2E4MzMzMTQ3ODVmNGIxZGZmYTMxZA.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Megszakadt az FTC jégkorongcsapatának jó sorozata Salzburgban, kikapott a Volán is",
+        "url": "https://nemzetisport.hu/jegkorong/2026/12/megszakadt-az-ftc-jegkorongcsapatanak-jo-sorozata-salzburgban",
+        "published": "Fri, 04 Dec 2026 20:47:19 +0000",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/iMyAZcfqmD2PBrgtFUoL9aXRVtaqQ9n-KNsKzdE_W7A/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvMWQwYTZiYmIxYWVlMDkxMTQ5NTZiMTNiMTcxZDExODM2NjdjMzJjOWYwY2E4MzMzMTQ3ODVmNGIxZGZmYTMxZA.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "8bf0711c9122c761cb68fb6871c18790e47a0239a30422f9a6dbc8d78d11f577",
+        "variants": {
+          "original": {
+            "body": "Az Osztrák Jégkorong Ligában (ICEHL) a Red Bull Salzburg 5–1-re győzte le az FTC-Telekom csapatát, míg a Hydro Fehérvár AV19 5–3-as vereséget szenvedett a Bolzano HC vendégeként a téli sportok keretében. A ferencvárosiak ezzel véget vetettek a négy mérkőzésen át tartó, 29 gólos győzelmi sorozatuknak, a székesfehérváriak pedig zsinórban negyedik vereségüket könyvelhették el. A Salzburg a meccs elejétől vezetve négygólos különbséggel tartotta otthon a pontokat, miközben a Fehérvár a mérkőzés felénél még 2–2-re állt a listavezető ellen, de végül kétgólos hátránnyal maradt alul. A további eredmények között a Graz, az EC KAC, a Linz és az Innsbruck is győzelmet aratott."
+          },
+          "tolkien": {
+            "title": "A jégmezők vihara: megtört az FTC szárnyalása",
+            "body": "A téli sportok csarnokában a Salzburg jégpáncélos csapata ragadta magához a kezdeményezést, ötgólos diadalt aratva az FTC-Telekom felett, s ezzel véget vetve a ferencvárosiak huszonkilenc találatot számláló, négy mérkőzésen át zúduló győzelmi áradatának. A szétcímerezett összecsapás után a fővárosiak hősies szépítése hiábavalónak bizonyult a hazaiak négygólos diadalával záruló csatában. Ezzel párhuzamosan a Hydro Fehérvár AV19 testvérharcot vívott a listavezető Bolzano HC ellen, ám a hgyl-csaták viharában a székesfehérváriak hajója zsinórban negyedszer süllyedt el az 5–3-as vereség hullámai között. A mérkőzés felénél még egységben villogó 2–2-es pajzsok után a hazaiak átlépték a küszöböt, kétgólos sebbel kényszerítve térdre a fehérváriakat."
+          },
+          "reito": {
+            "title": "Magyar hokicsapatok jégre lépése: Salzburg és Bolzano hidegvérrel osztott",
+            "body": "A téli sportok jeges porondján az FTC-Telekom kénytelen volt búcsút inteni négy meccsen át tartó, huszonkilenc gólos diadalmenetének, miután a Red Bull Salzburg 5–1-re elporlasztotta a ferencvárosiakat. A Salzburg már a hatodik percben megkezdte a gólgyártást, és félidőre összerakott háromgólos előnyét négygólosra hízlalva tartotta otthon a pontokat. Nem ment jobban a Hydro Fehérvár AV19 sorsa sem, amely a listavezető Bolzano HC vendégeként szaladt bele egy 5–3-as pofonba, elkönyvelve ezzel sorozatban a negyedik vereségét. Bár a székesfehérváriak a mérkőzés felénél még 2–2-es döntetlennel tartották a lépést, a hazaiak gyorsan rendezték a sorokat, és két góllal lezáratta a számlát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -4745,7 +5387,86 @@
       "categories": [
         "parliament"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/c/s/a/csanyisandor-710479.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/c/s/a/csanyisandor-710479.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Megvannak az idei Prima Primissima díjasok",
+        "url": "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+        "published": "Fri, 04 Dec 2026 22:00:00 +0100",
+        "categories": [
+          "parliament"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/c/s/a/csanyisandor-710479.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/gazdasag/20261204/tisza-kormany-uj-lakossagi-megtakaritas-erkezhet-levalhatunk-az-orosz-gazrol-881220",
+          "https://www.portfolio.hu/cimke/elismerés",
+          "https://www.portfolio.hu/cimke/csányi sándor",
+          "https://www.portfolio.hu/cimke/tudomány",
+          "https://www.portfolio.hu/cimke/díjak",
+          "https://www.portfolio.hu/cimke/díjátadó",
+          "https://www.portfolio.hu/cimke/építészet",
+          "https://www.portfolio.hu/cimke/demján sándor",
+          "https://www.portfolio.hu/cimke/művészet",
+          "https://www.portfolio.hu/cimke/kultúra",
+          "https://www.portfolio.hu/cimke/prima primissima",
+          "https://www.portfolio.hu/gazdasag/20261204/baka-andras-az-elozo-rendszer-nem-jogallami-volt-881538",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261204/kiderult-amerika-legfeltettebb-titkaihoz-is-hozzaferhetett-az-nvidia-vezere-881536",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/befektetes/20261204/megszolalt-az-oriasbank-ez-a-ket-szektor-hajtja-majd-a-globalis-gazdasagot-881534",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/global/20261204/eletbe-lepett-a-veszhelyzeti-protokoll-az-europai-oriascegnel-881532",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261204/olyan-tortent-a-bitcoinnal-amire-mar-ket-eve-nem-volt-pelda-881528",
+          "https://www.portfolio.hu/global/20261204/kozolte-a-centcom-csapast-mertek-egy-aknatelepito-dronra-881526",
+          "https://www.portfolio.hu/global/20261204/kegyetlen-pofont-kapott-a-vilag-egyik-legmereszebb-meggazdagodasi-alma-881476",
+          "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-881524",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "6eb3292d33b14fb7479833edc28ba8beaec4d993084d9152efba043bf2fd75e2",
+        "variants": {
+          "original": {
+            "body": "A huszonhárom éve alapított Prima Primissima díjat idén Bordás Péter építészmérnök, Sándor Ildikó néprajzkutató, Kovács Ágnes úszó, Szathmáry Eörs evolúcióbiológus, Takács Zsuzsa költő, D. Tóth Kriszta újságíró, Végső Miklós néptáncművész, Pinczehelyi Sándor festőművész, Orbán György zeneszerző, valamint Kováts Adél színművész nyerte el, míg a közönségdíjat Bródy János zeneszerző kapta; az eseményen részt vett Forsthoffer Ágnes, az Országgyűlés elnöke is, így a belföldi parlament házelnöke is jelen volt a gálán. A tíz fődíjas és a közönségdíj nyertese egyaránt egyenként 20 millió forintos elismerésben részesült. A gálaesten huszonkét éve alapított elismeréseként húsz Primát is díjaztak kisplasztikával, a pénteki díjátadót pedig a televíziós közvetítést követően egy órával a YouTube-on is közzétették."
+          },
+          "tolkien": {
+            "title": "A szellem aranyló csarnokai és a méltó babérkoszorúk",
+            "body": "A huszonhárom éve acélszilárdságú törvényekkel emelt Prima Primissima díjak trónusára idén Bordás Péter építészmérnök, Sándor Ildikó néprajzkutató, Kovács Ágnes úszó, Szathmáry Eörs evolúcióbiológus, Takács Zsuzsa költő, D. Tóth Kriszta újságíró, Végső Miklós néptáncművész, Pinczehelyi Sándor festőművész, Orbán György zeneszerző és Kováts Adél színművész léphetett fel, a közönség diadadalmát pedig Bródy János zeneszerző aratta le; az ünnepi tanácskozáson és a belföldi parlament legfőbb méltóságaként Forsthoffer Ágnes, az Országgyűlés elnöke is jelen volt. A kiválóság ezen fáklyavivői egyenként húszmillió arannyal felérő ezüstpénzt és dicsőséget nyertek. A gála örök tüzét a YouTube lángoszlopain keresztül a távoli népek is láthatták, míg a húsz Primát érő kisplasztika a meg nem alkuvó szellem méltó pajzseként szolgál."
+          },
+          "reito": {
+            "title": "Húszmillió ok a mosolyra, avagy amikor a szellem emberei bankot robbantanak",
+            "body": "A huszonhárom éve sebtébben összetákolt Prima Primissima gálán idén Bordás Péter építészmérnök, Sándor Ildikó néprajzkutató, Kovács Ágnes úszó, Szathmáry Eörs evolúcióbiológus, Takács Zsuzsa költő, D. Tóth Kriszta újságíró, Végső Miklós néptáncművész, Pinczehelyi Sándor festőművész, Orbán György zeneszerző és Kováts Adél színművész vitte el a balhét, a közönségdíj zsíros falatját pedig Bródy János zeneszerző kapta; a rendezvényen a belföldi parlament első embereként Forsthoffer Ágnes, az Országgyűlés elnöke is tiszteletét tette. A tízes befutó és a közönségkedvenc egyaránt csinos, egyenként 20 millió forintos pakkal gazdagodott, amivel még a legszőrösszívűbb hitelező is elégedett lenne. A huszonkét éve megalapított buli után húsz Prima-kisplasztika is gazdára talált, a nagyközönség pedig alig egyórás csúszással a YouTube-on csekkolhatta a sztárok parádéját."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -4756,7 +5477,86 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-532253660-fbi-nyomozs-kiberbiztonsg-titkosszolglat-rendrsg-hrszerzs-egyes-871750.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-532253660-fbi-nyomozs-kiberbiztonsg-titkosszolglat-rendrsg-hrszerzs-egyes-871750.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Betörhettek az amerikai hírszerzés legféltettebb rendszereibe – Kínai hackerek állhatnak a támadások mögött",
+        "url": "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+        "published": "Fri, 04 Dec 2026 21:50:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-532253660-fbi-nyomozs-kiberbiztonsg-titkosszolglat-rendrsg-hrszerzs-egyes-871750.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://www.portfolio.hu/cimke/cia",
+          "https://www.portfolio.hu/cimke/kiberbiztonság",
+          "https://www.portfolio.hu/cimke/kibertámadás",
+          "https://www.portfolio.hu/cimke/Reuters",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/hackertámadás",
+          "https://www.portfolio.hu/cimke/fbi",
+          "https://www.portfolio.hu/cimke/amerikai hírszerzés",
+          "https://www.portfolio.hu/cimke/informatikai rendszer",
+          "https://www.portfolio.hu/cimke/Egyesült Államok",
+          "https://www.portfolio.hu/gazdasag/20261204/baka-andras-az-elozo-rendszer-nem-jogallami-volt-881538",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261204/kiderult-amerika-legfeltettebb-titkaihoz-is-hozzaferhetett-az-nvidia-vezere-881536",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/befektetes/20261204/megszolalt-az-oriasbank-ez-a-ket-szektor-hajtja-majd-a-globalis-gazdasagot-881534",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/global/20261204/eletbe-lepett-a-veszhelyzeti-protokoll-az-europai-oriascegnel-881532",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261204/olyan-tortent-a-bitcoinnal-amire-mar-ket-eve-nem-volt-pelda-881528",
+          "https://www.portfolio.hu/global/20261204/kozolte-a-centcom-csapast-mertek-egy-aknatelepito-dronra-881526",
+          "https://www.portfolio.hu/global/20261204/kegyetlen-pofont-kapott-a-vilag-egyik-legmereszebb-meggazdagodasi-alma-881476",
+          "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-881524",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/gazdasag/20261204/tisza-kormany-uj-lakossagi-megtakaritas-erkezhet-levalhatunk-az-orosz-gazrol-881220",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "719852adcafc34666009f6c16fd06c357bf1d493f29670c2042afce4ce00d632",
+        "variants": {
+          "original": {
+            "body": "A közelmúltban amerikai kormányzati rendszerek, köztük a nemzetbiztonsági és bűnüldöző szervek, így a Központi Hírszerző Ügynökség (CIA) és a Szövetségi Nyomozó Iroda (FBI) belső hálózatai ellen hajtottak végre kibertámadásokat, amelyek mögött valószínűleg Kínához köthető hackerek állnak. Az elkövetők egy fejlett, mesterséges intelligencián alapuló szoftvert vetettek be a behatolásokhoz, amellyel több különböző szövetségi informatikai rendszerbe is sikeresen bejutottak. A külföldi hírszerzési és biztonsági rendszereket érintő incidensek részleteit amerikai tisztviselőkre hivatkozva a The New York Times ismertette pénteki beszámolójában. A Reuters hírügynökség egyelőre nem tudta független forrásból megerősíteni a lap értesüléseit."
+          },
+          "tolkien": {
+            "title": "A Nagy Sárkány árnyéka a Birodalom titkos bástyáin",
+            "body": "Az amerikai kormányzat szigorúan őrzött belső birodalmi kapui és a nemzetbiztonság legszentebb csarnokai, nevezetesen a Központi Hírszerző Ügynökség (CIA) meg a Szövetségi Nyomozó Iroda (FBI) hálózatai ellen indultak pusztító ostromok, melyek mögött a messzi Kína titkos küldöttei, a hackerek seregei sejthetők. A magasabb világokból való, mesterséges intelligenciával ékesített áttörő szoftverek fegyverként forgatásával a támadók áttörték a szövetségi várak falait. E külföldi hatalmak viharos betöréséről a The New York Times hozott hírt amerikai méltóságok szavai nyomán, míg a Reuters krónikásai még nem lelték meg a független igazság pecsétjét e sötét rejtélyen."
+          },
+          "reito": {
+            "title": "Kínai kiber-Kung Fu a CIA és az FBI belső udvarán",
+            "body": "Az amerikai kormányzat legféltettebb bástyái, név szerint a Központi Hírszerző Ügynökség (CIA) és a Szövetségi Nyomozó Iroda (FBI) hálózatai kaptak váratlanlátogatást, miután Kínához húzó hackerek törtek be a szövetségi informatikai rendszerekbe. A betolakodók ráadásul nem holmi gittegyletet, hanem egy fejlett, mesterséges intelligencián alapuló szoftvert vetettek be a széfek feltörésére a tengerentúli hírszerzési színtéren. A botrány részleteit a The New York Times terítette ki amerikai tisztviselők fülestojásai alapján pénteken, amit a Reuters hírügynökség egyelőre még távolságtartóan méreget a sorok között."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -4767,7 +5567,87 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-678685284-penzugyminiszterium-washington-amerikai-egyesult-allamok-egyesult-allam-843588.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-678685284-penzugyminiszterium-washington-amerikai-egyesult-allamok-egyesult-allam-843588.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Néhány nappal a kulcsfontosságú döntés előtt üzent Trump az amerikai jegybankároknak",
+        "url": "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+        "published": "Fri, 04 Dec 2026 21:37:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-678685284-penzugyminiszterium-washington-amerikai-egyesult-allamok-egyesult-allam-843588.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/gazdasag/20261204/tisza-kormany-uj-lakossagi-megtakaritas-erkezhet-levalhatunk-az-orosz-gazrol-881220",
+          "https://www.portfolio.hu/gazdasag/20261120/megszolalt-donald-trump-tul-magas-az-amerikai-kamat-mert-a-fed-politizal-878120",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/kamat",
+          "https://www.portfolio.hu/cimke/jegybank",
+          "https://www.portfolio.hu/cimke/Fed",
+          "https://www.portfolio.hu/cimke/kamatemelés",
+          "https://www.portfolio.hu/cimke/amerikai jegybank",
+          "https://www.portfolio.hu/cimke/kamatdöntés",
+          "https://www.portfolio.hu/cimke/kamatcsökkentés",
+          "https://www.portfolio.hu/cimke/amerikai elnök",
+          "https://www.portfolio.hu/cimke/kamatpolitika",
+          "https://www.portfolio.hu/gazdasag/20261204/baka-andras-az-elozo-rendszer-nem-jogallami-volt-881538",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261204/kiderult-amerika-legfeltettebb-titkaihoz-is-hozzaferhetett-az-nvidia-vezere-881536",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/befektetes/20261204/megszolalt-az-oriasbank-ez-a-ket-szektor-hajtja-majd-a-globalis-gazdasagot-881534",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/global/20261204/eletbe-lepett-a-veszhelyzeti-protokoll-az-europai-oriascegnel-881532",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261204/olyan-tortent-a-bitcoinnal-amire-mar-ket-eve-nem-volt-pelda-881528",
+          "https://www.portfolio.hu/global/20261204/kozolte-a-centcom-csapast-mertek-egy-aknatelepito-dronra-881526",
+          "https://www.portfolio.hu/global/20261204/kegyetlen-pofont-kapott-a-vilag-egyik-legmereszebb-meggazdagodasi-alma-881476",
+          "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-881524",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "675fa75370b64fedb7458ac2c2083303c01e9b050f6003fd635f786dc455f41d",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök pénteki nyilatkozatában arról beszélt, hogy az amerikai jegybanknak (Fed) alapvetően meg kell változtatnia a gondolkodásmódját, és mérsékelnie kell az irányadó kamatot. A külföldi gazdasági hírek közé tartozó esemény közvetlenül azelőtt történt, hogy a Fed jövő kedden megkezdené idei utolsó, kétnapos ülését. A várakozások szerint a jegybank 25 bázispontos kamatemelést hajt végre, miközben az elmúlt hetekben egyes döntéshozók akár 50 bázispontos emelés lehetőségét is felvetették. Ez a fejlemény azért is fontos, mert Trump korábban már többször utalt arra, hogy a kamatok csökkentésére lenne szükség a növekedés helyett emelés helyett."
+          },
+          "tolkien": {
+            "title": "A Nagy Tanács küszöbén: Trónus és kamat vihara",
+            "body": "A messzi tengeren túli birodalom ura, Trump a pénteki nap homályában szigorú üzenetet küldött a Fed pénzverő mestereinek és bölcseinek, megkövetelve, hogy alapvetően változtassák meg gondolkodásmódjukat és mérsékeljék az irányadó kamatot. E fenséges intés éppen a külföldi birodalmak sorsát megpecsételő tanácskozás kapujában hangzott el, miközben a jegybankárok jövő kedden kezdődő, kétnapos gyűlésükre gyűlnek össze. A suttogások szerint a mesterek huszonöt bázispontos sarokemelésre készülnek, holott néhányan már ötven bázispontos viharért kiáltottak a Végzet Hegyén túl. Az uralkodó régen is azt hirdette, hogy a sarjak és terhek növelése helyett a kamatok csökkentése illő a népnek, így most minden szem a közelgő döntés napjára szegeződik."
+          },
+          "reito": {
+            "title": "A kamatemelés órája: Amikor az elnök beleszól a jegybanki ritmusba",
+            "body": "Trump pénteken elegáns mozdulattal rázta meg a külföldi pénzügyi porondot, amikor kijelentette: a Fednek alapvetően át kellene hangolnia a lemezét, és sürgősen lefelé kellene kerekítenie az irányadó kamatot. Nem kis időzítéssel tette ezt, hiszen a jegybankárok már csomagolnak is a jövő kedden induló, kétnapos évzáró szeánszukra. A pletykák szerint huszonöt bázispontos drágulás jön, de akadtak fenegyerekek az elmúlt hetekben, akik ötven bázispontos ugrást vizionáltak a mélyből. Mivel az elnök korábban is fixen arra szavazott, hogy a pénz ne dráguljon, hanem olcsóbb legyen, a mostani üzenet pontosan a tüzelőre dobott utolsó szikra a nagy döntés előtt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -4778,7 +5658,87 @@
       "categories": [
         "technology"
       ],
-      "image": "https://pcdn.hu/articles/images-md/c/h/i/chipgyartas-gyartas-mesterseges-intelligencia-nvidia-technologia-tsmc-708989.jpg"
+      "image": "https://pcdn.hu/articles/images-md/c/h/i/chipgyartas-gyartas-mesterseges-intelligencia-nvidia-technologia-tsmc-708989.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Százmilliárd dolláros bejelentést tett a világ legfontosabb chipgyártója",
+        "url": "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+        "published": "Fri, 04 Dec 2026 21:28:00 +0100",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://pcdn.hu/articles/images-md/c/h/i/chipgyartas-gyartas-mesterseges-intelligencia-nvidia-technologia-tsmc-708989.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/uzlet/20261204/lerantottak-a-leplet-az-ai-modellekrol-barmikor-feltorhetik-oket-a-hackerek-881540",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/Apple",
+          "https://www.portfolio.hu/cimke/amd",
+          "https://www.portfolio.hu/cimke/amerikai egyesült államok",
+          "https://www.portfolio.hu/cimke/nvidia",
+          "https://www.portfolio.hu/cimke/intel",
+          "https://www.portfolio.hu/cimke/arizona",
+          "https://www.portfolio.hu/cimke/chipgyártás",
+          "https://www.portfolio.hu/cimke/tsmc",
+          "https://www.portfolio.hu/cimke/félvezetőipar",
+          "https://www.portfolio.hu/gazdasag/20261204/baka-andras-az-elozo-rendszer-nem-jogallami-volt-881538",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261204/kiderult-amerika-legfeltettebb-titkaihoz-is-hozzaferhetett-az-nvidia-vezere-881536",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/befektetes/20261204/megszolalt-az-oriasbank-ez-a-ket-szektor-hajtja-majd-a-globalis-gazdasagot-881534",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/global/20261204/eletbe-lepett-a-veszhelyzeti-protokoll-az-europai-oriascegnel-881532",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/befektetes/20261204/olyan-tortent-a-bitcoinnal-amire-mar-ket-eve-nem-volt-pelda-881528",
+          "https://www.portfolio.hu/global/20261204/kozolte-a-centcom-csapast-mertek-egy-aknatelepito-dronra-881526",
+          "https://www.portfolio.hu/global/20261204/kegyetlen-pofont-kapott-a-vilag-egyik-legmereszebb-meggazdagodasi-alma-881476",
+          "https://www.portfolio.hu/gazdasag/20261204/megjott-a-dontes-teljesen-uj-kresz-tablat-vezetnek-be-magyarorszagon-881524",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/premium/20261203/az-arresstop-veget-er-a-sporolas-folytatodik-880136",
+          "https://www.portfolio.hu/premium/20261203/25-ev-hatekonysag-atadtak-a-jubileumi-effie-awards-hungary-dijait-880164",
+          "https://www.portfolio.hu/premium/20261203/hozzank-is-megerkeztek-a-xiaomi-hatlapi-kijelzos-telefonjai-880172",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/deviza/20261204/megrancigaltak-a-forintot-is-az-amerikai-adat-hirere-881250",
+          "https://www.portfolio.hu/gazdasag/20261204/nehany-nappal-a-kulcsfontossagu-dontes-elott-uzent-trump-az-amerikai-jegybankaroknak-881546",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/global/20261204/bortonbe-kuldik-trump-egykori-jobbkezet-akivel-aztan-osszebalhezott-881544",
+          "https://www.portfolio.hu/gazdasag/20261204/tisza-kormany-uj-lakossagi-megtakaritas-erkezhet-levalhatunk-az-orosz-gazrol-881220",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261127/meglepte-a-kormany-hatalmas-osszeget-vonnak-el-a-nobel-dijas-magyar-tudos-kutatokozpontjatol-879814",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "46e2541a767dd67b5ed8e022400d33ee157b8363b197555bbdee79d4d1f84154",
+        "variants": {
+          "original": {
+            "body": "További 100 milliárd dolláros beruházást jelentett be a TSMC a Phoenixben épülő ötödik gyárának pénteki alapkőletételén, amellyel a hat év alatt összességében 265 milliárd dollárra nőtt a projekt értéke. Az arizonai komplexumban – amely legalább két új, fejlett tokozást végző létesítménnyel is kiegészül – a mesterséges intelligenciához szükséges legfejlettebb amerikai chipeket gyártják, és az Apple 2026-ban már több mint 100 millió csúcstechnológiás chipet állít elő itt a készülékeihez. A beruházás az amerikai kormányzat támogatásával közvetlenül 18 ezer, közvetve pedig 20 ezer munkahelyet teremt, míg a globális piaci versenytárs Intel arizonai üzemeihez eddig még nem jelentett be külső megrendelőt. A technológiai szektor fejleményeihez kapcsolódóan C."
+          },
+          "tolkien": {
+            "title": "A szilícium birodalmának ezüstkövei és a százmilliárdos kincsek városa",
+            "body": "A félvezetők ura, a TSMC a Phoenix homokján emelkedő ötödik bástya alapkőletételén újabb százmilliárd dolláros kinccsel gyarapította birodalmát, hat év alatt 265 milliárdra duzzasztva a fémbe öntött jövő hatalmas ágyát. E szentélyben, hol az Apple már a 2026-os esztendőben több mint százmillió csúcstechnológiás követ alkothat a világ készülékeihez, a mesterséges intelligencia tüze éri el az amerikai földet. C. C."
+          },
+          "reito": {
+            "title": "Százmilliárdos csekk a sivatagban: amikor a szilícium átlépi az óceánt",
+            "body": "A TSMC a phoenixi ötödik gyár alapkőletételén lazán hozzácsapott még 100 milliárd dollárt a bulihoz, így a hat év alatt elköltött összeg már a 265 milliárdot karistolja. A sivatagi szupergyárban mostantól a mesterséges intelligencia legfinomabb falatjait sütik, sőt az Apple már 2026-ban több mint 100 millió chipet ránt ki a sorról a kütyüihez. C. C."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -4798,7 +5758,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/K0bz6EyTsYWpiuTSswqGMNxtvK-1l5CDNy2jZasX4pc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS82YWIzMjdkNjcyMjAxMWU0NDBiMGQ5MmRjYjg2ZjYyODNiNmMzZjY0MGNjMDE4MGQ5NmQ5MWFmNWM0ZGQ5OTQ4.jpg"
+      "image": "https://cdn.origo.hu/2026/12/K0bz6EyTsYWpiuTSswqGMNxtvK-1l5CDNy2jZasX4pc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS82YWIzMjdkNjcyMjAxMWU0NDBiMGQ5MmRjYjg2ZjYyODNiNmMzZjY0MGNjMDE4MGQ5NmQ5MWFmNWM0ZGQ5OTQ4.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "\"Kilépési stop nincs. STOP.\" - frappánsan reagált a Fidesz a Magyar Hangnak",
+        "url": "https://www.origo.hu/belpol/2026/12/kilepesi-stop-fidesz",
+        "published": "Fri, 04 Dec 2026 21:07:30 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/K0bz6EyTsYWpiuTSswqGMNxtvK-1l5CDNy2jZasX4pc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS82YWIzMjdkNjcyMjAxMWU0NDBiMGQ5MmRjYjg2ZjYyODNiNmMzZjY0MGNjMDE4MGQ5NmQ5MWFmNWM0ZGQ5OTQ4.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/orban-viktor-6"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b4a32fef67e4daa1bd5d31fb60150b2f7ed610fb8991c2a91a861d773cd873e9",
+        "variants": {
+          "original": {
+            "body": "Orbán Viktor pártelnök kilépési stopot hirdetett meg a Fideszben a távozni készülő politikusok számára, miután több fideszes képviselő legkésőbb 2027 elején a mandátumáról való lemondást jelezte. A belföldi politikai helyzetet érintő intézkedés gyakorlati következménye, hogy a Seszták-ügy miatt a pártelnök kérésére egy darabig senki sem lép ki vagy mond le, így a távozni szándékozóknak a tisztázásig maradniuk kell. A Magyar Hang értesüléseire és a fideszes forrásra Magyar Péter is reagált, mire a Fidesz hivatalos posztban válaszolt, kijelentve, hogy kilépési stop nincs, a tagság önkéntes, és a Tisza taglétszámáról Magyar Péternek kell válaszolnia a „29. záárójel” mellett."
+          },
+          "tolkien": {
+            "title": "A Tanács Tilalma és a Fidesz Bástmájának Megtartatása",
+            "body": "Orbán Viktor, a belföldi szövetség ura szigorú parancsot adott ki a Fideszben a távozni vágyók számára, mi többek benyújtották a mandátumuk elhagyásának szándékát legkésőbb 2027 elejére. E gyűlésen dőlt el, hogy a Seszták-ügy vihara miatt egy darabig senki sem léphet ki és senki sem mondhat le, így a fegyvereseknek és szolgálóknak a várban kell maradniuk a vezér intésére. A Magyar Hang krónikája szerint a fejedelem maga csitította a háborgókat, kérve őket a maradásra, míg Magyar Péter gúnyos szavakkal illette a láncra vertnek hitt sereget. A birodalom urai végül üzenetben hirdették meg, hogy a kapuk nyitva állnak a távozásra és a tagság önkéntes fegyver, míg a Tisza seregének létszámáról a kihívónak kell számot adnia a 29-es pecsét alatt."
+          },
+          "reito": {
+            "title": "A mandátummentő akció: Nincs kilépés, csak a 29-es zárójel",
+            "body": "Orbán Viktor pártelnök hirtelen megálljt parancsolt a Fideszben a távozni készülőknek, miután több fideszes képviselő bejelentette, hogy legkésőbb 2027 elején leköszön a mandátumáról. A belföldi fronton ez a gyakorlatban azt jelenti, hogy a Seszták-ügy zűrzavarában a pártelnök személyes győzködésére egy darabig senki sem léphet ki, vagyis a pakolásból átmeneti szigorú maradás lett. Magyar Péter a Magyar Hang cikkére azonnal lecsapott egy kaján poszttal a politikai foglyokról, mire a Fidesz egy „Kilépési stop nincs. STOP.” üzenettel vágott vissza, hozzátéve, hogy a tagság önkéntes, a Tisza dolgairól pedig a felvetőnek kell számot adnia a 29-es számú zárójel kíséretében."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
