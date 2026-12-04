@@ -40,7 +40,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sarkany.zalan.belgrade.2024.2.jpg/960px-Sarkany.zalan.belgrade.2024.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Sarkany.zalan.belgrade.2024.2.jpg",
+        "author": "Tánczos Anikó",
+        "credit": "Own work",
+        "title": "Sarkany.zalan.belgrade.2024.2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "8a99ed537e46d553"
+      }
     },
     {
       "source": "Telex",
@@ -267,7 +278,12 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukrajna-percrol-percre-pentek-875206.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukrajna-percrol-percre-pentek-875206.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -296,7 +312,12 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/z/e/m/zemanyagr-benzinr-tankols-zemanyag-benzin-drguls-remelkeds-inflci-autzs-p-875128.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/z/e/m/zemanyagr-benzinr-tankols-zemanyag-benzin-drguls-remelkeds-inflci-autzs-p-875128.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -361,7 +382,12 @@
       "categories": [
         "environment"
       ],
-      "image": "https://cdn.origo.hu/2026/12/RTX-4tKBc0ZwNetyqkKg4kK13-uyQdsy52LKop-O37Q/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9jNTAyNTIxN2YwNDEzMjMxZTcwNWJkMGVlZjA0OGJkODg3NTFjZTBiMDU4NWJkOTQ4MmYyMGEwODk1MGZiY2U0.jpg"
+      "image": "https://cdn.origo.hu/2026/12/RTX-4tKBc0ZwNetyqkKg4kK13-uyQdsy52LKop-O37Q/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy9jNTAyNTIxN2YwNDEzMjMxZTcwNWJkMGVlZjA0OGJkODg3NTFjZTBiMDU4NWJkOTQ4MmYyMGEwODk1MGZiY2U0.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
