@@ -322,3 +322,63 @@ A rovattábla a következő kiadáshoz alkalmas, a délutáni szám cikkidőhat�
 | Tőzsde | 0 |
 
 **Összesen 87 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
+
+## 06:00
+
+Mérési időszak 2026-12-03 17:48:20–2026-12-04 06:00. Mentés indítása 06:00:23. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/3a8dc0eeeb344cf7e1614bf1824fd4681d9aec83) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/3a8dc0eeeb344cf7e1614bf1824fd4681d9aec83/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 29 | 7 | 0 | 7 | 7 | 7 | 7 | 100,0% | 6 |
+| HVG | 20 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 9 |
+| Nemzeti Sport | 37 | 7 | 0 | 6 | 6 | 6 | 6 | 85,7% | 1 |
+| NBAnews.hu | 2 | 2 | 0 | 2 | 2 | 2 | 2 | 100,0% | 1 |
+| Fűzővel kifelé! | 3 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| 444.hu | 14 | 4 | 0 | 4 | 4 | 4 | 4 | 100,0% | 2 |
+| Portfolio.hu | 40 | 29 | 1 | 29 | 29 | 29 | 29 | 100,0% | 6 |
+| Origo.hu | 43 | 4 | 0 | 4 | 4 | 4 | 4 | 100,0% | 5 |
+| Összesen | 188 | 59 | 1 | 58 | 58 | 58 | 58 | 98,3% | 30 |
+
+A december 3-án 16:00-ra tervezett délutáni kiadás 17:48:20-kor jelent meg. A méréshez használt kiadási rekordokat december 4-én 05:56:35-kor tették közzé. [Első közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47154801287/job/144426118657) · [A méréshez használt nyilvános verzió](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47270116697/job/144830580555)
+
+A főtábla a nyolc megadott forrást összesíti. A többi figyelt forrásból 1 további cikk illett rovatba a mérési időszakban. Az éles oszlop az adott szám saját cikkrekordjait és az azokhoz tartozó kapcsolódó cikkeket vizsgálja. A stílusellenőrzés a mérési határig mentett kiadási rekordokra vonatkozik. Az éles szám kétórás leiratpótlási időablaka 2026-12-03 19:46:12-kor lezárult. Az oszlop a fennmaradt hiányokat mutatja. Az archívumra mutató hivatkozások a korábbi kiadásokhoz tartoznak. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 rovatba sorolható jelöltnél.
+
+### A következő kiadás adatállapota
+
+A következő hivatalos kiadás tervezett ideje **2026-12-04 05:00**. A kiadás a mérési határig nem jelent meg a kiadási adatokban. A következő rendes időpont **2026-12-04 16:00**. Az előzetes számok az esedékes, elmaradt kiadás cikkidőhatárát követik. A rovat-, kép- és leiratszámok az ütemezett időponthoz tartozó RSS-mentésből származnak. A begyűjtött cikkek száma a mérési határig elérhető frissebb mentésből készült. [Kiadási RSS-mentés](https://github.com/ngynrbrt-prog/nanonews/commit/e976ab6725240198aaef9e1b3968a6a4963c01ae) A mentés előzetes állapota **60 rovatba illő cikk**, közülük **59** mindhárom stílussal és **1** Commons-képpel. A későbbi gyűjtések a következő időablakhoz adhatnak cikkeket. Az utolsó RSS-gyűjtés **2026-12-04 05:55:16**, az RSS-forráscommit ideje **2026-12-04 05:55:48**, a gyűjtés kora **4 perc 43 másodperc**. A képoszlop a mentett Commons-találatokat számolja.
+
+### Rovatok a következő kiadáshoz
+
+A rovattábla a reggeli számhoz tartozó 05:00-s mentésből rögzített, a délutáni szám cikkidőhatára után megjelent alkalmas cikkeket összesíti.
+
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 1 |
+| Bayern München | 1 |
+| Manchester United | 2 |
+| Como | 0 |
+| Premier League | 1 |
+| Bajnokok ligája | 1 |
+| F1 | 0 |
+| NBA | 2 |
+| NFL | 3 |
+| Seattle Seahawks | 0 |
+| Kerékpár | 1 |
+| Darts | 1 |
+| Sportgazdaság | 1 |
+| Téli sportok | 1 |
+| Környezetvédelem | 2 |
+| Filmek | 2 |
+| Ingatlan | 0 |
+| Technológia / Fejlesztések | 4 |
+| Tenisz | 0 |
+| Belföldi parlament | 18 |
+| Belföld | 47 |
+| Külföld | 26 |
+| Belföldi tőzsde | 2 |
+| Külföldi tőzsde | 2 |
+| Tőzsde | 0 |
+
+**Összesen 87 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
