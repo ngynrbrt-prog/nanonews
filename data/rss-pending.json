@@ -252,7 +252,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "47ac94146dfcca59"
+      }
     },
     {
       "source": "HVG",
@@ -321,7 +326,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg/960px-Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Magyar_P%C3%A9ter_2024._%C3%A1prilis-%C3%A1n.jpg",
+        "author": "B. Molnár Béla",
+        "credit": "www.facebook.com/b.molnar.bela/photos",
+        "title": "Magyar Péter 2024. április-án.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "3cb0933786a16d29"
+      }
     },
     {
       "source": "HVG",
@@ -531,7 +547,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -560,7 +581,74 @@
       "categories": [
         "technology"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bf6eaaa2-7703-40af-acbd-06bf6115f55a.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bf6eaaa2-7703-40af-acbd-06bf6115f55a.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "AI-t használna a karácsonyi vásárláshoz? Csak ne legyen belőle baj",
+        "url": "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+        "published": "Sat, 05 Dec 2026 07:03:00 Z",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bf6eaaa2-7703-40af-acbd-06bf6115f55a.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/tudomany/20261204_igenyes-jo-tartok-telefontok",
+          "https://hvg.hu/cegauto/20261204_bkk-mikulastroli",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/tudomany/20260912_mastercard-online-kereskedelem-ai-ugynokok-elorejelzes",
+          "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations",
+          "https://www.facebook.com/hvg.tech",
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/tudomany/20261204_iran-raketa-tamadas-adatkozpont-egyesult-allamok",
+          "https://hvg.hu/360/20261204_ai8-xeropan-interju-nyelvtanulas-jovoje-appok",
+          "https://hvg.hu/gazdasag/20261204_ai-kirugas-felvetel-munkaeropiac-allaskereses-oecd-felmeres-bankmonitor",
+          "https://hvg.hu/tudomany/20261204_nsa-keres-openai-anthropic-titkositas-kriptografia-feltores-keres-ne",
+          "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/360/20261205_varkapitanysag-vitezy-david-fegyverneky-sandor-budavari-palotanegyed-epitkezesei",
+          "https://hvg.hu/360/20261204_dylan-moran-interju-stand-up",
+          "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+          "https://hvg.hu/kkv/20261204_gyori-audi-eto-kc-ugyvezeto-sportigazgato-lemondas-gorbicz-anita",
+          "https://hvg.hu/itthon/20261204_ev-szava-kifejezese-szavazas",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/gazdasag/20261204_fitch-2026-december-minosites",
+          "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet",
+          "https://hvg.hu/gazdasag/20261204_fradi-mvm-szponzor-logo-leragasztas-reakcio",
+          "https://hvg.hu/itthon/20261204_a-pofatlan-tarhalasnak-is-van-hatara-kiakadt-a-nyugdijasokra-dorgicse-polgarmestere",
+          "https://hvg.hu/vilag/20261205_lezuhant-f-16-hormuzi-szoros",
+          "https://hvg.hu/cimke/kozlekedes",
+          "https://hvg.hu/cegauto/20261204_elektromos-roller-maygar-kozlony-kormanyrendelet",
+          "https://pulzus.hvg.hu/egeszseg/20261205_led-vilagitas-fenyelnyelo-uvegek-atp-feny",
+          "https://pulzus.hvg.hu/egeszseg/20261204_tudorak-dohanyzas-legszennyezettseg-radon-genetika-diagnozis",
+          "https://hvg.hu/cimke/mesterseges-intelligencia",
+          "https://hvg.hu/360/20261204_magyar-peter-nemzeti-infrastruktura-alap-franciaorszag-livret-a-szabad-piac-alapitvany",
+          "https://hvg.hu/cimke/autoteszt",
+          "https://hvg.hu/cegauto/20261205_mennyei-szentsegtores-alpesi-csapatas-osszkerekes-bmw-m2-m-xdrive-teszt-velemeny",
+          "https://hvg.hu/cimke/media",
+          "https://hvg.hu/elet/20261204_amig-nem-tisztazza-magat-heder-barna-nem-megy-a-tv2-hoz",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f26926c71104b6af69590561610db69a6dbbb8b661aba60d9ed879d7fc7f7a46",
+        "variants": {
+          "original": {
+            "body": "A Podqi szellemitulajdon-védelmi cég által a ChatGPT, a Gemini és a Perplexity modelleken elvégzett vizsgálat során kiderült, hogy mindhárom mesterségesintelligencia-eszköz javasolt kockázatos, hamis vagy nem működő webhelyeket a vásárlást érintő kérdésekre adott válaszokban. A gyakorlati következmény az, hogy a felhasználóknak érdemes óvatosnak lenniük és ellenőrizniük a chatbotok által adott válaszok hitelességét a fizetési adatok megadása előtt, mivel a hibás ajánlások között valódi kiskereskedőket utánzó oldalak is szerepeltek. A technológiai fejlesztések terén végzett, két tesztelési időszakra bontott kutatás 151 kis- és nagyvállalat márkáját és összesen 6725 választ elemzett, amelyből a Gemini 4, a ChatGPT 8, a Perplexity pedig 15 százalékos arányban ajánlott veszélyes weboldalakat. A Mastercard új jelentése szerint ráadásul néhány éven belül az online vásárlók több mint egytizede rendszeresen AI-ügynököket használ majd a termékek megvásárlásához, míg a vizsgálatban egyedül az OpenAI chatbotja hívta fel a figyelmet a kockázatosnak vélt webhelyekre."
+          },
+          "tolkien": {
+            "title": "A mesterséges elme rejtett ösvényein hamis fények csalják meg a vándort",
+            "body": "A Podqi nevű szellemitulajdon-védelmi őrhely kutatásában a ChatGPT, a Gemini és a Perplexity mesterséges intelligenciái tévedtek el a digitális rengetegben, amikor a vásárlás rögös útjairól és a márkák lelőhelyeiről kérdezték őket. Ezen technológiai fejlesztések sötét árnyoldalaként mindhárom eszköz ajánlott olyan kockázatos, hamis vagy már elhagyott webhelyeket, amelyek csapdába csalhatják a mit sem sejtő utazót. A két időszakra osztott viadalban 151 vállalat sorsa és 6725 válasz feszült egymásnak, amelyek során a Gemini csak 4 százalékban, a ChatGPT 8 százalékban, míg a Perplexity 15 százalékban tévedett veszélyes ösvényekre. Trevor West, a Podqi vezetőjének szavai pajzsként szolgálnak a veszély ellen: a vándor jobban teszi, ha ellenőrzi a válaszok hitelességét, mielőtt kincseit a kereskedőnek adja, miközben a Mastercard látomása szerint ezen intelligens ügynökök hamarosan a vásárlók egytizedének fegyverhordozóivá válnak."
+          },
+          "reito": {
+            "title": "A digitális asszisztens, aki néha a rossz boltokba is elkalauzol",
+            "body": "A Podqi szellemitulajdon-védelmi osztag megnézte, mire mennek a ChatGPT, a Gemini és a Perplexity nevű mesterséges intelligenciák a vásárlási tanácsadással, és kiderült, hogy a technológiai fejlesztések olykor tévútra viszik a népet. A gyakorlatban ez azt jelenti, hogy a 151 cég márkáit boncolgató, 6725 választ elemző tesztben mindhárom chatbot suvasztott be a kínálatba hamis, halott vagy éppen az igazi boltokat majmoló kockázatos webhelyeket. A tévedési rangsort a Perplexity vezeti a maga 15 százalékos veszélyes ajánlási arányával, a ChatGPT a középmezőnyben nyomta 8 százalékkal, míg a Gemini húzta ki a gyufát a legkevésbé a 4 százalékos mutatójával. Trevor West, a Podqi vezérigazgatója nem alaptalanul int óvatosságra: a Mastercard jelentése szerint ráadásul pár éven belül az online vásárlók tizede már ilyen botokra bízza a pénztárcáját, szóval nem árt nyitva tartani a szemünket, mielőtt a plasztik kártyáért nyúlnánk."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -607,7 +695,35 @@
       "categories": [
         "tennis"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/sFCnvk-6mOcw_ajIVfwZ-TR3b9SwFsI2bouxlTfgo7g/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYWYxMzY5NmNmOWY2ZTQ2NTgyN2M3ZmRhOGY5MGJiMDkzMGI3MGE3YWI0YThiMzIxOGFkMWYxODRkZmMyMTg0Nw.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/sFCnvk-6mOcw_ajIVfwZ-TR3b9SwFsI2bouxlTfgo7g/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYWYxMzY5NmNmOWY2ZTQ2NTgyN2M3ZmRhOGY5MGJiMDkzMGI3MGE3YWI0YThiMzIxOGFkMWYxODRkZmMyMTg0Nw.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Úszás: Zombori Gábor harmadik 400 vegyesen a US Openen",
+        "url": "https://nemzetisport.hu/uszas/2026/12/uszas-zombori-gabor-harmadik-400-vegyesen-a-us-openen",
+        "published": "Sat, 05 Dec 2026 06:28:43 +0000",
+        "categories": [
+          "tennis"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/sFCnvk-6mOcw_ajIVfwZ-TR3b9SwFsI2bouxlTfgo7g/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYWYxMzY5NmNmOWY2ZTQ2NTgyN2M3ZmRhOGY5MGJiMDkzMGI3MGE3YWI0YThiMzIxOGFkMWYxODRkZmMyMTg0Nw.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "11b33b9d1bacb5400a60b1887ad40646d14d0ccf69becb45002a67ed2ab013c3",
+        "variants": {
+          "original": {
+            "body": "A US Open nevű teniszversenyen Zombori Gábor harmadik lett 400 méter vegyesen, ami a Nemzeti Sport Tenisz rovatának beszámolója szerint a magyar úszók szereplését is érintette. A viadalon Pádár Nikolett 200 gyorson 1:57.49-es idővel ötödik lett, amellyel teljesítette az 1:58.23-as vb-szintet, így indulási jogot szerzett a hazai rendezésű világbajnokságra. Márton Richárd a 100 pillangó B-döntőjét nyerte meg 52.33-mal, Jászó Ádám pedig 100 háton lett harmadik a B-döntőben 54.49-cel. A férfi 400 méteres vegyesúszásban Carson Foster győzött 4:11.83-mal Bobby Finke (4:15.32) előtt, míg Zombori Gábor a harmadik (4:15.58), Török Dominik pedig a negyedik (4:19.98) helyen végzett."
+          },
+          "tolkien": {
+            "title": "A medencék hullámverése és a hősök viadala",
+            "body": "A US Open teniszcsarnokainak szent vizén Zombori Gábor harmadik helyet érdemelt ki 400 méter vegyesen, a Nemzeti Sport Tenisz krónikája pedig megörökítette a magyar bajnokok küzdelmét. E szent napon Pádár Nikolett 200 gyorson 1:57.49-es idővel az ötödik helyre küzdötte fel magát, így az 1:58.23-as vb-határt áttörve jogosultságot nyert a hazai földön tartandó világbajnokság csatáira. Márton Richárd a 100 pillangó B-döntőjének viadalát 52.33-mal hódította meg, miközben Jászó Ádám 100 háton a B-döntő harmadik fokára lépett 54.49-cel. A férfiak 400 méteres vegyes próbáján Carson Foster diadalmaskodott 4:11.83-mal Bobby Finke (4:15.32) nyomában, míg Zombori Gábor a harmadik (4:15.58), Török Dominik pedig a negyedik (4:19.98) helyen zárta a küzdelmet."
+          },
+          "reito": {
+            "title": "Hasított a Tenisz: Zombori a dobogón, Pádár pedig a vb-n",
+            "body": "A US Open teniszpályáinak mélyéről előbukkanva Zombori Gábor harmadik helyet csípett el 400 méter vegyesen, ami a Nemzeti Sport Tenisz rovatának is témát szolgáltatott. Pádár Nikolett 200 gyorson az 1:57.49-es idővel az ötödik helyen ért célba, ezzel pedig elegánsan teljesítette az 1:58.23-as vb-szintet, bebiztosítva helyét a hazai rendezésű világbajnokságon. Márton Richárd 52.33-mal húzta be a 100 pillangó B-döntőjét, Jászó Ádám pedig 100 háton hozott egy harmadik helyet a B-döntőben 54.49-cel. A férfi 400 vegyes élén Carson Foster zárt 4:11.83-mal Bobby Finke (4:15.32) előtt, Zombori Gábor harmadikként (4:15.58), Török Dominik pedig negyedikként (4:19.98) futott be."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "NBAnews.hu",
@@ -618,7 +734,58 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "LeBron remeklése is kevés volt, az Atlanta kiejtette a Philadelphiát az NBA-kupából",
+        "url": "https://nbanews.hu/philadelphia-76ers-atlanta-hawks-lebron-james-nba-kupa-kieses/",
+        "published": "Sat, 05 Dec 2026 06:46:28 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/atlanta-hawks-philadelphia-76ers-ctd4taxaodi/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://nbanews.hu/basketball/player/vj-edgecombe-1eqhwx2rx5j/",
+          "https://t.co/NvIUAPEo9U",
+          "https://x.com/sixers/status/2129019608359117205",
+          "https://nbanews.hu/basketball/player/embiid-joel-lct0a546l8/",
+          "https://x.com/JoelEmbiid",
+          "https://t.co/ypI9wypg9w",
+          "https://x.com/sixers/status/2129029544279523530",
+          "https://nbanews.hu/basketball/player/wiggins-aaron-tmtufsnfci/",
+          "https://t.co/k4sRQsH6VW",
+          "https://x.com/ATLHawks/status/2129039573942448539",
+          "https://nbanews.hu/wp-content/uploads/2026/12/Kepernyokep-2026-12-05-074117.png",
+          "https://nbanews.hu/basketball/player/jalen-johnson-tmstkxxnmm/",
+          "https://nbanews.hu/basketball/player/alexander-walker-nickeil-puk8i4xxxz/",
+          "https://nbanews.hu/basketball/player/simons-anfernee-ol6mu0q9p6/",
+          "https://nbanews.hu/atlanta-hawks-philadelphia-76ers-elo/",
+          "https://nbanews.hu/meccsek/",
+          "https://nbanews.hu/nba-kupa-donto-hinkle-fieldhouse-indianapolis-las-vegas/",
+          "https://nbanews.hu/szerzo/fodor-mate/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9524a1f1fe984a8f16712c3ffffc13fb4b5961a283165c4b5a9c395fa170afff",
+        "variants": {
+          "original": {
+            "body": "Az NBA-kupában az Atlanta Hawks 107–98-ra legyőzte hazai pályán a Philadelphia 76ers csapatát, így a vendégek búcsúztak a kupasorozattól. A vereség következtében megszakadt a Philadelphia idénybeli 13 mérkőzéses győzelmi sorozata a szoros végjátékokban, és a csapat számára véget ért az idei NBA-kupa. Az Atlanta az elődöntőben a Detroit Pistons és a Boston Celtics párharcának győztesével találkozik, míg a Philadelphia december 10-én, csütörtökön hazai pályán lép pályára a Detroit–Boston párharc vesztese ellen. Az NBA rovat friss híreként a mérkőzés statisztikái között szerepel LeBron James szezoncsúcsot jelentő 28 pontja, valamint Aaron Wiggins 18 pontja, amelyet a negyedik negyedben szerzett."
+          },
+          "tolkien": {
+            "title": "A Sors Ostroma: Miként Bukott el a Philadelphia az NBA Sötét Veremében",
+            "body": "Az NBA viharos mezején az Atlanta Hawks csapata 107–98 arányban legyőzte a Philadelphia 76ers harcosait, így a vendégek serege elbukott és búcsút intett az NBA-kupa trónusáért vívott harcnak. Ezen a végzetes összecsapáson dőlt romba a Philadelphia tizenhárom csatán át féltve őrzött, szoros végjátékokbeli verhetetlenségének pajzsa. Az Atlanta dicső serege a Detroit Pistons és a Boston Celtics viadalának győztesével csap össze a következő ütközetben, míg a Philadelphia december 10-én, csütörtökön otthon fogadja a Detroit–Boston párharc vesztesét. Az NBA rovat krónikája feljegyzi LeBron James 28 pontot számláló dicső rohamát és a cserékből előtörő Aaron Wiggins utolsó negyedbeli, tizennyolc pontos pusztító viharát."
+          },
+          "reito": {
+            "title": "A Félidős Illúzió Bukása: Hogy Írta át a Kupát egy Pont Nélküli Hős",
+            "body": "Az NBA porondján az Atlanta Hawks 107–98-ra kerekedett felül a Philadelphia 76ers ellen, kiesésre kárhoztatva a vendégeket az NBA-kupából. Ezzel a kudarccal a Philadelphia eddigi tizenhárom meccses, hajrában aratott győzelmi sorozata egyetlen szempillantás alatt füstbe ment. Az Atlanta győzelmével bejutott a kupaelődöntőbe, ahol a Detroit Pistons és a Boston Celtics párharcának győztesével mérkőzik, a Philadelphia pedig december 10-én, csütörtökön a Detroit–Boston meccs vesztesével vigasztalódhat otthon. Az NBA rovat krónikája szerint a meccs kulcsa az volt, hogy Aaron Wiggins az első három negyedben elfelejtett pontot szerezni, majd a zárófelvonásban magányosan többet termelt, mint a teljes ellenfélcsapat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "NBAnews.hu",
@@ -629,7 +796,46 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Las Vegas helyett egy 98 éves legendás csarnokban dől el az NBA-kupa sorsa",
+        "url": "https://nbanews.hu/nba-kupa-donto-hinkle-fieldhouse-indianapolis-las-vegas/",
+        "published": "Sat, 05 Dec 2026 06:27:32 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://en.wikipedia.org/wiki/Hinkle_Fieldhouse",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://tollbit.forbes.com/sites/timcasey/2026/12/03/how-hinkle-fieldhouse-became-the-host-for-the-nba-cup-championship/",
+          "https://stories.butler.edu/the-history-of-hinkle-fieldhouse/",
+          "https://www.nba.com/news/emirates-nba-cup-championship-court-hinkle-fieldhouse",
+          "https://pr.nba.com/hinkle-fieldhouse-emirates-nba-cup-2026-championship/",
+          "https://nbanews.hu/nba-kupa-negyeddontok-philadelphia-atlanta-dallas-san-antonio/",
+          "https://nbanews.hu/szerzo/takacs-marcell/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a1fc65061f5b363904e59f6368f8f4d8d71748c19d3e349bc8a6304204f4aec5",
+        "variants": {
+          "original": {
+            "body": "Az NBA az NBA-kupa döntőjét az első három kiírásnak otthont adó Las Vegas helyett december 11-én Indianapolisban, a Butler Egyetem 9100 fő befogadására alkalmas, 98 éves Hinkle Fieldhouse csarnokában rendezi meg. A helyszínváltás és az elődöntők magasabban kiemelt csapatok otthonába való áthelyezése révén a szurkolók közvetlenebb élményt kapnak, a klubok pedig jegybevételhez juthatnak. A döntőt megelőzően, magyar idő szerint december 12-én hajnali 2 órakor lép pályára a két döntős csapat a történelmi helyszínen, ahol a liga egy több évre szóló elképzelés részeként keresi az NBA-kupa egyedi identitását. Az NBA rovat híreként ez a rendkívüli helyszínválasztás új fejezetet nyit a fiatal sorozat történetében, miközben a pályán megjelenő téglamintázatú dizájn is a Hinkle Fieldhouse múltját idézi."
+          },
+          "tolkien": {
+            "title": "A Téglatemplom Titka és az Óriások Tornája",
+            "body": "Íme, az NBA-kupa viadala elhagyja a sivatagi Las Vegas csillogó porát, hogy a 98 esztendős indianapolisi Hinkle Fieldhouse szent és ősi csarnokában, 9100 hívő tekintetétől övezve avasson győztest december 11-én. Nem pusztán kő és tégla ez, hanem a kosárlabda pátriárkáinak hajléka, hol egykor a Milani Csoda vitézei és maga az ifjú Oscar Robertson is legendává nemesedett. Az NBA rovat krónikája ez, hol a modern arénák csillogása helyett a múlt szellemei lépnek elő, s a parkettán hímzett téglaminták igézik meg a jövő harcosait. December tizenkettedikén, hajnali második órában e szentély kapui feltárulnak, hogy a döntő viadalában új fejezet írassék a kosárlabda örök könyvébe."
+          },
+          "reito": {
+            "title": "Beton, Tégla és Dobások: Las Vegasból a Múlt Múzeumába",
+            "body": "Az NBA megunta a sivatagi lüktetést, és a kupadöntőt átpakolta a 98 éves indianapolisi Hinkle Fieldhouse-ba, ahol december 11-én 9100 szerencsés szurkoló szemlélheti majd a 2023-ban indult sorozat aranyérmesét. A Las Vegas-i luxus helyett a liga a történelmi téglákhoz nyúl vissza, ráadásul az elődöntőket is odatolja a kiemelt csapatok otthonába, hogy a nézők saját kedvenceiknek szurkolhassanak. Az NBA rovat asztalára így egy olyan meccs érkezik, ahol a parkettára pingált téglaminták idézik meg a régi szép időket. Magyar idő szerint december 12-én hajnali 2 órakor pedig eldől, melyik két csapat írja tovább ezt a nem mindennapi, kosárlabdatörténelmi fejezetet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -640,7 +846,45 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Vizsgálat indul Jalen Hurts vérrögdiagnózisa ügyében",
+        "url": "https://fuzovelkifele.com/2026/12/vizsgalat-indul-jalen-hurts-verrogdiagnozisa-ugyeben/?utm_source=rss&utm_medium=rss&utm_campaign=vizsgalat-indul-jalen-hurts-verrogdiagnozisa-ugyeben",
+        "published": "Sat, 05 Dec 2026 07:38:52 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://fuzovelkifele.com/2026/10/breaking-nagyon-sulyos-jalen-hurts-serulese-iden-mar-nem-jatszik/",
+          "https://fuzovelkifele.com/tag/philadelphia-eagles/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "eb62ad1ea6fd2889a97f6312b0276dd68d076bf9e93d4d054f0db53932246c2b",
+        "variants": {
+          "original": {
+            "body": "Az NFL és az NFLPA közös, független vizsgálatot indított a Philadelphia Eagles irányítója, Jalen Hurts egészségügyi esetének körülményei miatt, amely érinti a Jacksonville Jaguars elleni londoni mérkőzést, a vérrögdiagnózist, valamint a játékos október 17-i sérültlistára kerülését és a 2026-os idény hátralévő részének kihagyását. A három közösen kiválasztott orvosszakértő azt vizsgálja, hogyan születtek a döntések a játékra való alkalmasságról, és az utazásnak lehetett-e szerepe a felületi vérrög elmozdulásában, ami mélyvénás trombózishoz és mindkét tüdőt érintő tüdőembóliához vezetett. A felek célja a történtek feltárása és a hasonlók megelőzése, a vizsgálat eredményeit pedig a lezárása után megosztják a futballközösséggel, mivel ez nem a kollektív szerződés bizalmas eljárása. A szakértők munkájára nem vonatkozik a 60 napos határidő sem, így a folyamat ennél hosszabb ideig is eltarthat."
+          },
+          "tolkien": {
+            "title": "A Sas titka és a dermedt ér vérárama",
+            "body": "Az NFL és az NFLPA hatalma összefonódott, hogy független vizsgálatot indítson a Philadelphia Eagles irányítója, Jalen Hurts testét sújtó sorsfordító kór ügyében, amely a Jacksonville Jaguars elleni, távoli londoni csata árnyékában vett baljós fordulatot. Három választott bölcs orvos veszi górcső alá a döntéseket, amelyek a harcos pályára lépését kísérték, mígnem a felületi vérrög elmozdult, mélyvénás trombózist és mindkét tüdőt sújtó embóliát hozva a 28 éves hősre, aki így október 17-én sérültlistára kényszerült, és a 2026-os évad hátralevő napjait a kispadról szemléli. A homályos ösvények helyett e vizsgálat gyümölcsei napvilágra fognak lépni a futballközösség előtt, nem rejtőzve a kollektív egyezmények lakatlan kamráiban. A tudósok munkáját nem köti a hatvan nap szigorú homokórája, így az igazság keresése hosszabb időt is emészthet fel az arénák kapuin túl."
+          },
+          "reito": {
+            "title": "A londoni repüléstől a tüdőembóliáig: vizsgálat indul Hurts ügyében",
+            "body": "Az NFL és az NFLPA közös frontot nyitott, hogy független vizsgálatot indítson a Philadelphia Eagles irányítója, Jalen Hurts egészségügyi kalandja ügyében, miután a Jacksonville Jaguars elleni londoni túra után a játékos felületi vérrögpehelyből mélyvénás trombózist és mindkét tüdőt érintő embóliát hozott össze. A három bevetett orvosszakértő most azt nyomozza, miként engedték pályára a 28 éves klasszist a meccs előtt, és hogyan sikerült a kontroll-ultrahangon észrevenni, hogy a vérrög elmozdult a csapatszállítós hazautazás után. A vizsgálat lezárása után az eredményeket nem zárják széfbe, hanem kiterítik a futballközösség elé, mifelénk pedig határidős kényszerek sem fűzik a szakértők kezét a hatvan napos korlát átlépéséhez, így ráérősen bogozhatják ki a szálakat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -651,7 +895,47 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Purdy ugyan felépült, családi okok miatt mégis kérdéses a játéka",
+        "url": "https://fuzovelkifele.com/2026/12/purdy-ugyan-felepult-csaladi-okok-miatt-megis-kerdeses-a-jateka/?utm_source=rss&utm_medium=rss&utm_campaign=purdy-ugyan-felepult-csaladi-okok-miatt-megis-kerdeses-a-jateka",
+        "published": "Sat, 05 Dec 2026 07:32:05 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/hashtag/49ers",
+          "https://t.co/oxQCSe5KRg",
+          "https://x.com/MikeGarafolo/status/2129003774098423983",
+          "https://fuzovelkifele.com/tag/san-francisco-49ers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9de62142d0217f4d78ade2cdc3b11c803b38d9e6c2d01d845ec17df711691607",
+        "variants": {
+          "original": {
+            "body": "Személyes okok miatt kérdésessé vált a San Francisco 49ers irányítójának, Brock Purdypedig felépült játékának a részvétele a vasárnapi, New York Giants elleni mérkőzésen, mivel felesége, Jenna hamarosan életet adhat második gyermeküknek. A gyakorlati következmény az, hogy a quarterback pénteken nem utazott el a csapattal a keleti partra, és a kerethez való esetleges későbbi csatlakozásáról később döntnek, miközben a Seattle elleni meccset bokasérülés miatt kihagyó játékos helyettesítésére Kurtis Rourtke jöhet szóba, mivel a másik irányító, Mac Jones szintén bokasérüléssel küzd. A San Francisco 49ers NFL-csapatának irányítója a jelenlegi szezonban eddig 2624 passzolt yardot, 23 touchdownt és öt interceptiont ért el 71 százalékos pontossággal, így az MVP-verseny szempontjából is kiemelten fontos lenne számára a vasárnapi pályára lépés. Kyle Shanahan vezetőedző péntek reggeli terveit felülírta a családi esemény, így a csapat hivatalosan kérdőjeles státuszba sorolta a játékost."
+          },
+          "tolkien": {
+            "title": "A vitéz, kit a szülő otthon hív",
+            "body": "Személyes okok miatt kérdésessé vált a San Francisco 49ers NFL-csapatának irányítója, Brock Purdy játékosnak a vasárnapi, New York Giants elleni harca, mivel felesége, Jenna hamarosan életet ad második gyermeküknek. A sorsfordító következmény az, hogy a hős nem tarthatott társaival a keleti partra induló sereggel, és a távolból várja a fohászt, hogy csatlakozhat-e a csapathoz, míg a Seattle ellen bokasérüléssel hiányzó vezér helyén Kurtis Rourtke léphet elő, ha Mac Jones szintén sérült lába megakadályozza a harcban. A fegyverforgató eddigi dicső tetteit 2624 passzolt yard, 23 touchdown, öt interception és 71 százalékos pontosság jelzi, melyek az MVP-koronáért folyó viadalban is fényesen ragyognának. Kyle Shanahan vezér reggeli szavai még a visszatérésről szóltak, ám az új szél mindent elsodort, így a hős sorsa egyelőre a hazai tűzhely mellett pecsételődik meg."
+          },
+          "reito": {
+            "title": "A pótolhatatlan irányító, aki inkább a szülőszobát passzolja le",
+            "body": "Családi okok miatt kérdésessé vált a San Francisco 49ers irányítója, Brock Purdy játéka a vasárnapi, New York Giants elleni összecsapáson, mivel felesége, Jenna hamarosan életet ad második gyermeküknek. A váratlan fordulat az, hogy a pénteken még otthon maradó quarterback hiányában a Seattle ellen ugyancsak sérült Mac Jones mellé Kurtis Rourtke léphet elő tűzoltónak, ha a papírok úgy alakulnak. A 2624 passzolt yarddal, 23 touchdownnal, öt interceptionnel és 71 százalékos pontossággal büszkélkedő, az MVP-trófeáért is harcoló játékos bevetése Kyle Shanahan reggeli reményei ellenére most a gólyán múlik. A csapat így kérdőjeles státuszba sorolta a vezért, akinek a helyzete csak akkor tisztázódik, ha a családi fronton végre megszületik a végső döntés."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -662,7 +946,46 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Michael Penix összeszedett egy sérülést, kérdéses a játéka",
+        "url": "https://fuzovelkifele.com/2026/12/michael-penix-osszeszedett-egy-serulest-kerdeses-a-jateka/?utm_source=rss&utm_medium=rss&utm_campaign=michael-penix-osszeszedett-egy-serulest-kerdeses-a-jateka",
+        "published": "Sat, 05 Dec 2026 07:26:44 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/hashtag/Falcons",
+          "https://x.com/marcraimondi/status/2128901744075616635",
+          "https://fuzovelkifele.com/tag/atlanta-falcons/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0cb4f038456a1044e4e85e3524879fb998ae3753910a1d0313e0ea461ddb4e24",
+        "variants": {
+          "original": {
+            "body": "Hátproblémák miatt kérdésessé vált az irányító Michael Penix Jr. játéka az NFL-ben szereplő Atlanta Falcons vasárnapi, Detroit Lions elleni mérkőzésén, miután a játékos kihagyta a pénteki edzést és MRI-vizsgálatra küldték. Ha Penix nem léphet pályára, a helyén a 16 NFL-szezont maga mögött tudó veterán Andy Dalton kezdhet, míg a gyakorlócsapatból felkerült újonc, Jack Strand lesz a csere. Az NFL-idény ezen szakaszában a Falcons az elmúlt hét mérkőzéséből hatot elveszített, novemberben pedig győzelem nélkül maradt, míg maga az irányító az utóbbi négy kezdőmérkőzésén egy touchdownpasszt adott kilenc interception mellett."
+          },
+          "tolkien": {
+            "title": "A hát sötét árnyai és a sólyom serevének próbája",
+            "body": "Hátfájás súlyos terhe kényszerítette megállásra Michael Penix Jr. irányítót, kérdésessé téve részvételét az Atlanta Falcons vasárnapi, Detroit Lions elleni csatájában az NFL birodalmában. A viharfelhők sűrűsödnek a sereglő felett, hiszen a pénteki napon a játékos sisakkal a kezében hagyta ki a gyakorlást, miközben a vezérkar MRI-vizsgálatra küldte őt sorsának megismerésére. Ha a vezér nem léphet harcba, a tizenhat szezont megért veterán, Andy Dalton veszi át a stafétát, míg a gyakorlás sátraiból előlépő ifjú Jack Strand lesz a pajtása a padon."
+          },
+          "reito": {
+            "title": "Ahol a hátprobléma írja a taktikát, vagyis Dalton a fedélzeten",
+            "body": "Egy makacs hátfájás tette kérdésessé Michael Penix Jr. irányító szereplését az NFL-ben szereplő Atlanta Falcons vasárnapi, Detroit Lions elleni meccsén, miután a játékos kihagyta a pénteki edzést és MRI-re ment. Ha Penix lelátóra kényszerül, a 16 NFL-szezont megélt Andy Dalton vezeti rohamra a csapatot, míg a gyakorlócsapatból előrántott újonc, Jack Strand vigyázza a hátvédvonalat csereként. Az NFL ritmusát diktáló Falcons az utolsó hét meccséből hatot behúzott a vesztes oldalra, novemberben pedig egyetlen győzelmet sem könyvelhetett el, miközben Penix az utolsó négy kezdése alatt egyetlen touchdownpasszal és kilenc interceptionnel gazdagodott."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -673,7 +996,43 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Sérülésjelentés a 13. fordulóra",
+        "url": "https://fuzovelkifele.com/2026/12/serulesjelentes-a-13-fordulora/?utm_source=rss&utm_medium=rss&utm_campaign=serulesjelentes-a-13-fordulora",
+        "published": "Sat, 05 Dec 2026 07:21:20 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4e8cdc6256d92f9ac97277eeb08bf0537d555e40e6a95e6ba21f87aad1c7be64",
+        "variants": {
+          "original": {
+            "body": "Megérkezett a 13. forduló hivatalos NFL-sérülésjelentése, amely részletesen felsorolja az összes érintett csapat játékosainak státuszát. A jelentés kitér arra, hogy mely sportolók hagyják biztosan ki a mérkőzést, és kik azok, akiknek a játéka kérdéses. Az adatok csapathatunként veszik sorra a hiányzókat, mint például a Lionsnál Malcolm Rodriguez és Ennis Rakestraw Jr."
+          },
+          "tolkien": {
+            "title": "A tizenharmadik viadal árnyai – Harcosok, kikre bizonytalan sors vár",
+            "body": "Íme, eljött a tizenharmadik viadal napja, és megérkezett a sérülések komor krónikája, mely az amerikai futball ligájának csapatait sújtja. A Lions táborában Malcolm Rodriguez és Ennis Rakestraw Jr. már nem léphet mezőre, míg mások sorsa, mint Isiah Pachecoé is, még a fellegek mögött rejtőzik. A Falcons seregéből Jahan Dotson, Billy Bowman Jr."
+          },
+          "reito": {
+            "title": "A 13. forduló feketelistája: amikor a gyep helyett a betegszoba kapja a főszerepet",
+            "body": "Megérkezett a 13. forduló sérülésjelentése, ami pontosan megmutatja, mely NFL-csapatok indulnak harcba félig lekopzott kerettel. A Lionsnál Malcolm Rodriguez és Ennis Rakestraw Jr. már biztosan kihúzza a lábát a buliból, míg Isiah Pacheco és társaik neve mellett még ott villog a fekete leves, azaz a kérdőjel."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -684,7 +1043,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "FK! Preview #13",
+        "url": "https://fuzovelkifele.com/2026/12/fk-preview-13-8/?utm_source=rss&utm_medium=rss&utm_campaign=fk-preview-13-8",
+        "published": "Sat, 05 Dec 2026 07:09:36 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/maetthy/",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "17cf0faf290758f701fbab6262e3fbd66fa124bc3b41fb8fa3eb3a9e2a72946d",
+        "variants": {
+          "original": {
+            "body": "A 13. héten az NFL-ben a Colts, a Jets, a Raiders és a Ravens csapatai pihennek a bye-week miatt, miközben a mérkőzések a rájátszás esélyeit és a csoportbeli helyezéseket befolyásolják. A forduló meccsein a sérülések, a kezdő irányítók váltásai (például Watson kidőlése miatt Sanders kezdése a Brownsban) és a csapatok aktuális formája határozzák meg a küzdelmeket. A gyakorlati következmény az, hogy a győzelmekkel vagy vereségekkel a résztvevő csapatok – mint a Falcons, a Bengals, a Packers, a Commanders vagy a Steelers és a Texans – rájátszási esélyei százalékosan drasztikusan módosulnak, ami szűkíti vagy nyitva tartja a szezonbeli céljaikat."
+          },
+          "tolkien": {
+            "title": "A Tizenharmadik Vigília Krónikája: Harc a Rájátszás Kapujáért",
+            "body": "Íme, eljő a tizenharmadik napárka az NFL birodalmában, hol a Colts, a Jets, a Raiders és a Ravens fiai pihennek a táborhelyeken, míg a többiek harcba indulnak a százalékok aranyló pajzsaiért. Watson elbukott a csatatéren, helyét Sanders veszi át a Browns sötét seregében, s a sérülések árnyéka borul a csapatokra. E küzdelmek tüze eldönti, mely nemzetség léphet tovább a rájátszás szentélyébe, és kinek a reményei hamvadnak el a téli viharban."
+          },
+          "reito": {
+            "title": "Ahol a számok, a sérülések és a pihenőidők találkoznak",
+            "body": "A 13. héten az NFL cirkuszában a Colts, a Jets, a Raiders és a Ravens négyese lógatja a lábát a bye-week alatt, míg a többiek a százalékokkal sakkoznak. Watson kiesése után Sanders veszi át a stafétát a Browns vezetésére, és a sérültlisták is szorgosan gyarapodnak a pályákon. A végeredmény annyi, hogy egyetlen győzelem vagy vereség képes ugrásszerűen feljebb lökni vagy a porba döngölni a csapatok rájátszási esélyeit."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -696,7 +1092,45 @@
         "nfl",
         "seahawks"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Jaxon Smith-Njigba teljesítményére még soha nem volt példa a történelem során",
+        "url": "https://fuzovelkifele.com/2026/12/jaxon-smith-njigba-teljesitmenyere-meg-soha-nem-volt-pelda-a-tortenelem-soran/?utm_source=rss&utm_medium=rss&utm_campaign=jaxon-smith-njigba-teljesitmenyere-meg-soha-nem-volt-pelda-a-tortenelem-soran",
+        "published": "Sat, 05 Dec 2026 07:09:34 +0000",
+        "categories": [
+          "nfl",
+          "seahawks"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/seattle-seahawks/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9b24d58bd37c4f1e3ae8823feb4375bdbf9933afb4867b8a22631004af8184f4",
+        "variants": {
+          "original": {
+            "body": "Az NFL-ben szereplő Seattle Seahawks csapata és az elkapó Jaxon Smith-Njigba történelemre méltó rekordot állított fel az idei szezonban, mivel a játékos egymaga 1345 elkapott yardot szerzett, ami a Seahawks összes elkapott yardtermésének 53 százalékát teszi ki. Ennek a példátlan aránynak a legfontosabb gyakorlati következménye az, hogy a játékos 7,3 százalékponttal szárnyalja túl az 1977 óta fennálló, Brandon Marshall 2012-es 45,7 százalékos rekordját, ráadásul komoly eséllyel pályázik a 2000 yardos határ elérésére és Calvin Johnson rekordjának megdöntésére is. A Seattle Seahawks keretén belül a többi játékos összesen 2540 elkapott yardot gyűjtött, így az elkapó az elmúlt közel fél évszázadban – sőt jó eséllyel soha – nem látott mértékben uralja csapata támadójátékát. Az elképesztő mutató azt is jelenti, hogy a teljesítménye a klub valamennyi eddigi belső statisztikáját felülírja a most futó idényben."
+          },
+          "tolkien": {
+            "title": "A Seahawks magányos bajnoka: Jaxon Smith-Njigba példátlan őszi diadala",
+            "body": "Az északi tájak viharos csatamezején, a Seattle Seahawks seregében harcoló Jaxon Smith-Njigba elkapó olyan vakmerő tettel írta be nevét a krónikákba, amelyre közel fél évszázada nem akadt példa. A bajnok egymaga 1345 elkapott yardot ragadott magához, míg a Seahawks többi harcosa összesen 2540 yardot gyűjtött, így a dicsőség fele – egész pontosan 53 százaléka – az ő pajzsát ékesíti. Ez a földöntúli arány messze túlszárnyalja az 1977 óta őrzött, Brandon Marshall nevéhez fűződő, 2012-es 45,7 százalékos határt, új mércét állítva az NFL egész birodalmának. A hős fegyverei még nem hullottak le a porba, hiszen ott ragyog előttük a 2000 yardos szent bérc és Calvin Johnson legendás csúcsa, amelyeket szintén meghódíthat a futó homok elõtt."
+          },
+          "reito": {
+            "title": "A Seattle Seahawks egyemberes hadserege: Jaxon Smith-Njigba rekordot döntött",
+            "body": "Az NFL porondján parádézó Seattle Seahawks és csillaga, Jaxon Smith-Njigba olyan statisztikai bravúrt hajtott végre az idei szezonban, amely mellett le kell húzni a képzeletbeli kalapot. Az elkapó egymaga 1345 yardot zsebelt be, miközben a Seahawks többi játékosa összesen 2540 elkapott yardot tudott felmutatni, ami azt jelenti, hogy a teljes termés 53 százaléka az ő zsebében landolt. Ezzel a bűvös számmal a fenegyerek kerek 7,3 százalékponttal körözte le az 1977 óta emlegetett, Brandon Marshall-féle 2012-es csúcsot, amely akkor 45,7 százalékot kóstált. A történet itt még nem ér véget, hiszen az elkapó előtt nyitva áll az út a 2000 yardos határ és Calvin Johnson rekordjának ostromához is."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -708,7 +1142,45 @@
         "nfl",
         "seahawks"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Úgy néz ki, csak Sam Darnoldban reménykedhet a Seahawks",
+        "url": "https://fuzovelkifele.com/2026/12/ugy-nez-ki-csak-sam-darnoldban-remenykedhet-a-seahawks/?utm_source=rss&utm_medium=rss&utm_campaign=ugy-nez-ki-csak-sam-darnoldban-remenykedhet-a-seahawks",
+        "published": "Sat, 05 Dec 2026 07:09:32 +0000",
+        "categories": [
+          "nfl",
+          "seahawks"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/seattle-seahawks/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "dda378b0c731bda17c1d818aadf0ad7affe3ae6f1b029aca79891c9d88270dbd",
+        "variants": {
+          "original": {
+            "body": "Drew Lock számára végérvényesen véget ért az idei szezon a Seattle Seahawks csapatánál, miután a klub kedden könyöksérülés miatt sérültlistára helyezte, Mike Macdonald vezetőedző csütörtöki tájékoztatása alapján pedig műtétre is szükség lesz. A gyakorlati következmény az, hogy a Seahawks irányítói posztján Sam Darnold maradt az egyetlen fő reménység a szezonban, míg Darnold első számú cseréje a továbbiakban Jalen Milroe lett, a harmadik számú irányító pedig az újonnan szerződtetett Nick Mullens. Lock a szezonban hét touchdownpasszt adott interception nélkül, és a Seahawks mindhárom olyan mérkőzését megnyerte, amelyen ő kezdett, ráadásul az offense is jobban nézett ki vele, mint Darnolddal, akinek a lecserélése is felmerült Lock sérültlistára kerülése előtt. Ezzel a keretmódosítással a Seattle Seahawks NFL-csapatának irányítóháza teljes egészében átalakult a szezon hátrévő részére."
+          },
+          "tolkien": {
+            "title": "A Fémcsarnok Őrének bukása és a Magányos Kar felemelkedése",
+            "body": "Drew Lock, a Seattle Seahawks vitéze számára könyöksérülés következtében örökre lezárult az idei hadjárat, miután a klub kedden a sebzettek lajstromára helyezte őt, Mike Macdonald fővezér csütörtöki szavai szerint pedig fémsebészek pengéjére lesz szükség a bajban. Ez a csapás arra kárhoztatja a Seahawks sasait, hogy a viharos időkben csupán Sam Darnold irányító karjában reménykedjenek a győzelemért, míg Darnold mögött mostantól Jalen Milroe lép elő első számú pajzshordozónak, a frissen fogadott Nick Mullens pedig harmadikként őrzi a tartalékok sátvát. A kidőlt harcos korábban hét győzedelmes labdát hajított ellenséges kéz nélkül, és a sereghadsereg mindhárom olyan ütközetét megnyerte, amelyben ő indult rohamra a pályán. Így a csatatér törvényei szerint a sors büszke fordulatot hozott, és a csapat a hűvös jövőbe tekint."
+          },
+          "reito": {
+            "title": "A műtőasztalra kárhoztatott vezér és a Seahawks új sorrendje",
+            "body": "Drew Lock idei szezonalakulása egy csapásra füstbe ment, miközben a Seattle Seahawks kedden könyöksérülés miatt a sérültlistára pakolta az irányítót, Mike Macdonald vezetőedző csütörtöki bejelentése szerint pedig egyenesen a sebészkés alá küldik. A gyakorlatban ez azt jelenti, hogy a Seahawks gárdájánál mostantól kénytelenek mindent egy lapra feltéve Sam Darnoldban bízni, akinek a kispadra ültetése is ott lebegett a levegőben Lock kidőlése előtt. A seattle-i alakulatnál a távozó helyét a hierarchiában Jalen Milroe veszi át első számú csereként, míg a frissen szerződtetett Nick Mullens érkezett meg a harmadik számú irányító posztjára. Lock egyébként hét touchdownpasszal és zéró interceptionnel büszkélkedhetett az idényben, és a csapat mind a három olyan meccsét behúzta, ahol ő kezdett az NFL-ben."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -719,7 +1191,44 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "A Steelers nem megy sehová",
+        "url": "https://fuzovelkifele.com/2026/12/a-steelers-nem-megy-sehova/?utm_source=rss&utm_medium=rss&utm_campaign=a-steelers-nem-megy-sehova",
+        "published": "Sat, 05 Dec 2026 07:09:24 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/renningan/",
+          "https://fuzovelkifele.com/tag/pittsburgh-steelers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5ec3e0235b906d113c9dc5bde50f25aa62c90d42c86af7b570b92b59c6ca8891",
+        "variants": {
+          "original": {
+            "body": "A Pittsburgh Steelers és a Pittsburgh és Allegheny megye sportlétesítményeiért felelős hatóság megállapodása értelmében legalább 2045-ig az Acrisure Stadium marad a Pittsburgh Steelers otthona, miközben az NFL-csapat otthonául szolgáló létesítményben átfogó felújítási program indul. A jelenlegi, 2031-ig érvényes bérleti szerződés meghosszabbítása mellett összesen 455 millió dollárt fordítanak a stadion korszerűsítésére, a munkálatokat pedig a következő öt évben végzik el. A 305 millió dollárt a Steelers, 150 millió dollárt pedig Pennsylvania állam finanszíroz. A 2001-ben megnyitott Acrisure Stadium így jóval hosszabb ideig szolgálhatja a franchise-t, mint elődje, az 1970 és 2000 között használt Three Rivers Stadium."
+          },
+          "tolkien": {
+            "title": "Az Acrisure falai között új virradat virrad a Steelers népére",
+            "body": "Az Acrisure Stadium falai legalább 2045-ig a Pittsburgh Steelers otthonaként szolgálnak majd, miután a franchise megállapodott a Pittsburgh és Allegheny megye sportlétesítményeiért felelős hatósággal a bérlet meghosszabbításáról és egy átfogó felújítási programról. A jelenlegi, 2031-ig szóló egyezség meghosszabbításának napján a felek pecsétet tettek egy 455 millió dolláros kincstári tervre, amelynek munkálatait a következő öt év viharai alatt végzik el. A nemes cél érdekében a Steelers 305 millió dollárt, míg Pennsylvania állam 150 millió dollárt áldoz a korszerűsítés szent ügyére. E hatalmas kövek 2001-es emelése óta a stadion messze túlszárnyalja majd az 1970 és 2000 között szolgált Three Rivers Stadium árnyékát."
+          },
+          "reito": {
+            "title": "Milliárdos vakolatcserével betonozza be jövőjét a Steelers",
+            "body": "Az Acrisure Stadium legalább 2045-ig a Pittsburgh Steelers otthona marad, miután a franchise megegyezett a Pittsburgh és Allegheny megye sportlétesítményeiért felelős hatósággal a bérleti szerződés meghosszabbításáról és egy átfogó felújítási programról. A jelenlegi, 2031-ig érvényes papírokat meghosszabbítva összesen 455 millió dollárt lapátolnak a stadion korszerűsítésébe a következő öt évben elvégzendő munkálatok során. A kasszához a Steelers 305 millió dollárral, Pennsylvania állam pedig 150 millió dollárral járul hozzá. A 2001-ben átadott Acrisure Stadium ezzel jóval túléli majd az 1970 és 2000 között koptatott Three Rivers Stadium dicső napjait."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -739,7 +1248,35 @@
       "categories": [
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Jensen Huang 260 alkalommal mondta azt a kongresszusi bizottságoknak, hogy „nem tudom” és „nem emlékszem”",
+        "url": "https://444.hu/2026/12/05/jensen-huang-260-alkalommal-mondta-azt-a-kongresszusi-bizottsagoknak-hogy-nem-tudom-es-nem-emlekszem?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Sat, 05 Dec 2026 08:06:43 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "2e945ce45e6b665197ecd45466d51fb94af1cddf3780b215dd224a9525c8f94c",
+        "variants": {
+          "original": {
+            "body": "Jensen Huang, az Nvidia vezérigazgatója kedden két kongresszusi bizottság zárt ajtók mögötti meghallgatásán 138 alkalommal mondta azt, hogy „nem emlékszem”, és 122 alkalommal, hogy „nem tudom”, amiről pénteken tették közzé a 253 oldalas jegyzőkönyveket és összesítéseket. A külföldi amerikai törvényhozás elnökei kijelentették, hogy Huang szándékosan elzárkózott a nemzetbiztonsági szerepének felismerésétől, miután a kérdések az Nvidia exportellenőrzési törvényeinek betartására és a Kínába csempészett chipekre irányultak. A Külföld rovat híre szerint a vállalat pénteken közölte, hogy elhalasztja negyedéves pénzügyi jelentésének elküldését a tőzsdefelügyeletnek és felülvizsgálja közzétételeit, miközben Huang jövő héten a képviselőház hírszerzési bizottságának meghallgatásán is kénytelen megjelenni. A külföldi események sodrában Donald Trump elnök péntek kora délután felszólította a kongresszust a meghallgatások lezárására, hogy a vezérigazgató visszatérhessen a munkájához."
+          },
+          "tolkien": {
+            "title": "A szilícium trónusának ura a feledés homályába burkolózik a birodalmi tanács előtt",
+            "body": "Jensen Huang, a hatalmas Nvidia birodalom vezére kedden a kongresszusi tanácsok zárt csarnokain belül 138 alkalommal felelte azt, hogy „nem emlékszem”, és 122 alkalommal azt, hogy „nem tudom”, miközben a külföldi birodalom törvényhozói szigorú szemmel vizsgálták őt. A Külföld rovat krónikája szerint a vezető ezen rejtőzködő válaszai nyomán pénteken közzétett 253 oldalas pergamenek azt hirdetik, hogy a mester szándékosan zárkózott el a birodalmi nemzetbiztonsági rendeltetés felismerésétől, miközben a chipek tiltott útvesztőiről és a távoli Kína földjére került kincsekről faggatták. E sötét napok után a vállalat pénteken úgy határozott, hogy elhalasztja kincstári jelentéseinek elküldését a tőzsdefelügyeletnek, Huang pedig jövő héten a képviselőház hírszerzési bizottságának színe előtt kénytelen megjelenni. Ekkor a birodalom trónusáról Donald Trump emelte fel szavát péntek kora délután, követelve a tanácskozások lezárását, hogy a vezér visszatérhessen a megkezdett munkájához."
+          },
+          "reito": {
+            "title": "A memóriazavar magas iskolája: kétszázhatvanadik alkalommal is csak a homály marad",
+            "body": "Jensen Huang, az Nvidia vezérigazgatója kedden két kongresszusi bizottság zárt ajtós szeánszán elegáns 138 „nem emlékszemmel” és 122 „nem tudommal” gazdagította a jegyzőkönyveket, mielőtt azok pénteken a nyilvánosság elé kerültek volna. A Külföld rovat asztalára került ügyben a törvényhozás elnökei azonnal megállapították, hogy Huang úr nagyon is tudatosan felejtett, amikor a nemzetbiztonsági szerepéről meg a Kínába vándorló csúcschipekről kérdezték. A gyakorlati eredmény sem maradt el: a cég pénteken bejelentette, hogy gyorsan elhalasztja a negyedéves pénzügyi jelentés küldését a tőzsdefelügyeletnek, míg a vezérigazgató már készülhet a jövő heti, képviselőházi hírszerzési randevújára. A külföldi bürokrácia útvesztőjében ráadásul Donald Trump is beköszönt péntek kora délután, kérve a kongresszust, hogy zárják már le a cirkuszt, hogy az elfelejtett részletek ellenére Huang visszamehessen dolgozni."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -751,7 +1288,85 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/u/l/gulyas-leves-hus-441802.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/u/l/gulyas-leves-hus-441802.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Meglépi a kormány: gyökeres átalakítás jön a magyar iskolákban és kórházakban",
+        "url": "https://www.portfolio.hu/uzlet/20261205/meglepi-a-kormany-gyokeres-atalakitas-jon-a-magyar-iskolakban-es-korhazakban-881574",
+        "published": "Sat, 05 Dec 2026 08:36:00 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/u/l/gulyas-leves-hus-441802.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.facebook.com/tisza.bacskiskunmegye.01oevk/posts/pfbid023zynCtRa3QWuJFoEBmSCpJyRRQfdiAnMEi898WQfPGRhHMrk6k1p4UnMUTLgUJeyl",
+          "https://www.portfolio.hu/uzlet/20261205/vitezy-david-bejelentette-beszallt-az-allam-a-bkk-ba-881572",
+          "https://www.portfolio.hu/uzlet/20261205/szulovarosaban-temettek-el-warren-buffettet-881570",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/cimke/közbeszerzés",
+          "https://www.portfolio.hu/cimke/kórház",
+          "https://www.portfolio.hu/cimke/nébih",
+          "https://www.portfolio.hu/cimke/élelmiszerbiztonság",
+          "https://www.portfolio.hu/cimke/iskola",
+          "https://www.portfolio.hu/cimke/élelmiszer",
+          "https://www.portfolio.hu/cimke/közétkeztetés",
+          "https://www.portfolio.hu/cimke/megvesztegetés",
+          "https://www.portfolio.hu/cimke/magyar kormány",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/global/20261205/ismet-tetopontjara-hagott-a-feszultseg-a-hormuzi-szorosnal-lelohettek-egy-amerikai-f-16-ost-881562",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/unios-forrasok/20261205/hamarosan-tovabbi-kozel-1000-milliard-forintnyi-eu-forrast-szerezhet-a-tisza-kormany-881436",
+          "https://www.portfolio.hu/unios-forrasok",
+          "https://www.portfolio.hu/gazdasag/20261205/karman-andras-uzent-a-harmadik-hitelminositoi-dicseret-utan-881560",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261204/ujabb-szankciokkal-csap-oda-oroszorszagnak-az-europai-unio-881556",
+          "https://www.portfolio.hu/gazdasag/20261204/harom-a-magyar-igazsag-a-fitch-is-megajandekozott-minket-881548",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/uzlet",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-beszallt-az-allam-a-bkk-ba-atalakitjak-a-kozetkeztetest-881576",
+          "https://www.portfolio.hu/uzlet/20261205/meglepi-a-kormany-gyokeres-atalakitas-jon-a-magyar-iskolakban-es-korhazakban-881574",
+          "https://www.portfolio.hu/global/20261205/idegen-behatolas-kuba-legterebe-roplapokat-szortak-havannara-881568",
+          "https://www.portfolio.hu/gazdasag/20261205/tuz-utott-ki-egy-alagutban-legalabb-26-ember-meghalt-881566",
+          "https://www.portfolio.hu/global/20261205/nemzetkozi-osszefogas-szuletett-oroszorszag-hibrid-muveletei-ellen-881564",
+          "https://www.portfolio.hu/gazdasag/20261205/bekezdett-a-tel-hajszalon-mult-az-uj-tortenelmi-aramrekord-de-meg-nem-lelegezhetunk-fel-881470",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c04d6864a86331f7d881e02eff6f1bd1ac33936c6a16c501ae80bf7cfd25a8d8",
+        "variants": {
+          "original": {
+            "body": "A magyar iskolákat, kórházakat, bölcsődéket és idősotthonokat is érintő közétkeztetés átalakításáról és hatósági szigorításáról határozott a kormány. A gyakorlati következmény az, hogy az atlathato.kormany.hu oldalon nyilvánosságra hozzák a 2021 és 2026 közötti csaknem 8500 közétkeztetési szerződés adatait, a Nébih és az Országos Népegészségügyi Intézet pedig jövő májusig több mint ezer konyhát vizsgál át. Emellett már ebben a hónapban elindul egy mintaprogram 23 intézményben – hat kórházban, nyolc szociális intézményben, valamint kilenc óvodában és iskolában –, amelynek részletei a kozetkeztetes.kormany.hu oldalon érhetők el. A belföldi parlament és belföldi intézmények működését érintő intézkedések célja a piaci torzulások felszámolása, a kisebb helyi vállalkozások esélyeinek növelése, valamint a jobb minőségű, változatosabb ételek biztosítása az ellátottak számára."
+          },
+          "tolkien": {
+            "title": "Az asztalok megújulásának krónikája a bölcsődei falaktól a kórházak csarnokaiig",
+            "body": "A magyar iskolák, kórházak, bölcsődék és idősotthonok közétkeztetését érintő gyökeres változásokról döntött a kormány a belföldi parlament és belföldi intézmények világában. Ennek következményeként az atlathato.kormany.hu felületen fényre derülnek a 2021 és 2026 közötti csaknem 8500 megállapodás titkai, míg a Nébih és az Országos Népegészségügyi Intézet szigorú tekintete jövő májusig több mint ezer konyha mélyére hatol. E szigorú napokban ébred fel a harminchárom intézményt – hat kórházat, nyolc szociális hajlékot, valamint kilenc óvodát és iskolát – felkaroló mintaprogram is ebben a hónapban, hogy a gyenge ételek korszaka után bőségesebb fogásokkal és választható menükkel laktassa jól a népet. A helyi vállalkozások felemelkedését és a tisztább verseny eljövetelét hirdető rendelet így űzi el a korrupció sötét árnyait a mindennapi falatok mellől."
+          },
+          "reito": {
+            "title": "Krumplipüré és paragrafusok: Így rántja le a kormány a leplet a menzákról",
+            "body": "A magyar iskolákat, kórházakat, bölcsődék és idősotthonokat érintő közétkeztetés teljes átalakítását rendelte el a kormány a belföldi parlament és belföldi intézmények palettáján. A gyakorlatban ez azt jelenti, hogy az atlathato.kormany.hu oldalon kiterítik a kártyákat a 2021 és 2026 között kötött csaknem 8500 szerződéssel, a Nébih és az Országos Népegészségügyi Intézet inspekciói pedig jövő májusig több mint ezer konyhán forgatják fel a kondérokat. Mindezzel párhuzamosan már ebben a hónapban startol a 23 intézményt – hat kórházat, nyolc szociális helyszínt, valamint kilenc óvodát és iskolát – érintő mintaprogram a kozetkeztetes.kormany.hu oldalon, ahol a gyerekek több zöldséget és legalább háromféle menüt kapnak a pénzükért. A bátor intézkedéscsomag célja, hogy a kisvállalkozások is labdába rúgjanak a nagy halak mellett, és végre ne csak a gyanús szerződések, hanem a fasírtok is élvezhetők legyenek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -763,7 +1378,105 @@
         "darts",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/v/i/t/vitezy-david-2026-future-of-construction-869330.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/v/i/t/vitezy-david-2026-future-of-construction-869330.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Vitézy Dávid bejelentette: beszállt az állam a BKK-ba",
+        "url": "https://www.portfolio.hu/uzlet/20261205/vitezy-david-bejelentette-beszallt-az-allam-a-bkk-ba-881572",
+        "published": "Sat, 05 Dec 2026 08:33:00 +0100",
+        "categories": [
+          "darts",
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/v/i/t/vitezy-david-2026-future-of-construction-869330.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.facebook.com/vitezydavid/posts/pfbid02UzdmZ6myDgQ9nPdckWMnUKXqS8fDbVvP2c2Y2mKzzjA7GZJ749ur9emzJupnb8AEl",
+          "https://www.portfolio.hu/uzlet/20261205/meglepi-a-kormany-gyokeres-atalakitas-jon-a-magyar-iskolakban-es-korhazakban-881574",
+          "https://www.portfolio.hu/uzlet/20261205/szulovarosaban-temettek-el-warren-buffettet-881570",
+          "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "https://www.portfolio.hu/gazdasag/20261203/oriasvillamos-allt-forgalomba-budapesten-erkeznek-az-uj-szerelvenyek-881106",
+          "https://www.portfolio.hu/gazdasag/20261126/vitezy-david-elismerte-hogy-a-mav-eleteben-is-gondot-okoz-a-havazas-de-egy-fontos-dolgot-hozzatett-879448",
+          "https://www.portfolio.hu/gazdasag/20261123/indul-az-uj-villamosvonal-epitese-sok-lezaras-jon-budan-878382",
+          "https://www.portfolio.hu/gazdasag/20261116/olyan-kozlekedesi-ujitast-vezettek-be-az-egyik-videki-magyar-varosban-amire-eddig-csak-budapesten-volt-pelda-876836",
+          "https://www.portfolio.hu/gazdasag/20261115/vitezy-david-uj-budapesti-fejleszteseket-jelentett-be-876540",
+          "https://www.portfolio.hu/gazdasag/20261114/eltunhetnek-a-parkolasi-mikulascsomagok-nagy-valtozas-johet-a-kozlekedesben-876504",
+          "https://www.portfolio.hu/gazdasag/20261112/tisza-kormany-uj-intezkedesekkel-vedenek-a-noket-alairtak-a-bkk-atalakitasarol-szolo-megallapodast-875908",
+          "https://www.portfolio.hu/gazdasag/20261112/uj-korszak-kezdodik-budapest-eleteben-alairtak-a-bkk-atalakitasarol-szolo-megallapodast-876048",
+          "https://www.portfolio.hu/gazdasag/20261112/nagy-megallapodasra-keszul-vitezy-david-es-karacsony-gergely-875974",
+          "https://www.portfolio.hu/gazdasag/20261111/keszulodik-a-fordulat-a-fovarosi-kozlekedesben-itt-a-konkret-menetrend-875876",
+          "https://www.portfolio.hu/gazdasag/20261028/uj-buszokkal-keszulnek-a-hev-felujitasokra-vitezy-ismertette-a-beszerzes-reszleteit-872502",
+          "https://www.portfolio.hu/gazdasag/20261027/itt-keszitik-elo-az-uj-villamosok-erkezeset-budapesten-872382",
+          "https://www.portfolio.hu/gazdasag/20261027/korvonalazodik-milyen-uzletet-kotott-karacsony-a-kormannyal-nyilvanos-a-bkk-atalakitasanak-terve-872266",
+          "https://www.portfolio.hu/gazdasag/20261022/vitezy-david-bejelentette-120-milliard-forintot-utalt-a-kormany-a-fovarosnak-871642",
+          "https://www.portfolio.hu/ingatlan/20261022/ha-a-xv-keruleten-mulik-2035-re-ket-iranyban-is-a-budapesti-agglomeracioig-erne-el-a-fovarosi-metro-871408",
+          "https://www.portfolio.hu/ingatlan/20261020/atalakitjak-a-bicikliutakat-az-ecseri-utnal-es-a-hatar-utnal-870924",
+          "https://www.portfolio.hu/gazdasag/20261019/karacsony-gergely-helyesnek-tartanam-ha-minden-nagyobb-onkormanyzatnal-lenne-koltsegvetesi-felugyelo-870588",
+          "https://www.portfolio.hu/ingatlan/20261015/veget-erhet-a-szentsegeles-uj-bringas-szakasz-epul-a-magyar-fovarosban-mutatjuk-a-reszleteket-869936",
+          "https://www.portfolio.hu/ingatlan/20261010/megszolalt-vitezy-david-a-budapesti-csodhelyzet-elharitasarol-868844",
+          "https://www.portfolio.hu/gazdasag/20261009/lazadas-utan-karacsony-gergely-javaslatot-tett-a-keruleti-polgarmestereknek-868810",
+          "https://www.portfolio.hu/cimke/budapest",
+          "https://www.portfolio.hu/cimke/BKK",
+          "https://www.portfolio.hu/cimke/közlekedés",
+          "https://www.portfolio.hu/cimke/agglomeráció",
+          "https://www.portfolio.hu/cimke/karácsony gergely",
+          "https://www.portfolio.hu/cimke/közösségi közlekedés",
+          "https://www.portfolio.hu/cimke/fővárosi önkormányzat",
+          "https://www.portfolio.hu/cimke/vitézy dávid",
+          "https://www.portfolio.hu/cimke/Budapesti Közlekedési Központ",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/global/20261205/ismet-tetopontjara-hagott-a-feszultseg-a-hormuzi-szorosnal-lelohettek-egy-amerikai-f-16-ost-881562",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/unios-forrasok/20261205/hamarosan-tovabbi-kozel-1000-milliard-forintnyi-eu-forrast-szerezhet-a-tisza-kormany-881436",
+          "https://www.portfolio.hu/unios-forrasok",
+          "https://www.portfolio.hu/gazdasag/20261205/karman-andras-uzent-a-harmadik-hitelminositoi-dicseret-utan-881560",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261204/ujabb-szankciokkal-csap-oda-oroszorszagnak-az-europai-unio-881556",
+          "https://www.portfolio.hu/gazdasag/20261204/harom-a-magyar-igazsag-a-fitch-is-megajandekozott-minket-881548",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/uzlet",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-beszallt-az-allam-a-bkk-ba-atalakitjak-a-kozetkeztetest-881576",
+          "https://www.portfolio.hu/uzlet/20261205/vitezy-david-bejelentette-beszallt-az-allam-a-bkk-ba-881572",
+          "https://www.portfolio.hu/global/20261205/idegen-behatolas-kuba-legterebe-roplapokat-szortak-havannara-881568",
+          "https://www.portfolio.hu/gazdasag/20261205/tuz-utott-ki-egy-alagutban-legalabb-26-ember-meghalt-881566",
+          "https://www.portfolio.hu/global/20261205/nemzetkozi-osszefogas-szuletett-oroszorszag-hibrid-muveletei-ellen-881564",
+          "https://www.portfolio.hu/gazdasag/20261205/bekezdett-a-tel-hajszalon-mult-az-uj-tortenelmi-aramrekord-de-meg-nem-lelegezhetunk-fel-881470",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "520dbdba97cd854c30e43af5c36a43c2e914809135ef998d952f2ff6cd738382",
+        "variants": {
+          "original": {
+            "body": "Vitézy Dávid bejelentése nyomán az állam az Országos Közlekedési Központon keresztül beszállt a Budapesti Közlekedési Központba (BKK), miután a Fővárosi Közgyűlés jóváhagyta a megállapodást, Karácsony Gergely főpolgármester pedig aláírta az alapító dokumentumokat. Az új, fele-fele arányú állami és fővárosi tulajdonú társasági struktúrában a döntéseket közösen hozzák, a finanszírozás is egyenlő, és 2027-ben mindkét fél egyaránt 170-170 milliárd forinttal járul hozzá a bevételekből nem fedezett, indokolt közszolgáltatási költségekhez. Az átalakítás érinti a belföldi agglomerációs településeket is, így Érd, Dunakeszi, Monor és Pilisvörösvár közlekedése is betagozódik a hálózati, menetrendi, tarifális és minőségfejlesztési rendszerbe, ami pont olyan precíz és kiszámítható irányt szab, mint amikor egy darts-játékos a tökéletes szektort célozza meg a táblán. A regionalitás és a közös várostérségi koordináció révén a busz-, HÉV- és vasúti járatok egyetlen egységes szervező kezébe kerülnek."
+          },
+          "tolkien": {
+            "title": "A Korona és a Város szövetsége a sínek birodalmában",
+            "body": "Az Országos Közlekedési Központ ereje által az állam gyökereket vert a Budapesti Közlekedési Központ falai között, miután a Fővárosi Közgyűlés és Karácsony Gergely főpolgármester pecsétje is rákerült az új birodalom alapító tekercseire. A trónon fele-fele arányban osztozik a Korona és a Város, kiknek akaratából a döntések csarnokában egyenlő szó illeti őket, és 2027 napján mindketten 170-170 milliárd aranytallérral – azaz forinttal – tömik ki a közszolgáltatás sötét keserűségét elűző kincstárat. E szent szövetség gyűrűjébe lép Érd, Dunakeszi, Monor és Pilisvörösvár népe is, hogy sorsukat a fővárosi birodalom menetrendjének és tarifáinak óriási hálójához kössék, miként egy éles nyílvessző találja el a célt a távoli darts-mezők feszült viadalában. Egyetlen vezérlő kéz – a regionális BKK – tartja majd egymás mellett a buszok, HÉV-ek és vasutak vaspályáit, hogy a vándorok útja végre egyetlen akarat szerint formálódjon."
+          },
+          "reito": {
+            "title": "Fele-fele arányban a sínpáron: amikor a főváros és az állam közös lóra ül",
+            "body": "Vitézy Dávid nem sokat tökölve bejelentette, hogy az Országos Közlekedési Központon keresztül az állam is bebocsátást nyert a BKK bulijába, miután a Fővárosi Közgyűlés rábólintott a bulira, és Karácsony Gergely is odatette a firkáját a hivatalos papírokra. Mostantól fele-fele felosztásban megy a dolog, azaz a döntésekhez kell a két fél egyetértése, a kasszába pedig 2027-ben mind a főváros, mind az állam belehúz 170-170 milliárd forintot, hogy kiássák a közszolgáltatást a hiány gödréből. Az új rendbe belekényszerül Érd, Dunakeszi, Monor és Pilisvörösvár is, vagyis a belföldi agglomerációs ingázók pontosan azt a menetrendi és tarifális csomagot kapják, mint egy rutinos darts-játékos, aki vakon dobja a bullseye-t. Innentől egyetlen közlekedésszervező rángatja a madzagokat a buszok, a HÉV-ek és a vonatok felett, akár átlépi a határt, akár nem."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -810,7 +1523,98 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/e/l/e/elektromos-futes-875566.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/e/l/e/elektromos-futes-875566.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Bekezdett a tél: hajszálon múlt az új történelmi áramrekord, de még nem lélegezhetünk fel",
+        "url": "https://www.portfolio.hu/gazdasag/20261205/bekezdett-a-tel-hajszalon-mult-az-uj-tortenelmi-aramrekord-de-meg-nem-lelegezhetunk-fel-881470",
+        "published": "Sat, 05 Dec 2026 08:00:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/e/l/e/elektromos-futes-875566.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/major-andras",
+          "https://www.portfolio.hu/gazdasag/osszefoglalo/bekezdett-a-tel-hajszalon-mult-az-uj-tortenelmi-aramrekord-de-meg-nem-lelegezhetunk-fel-881470",
+          "https://charts.ecmwf.int/products/medium-2t-anomaly",
+          "https://www.idokep.hu/hirek/hidegebb-van-nalunk-mint-a-mikulas-otthonaban",
+          "https://mavir.hu/web/mavir/rendszerterheles",
+          "https://mavir.hu/documents/10258/358704256/Havi+cs%C3%BAcsok+1990_2026_10_HU_v1.pdf/4956ccc6-a908-76c7-09be-2ff5e4e0f4d8",
+          "https://www.portfolio.hu/gazdasag/20261205/tuz-utott-ki-egy-alagutban-legalabb-26-ember-meghalt-881566",
+          "https://www.portfolio.hu/gazdasag/20261205/karman-andras-uzent-a-harmadik-hitelminositoi-dicseret-utan-881560",
+          "https://www.portfolio.hu/gazdasag/20261204/harom-a-magyar-igazsag-a-fitch-is-megajandekozott-minket-881548",
+          "https://mavir.hu/web/mavir/energia-mix-eromuvi-term-prim-forr-szerinti-megoszlasa-netto",
+          "https://app.electricitymaps.com/map/fifteen_minutes",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261037_fojav",
+          "https://atomeromu.mvm.hu/hu-HU/Rolunk/Hirek/20261204_uzemiesemeny",
+          "https://tradingeconomics.com/commodity/eu-natural-gas",
+          "https://labs.hupx.hu/view/DAM_Aggregated_Trading_Data_15min_v1",
+          "https://labs.hupx.hu/view/IDC_QuarterHourly_v1",
+          "https://www.idokep.eu/hirek/engedhet-szoritasabol-a-tel-december-kozepere",
+          "https://www.portfolio.hu/gazdasag/20261203/letarolta-europat-a-dunkelflaute-a-magyar-aramarak-a-2022-es-energiavalsagot-idezik-881010",
+          "https://www.portfolio.hu/gazdasag/20261202/elszallt-a-magyar-aramar-ket-nap-alatt-tobb-mint-duplajara-dragult-880920",
+          "https://www.portfolio.hu/gazdasag/20261123/kritikus-idoszak-koszontott-be-az-aramellatasban-878022",
+          "https://www.portfolio.hu/gazdasag/20261120/meg-be-sem-durrant-az-igazi-tel-maris-csucsmaszasra-keszul-a-magyar-aramrendszer-877578",
+          "https://www.portfolio.hu/cimke/energia",
+          "https://www.portfolio.hu/cimke/hálózat",
+          "https://www.portfolio.hu/cimke/mavir",
+          "https://www.portfolio.hu/cimke/földgáz",
+          "https://www.portfolio.hu/cimke/paksi atomerőmű",
+          "https://www.portfolio.hu/cimke/gázár",
+          "https://www.portfolio.hu/cimke/áramár",
+          "https://www.portfolio.hu/cimke/áram",
+          "https://www.portfolio.hu/cimke/villamos energia",
+          "https://www.portfolio.hu/global/20261205/ismet-tetopontjara-hagott-a-feszultseg-a-hormuzi-szorosnal-lelohettek-egy-amerikai-f-16-ost-881562",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/unios-forrasok/20261205/hamarosan-tovabbi-kozel-1000-milliard-forintnyi-eu-forrast-szerezhet-a-tisza-kormany-881436",
+          "https://www.portfolio.hu/unios-forrasok",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261204/ujabb-szankciokkal-csap-oda-oroszorszagnak-az-europai-unio-881556",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
+          "https://www.portfolio.hu/gazdasag/20261204/megvannak-az-idei-prima-primissima-dijasok-881552",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/uzlet",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261203/nem-a-korlatokat-hanem-a-lehetosegeket-keresik-880840",
+          "https://www.portfolio.hu/premium/20261203/megvannak-a-jovo-innovatorai-6-projektet-dijazott-a-foxconn-880694",
+          "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-beszallt-az-allam-a-bkk-ba-atalakitjak-a-kozetkeztetest-881576",
+          "https://www.portfolio.hu/uzlet/20261205/meglepi-a-kormany-gyokeres-atalakitas-jon-a-magyar-iskolakban-es-korhazakban-881574",
+          "https://www.portfolio.hu/uzlet/20261205/vitezy-david-bejelentette-beszallt-az-allam-a-bkk-ba-881572",
+          "https://www.portfolio.hu/uzlet/20261205/szulovarosaban-temettek-el-warren-buffettet-881570",
+          "https://www.portfolio.hu/global/20261205/idegen-behatolas-kuba-legterebe-roplapokat-szortak-havannara-881568",
+          "https://www.portfolio.hu/global/20261205/nemzetkozi-osszefogas-szuletett-oroszorszag-hibrid-muveletei-ellen-881564",
+          "https://www.portfolio.hu/gazdasag/20261205/bekezdett-a-tel-hajszalon-mult-az-uj-tortenelmi-aramrekord-de-meg-nem-lelegezhetunk-fel-881470",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "cab38bf3c84ceda70028bd4349e508999c743303b0a1381319a028eca6d23feb",
+        "variants": {
+          "original": {
+            "body": "A magyar villamosenergia-rendszer csütörtök délutáni terhelése 16:30 után 8146 megawattnál tetőzött, ami hajszálra elmaradt a 2026. január 9-én elért 8182 megawattos abszolút rekordtól, miközben a hazai áramigény mintegy 40%-át import fedezte. A fűtési szezon eddigi legmagasabb terhelését a Kárpát-medencét elérő rendkívüli hideg, a szélcsendes időjárás miatt hiányzó nap- és szélenergia, valamint a Paksi Atomerőmű 2. blokkjának tervezett főjavítása és a 3."
+          },
+          "tolkien": {
+            "title": "A Fagy Bősz Uralkodása és a Villámok Fogyó Kútja",
+            "body": "A Kárpátok bércEI alatt a tél fagyos szele ébredt, s a magyar villamosenergia-rendszer csütörtök délutáni terhelése 16:30 után elérte a 8146 megawattos hófúvásos csúcsot, megidézve a 2026. január 9-én kőbe vésett, 8182 megawattos ősi rekord árnyékát. A sötétszélcsendes napokon a nap és a szél tüze elnémult, míg a Paksi Atomerőmű bástyái közül a 2. blokk mély álmát aludta, és december 5-étől a 3."
+          },
+          "reito": {
+            "title": "Húszezer megawatt alatti tenger fenekén: amikor a konnektor is sírva fakad",
+            "body": "A magyar villamosenergia-rendszer csütörtök délutáni hősködése során 16:30 után 8146 megawattnál tetőzött, amivel olyan szorosan loholt a 2026. január 9-én hozott 8182 megawattos csúcs nyomában, hogy a mutatók szinte beleizzadtak. A fűtési szezon csúcsnapján a fagy olyan vidáman robbant be, hogy a nap- és szélenergia inkább füstbe ment tervek maradtak, a Paksi Atomerőmű pedig a 2. blokk nagyjavításával és a december 5-én induló 3."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
