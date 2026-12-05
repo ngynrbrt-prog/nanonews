@@ -896,7 +896,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "95625618aec3ab57"
+      }
     },
     {
       "source": "HVG",
@@ -3413,7 +3418,37 @@
       "categories": [
         "films"
       ],
-      "image": "https://assets.telex.hu/images/20261204/1796384990-temp-tbbljtle50c5bbekppa_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261204/1796384990-temp-tbbljtle50c5bbekppa_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Áll a bál Dániában, miután hónapokig elhitették egy komikussal, hogy filmet forgat, pedig egy tévés átverés főszereplője volt",
+        "url": "https://telex.hu/after/2026/12/05/rasmus-wallbridge-alle-elsker-rasmus-tv-2-dania-reality-atveres-botrany",
+        "published": "Sat, 05 Dec 2026 23:23:43 +0100",
+        "categories": [
+          "films"
+        ],
+        "image": "https://assets.telex.hu/images/20261204/1796384990-temp-tbbljtle50c5bbekppa_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/klag-david"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "78f95c86072bed8dc363a1062ab8a2144d4384c463d0be3716d7006072e08904",
+        "variants": {
+          "original": {
+            "body": "Rasmus Wallbridge dán komikust hónapokig hitették el egy hamis film, a Zloty forgatásával, miközben valójában az Alle elsker Rasmus című, október 26-án debütált tévéműsor főszereplője volt a TV 2 csatornán. A 150 ember által kitervelt, rejtett kamerás átverés súlyos közfelháborodást váltott ki, mire a csatorna végleg levette a teljes, hatrészes műsort a felületéről, Wallbridge pedig lemondta az évre tervezett standupos fellépéseit. A dán filmstúdió, a Nordisk, a gyártó Drive cég, valamint Martin Johannes Larsen és a csatorna programigazgatója is bocsánatot kért az eset miatt, amely még a kultúrminiszter, Zenia Stampe, valamint a miniszterelnök, Mette Frederiksen szintjét is elérte. A dán fekete komédiák, például Anders Thomas Jensen és Lars von Trier filmjei, valamint a Truman-show, Az esküdtszék és a Windy City Heat világát idéző botrányban a komikus szerződése és egy rádióvizsgálat szerint a reakcióit is manipulálhatták."
+          },
+          "tolkien": {
+            "title": "A délibábos film fogsága és a dán föld rengeteges vihara",
+            "body": "Rasmus Wallbridge dalnok hónapokon át hitte azt a hamis látomásban, hogy egy igazi mozgókép dicső felvételén munkálkodik, holott a Zloty titkos mezőin át egy mélyebb, rejtett hálókban szőtt valóság keserű bábja volt az Alle elsker Rasmus című krónikában. A dán TV 2 sátra alatt megjelent, hatrészes krónika és az október 26-i adásba lépés olyan vihart kavart, hogy a képmások áradatát végül örökre eltörölték a képernyőkről, a főszereplő pedig lemondta énekesi és komikus vándorútjait. A Nordisk ősi műhelye és a Drive céhe bocsánatért esedezett, miközben a birodalom legfőbb őrzői, Zenia Stampe és Mette Frederiksen is felemelték szavukat a megtévesztés sötét óráiban. A filmek világát idéző, Anders Thomas Jensen és Lars von Trier műveihez, valamint a Truman-show és a Windy City Heat legendás meséihez mérhető megpróbáltatásban a dalnok sorsát és reakcióit a krónikások hamis hangokkal is megpecsételték."
+          },
+          "reito": {
+            "title": "Hónapokig forgattak egy filmet, ami csak a fejükben létezett – aztán elszabadult a pokol a tévében",
+            "body": "Rasmus Wallbridge dán humorista hónapokon át abban a hiszemben élt, hogy ő irányítja a Zloty című film forgatását, mire kiderült, hogy a dán TV 2 csatornán október 26-án elindult, Alle elsker Rasmus című rejtett kamerás tévéműsor gyanútlan áldozata lett. A 150 beépített ember által rendezett átverés olyan elementáris botrányt robbantott ki, hogy a csatorna gyorsan törölte mind a hat részt, a főszereplő komikus pedig jobbnak látta, ha lemondja az összes idei standupos fellépését. A dán filmstúdió, a Nordisk és a gyártó Drive ezúttal nem egy újabb Anders Thomas Jensen- vagy Lars von Trier-féle fekete komédiát, hanem valódi politikai vihart hozott össze, amelyet még Zenia Stampe kultúrminiszter és Mette Frederiksen miniszterelnök is külön véleményezett. A Truman-show-t, Az esküdtszék című sorozatot és a Windy City Heatet idéző ügyben ráadásul a rádióvizsgálatok szerint még a komikus nevetését is megvágták, hogy a nézők a valóságosnál sokkal jobb kedvűnek lássák a mélyponton lévő főhőst."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -3541,7 +3576,83 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-532253660-fbi-nyomozs-kiberbiztonsg-titkosszolglat-rendrsg-hrszerzs-egyes-871748.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-532253660-fbi-nyomozs-kiberbiztonsg-titkosszolglat-rendrsg-hrszerzs-egyes-871748.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Rendkívüli figyelmeztetést adott ki az FBI - Világszerte zajlanak a támadások",
+        "url": "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+        "published": "Sat, 05 Dec 2026 23:04:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-532253660-fbi-nyomozs-kiberbiztonsg-titkosszolglat-rendrsg-hrszerzs-egyes-871748.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://portfolio.hu/rendezvenyek/konferencia-it/ai-in-business-2027/2176",
+          "https://www.ic3.gov/PSA/2026/PSA261205",
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+          "https://www.portfolio.hu/global/20261205/sulyos-tamadas-erte-kijevet-kozos-europai-fellepesek-keszulnek-oroszorszag-ellen-haborus-hireink-szombaton-881580",
+          "https://www.portfolio.hu/global/20261205/drasztikus-fordulatot-lengetett-be-az-europai-atomhatalom-minisztere-beavatkozhat-a-nato-ukrajnaban-881654",
+          "https://www.portfolio.hu/uzlet/20261204/betorhettek-az-amerikai-hirszerzes-legfeltettebb-rendszereibe-kinai-hackerek-allhatnak-a-tamadasok-mogott-881550",
+          "https://www.portfolio.hu/global/20261205/dramai-felhivas-az-mi6-fonoketol-sulyos-tamadasok-jonnek-meg-kell-kezdeni-az-alapveto-keszletek-felhalmozasat-881600",
+          "https://www.portfolio.hu/cimke/kína",
+          "https://www.portfolio.hu/cimke/kiberbiztonság",
+          "https://www.portfolio.hu/cimke/kibertámadás",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/hackerek",
+          "https://www.portfolio.hu/cimke/adatlopás",
+          "https://www.portfolio.hu/cimke/fbi",
+          "https://www.portfolio.hu/cimke/ai",
+          "https://www.portfolio.hu/cimke/amerikai hírszerzés",
+          "https://www.portfolio.hu/cimke/MI6",
+          "https://www.portfolio.hu/gazdasag/20261205/evezredes-titokra-derult-feny-valami-nagyon-fontos-kiveszett-a-modern-ember-szervezetebol-881658",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261205/rendkivuli-lepesre-kenyszerultek-a-techoriasok-veszelyben-lehet-a-globalis-titkositasi-rendszer-881656",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20261205/magyar-peter-bejelentest-tett-elindul-az-alkotmanyozas-ilyenre-meg-nem-volt-pelda-az-orszagban-881652",
+          "https://www.portfolio.hu/global/20261205/dontott-a-rezsim-het-feltetellel-ulnenek-asztalhoz-az-egyesult-allamokkal-881650",
+          "https://www.portfolio.hu/global/20261205/modelleztek-a-legrosszabb-forgatokonyvet-igy-vegzodne-oroszorszag-tamadasa-az-egyik-balti-allam-ellen-881648",
+          "https://www.portfolio.hu/global/20261205/uzent-a-kreml-putyin-hamarosan-dont-az-ukrajnai-bekerol-de-egy-dolgot-leszogeztek-881646",
+          "https://www.portfolio.hu/gazdasag/20261205/olyan-vihar-tunt-fel-a-terkepen-amire-a-meresek-kezdete-ota-nem-volt-pelda-881644",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+          "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+          "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+          "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+          "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+          "https://www.portfolio.hu/befektetes/20261205/ijeszto-dolog-tortenik-a-bitcoin-piacan-megmozdultak-az-alvo-milliardok-881662",
+          "https://www.portfolio.hu/gazdasag/20261205/eldolt-a-mercedes-nemetorszagi-gyarainak-sorsa-nagy-arat-fizetnek-a-dolgozok-881660",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d13dd628129caf73aee73305e91fe97685a2f0cbf4c7d2b81f6de92151461c49",
+        "variants": {
+          "original": {
+            "body": "Az FBI szombati közleménye szerint legalább október óta világszerte zajlanak olyan mesterséges intelligenciát használó kibertámadások, amelyek Kínához köthetően az amerikai hírszerzés és az FBI belső hálózataiba is behatolhattak, míg az MI6 vezetője szintén súlyos támadásokra figyelmeztetett. A támadók az AI segítségével a célpontok feltérképezésétől az adatlopásig a behatolás minden szakaszát automatizálják, és jóval gyorsabban aknázzák ki a sérülékenységeket, mint korábban. A legfontosabb gyakorlati következmény, hogy a hatóság a védekezés egyes lépéseinek automatizálását sürgeti, emellett előírja, hogy a külső forrásból dolgozó vállalati AI-rendszerek emberi jóváhagyás nélkül nem kezdeményezhetnek fizetéseket, és nem módosíthatnak nyilvántartásokat vagy beállításokat. Az események a külföldi hírszerzési és hatósági szerveket, valamint a globális kiberbiztonsági védelmet érintik."
+          },
+          "tolkien": {
+            "title": "A rejtett szem árnyéka és a gépek gyors ütemű ostroma",
+            "body": "Az FBI szombati tanácskozásán megnevezett veszedelem szerint legalább október óta világszerte oly sebes kiberostromok dúlnak, amelyekben a mesterséges intelligencia tüzes igézete automatizálja a behatolást a célpontok feltérképezésétől egészen a drága kincsek elrablásáig. E sötét áradatban Kínához köthető támadók árnyai hatolhattak be az amerikai hírszerzés és az FBI belső kapuiba, míg az MI6 főura ugyancsak közelgő viharokról zengott intést. E bősz fekete mágia legnagyobb rákfenéje a sebesség, amely gyorsabban töri fel a kapukat, mint a régebbi idők lassan őrlő malomkövei. E földi és külhoni birodalmakat megrázó veszedelem miatt a hatóság sürgeti a pajzsok automatikus emelését, és megparancsolja, hogy a külső kútból merítő gépek emberi jóváhagyás nélkül ne indítsanak kincseket érlelő fizetéseket, és ne változtassák meg a birodalom törvényeit vagy köveit."
+          },
+          "reito": {
+            "title": "Ahol a mesterséges intelligencia hamarabb nyitja ki a széfet, mint ahogy a kávé lefő",
+            "body": "Az FBI szombati közleményéből kiderül, hogy legalább október óta a mesterséges intelligencia besegít a hackereknek a világszintű kibertámadásokban, amelyek során a célpontok feltérképezésétől az adatlopásig mindent automatizálnak. A nemzetközi szálak sem piskóták: a gyanú szerint Kínához köthető arcok még az amerikai hírszerzés és az FBI belső hálózataiba is besurrantak az AI-val, miközben az MI6 főnöke is szigorú sorok között rázta a fejét a készülő viharok miatt. A legfontosabb gyakorlati következmény, hogy a rend éber őrei most már a védekezés automatizálását követelik, és megtiltják a cégeknek, hogy a külső forrásból dolgozó mesterséges intelligenciákra bízzák a fizetések indítását vagy a rendszerbeállítások módosítását emberi bólintás nélkül. Ez a globális technológiai és hírszerzési balhé pontosan azokat a vállalatokat és hivatalokat rázza meg, amelyek eddig vakon bíztak a digitális kapuőreikben."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -3561,7 +3672,81 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/b/e/n/benzines-dizel-auto-tiltas-nemetorszag-autoipar-540183.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/b/e/n/benzines-dizel-auto-tiltas-nemetorszag-autoipar-540183.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Nagy fordulat jöhet Európában: mégis megmenekülhetnek a benzines és dízelautók?",
+        "url": "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+        "published": "Sat, 05 Dec 2026 22:44:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/b/e/n/benzines-dizel-auto-tiltas-nemetorszag-autoipar-540183.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.lse.co.uk/news/ireland-makes-new-proposals-on-car-co2-emissions-made-in-europe-7492rdobz7ej4jv.html",
+          "https://portfolio.hu/rendezvenyek/konferencia-gazdasag/jarmuipar-2027/2198",
+          "https://www.portfolio.hu/gazdasag/20261205/eldolt-a-mercedes-nemetorszagi-gyarainak-sorsa-nagy-arat-fizetnek-a-dolgozok-881660",
+          "https://www.portfolio.hu/gazdasag/20261205/evezredes-titokra-derult-feny-valami-nagyon-fontos-kiveszett-a-modern-ember-szervezetebol-881658",
+          "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-alkotmanyozasra-hiv-magyar-peter-atalakitja-a-kormany-a-kozetkeztetest-es-a-bkk-t-881576",
+          "https://www.portfolio.hu/cimke/zöld világ",
+          "https://www.portfolio.hu/cimke/Európai Unió",
+          "https://www.portfolio.hu/cimke/autóipar",
+          "https://www.portfolio.hu/cimke/Európai Bizottság",
+          "https://www.portfolio.hu/cimke/elektromos autó",
+          "https://www.portfolio.hu/cimke/üzemanyag",
+          "https://www.portfolio.hu/cimke/szén-dioxid-kibocsátás",
+          "https://www.portfolio.hu/cimke/acél",
+          "https://www.portfolio.hu/cimke/belsőégésű motor",
+          "https://www.portfolio.hu/cimke/zöld átállás",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261205/rendkivuli-lepesre-kenyszerultek-a-techoriasok-veszelyben-lehet-a-globalis-titkositasi-rendszer-881656",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/global/20261205/drasztikus-fordulatot-lengetett-be-az-europai-atomhatalom-minisztere-beavatkozhat-a-nato-ukrajnaban-881654",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20261205/magyar-peter-bejelentest-tett-elindul-az-alkotmanyozas-ilyenre-meg-nem-volt-pelda-az-orszagban-881652",
+          "https://www.portfolio.hu/global/20261205/dontott-a-rezsim-het-feltetellel-ulnenek-asztalhoz-az-egyesult-allamokkal-881650",
+          "https://www.portfolio.hu/global/20261205/modelleztek-a-legrosszabb-forgatokonyvet-igy-vegzodne-oroszorszag-tamadasa-az-egyik-balti-allam-ellen-881648",
+          "https://www.portfolio.hu/global/20261205/uzent-a-kreml-putyin-hamarosan-dont-az-ukrajnai-bekerol-de-egy-dolgot-leszogeztek-881646",
+          "https://www.portfolio.hu/gazdasag/20261205/olyan-vihar-tunt-fel-a-terkepen-amire-a-meresek-kezdete-ota-nem-volt-pelda-881644",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+          "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+          "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+          "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+          "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+          "https://www.portfolio.hu/befektetes/20261205/ijeszto-dolog-tortenik-a-bitcoin-piacan-megmozdultak-az-alvo-milliardok-881662",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "8e5d684ed48f5e7e9e4a7a59af153de0d3e885ea53da0113feb0ea1ef4c2958c",
+        "variants": {
+          "original": {
+            "body": "Az Európai Unióban a belső égésű motoros személyautók jövőjét érintően egy új ír javaslat módosítaná az eddigi terveket, amely a Külföld rovat európai uniós döntéshozfolyamatához kapcsolódik. Az indítvány eltörölné a 2035-re tervezett 90 százalékos szén-dioxid-kibocsátás-csökkentési cél fennmaradó részének kompenzálási kötelezettségét, valamint kedvezményeket biztosítana a kisebb elektromos autók gyártása, továbbá az alacsony kibocsátással előállított acél és alumínium felhasználása után. Emellett a megújuló üzemanyagokkal működő autókat a megengedett új járműeladások legfeljebb 4 százalékáig az alacsony vagy nulla kibocsátású járművek közé sorolhatná. A tagállamok várhatóan szerdán szavaznak a javaslatról, amely az uniós tagállamok közös tárgyalási álláspontját rögzítené a végleges szabályozás előtt."
+          },
+          "tolkien": {
+            "title": "A tüzes szekerek sorsa és az uniós tanács ítéletének hajnala",
+            "body": "Az öreg kontinens birodalmának határain túl, a Külföld rovat krónikáiba illő európai tanácsteremben új rendelet árnyéka vetül a benzin és dízel tüzelésű acélparipákra. Az írek törvényhozói eltörölnék a 2035-ös esztendőre szabott béklyókat, megmentve a vaspamacsokat a teljes pusztulástól, míg a kisebb villamos szekerek és tiszta fémek készítői áldásban részesülnek. A megújuló lánggal táplált járművek serege legfeljebb a hordák négy százalékát teheti ki az új idők kapujában. A királyságok és fejedelemségek népei szerdai napon emelik magasba pajzsaikat e sorsfordító ítélet felett, mielőtt a főtanács elé járulnának a végső pecsétért."
+          },
+          "reito": {
+            "title": "Benzinszagú békeidők: amikor az írek keresztbe húzzák a brüsszeli számítást",
+            "body": "Az európai uniós politikakavarás sűrűjében – amiről a Külföld rovat hírei mesélnek – az írek egy olyan javaslatot rántottak elő a kalapból, amely váratlanul levegőt enged a kipufogócsövekbe. A tervezett szigorítások helyett eltörölnék a 2035-ös zöldcélok maradék kompenzációs kötelezettségét, miközben olcsóbbá tennék a kis elektromos autók gyártását meg a jobb fajta acél és alumínium használatát. Sőt, a tiszta megújuló üzemanyaggal pöfögő kocsik is bebocsájtást nyerhetnek az új eladások legfeljebb négyszázalékos svindlijével. A tagállami küldöttek szerdán nyomják meg a gombot az első menetet lezáró szavazáson, aztán jöhet a meccs utolsó fejezete az Európai Parlamenttel."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -3573,7 +3758,82 @@
         "technology",
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/t/a/j/tajvan-tsmc-549703.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/t/a/j/tajvan-tsmc-549703.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kínos fordulat: cáfolta Trump állítását a világ legfontosabb chipgyártója",
+        "url": "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+        "published": "Sat, 05 Dec 2026 22:41:00 +0100",
+        "categories": [
+          "technology",
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/t/a/j/tajvan-tsmc-549703.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+          "https://www.portfolio.hu/uzlet/20261204/szazmilliard-dollaros-bejelentest-tett-a-vilag-legfontosabb-chipgyartoja-881542",
+          "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+          "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+          "https://www.portfolio.hu/befektetes/20261205/ijeszto-dolog-tortenik-a-bitcoin-piacan-megmozdultak-az-alvo-milliardok-881662",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/beruházás",
+          "https://www.portfolio.hu/cimke/fehér ház",
+          "https://www.portfolio.hu/cimke/chip",
+          "https://www.portfolio.hu/cimke/amerikai elnök",
+          "https://www.portfolio.hu/cimke/alapkőletétel",
+          "https://www.portfolio.hu/cimke/chipgyártó",
+          "https://www.portfolio.hu/cimke/arizona",
+          "https://www.portfolio.hu/cimke/chipgyártás",
+          "https://www.portfolio.hu/cimke/tsmc",
+          "https://www.portfolio.hu/gazdasag/20261205/evezredes-titokra-derult-feny-valami-nagyon-fontos-kiveszett-a-modern-ember-szervezetebol-881658",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261205/rendkivuli-lepesre-kenyszerultek-a-techoriasok-veszelyben-lehet-a-globalis-titkositasi-rendszer-881656",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/global/20261205/drasztikus-fordulatot-lengetett-be-az-europai-atomhatalom-minisztere-beavatkozhat-a-nato-ukrajnaban-881654",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20261205/magyar-peter-bejelentest-tett-elindul-az-alkotmanyozas-ilyenre-meg-nem-volt-pelda-az-orszagban-881652",
+          "https://www.portfolio.hu/global/20261205/dontott-a-rezsim-het-feltetellel-ulnenek-asztalhoz-az-egyesult-allamokkal-881650",
+          "https://www.portfolio.hu/global/20261205/modelleztek-a-legrosszabb-forgatokonyvet-igy-vegzodne-oroszorszag-tamadasa-az-egyik-balti-allam-ellen-881648",
+          "https://www.portfolio.hu/global/20261205/uzent-a-kreml-putyin-hamarosan-dont-az-ukrajnai-bekerol-de-egy-dolgot-leszogeztek-881646",
+          "https://www.portfolio.hu/gazdasag/20261205/olyan-vihar-tunt-fel-a-terkepen-amire-a-meresek-kezdete-ota-nem-volt-pelda-881644",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+          "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+          "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+          "https://www.portfolio.hu/gazdasag/20261205/eldolt-a-mercedes-nemetorszagi-gyarainak-sorsa-nagy-arat-fizetnek-a-dolgozok-881660",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "83478bfe97fa6a5208dd6b6d6fc0ca952f34ef7a5b8b3c343d2f9d9081d64008",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök és a tajvani TSMC chipgyártó vállalat eltérően nyilatkozott az arizonai beruházások összegéről a TSMC ötödik arizonai chipgyárának alapkőletételén, miután a cég vezérigazgatója, C. C. Wei egy újabb, júliusban már bejelentett 100 milliárd dolláros fejlesztésről beszélt, amiből Trump egy összesen 365 milliárd dolláros programot számolt ki, holott a hivatalos vállalás továbbra 265 milliárd dollár. Ezzel a külföldi technológiai fejlesztések piacán a Fehér Ház tisztviselőjének megerősítése ellenére hivatalosan is tisztázódott a gigantikus beruházás valódi volumene."
+          },
+          "tolkien": {
+            "title": "A szilícium birodalmának tornyai és a számok árnyéka",
+            "body": "Az Újvilág földjén, a TSMC ötödik arizonai chipgyárának szent alapkőletételén C. C. Wei vezérigazgató szavaiból kiemelkedett egy újabb, százmilliárd aranyat érő beruházás ígérete, amelyet Donald Trump uralkodó háromszázhatvanöt milliárdra duzzasztott a krónikákban. A torzult számok fenséges viharában azonban a vállalat őrzői megüzenték, hogy a hivatalos kincs tárháza továbbra is kétszázhatvanöt milliárd dollárt számlál, mivel a most említett adományt már a nyári napforduló idején hírül adták."
+          },
+          "reito": {
+            "title": "Arizonai számháború: a milliárdok, amik máshogy lógnak a mérlegen",
+            "body": "Donald Trump a TSMC ötödik arizonai chipgyárának alapkőletételénél olyan fejszámolást mutatott be, amivel a Fehér Ház mindjárt 365 milliárd dollárosra hizlalta a tajvaniak amerikai zsetonjait. C. C. Wei vezérigazgató ugyanis csak egy olyan 100 milliárdos tételecskét említett, amit a cég szóvivője szerint már júliusban, a negyedéves kártyaosztáskor lekönyveltek, így a hivatalos számláló makacsul 265 milliárdnál áll meg."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -3593,7 +3853,80 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/n/v/i/nvidia-irodahaz-technologiai-vallalat-chipgyarto-mesterseges-intelligencia-felvezeto-techce-868052.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/n/v/i/nvidia-irodahaz-technologiai-vallalat-chipgyarto-mesterseges-intelligencia-felvezeto-techce-868052.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Újabb csapás jöhet az Nvidiának",
+        "url": "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+        "published": "Sat, 05 Dec 2026 22:34:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/n/v/i/nvidia-irodahaz-technologiai-vallalat-chipgyarto-mesterseges-intelligencia-felvezeto-techce-868052.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://uk.finance.yahoo.com/news/lawyers-suing-nvidia-seize-gold-151509509.html",
+          "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+          "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+          "https://www.portfolio.hu/befektetes/20261205/ijeszto-dolog-tortenik-a-bitcoin-piacan-megmozdultak-az-alvo-milliardok-881662",
+          "https://www.portfolio.hu/info/jogi-nyilatkozat",
+          "https://www.portfolio.hu/cimke/kína",
+          "https://www.portfolio.hu/cimke/csempészet",
+          "https://www.portfolio.hu/cimke/kémkedés",
+          "https://www.portfolio.hu/cimke/meghallgatás",
+          "https://www.portfolio.hu/cimke/per",
+          "https://www.portfolio.hu/cimke/chip",
+          "https://www.portfolio.hu/cimke/amerikai egyesült államok",
+          "https://www.portfolio.hu/cimke/nvidia",
+          "https://www.portfolio.hu/cimke/igazgatótanács",
+          "https://www.portfolio.hu/cimke/jensen huang",
+          "https://www.portfolio.hu/gazdasag/20261205/evezredes-titokra-derult-feny-valami-nagyon-fontos-kiveszett-a-modern-ember-szervezetebol-881658",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261205/rendkivuli-lepesre-kenyszerultek-a-techoriasok-veszelyben-lehet-a-globalis-titkositasi-rendszer-881656",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/global/20261205/drasztikus-fordulatot-lengetett-be-az-europai-atomhatalom-minisztere-beavatkozhat-a-nato-ukrajnaban-881654",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20261205/magyar-peter-bejelentest-tett-elindul-az-alkotmanyozas-ilyenre-meg-nem-volt-pelda-az-orszagban-881652",
+          "https://www.portfolio.hu/global/20261205/dontott-a-rezsim-het-feltetellel-ulnenek-asztalhoz-az-egyesult-allamokkal-881650",
+          "https://www.portfolio.hu/global/20261205/modelleztek-a-legrosszabb-forgatokonyvet-igy-vegzodne-oroszorszag-tamadasa-az-egyik-balti-allam-ellen-881648",
+          "https://www.portfolio.hu/global/20261205/uzent-a-kreml-putyin-hamarosan-dont-az-ukrajnai-bekerol-de-egy-dolgot-leszogeztek-881646",
+          "https://www.portfolio.hu/gazdasag/20261205/olyan-vihar-tunt-fel-a-terkepen-amire-a-meresek-kezdete-ota-nem-volt-pelda-881644",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+          "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+          "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+          "https://www.portfolio.hu/gazdasag/20261205/eldolt-a-mercedes-nemetorszagi-gyarainak-sorsa-nagy-arat-fizetnek-a-dolgozok-881660",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "e19a639b8209a0a13c09c6b4946cab2090254e2f306b234fa84f6c635171ccc4",
+        "variants": {
+          "original": {
+            "body": "Amerikai törvényhozók csütörtökön kérdőre vonták Jensen Huangot, az Nvidia vezérigazgatóját a Kínába irányuló chipcsempészettel és egy kínai kémkedéssel gyanúsított nővel folytatott kapcsolatával kapcsolatban, ami az Nvidia és az igazgatótanács ellen indított, illetve várható befektetői perek szempontjából is jelentős lehet. A vizsgálatok és a fenyegető értékpapírjogi keresetek komoly jogi és pénzügyi kockázatokat jelenthetnek a vállalat számára. Ann Lipton, a Coloradói Egyetem jogászprofesszora és Reed Kathrein, a Hagens Berman ügyvédi iroda munkatársa szerint a jövőbeli perek még részletesebbek lehetnek, és az igazgatótanács felelőssége is előtérbe kerülhet, mivel a testület elmulaszthatta megfelelően felelősségre vonni a vezérigazgatót. A megfogalmazott állításokat azonban a bíróságoknak kell még elbírálniuk, így a perek kimenetele egyelőre bizonytalan."
+          },
+          "tolkien": {
+            "title": "A vöröslő birodalom bírái elé idézett vezér és a sötétbe vesző birodalom árnyai",
+            "body": "Íme, a törvényhozás hatalmas csarnokában csütörtökön amerikai potentátok kérdőre vonták Jensen Huangot, az Nvidia vezérigazgatóját a Kínába áramló tiltott chipek és egy kémkedéssel vádolt asszony viharos kötelékei miatt. E bús sorsú vádak nem csupán a washingtoni trónusvizsgálatok viharát szítják, hanem a befektetői seregek által kovácsolt, közelgő perek láncait is élesítik a vállalat hatalmas birodalma ellen. Ann Lipton, a Coloradói Egyetem bölcs jogásza és Reed Kathrein ügyvéd szavai szerint a várható keresetek súlyosabbak lehetnek mint a mostaniak, és az igazgatótanács tagjait is utolérheti a mulasztás átka, amiért tisztázatlanul emelték vissza uralkodójukat a trónra. A messzi idegen birodalmak törvényei és a globális piac hatalmas viharai által e hír méltán foglal helyet a Külföld rovat hatalmas krónikájában."
+          },
+          "reito": {
+            "title": "A chipkirály washingtoni kihallgatása és a befektetők jogi purgatóriuma",
+            "body": "Az amerikai törvényhozók csütörtökön feleletre kényszerítették Jensen Huangot, az Nvidia vezérigazgatóját, hogy elszámoljon a Kínába vándorolt chipekkel és egy kémkedéssel gyanúsított nőhöz fűződő viszonyával. Ebből a kihallgatásból aligha jön ki szárazon a cég, hiszen a befektetők már élesítik a fegyvereiket a hamarosan induló, minden eddiginél részletesebb értékpapírjogi perekben. Reed Kathrein, a Hagens Berman ügyvédje szerint az igazgatótanács tagjai is ráfizethetnek a balhéra, mivel úgy ültették vissza a vezért a székébe, hogy a korábbi botrány romjait el sem takarították. A washingtoni porondon zajló, határokon átnyúló jogi csetepaték miatt a hír tökéletesen megállja a helyét a Külföld rovat hasábjain."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -3613,7 +3946,83 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/m/a/d/made-in-kecskemet-uj-mercedes-amg-modellek-3-346977.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/m/a/d/made-in-kecskemet-uj-mercedes-amg-modellek-3-346977.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Eldőlt a Mercedes németországi gyárainak sorsa - Nagy árat fizetnek a dolgozók",
+        "url": "https://www.portfolio.hu/gazdasag/20261205/eldolt-a-mercedes-nemetorszagi-gyarainak-sorsa-nagy-arat-fizetnek-a-dolgozok-881660",
+        "published": "Sat, 05 Dec 2026 22:30:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/m/a/d/made-in-kecskemet-uj-mercedes-amg-modellek-3-346977.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a",
+          "https://portfolio.hu/rendezvenyek/konferencia-gazdasag/jarmuipar-2027/2198",
+          "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+          "https://www.portfolio.hu/gazdasag/20261205/evezredes-titokra-derult-feny-valami-nagyon-fontos-kiveszett-a-modern-ember-szervezetebol-881658",
+          "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-alkotmanyozasra-hiv-magyar-peter-atalakitja-a-kormany-a-kozetkeztetest-es-a-bkk-t-881576",
+          "https://www.portfolio.hu/befektetes/20261112/a-mercedes-benz-azonnali-hatallyal-leallitotta-minden-nemetorszagi-beruhazasat-vagy-fizetescsokkentes-jon-vagy-gyarakat-zarnak-be-876152",
+          "https://www.portfolio.hu/uzlet/20260922/gyarbezarasra-keszul-a-mercedes-benz-864418",
+          "https://www.portfolio.hu/cimke/kína",
+          "https://www.portfolio.hu/cimke/munkavállaló",
+          "https://www.portfolio.hu/cimke/autóipar",
+          "https://www.portfolio.hu/cimke/németország",
+          "https://www.portfolio.hu/cimke/versenyképesség",
+          "https://www.portfolio.hu/cimke/bérmegállapodás",
+          "https://www.portfolio.hu/cimke/mercedes-benz",
+          "https://www.portfolio.hu/cimke/munkaidő",
+          "https://www.portfolio.hu/cimke/német autógyártó",
+          "https://www.portfolio.hu/cimke/gyárbezárás",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/uzlet/20261205/rendkivuli-lepesre-kenyszerultek-a-techoriasok-veszelyben-lehet-a-globalis-titkositasi-rendszer-881656",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/global/20261205/drasztikus-fordulatot-lengetett-be-az-europai-atomhatalom-minisztere-beavatkozhat-a-nato-ukrajnaban-881654",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20261205/magyar-peter-bejelentest-tett-elindul-az-alkotmanyozas-ilyenre-meg-nem-volt-pelda-az-orszagban-881652",
+          "https://www.portfolio.hu/global/20261205/dontott-a-rezsim-het-feltetellel-ulnenek-asztalhoz-az-egyesult-allamokkal-881650",
+          "https://www.portfolio.hu/global/20261205/modelleztek-a-legrosszabb-forgatokonyvet-igy-vegzodne-oroszorszag-tamadasa-az-egyik-balti-allam-ellen-881648",
+          "https://www.portfolio.hu/global/20261205/uzent-a-kreml-putyin-hamarosan-dont-az-ukrajnai-bekerol-de-egy-dolgot-leszogeztek-881646",
+          "https://www.portfolio.hu/gazdasag/20261205/olyan-vihar-tunt-fel-a-terkepen-amire-a-meresek-kezdete-ota-nem-volt-pelda-881644",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+          "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+          "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+          "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+          "https://www.portfolio.hu/befektetes/20261205/ijeszto-dolog-tortenik-a-bitcoin-piacan-megmozdultak-az-alvo-milliardok-881662",
+          "https://www.portfolio.hu/gazdasag/20261205/eldolt-a-mercedes-nemetorszagi-gyarainak-sorsa-nagy-arat-fizetnek-a-dolgozok-881660",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "892433deeae1bf16937a6f425f060f6a59f1b0275b5d798a69aeb5ac2051d370",
+        "variants": {
+          "original": {
+            "body": "A szombaton megszületett előzetes megállapodás értelmében a Mercedes németországi gyárainak munkavállalói érintettek, mivel heti munkaidejük az eddigi 35 óráról 37,5 órára emelkedik, fizetésemelés nélkül. Ennek a döntésnek a legfontosabb gyakorlati következménye az, hogy lekerült a napirendről a németországi gyárbezárások kérdése. A külföldi német autóipar helyzetét a kínai értékesítések visszaesése, valamint a helyi gyártók által támasztott árverseny nehezíti. A munkavállalók így fizetésemelés nélküli hosszabb munkaidővel járulnak hozzá a német gyárak megmaradásához és a versenyképességi kihívások kezeléséhez."
+          },
+          "tolkien": {
+            "title": "A Fekete Vasérc Árnyéka: Mercedes gyárak sorsa Németországban",
+            "body": "A szombaton megszületett előzetes megállapodás sötét láncként sújtja a Mercedes németországi gyárainak munkavállalóit, kiknek heti munkaideje harmincötről harmincnyolc és fél órára emelkedik, miközben a bérük nem növekszik. E hűvös alkufomparcs bűvöletében azonban a gyárbezárások kardja visszahullott hüvelyébe, és elkerültetett a pusztulás a külföldi csarnokok felett. A kínai piacok apadó árjai és a helyi nemzetségek könyörtelen vihara közepette a birodalom kohói e nehéz áldozat árán védik meg kapuikat. Így vált a kényszerű teher a megmaradás egyetlen pajzsává a német föld határán."
+          },
+          "reito": {
+            "title": "Ingyenóra a futószalag mellett: így menekültek meg a Mercedes gyárai",
+            "body": "A szombaton megkötött előzetes paktum finoman szólva sem kényezteti el a Mercedes németországi gyárainak dolgozóit, hiszen a heti munkaidejük 35-ről 37,5 órára hízik, miközben a fizetési csekkjük nem változik. Cserébe a gyárbezárás lidérces forgatókönyve végre lekerült a napirendről, így a külföldi autógyártás bástyái megmenekültek a lakatostól. A kínai eladások zsugorodása és a könyörtelen helyi árverseny közepette a cég ezzel a húzással védekezik a magas termelési költségek ellen. A dolgozók így több izzadtsággal fizetnek a munkahelyükért, míg a német autóipar csendben próbál kikecmeregni a pácból."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
