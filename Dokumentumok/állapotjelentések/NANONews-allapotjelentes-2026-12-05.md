@@ -1208,3 +1208,64 @@ A mérési időszak budapesti idő szerint 2026-12-05 16:44:00 és 2026-12-05 21
 Az RSS-adatok utolsó elérhető mentése 2026-12-05 20:30:12. Az ezután esetleg begyűjtött vagy elkészült, még nem rögzített adatok ismeretlenek. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 témába illő rekordnál fordult elő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/cb5df2ace690fe32a64a35f836f05622c3fcebca) · [Kiadás állapota](https://github.com/ngynrbrt-prog/nanonews/commit/cb5df2ace690fe32a64a35f836f05622c3fcebca)
 
 Mentés indítása budapesti idő szerint 2026-12-05 21:41:16.
+
+## 22:00
+
+Mérési időszak 2026-12-05 16:45:58–2026-12-05 22:00. Mentés indítása 22:04:14. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/210e9f4d704fa147f12d4916e405bd53764f3dda) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/210e9f4d704fa147f12d4916e405bd53764f3dda/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 14 | 1 | 0 | 1 | 1 | 1 | 1 | 100,0% | 0 |
+| HVG | 21 | 7 | 0 | 7 | 7 | 7 | 7 | 100,0% | 0 |
+| Nemzeti Sport | 27 | 5 | 2 | 5 | 5 | 5 | 5 | 100,0% | 1 |
+| NBAnews.hu | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| 444.hu | 9 | 2 | 0 | 2 | 2 | 2 | 2 | 100,0% | 0 |
+| Portfolio.hu | 15 | 9 | 1 | 9 | 9 | 9 | 9 | 100,0% | 0 |
+| Origo.hu | 34 | 6 | 0 | 6 | 6 | 6 | 6 | 100,0% | 0 |
+| Összesen | 120 | 30 | 3 | 30 | 30 | 30 | 30 | 100,0% | 1 |
+
+A 16:00-ra ütemezett hivatalos szám 16:45:58-kor jelent meg. A stílusállapot alapja a 21:42:03-kor sikeresként rögzített nyilvános állapot. [Első közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47538014610/job/145729857607) · [A méréskor használt közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47566865165/job/145820624753)
+
+A főtábla a nyolc megadott forrást összesíti. Az éles oszlop az adott szám saját cikkrekordjait és az azokhoz tartozó kapcsolódó cikkeket vizsgálja. A stílusellenőrzés a mérési határig mentett kiadási rekordokra vonatkozik. Az éles szám kétórás leiratpótlási időablaka 2026-12-05 18:44:00-kor lezárult. Az oszlop a fennmaradt hiányokat mutatja. Az archívumra mutató hivatkozások a korábbi kiadásokhoz tartoznak. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 rovatba sorolható jelöltnél.
+
+### A következő kiadás adatállapota
+
+A következő hivatalos kiadás tervezett ideje **2026-12-06 05:00**. A kiadási kód a délutáni szám 16:00-s cikkidőhatárától vizsgálja a reggeli szám jelöltjeit. A főtábla gyűjtési időszaka a 16:45:58-as nyilvános közzétételkor kezdődik. A mentés előzetes állapota **35 egyedi, rovatba illő cikk**, közülük **35** mindhárom stílussal és **7** érvényes Commons-képpel. A kiadásig frissebb mentés érkezhet. Az utolsó RSS-gyűjtés **2026-12-05 21:19:01**, az RSS-forráscommit ideje **2026-12-05 21:19:34**, a gyűjtés kora **40 perc 58 másodperc**. A képoszlop a mentett Commons-találatokat számolja.
+
+### Rovatok a következő kiadáshoz
+
+A rovattábla a reggeli számhoz alkalmas cikkeket összesíti a délutáni szám 16:00-s cikkidőhatára és a mérési határ között.
+
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 0 |
+| Bayern München | 0 |
+| Manchester United | 3 |
+| Como | 0 |
+| Premier League | 0 |
+| Bajnokok ligája | 0 |
+| F1 | 3 |
+| NBA | 1 |
+| NFL | 0 |
+| Seattle Seahawks | 0 |
+| Kerékpár | 0 |
+| Darts | 0 |
+| Sportgazdaság | 1 |
+| Téli sportok | 2 |
+| Környezetvédelem | 1 |
+| Filmek | 2 |
+| Ingatlan | 1 |
+| Technológia / Fejlesztések | 1 |
+| Tenisz | 1 |
+| Belföldi parlament | 1 |
+| Belföld | 9 |
+| Külföld | 10 |
+| Belföldi tőzsde | 0 |
+| Külföldi tőzsde | 1 |
+| Tőzsde | 0 |
+
+**Összesen 35 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
+
