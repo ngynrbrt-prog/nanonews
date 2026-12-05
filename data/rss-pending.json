@@ -999,7 +999,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/New_York_Giants_Uniforms_2024.png/960px-New_York_Giants_Uniforms_2024.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:New_York_Giants_Uniforms_2024.png",
+        "author": "DaRealConMan",
+        "credit": "Own work",
+        "title": "New York Giants Uniforms 2024.png",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "d449533ca00aca05"
+      }
     },
     {
       "source": "Fűzővel kifelé!",
@@ -6502,7 +6513,38 @@
       "categories": [
         "man-united"
       ],
-      "image": "https://assets.telex.hu/images/20261205/1796478435-temp-9c405325iic03bhoada_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261205/1796478435-temp-9c405325iic03bhoada_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "A Manchester United szurkolói megakadályozták, hogy a csapat busza elinduljon a délutáni meccsre, csúszik a kezdés",
+        "url": "https://telex.hu/sport/2026/12/05/manchester-united-szurkolok-tuntetes-edzokozpont",
+        "published": "Sat, 05 Dec 2026 14:45:28 +0100",
+        "categories": [
+          "man-united"
+        ],
+        "image": "https://assets.telex.hu/images/20261205/1796478435-temp-9c405325iic03bhoada_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/cseke-balazs",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "01b4b11176255c1e308e39c55a9aa159b00e338180272064b807e0b80333b29f",
+        "variants": {
+          "original": {
+            "body": "Szombat délután a Manchester United szurkolói megakadályozták a carringtoni edzőpályánál, hogy a csapat busza időben elinduljon a Coventry City elleni bajnoki mérkőzésre, emiatt csúszik a kezdés. A klub a magyar idő szerint 16 órakor kezdődő összecsapás előtt, délután három óra után nem sokkal közleményben jelentette be az előre nem látható körülményeket, és még azt sem tudni, hogy szombaton le tudják-e játszani a meccset. A helyszínen nagy erőkkel jelen lévő manchesteri rendőrség biztosítja a békés tüntetést, miközben a szurkolók tüntetése és a november közepén kinevezett menedzser, Mauricio Pochettino eredménytelen egyezkedése miatt a játékosok buszos kimenekítése sem sikerült. A Manchester United a 13 bajnoki mérkőzésből álló, egy győzelemmel, öt döntetlennel, hét vereséggel és 8 ponttal szerzett 13 forduló után a tabella utolsóelőtti, 19."
+          },
+          "tolkien": {
+            "title": "A vörös ördögök vasparipája elé vetett nép haragja",
+            "body": "A Manchester United szurkolói megelégelték a sorozatos kudarcokat, így szombat délután a carringtoni edzőpályánál elállták a csapat buszának útját, megakadályozva annak elindulását a Coventry City elleni, magyar idő szerint 16 órakor rajtoló ütközetre. E sötét órában a klub délután három óra után nem sokkal bejelentette a kezdés csúszását az előre nem látható körülmények miatt, miközben a manchesteri rendőrség seregei vigyázták a helyszínt, a november közepén kinevezett menedzser, Mauricio Pochettino pedig hiába egyezkedett a tornyosuló indulatokkal. A kimenekítésre szánt kisebb szekerek sem törhették át a gyűrűt, így a játékosok visszavonultak a kőfalak közé, míg a 13 forduló után csupán 8 pontot gyűjtő, a tabella 19. kieső helyén sínylődő csapat sorsa homályba veszett."
+          },
+          "reito": {
+            "title": "A busz, amely nem ment sehová: szurkolói blokád Carringtontól az Old Traffordig",
+            "body": "A Manchester United dühös szurkolói szombat délután a carringtoni edzőpályánál úgy eldöntötték, hogy elég volt a vereségekből, hogy sajátos úttorasszal akadályozták meg a csapat buszának elindulását a Coventry City elleni meccsre. A magyar idő szerint 16 órakor kezdődő bajnoki előtt nem sokkal, délután három után a klub közleményben kürtölte világgá, hogy a kezdés bizony csúszik, sőt, azt sem tudni, egyáltalán pályára lépnek-e még szombaton. A manchesteri rendőrség nagy erőkkel felügyelte a békésnek mondott szemlélődést, miközben a november közepén kinevezett menedzser, Mauricio Pochettino sikertelenül próbált egyezkedni, és a kimenekítésre szánt mini buszok is csúfos kudarccal kullogtak vissza a főépületbe. Így aztán a 13 forduló alatt mindössze 8 pontot összekaparó, a tabellán a 19., utolsóelőtti kieső helyen tanyázó alakulat hívei órákon át bámulhatták a rendőrségi egyenruhákat ahelyett, hogy a lelátón szorítottak volna."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -6721,7 +6763,35 @@
       "categories": [
         "f1"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/HLjAup4ehqYC04BHzLFXVmqV-PBnALsFDuJAc6YSKfw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvMjAwYWJjODdjYzM3OTlkMjMwMmM5ZDY1MzVlYjYxNmIzMTFhZTM5NDU0NzhjMmEyMmQwYTk4OWNkZTkyNjI5Yg.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/HLjAup4ehqYC04BHzLFXVmqV-PBnALsFDuJAc6YSKfw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvMjAwYWJjODdjYzM3OTlkMjMwMmM5ZDY1MzVlYjYxNmIzMTFhZTM5NDU0NzhjMmEyMmQwYTk4OWNkZTkyNjI5Yg.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Hadjar-uralom az abu-dzabi időmérőn: pályafutása első pole pozícióját szerezte az idényzárón!",
+        "url": "https://nemzetisport.hu/f1/2026/12/a-mclaren-lendulete-kitart-abu-dzabi-nagydij-idomero",
+        "published": "Sat, 05 Dec 2026 15:10:43 +0000",
+        "categories": [
+          "f1"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/HLjAup4ehqYC04BHzLFXVmqV-PBnALsFDuJAc6YSKfw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvMjAwYWJjODdjYzM3OTlkMjMwMmM5ZDY1MzVlYjYxNmIzMTFhZTM5NDU0NzhjMmEyMmQwYTk4OWNkZTkyNjI5Yg.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "af76040f1c54347ca0bf33306907ddc445cc674cb831eaba8d4809bf62d3954f",
+        "variants": {
+          "original": {
+            "body": "Isack Hadjar az abu-dzabi Forma-1-es idényzáró időmérő edzésén megszerezte pályafutása első pole pozícióját a Red Bull pilótájaként, 1:23.956-os időt autózva. A francia versenyző 117 ezreddel előzte meg a második helyen végző Andrea Kimi Antonellit, míg George Russell lett a harmadik, Max Verstappen a negyedik, Oscar Piastri pedig az ötödik. A top 10-be még Lewis Hamilton, Lando Norris, Charles Leclerc, Arvid Lindblad és Liam Lawson jutott be a Q3-ban. A konstruktőri harmadik helyért a Red Bull várhatja kedvezőbb helyzetből a vasárnap 14 órakor kezdődő futamot."
+          },
+          "tolkien": {
+            "title": "A homok birodalmának új ura",
+            "body": "Az abu-dzabi viadal porondján Isack Hadjar, a vörös bikák bajnoka ragadta magához a legfőbb hatalmat, mikor 1:23.956-os idejével betetőzte futamát, elragadva pályafutása első pole pozícióját. A szezon utolsó csatájában Andrea Kimi Antonelli égi szekere mindössze 117 ezreddel maradt el a dicsőségtől, míg a nyomukban robogó George Russell, Max Verstappen és Oscar Piastri viaskodott a dobogós helyekért a bajnokság utolsó ütközetén. A sivatagi aszfaltcsíkon öt különböző klán tíz vitéze harcolta ki helyét a döntő viadalra, előkészítve a terepet a vasárnap délutáni, tizennegyedik órában esedékes végső összecsapásra."
+          },
+          "reito": {
+            "title": "A vörös bikák zöld utat kaptak a sivatagban",
+            "body": "Isack Hadjar az abu-dzabi F1-es időmérőn egy 1:23.956-os körrel hódította el pályafutása első pole pozícióját a Red Bull volánja mögött, maga mögé utasítva a 117 ezreddel lemaradó Andrea Kimi Antonellit. A Red Bull ezzel a bravúrral igencsak kedvező pozícióból várhatja a vasárnap délután 14 órakor rajtoló évzáró futamot, miközben a mezőny többi tagja – élükön Russellel, Verstappennel és Piastrival – a tizedmásodpercek viharában próbált meg kapaszkodni. A Q2-ben Bortoleto technikai hibája hozta el a piros zászlót és a mezőny átrendeződését, de a végén öt különböző csapat osztozott a legjobb tíz helyezésen."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -6741,7 +6811,35 @@
       "categories": [
         "man-united"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/M__ouvxtuL4KHCfCP5cKRDSLrrxioDuHj0tUIF-eJDQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYTI2M2NjYWJlMmZjNWYzODI0ZjYwYTk4NzRiMzg0MzFhZWQwNGUyM2JlZTg4YzkyMzI2MTI5NTg5MGIzYTEzNA.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/M__ouvxtuL4KHCfCP5cKRDSLrrxioDuHj0tUIF-eJDQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYTI2M2NjYWJlMmZjNWYzODI0ZjYwYTk4NzRiMzg0MzFhZWQwNGUyM2JlZTg4YzkyMzI2MTI5NTg5MGIzYTEzNA.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Tüntetők akadályozzák a Manchester United csapatbuszát – később kezdődik a Coventry elleni meccs",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2026/12/tuntetok-akadalyozzak-a-manchester-united-csapatbuszat-veszelyben-a-coventry-elleni-merkozes",
+        "published": "Sat, 05 Dec 2026 14:22:07 +0000",
+        "categories": [
+          "man-united"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/M__ouvxtuL4KHCfCP5cKRDSLrrxioDuHj0tUIF-eJDQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYTI2M2NjYWJlMmZjNWYzODI0ZjYwYTk4NzRiMzg0MzFhZWQwNGUyM2JlZTg4YzkyMzI2MTI5NTg5MGIzYTEzNA.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "dff07dd31637d3758cace60770954bc5d3ea0f57fb5b0e566730c42a89c20a9c",
+        "variants": {
+          "original": {
+            "body": "Közel 80 csuklyás, fekete maszkot viselő tüntető torlaszolta el a Manchester United csapatbuszát a klub edzőközpontja előtt, megakadályozva, hogy a játékosok eljussanak az Old Traffordra a Coventry elleni mérkőzésre. A szurkolói tiltakozás miatt a csapatbusz indulása akadályba ütközött, ami gyakorlati következményként a találkozó későbbi kezdését eredményezte az előre nem látható okok miatt. A manchesteri rendőrök összecsaptak a tüntetőkkel, és végül megtisztították az utat a busz előtt, így a jármű elindulhatott a stadion felé. A Manchester United hivatalos közleményt adott ki a történtekről, és amint lehet, további tájékoztatást ígért."
+          },
+          "tolkien": {
+            "title": "A fekete maszkos árnyak seregének ostroma az edzőközpont kapui előtt",
+            "body": "Közel nyolcvan csuklyás, ébenfekete lepelbe öltözött alak torlaszolta el a Manchester United nemes harcosait szállító szekeret a carringtoni edzőközpont küszöbénél, hogy megakadályozzák utazásukat az Old Trafford szent gyepére a Coventry ellen vívandó csatába. E miatt a sötét akadály miatt a vörös ördögök serege nem indulhatott időben, és a délután négy órára hirdetett ütközet kényszerűen halasztást szenvedett. A helyszínre érkező őrök viaskodásba bocsátkoztak a lázadókkal, míg végül megtisztították az utat a busz előtt, hogy a csapat elindulhasson a stadion felé. A klub krónikásai hivatalos üzenetben hirdették meg a váratlan késést, újabb hírt ígérve a vihar elültével."
+          },
+          "reito": {
+            "title": "Feketébe öltözött útállók és a késve induló vörös ördögök",
+            "body": "Közel 80 csuklyás, fekete maszkos fenegyerek gyűlt össze a Manchester United edzőközpontja előtt, hogy alaposan eltorlaszolja a csapatbuszt a Coventry elleni Premier League-meccs előtt. A blokád miatt Bruno Fernandesék komoly veszteglésre kényszerültek a Carringtonban, miközben a délután 4 órás kezdés és a kötelező 30 perces bemelegítés órája kegyetlenül ketyegett. Szerencsére a rendőrök közbeléptek, összecaptak a tüntetőkkel, majd szabaddá tették az utat, így a busz végül elindulhatott a stadion felé. A klub hivatalos közleménye szerint az előre nem látható okok miatt a találkozó később kezdődik, a részletekről pedig később adnak hírt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -7185,7 +7283,38 @@
       "categories": [
         "f1"
       ],
-      "image": "https://assets.telex.hu/images/20261205/1796483840-temp-ronv1lj75sfp7nimmeb_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261205/1796483840-temp-ronv1lj75sfp7nimmeb_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Hadjar megszerezte élete első pole pozícióját az F1-szezon utolsó időmérőjén",
+        "url": "https://telex.hu/sport/2026/12/05/forma-1-f1-abu-dzabi-nagydij-idomero-1",
+        "published": "Sat, 05 Dec 2026 16:22:16 +0100",
+        "categories": [
+          "f1"
+        ],
+        "image": "https://assets.telex.hu/images/20261205/1796483840-temp-ronv1lj75sfp7nimmeb_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/gulyas-adam",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b3398bec06edb48b27ef04761af81723b8885c03c6ebf05df995b89913fa6c81",
+        "variants": {
+          "original": {
+            "body": "A 2026-os Forma-1-es szezon utolsó, abu-dzabi időmérőjén a Red Bull pilótája, Hadjar megszerezte élete első pole pozícióját. A tétet növelte, hogy az egyéni és a konstruktőri bajnokság harmadik helye is még nyitott volt a mezőny számára. A Q3 végén Kimi Antonelli lett a második csapattársa, George Russell előtt, míg Verstappen a negyedik helyről indul majd a vasárnap 14.00-kor rajtoló szezonzáró nagydíjon. A rajtsorrend alakulása miatt a Red Bull kiváló helyzetbe került a konstruktöri bronzéremért folytatott harcban, Russell pedig a bajnoki harmadik hely megszerzéséért."
+          },
+          "tolkien": {
+            "title": "A sivatagi vihar, melyben Hadjar elragadta az első rajtkocka dicsőségét",
+            "body": "A 2026-os Forma-1-es idény utolsó megmérettetésén, Abu-Dzabi homokján a Red Bull harcosa, Hadjar aratott diadalt, mikor megszerzte pályafutása első pole pozícióját. Ezen a feszült viharon a Red Bull és a Mercedes seregei feszültek egymásnak, miközben az egyéni és a csapatbajnokság harmadik helyéért még égtek a parazsak. A harmadik viadal végén Kimi Antonelli ragadta meg a második helyet társa, George Russell előtt, Verstappen pedig a negyedik rajtkockába szorult a vasárnap déli, 14.00 órakor induló ütközet előtt. E fegyvertény által a Red Bull közelebb lépett a csapatbajnoki bronzhoz, Russell pedig karnyújtásnyira került az egyéni bajnokság harmadik fokához."
+          },
+          "reito": {
+            "title": "Amikor Hadjar berúgta az ajtót, Verstappen pedig megnézhette a mezőny hátulját a negyedik helyről",
+            "body": "A 2026-os Forma-1-es évad utolsó abu-dzabi szeánszán a Red Bull pilótája, Hadjar elhozta életének első pole pozícióját, miközben a bajnoki bronzokért még mindenki a pályán küzdött. Az időmérő forgatagában a Q2-t egy megálló Audi is fűszerezte, ám a végén Kimi Antonelli kaparintotta meg a második helyet George Russell elől, Verstappen pedig a negyedik rajthelyre parkolt. A vasárnap 14.00-kor rajtoló szezonzárón így a Red Bull remek eséllyel hajt a konstruktőri harmadik helyre, Russell pedig egy simább futammal zsebre vághatja az egyéni bajnoki bronzérmet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -7241,7 +7370,70 @@
       "categories": [
         "man-united"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/301dcf88-d653-415d-92df-4e3bed5ddb44.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/301dcf88-d653-415d-92df-4e3bed5ddb44.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A Manchester United szurkolóinak elege van, elállták a csapatbusz útját",
+        "url": "https://hvg.hu/sport/20261205_a-manchester-united-szurkoloinak-elege-van-elalltak-a-csapatbusz-utjat",
+        "published": "Sat, 05 Dec 2026 15:25:58 Z",
+        "categories": [
+          "man-united"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/301dcf88-d653-415d-92df-4e3bed5ddb44.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.reuters.com/sports/soccer/man-utd-v-coventry-delayed-after-protesters-stop-united-team-bus-training-ground-2026-12-05/",
+          "https://x.com/TheAthleticFC/status/2129196818680410560",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_202649-ukrajna-kontra-oroszorszag-halottak-es-sebesultek-eloero-szamhaboru",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/itthon/20261205_baka-andras-jogallam-sulyok-tamas-eltavolitasa",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/itthon/20261205_szalay-bobrovniczky-csadi-misszio",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261205_szongoth-doman-jegkorong-magyar-valogatott-soo-greyhounds",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261205_alkotmanyozas-keretei-tervezet-velemenyezes-magyar",
+          "https://hvg.hu/itthon/20261205_honaprol-honapra-csokken-a-korhazban-varakozo-csecsemok-szama",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/vilag/20261205_ismet-orosz-drontamadas-erte-karpataljat",
+          "https://hvg.hu/tudomany/20261205_brit-kemfonok-oroszorszag-dezinformacio-ai-mesterseges-intelligencia-dohai-forum",
+          "https://hvg.hu/sport/20261205_a-manchester-united-szurkoloinak-elege-van-elalltak-a-csapatbusz-utjat",
+          "https://hvg.hu/cimke/podcast",
+          "https://hvg.hu/eurologus/20261205_euforia-kollar-kinga-unios-koltsegvetes-ep2026",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/elet/20261205_warren-buffett-temetes",
+          "https://hvg.hu/cimke/bunugyek",
+          "https://hvg.hu/elet/20261205_a-nemzeti-nyomozo-iroda-fejvadaszai-stuttgartban-bukkantak-a-bajonettes-szurkalo-nyomara",
+          "https://hvg.hu/elet/20261205_4-6-os-villamos-balhe-verekedes-felmeztelen-ferfi",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "74bfe29e054e2e347310d8bfed2cf9421a554ff8a14c76c0aee24afebaac29ec",
+        "variants": {
+          "original": {
+            "body": "Elhalasztják a Manchester United és a Coventry City közötti Premier League-mérkőzést, ami az Old Trafford-i klubot és a szombati összecsapást érinti. A halasztás következményeként mintegy 80 tiltakozó elállta a Manchester United csapatbuszának útját a klub carringtoni edzőközpontjánál a tulajdonosi háttérrel és a sorozatos vereségekkel kapcsolatos elégedetlenség miatt. Az előre nem látható körülményekkel indokolt incidens helyszínén a manchesteri rendőrség is jelen van, miközben Mauricio Pochettino megpróbált tárgyalni a tüntetőkkel. A tabella 19."
+          },
+          "tolkien": {
+            "title": "A vörös oroszlánok szekerét megállító harag",
+            "body": "Elhalasztják a Manchester United és a Coventry City közötti Premier League-mérkőzést, miután sötét és előre nem látható körülmények sújtják az Old Trafford-i klubot. Nyolcvan dühös vándor gyűlt össze vasvári fegyelemmel, hogy vasrácsként torlaszolja el a Manchester United csapatbuszának útját a carringtoni edzőközpont kapui előtt, miközben a manchesteri őrség is a helyszínre érkezett. E vad összecsapás mély kútja a tulajdonosi láncok és a sorozatos csatavesztések miatti fojtogató elégedetlenség, amelynek medrébe Mauricio Pochettino próbált békét hozni a tiltakozók sorai között. Így vesztegel a Manchester United a viharos tabella tizenkilencedik fokán, csupán nyolc törékeny pontot őrizve, egyetlen lépéssel a mélységben tanyázó Crystal Palace felett."
+          },
+          "reito": {
+            "title": "A busz, amely megakasztotta a bajnokságot",
+            "body": "Elhalasztják a Manchester United és a Coventry City közötti Premier League-mérkőzést, amely nem kis fejtörést okoz az Old Trafford-i klub vezetőinek. Nyolcvan elszánt drukker úgy döntött, hogy sajátos közlekedési dugót rendez, és elállta a Manchester United csapatbuszának útját a carringtoni edzőközpontnál, mire a manchesteri rendőrség is kivonult a helyszínre. A váratlan akadályt a tulajdonosi háttér és a sorozatos vereségek miatti forrongó szurkolói hangulat szülte, Mauricio Pochettino pedig nemes egyszerűséggel megpróbált tárgyalni a tüntetőkkel a meccs elsikkasztása előtt. Mindehhez pontosan passzol, hogy a Manchester United jelenleg a tabella tizenkilencedik helyén vesztegel nyolc nyomorult ponttal, mindössze egyetlen lépéssel megelőzve a sereghajtó Crystal Palace-t."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -7252,7 +7444,70 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/71f82e48-c1e0-4435-9344-9757f65638d5.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/71f82e48-c1e0-4435-9344-9757f65638d5.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Nehezített politikai akadálypályán lett az USA első muszlim szenátora Abdul El-Sayed",
+        "url": "https://hvg.hu/360/20261205_abdul-elsayed-kontur-usa-hvg",
+        "published": "Sat, 05 Dec 2026 15:15:00 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/71f82e48-c1e0-4435-9344-9757f65638d5.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/vilag/20261104_abdul-el-sayed-usa-elso-muszlim-szenator",
+          "https://hvg.hu/vilag/20261102_republikanus-szenatorjelolt-tamogatas-michigan-demokrata-kongresszus-kepviselo",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_202649-ukrajna-kontra-oroszorszag-halottak-es-sebesultek-eloero-szamhaboru",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/itthon/20261205_baka-andras-jogallam-sulyok-tamas-eltavolitasa",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/itthon/20261205_szalay-bobrovniczky-csadi-misszio",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261205_szongoth-doman-jegkorong-magyar-valogatott-soo-greyhounds",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261205_alkotmanyozas-keretei-tervezet-velemenyezes-magyar",
+          "https://hvg.hu/itthon/20261205_honaprol-honapra-csokken-a-korhazban-varakozo-csecsemok-szama",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/vilag/20261205_ismet-orosz-drontamadas-erte-karpataljat",
+          "https://hvg.hu/tudomany/20261205_brit-kemfonok-oroszorszag-dezinformacio-ai-mesterseges-intelligencia-dohai-forum",
+          "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+          "https://hvg.hu/cimke/podcast",
+          "https://hvg.hu/eurologus/20261205_euforia-kollar-kinga-unios-koltsegvetes-ep2026",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/elet/20261205_warren-buffett-temetes",
+          "https://hvg.hu/cimke/bunugyek",
+          "https://hvg.hu/elet/20261205_a-nemzeti-nyomozo-iroda-fejvadaszai-stuttgartban-bukkantak-a-bajonettes-szurkalo-nyomara",
+          "https://hvg.hu/elet/20261205_4-6-os-villamos-balhe-verekedes-felmeztelen-ferfi",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4ee08d35489f3eee2849764d93ceab5df5f7b4a453957753f1509d9973096747",
+        "variants": {
+          "original": {
+            "body": "A külföldi közéletben történt változás, hogy Abdul El-Sayed lett az Amerikai Egyesült Államok első muszlim szenátora Michiganben. A megválasztott 42 éves demokrata politikus a választási kampányban muszlim vallása miatt éles támadások célpontjává vált, és kampányában többek között a megélhetési terhek csökkentését, valamint állami egészségbiztosítás bevezetését szorgalmazta. A gyakorlati következmény az, hogy a párt elitje által támogatott rivális, valamint a félidős kongresszusi választás előtt a republikánus rivális támogatása ellenére El-Sayed győzelmet aratott. Kampánya során nyíltan kritizálta az Egyesült Államok Izraelnek nyújtott katonai támogatását is."
+          },
+          "tolkien": {
+            "title": "A Félhold árnyékából a hatalom csarnokába",
+            "body": "A tengerentúli birodalom földjén, Michigan küszöbén Abdul El-Sayed lépett az első muszlim szenátorként a magas polgri tisztségbe, dacolva a nehéz politikai akadálypályával. Az ősidők óta viselt nevét ifjúkorában Abdulra rövidítő harcos ellen a kampány viharaiban tüzes nyilakat lőttek, sőt maga a főhatalmas, Donald Trump is dzsihádistának és a terroristák segítőjének nevezte őt. A viharos küzdelemben a 42 éves demokrata bajnok megélhetési terhek csökkentését, a nagytőke hatalmának megtörését és mindenkire kiterjedő, állami gyógyírt követelt, miközben az Izraelnek küldött fegyvereket is nyíltan bírálták szavai. A párt belső urainak támogatottját az előválasztáson csak haszsjal győzte le, s bár a republikánus ellenfél oldalára álltak a riválisok a félidős ütközet előtt, a diadal mégis az övé maradt."
+          },
+          "reito": {
+            "title": "Muszlim szenátor a pályán: amikor a névkönyök és a nagypolitika ütközik",
+            "body": "Az Amerikai Egyesült Államokban, pontosabban Michiganben Abdul El-Sayed lett az ország első muszlim szenátora, miután sikeresen vette a nehezített politikai akadálypályát. A 42 éves politikus, aki iskolás korában a bonyolult neve miatt váltott Abdulra, a kampányban megkapta a magáét: Donald Trump elnök nyíltan dzsihádistának és a terrorizmus támogatónak titulálta. A gyakorlati következmény az lett, hogy a demokrata előválasztáson a pártelit kedvencét minimális különbséggel maga mögé utasító El-Sayed győzedelmeskedett, függetlenül attól, hogy a félidős kongresszusi választás előtt a legyőzött rivális a republikánusok oldalára állt át. A kampányban egyébként a megélhetési terhek lefaragását, a nagyvállalatok fékezését, az állami egészségbiztosítást szorgalmazta, és nem mellesleg nyíltan beszólhatott az USA Izraelnek nyújtott katonai támogatásának is."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -7281,7 +7536,70 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/a754984a-f50e-4721-aa20-dd5a98ad85d0.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/a754984a-f50e-4721-aa20-dd5a98ad85d0.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Az iráni elnök szerint előbb halnak éhen, minthogy engedjenek az USA-nak",
+        "url": "https://hvg.hu/vilag/20261205_iran-kieheztetes",
+        "published": "Sat, 05 Dec 2026 14:57:58 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/a754984a-f50e-4721-aa20-dd5a98ad85d0.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/gazdasag/20261121_iran-hajlando-targyalni-washingtonnal-a-hormuzi-szoros-ujranyitasarol",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_202649-ukrajna-kontra-oroszorszag-halottak-es-sebesultek-eloero-szamhaboru",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/itthon/20261205_baka-andras-jogallam-sulyok-tamas-eltavolitasa",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/itthon/20261205_szalay-bobrovniczky-csadi-misszio",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261205_szongoth-doman-jegkorong-magyar-valogatott-soo-greyhounds",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261205_honaprol-honapra-csokken-a-korhazban-varakozo-csecsemok-szama",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/vilag/20261205_ismet-orosz-drontamadas-erte-karpataljat",
+          "https://hvg.hu/tudomany/20261205_brit-kemfonok-oroszorszag-dezinformacio-ai-mesterseges-intelligencia-dohai-forum",
+          "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+          "https://hvg.hu/sport/20261205_a-manchester-united-szurkoloinak-elege-van-elalltak-a-csapatbusz-utjat",
+          "https://hvg.hu/cimke/podcast",
+          "https://hvg.hu/eurologus/20261205_euforia-kollar-kinga-unios-koltsegvetes-ep2026",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/szerzok/dobszay-janos",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/elet/20261205_warren-buffett-temetes",
+          "https://hvg.hu/cimke/bunugyek",
+          "https://hvg.hu/elet/20261205_a-nemzeti-nyomozo-iroda-fejvadaszai-stuttgartban-bukkantak-a-bajonettes-szurkalo-nyomara",
+          "https://hvg.hu/elet/20261205_4-6-os-villamos-balhe-verekedes-felmeztelen-ferfi",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "668a3e3683944f44a0f53b37248fa2536ec26a96efe61ea964014bb488eba36f",
+        "variants": {
+          "original": {
+            "body": "Maszúd Pezeskján iráni elnök szombaton az ISNA hírügynökség jelentése szerint közölte, hogy az amerikai szankciók okozta gazdasági válság és a több mint 90 százalékos infláció, valamint a 114 százalékos élelmiszerár-emelkedés ellenére Irán nem hajlandó engedményekre az Egyesült Államokkal szemben. Ez a külföldi politikai konfliktus és gazdasági nyomásgyakorlás oda vezetett, hogy az ország óriási kőolajkincse ellenére súlyos válsággal néz szembe, ami megfigyelők szerint gazdasági összeomlást és újabb társadalmi zavargásokat okozhat. Pezeskján az Ali Asadov azerbajdzsáni miniszterelnökkel tartott találkozóján hangsúlyozta, hogy az ország továbbra is ellenáll az önkényes és megfélemlíteni akaró Egyesült Államoknak, és a kétnapos iráni ajánlat továbbra is él."
+          },
+          "tolkien": {
+            "title": "A szankciók árnyéka és az olaj országa",
+            "body": "Maszúd Pezeskján iráni elnök szombaton az ISNA hírügynökségnek kijelentette, hogy a birodalmi szankciók lángoló kohója és a gazdasági veszedelmek ellenére népe inkább néz szembe a puszta éhhalállal, semhogy meghajoljon az Egyesült Államok fenyegetései előtt. E fenséges, ám kőolajkincsében megsebzett birodalmat a hivatalos krónikák szerint több mint 90 százalékos infláció és 114 százalékos élelmiszerár-drágulás sújtja, amely a szemlélők jóslata szerint a gazdaság végromlásához és újabb belső viharokhoz vezethet. Az Ali Asadov azerbajdzsáni kormányfővel való tanácskozáson az elnök úgy szólt, hogy hazája nem engedi megvalósulni az ellenség szándékát, és a kétnapos iráni ajánlat változatlanul fennáll ebben a külső hatalmak által szított nemzetközi viharban."
+          },
+          "reito": {
+            "title": "Olajcső és üres gyomor: nincs kegyelem a makacs szankciók piacán",
+            "body": "Maszúd Pezeskján iráni elnök szombaton az ISNA hírügynökségnek megüzente, hogy a gazdasági gödör mélyén sem kérnek az amerikaiak békéjéből, még akkor sem, ha éhen halnak. A nemzetközi színtér ezen viharos epizódjában az országot a hivatalos adatok szerint több mint 90 százalékos infláció és akár 114 százalékos élelmiszerár-robbanás gyűri maga alá, miközben az olajkincs a lábuk alatt fekszik, és a megfigyelők már a gazdaság összeomlását meg a nép lázadását vizionálják. Az Ali Asadov azerbajdzsáni miniszterelnökkel összeült elnök az amerikai megfélemlítésre mutogatva kerek perec kijelentette, hogy nem hajolnak meg, a kétnapos iráni ajánlat pedig rendületlenül érvényben marad."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -7301,7 +7619,71 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b4e20345-29ae-40ee-b8a9-7f5e54cf4dea.png"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b4e20345-29ae-40ee-b8a9-7f5e54cf4dea.png",
+      "prepared": {
+        "source": "HVG",
+        "title": "Ritkaföldfémes részvények: látványos az összeomlás, de lehet még bennük fantázia?",
+        "url": "https://hvg.hu/360/20261205_premium-hirlevelek-otp-global-markets-ritkafoldfemek",
+        "published": "Sat, 05 Dec 2026 14:45:00 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b4e20345-29ae-40ee-b8a9-7f5e54cf4dea.png",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://single-market-economy.ec.europa.eu/sectors/raw-materials/areas-specific-interest/critical-raw-materials/critical-raw-materials-act_en",
+          "https://www.iea.org/reports/rare-earth-elements",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_202649-ukrajna-kontra-oroszorszag-halottak-es-sebesultek-eloero-szamhaboru",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/itthon/20261205_baka-andras-jogallam-sulyok-tamas-eltavolitasa",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/itthon/20261205_szalay-bobrovniczky-csadi-misszio",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261205_szongoth-doman-jegkorong-magyar-valogatott-soo-greyhounds",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261205_honaprol-honapra-csokken-a-korhazban-varakozo-csecsemok-szama",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/vilag/20261205_ismet-orosz-drontamadas-erte-karpataljat",
+          "https://hvg.hu/tudomany/20261205_brit-kemfonok-oroszorszag-dezinformacio-ai-mesterseges-intelligencia-dohai-forum",
+          "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+          "https://hvg.hu/sport/20261205_a-manchester-united-szurkoloinak-elege-van-elalltak-a-csapatbusz-utjat",
+          "https://hvg.hu/cimke/podcast",
+          "https://hvg.hu/eurologus/20261205_euforia-kollar-kinga-unios-koltsegvetes-ep2026",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/szerzok/dobszay-janos",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/elet/20261205_warren-buffett-temetes",
+          "https://hvg.hu/cimke/bunugyek",
+          "https://hvg.hu/elet/20261205_a-nemzeti-nyomozo-iroda-fejvadaszai-stuttgartban-bukkantak-a-bajonettes-szurkalo-nyomara",
+          "https://hvg.hu/elet/20261205_4-6-os-villamos-balhe-verekedes-felmeztelen-ferfi",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "52302e9295d56e7e694d18f5509d1fdf5d701ef3fc701f2efa3ef0c9bc6067a9",
+        "variants": {
+          "original": {
+            "body": "A stratégiai és kritikus nyersanyagok termelésével foglalkozó társaságokat tömörítő VanEck Rare Earth and Strategic Metals ETF árfolyama, valamint a ritkaföldfémes vállalatok részvényei jelentősen estek, miután a VanEck alap 2025 áprilisi mélypontjáról 240%-kal emelkedve 2026 májusi csúcsot ért el, majd novemberre mintegy 60%-kal visszaesett, míg az amerikai MP Materials árfolyama a tavaly októberi csúcsához képest 60%-kal, az ausztrál Lynas Rare Earths részvénye pedig május óta 35%-kal került lejjebb. A külföldi piaci fejlemények és a jelentős árfolyam-visszaesések közepette a befektetők számára kérdésessé vált ezen vállalatok piaci megítélése, miközben az Európai Unió a CRMA rendelet keretében 34 kritikus nyersanyagot határozott meg, és a Nemzetközi Energiaügynökség adatai szerint 2024-ben Kína adta a mágneses ritkaföldfémtermelés 60%-át és finomításának 91%-át, ami az ellátásbiztonsági és nemzetbiztonsági szempontokkal együtt határozza meg a külföldi piacon érintett szektor helyzetét. A piaci szereplők részvényeinek zuhanása arra engedne következtetni, hogy az ellátási problémák megoldódtak, holott a ritkaföldfémek továbbra is kulcsfontosságúak a kereskedelmi és katonai eszközök, így a drónok, rakéták, elektromos autók és szélturbinák gyártásában."
+          },
+          "tolkien": {
+            "title": "A ritkaföldfémek birodalmának tündöklése és pusztulása",
+            "body": "A VanEck Rare Earth and Strategic Metals ETF aranyló csúcsról a sötét mélybe zuhant, miközben a stratégiai nyersanyagokat termelő külföldi társaságok sorsa a viharos tőzsdéken megpecsételődött. Az alap 2025 áprilisi mélypontjáról 240%-kal szárnyalt fel a 2026 májusi magasságokig, ám novemberre mintegy 60%-kal alábukott, és az amerikai MP Materials tavaly októberi csúcsához képest 60%-os, az ausztrál Lynas Rare Earths május óta pedig 35%-os zuhanást szenvedett el. Ezen földrajzi tájakon, ahol Kína a 2024-es adatok szerint a mágneses ritkaföldfémek termelésének 60%-át és finomításának 91%-át tartotta markában, az Európai Unió CRMA rendelete által 34 kritikus nyersanyagra kiterjesztett háló, valamint a nemzetbiztonsági érdekek szorosan összefonódtak. A részvények drámai beszakadása nyomán a külső szemlélő azt hihetné, hogy a drónok, rakéták, elektromos autók és szélturbinák mágneses szívét adó ritkaföldfémek vihara elcsitult, és az ellátás ösvényei megtisztultak."
+          },
+          "reito": {
+            "title": "Befektetői hullámvasút a mágnesek és a tőzsdei romok birodalmában",
+            "body": "A stratégiai és kritikus nyersanyagok piacán a VanEck Rare Earth and Strategic Metals ETF nevű tőzsdei jármű 2025 áprilisi mélypontjáról 240%-kal robogott fel a 2026 májusi csúcsra, majd novemberre egy jókora fékezéssel mintegy 60%-ot esett vissza, magával rántva a ritkaföldfémekkel foglalkozó külföldi cégeket is. A nagyobb halak közül az amerikai MP Materials tavaly októberi csúcsához képest 60%-os, az ausztrál Lynas Rare Earths pedig május óta 35%-os zuhanással könyvelte el a valóságot, míg a kisebb szereplőkenesztül többen mindenkori mélypontra süllyedtek. A nemzetközi porondon az EU a CRMA rendeletével 34 kritikus nyersanyagot nevesített, a Nemzetközi Energiaügynökség pedig megmondta, hogy 2024-ben Kína birtokolta a mágneses ritkaföldfémtermelés 60%-át és a finomítás 91%-át, ami miatt az ellátásbiztonság kérdése legalább olyan feszült maradt, mint egy túlhúzott íj húrja. A papírok beszakadása alapján a naiv befektető azt hihetné, hogy a drónokba, rakétákba, elektromos autókba és szélturbinákba épített ritkaföldfémek hiánya egy csapásra megszűnt, holott a tőzsdei romokon túl a nemzetbiztonsági kockázatok továbbra is makacsul tartják magukat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -7366,7 +7748,35 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/x-VfMPO-wbfWBBKPhz3w6QZgUlI62RkB3euWztWWkhM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvMDljZDFiZWRhY2FjNzBiYTAzNDBmZTY1NTc5YzhkOTE0ZGZmMTRhMzZjNGU3ZTdlNzZjZTc3NjY0MTA0NWI0Nw.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/x-VfMPO-wbfWBBKPhz3w6QZgUlI62RkB3euWztWWkhM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvMDljZDFiZWRhY2FjNzBiYTAzNDBmZTY1NTc5YzhkOTE0ZGZmMTRhMzZjNGU3ZTdlNzZjZTc3NjY0MTA0NWI0Nw.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Légiósok: Bobál Gergely tizenegyesével nyert a Slobozia – videó",
+        "url": "https://nemzetisport.hu/legiosok/2026/12/legiosok-bobal-gergely-tizenegyesevel-nyert-a-slobozia",
+        "published": "Sat, 05 Dec 2026 14:56:25 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/x-VfMPO-wbfWBBKPhz3w6QZgUlI62RkB3euWztWWkhM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvMDljZDFiZWRhY2FjNzBiYTAzNDBmZTY1NTc5YzhkOTE0ZGZmMTRhMzZjNGU3ZTdlNzZjZTc3NjY0MTA0NWI0Nw.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "b21b579d43a958f7649ba73f7c20dfbc42d806ed003b7e44cc0f4f12c2c7ada7",
+        "variants": {
+          "original": {
+            "body": "A Steaua Bucuresti és az Unirea Slobozia román másodosztályú labdarúgó-mérkőzésén Bobál Gergely, a Slobozia magyar támadója érintett, aki a harmadik percben értékesített egy tizenegyest, megszerezve ezzel negyedik gólját a román másodosztályban. A mérkőzést a Steaua ellen 1–0-ra megnyerő Slobozia az utóbbi öt bajnokiját tekintve a negyedik győzelmét aratta, míg Bobált a 75. percben cserélte le edzője. A találkozót a hazai belföldi bajnokság eseményeként a búcsúmeccsét vezető Catalin Busi vezette, aki a felvételek alapján jogtalanul ítélte meg a győztes büntetőt."
+          },
+          "tolkien": {
+            "title": "A harmadik perc büntetője és a vándorló magyarok belföldi viadalai",
+            "body": "A Steaua Bucuresti és az Unirea Slobozia belföldi bajnoki mezsgyéjén Bobál Gergely magyar támadót érte a dicsőség, mikor a harmadik percben tizenegyesből bekergette negyedik gólját a román másodosztály sötét vermébe. A győzelmet hozó büntetőt Catalin Busi bíró osztotta ki búcsúmeccsén, ám a felvételek tanúsága szerint e fegyver jogtalanul került elő a küzdelemben. A Slobozia serege e diadallal utolsó öt csatájából a negyedik győzelmét aratta, miközben a magyar harcost a 75. percben szólították le a mezőről."
+          },
+          "reito": {
+            "title": "Tizenegyes a harmadik percben: Bobál ajándékgólja és a magyarok belföldi túrája",
+            "body": "A Steaua Bucuresti otthonában játszott belföldi bajnokin az Unirea Slobozia csapata és Bobál Gergely volt a főszereplő, miután a magyar támadó már a harmadik percben berúgta a tizenegyest, bepöffentve ezzel idei negyedik gólját a román másodosztályban. A győztes találatot érő büntetőt a búcsúmeccsét vezénylő Catalin Busi ítélte meg, teljesen jogtalanul a felvételek tanúsága szerint, de a Slobozia így is behúzta az utolsó öt meccséből a negyedik győzelmét, Bobált meg a 75. percben le is kapta az edzője. A belföldi futballtérkép többi magyar érdekességeként a Stefanesti–ASA Marosvásárhely meccsen Dobozi Krisztián végigfutballozta a kilencven percet, Demeter Zsombor ma padon sem volt, Kocsis Bence meg a 84."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -7431,7 +7841,37 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://cdn.origo.hu/2026/12/0aZg0_LgYgOJYlMejIZAxOlztrqfXovnJlzV6FiFwxc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS81NGJlOGY4YzM4ODYwNzM5ZDhmMWE0ZmVmNDEzNTM3ZmViYjQ5Y2ZlYzVkMjFmNGI4ZDNlMWQ1NmExNDgzMDcz.jpg"
+      "image": "https://cdn.origo.hu/2026/12/0aZg0_LgYgOJYlMejIZAxOlztrqfXovnJlzV6FiFwxc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS81NGJlOGY4YzM4ODYwNzM5ZDhmMWE0ZmVmNDEzNTM3ZmViYjQ5Y2ZlYzVkMjFmNGI4ZDNlMWQ1NmExNDgzMDcz.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Több száz munkahely kerülhet veszélybe Sopronban, csoportos leépítésre készül az amerikai vállalat",
+        "url": "https://www.origo.hu/gazdasag/2026/12/munkahelyek-veszelyben-csoportos-leepites-flex-sarvar",
+        "published": "Sat, 05 Dec 2026 15:23:56 +0000",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/0aZg0_LgYgOJYlMejIZAxOlztrqfXovnJlzV6FiFwxc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS81NGJlOGY4YzM4ODYwNzM5ZDhmMWE0ZmVmNDEzNTM3ZmViYjQ5Y2ZlYzVkMjFmNGI4ZDNlMWQ1NmExNDgzMDcz.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/munkahely"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d4f48fa8c0881f888ffc2285bef043de0d5d00ec4807f937618523a714e167ba",
+        "variants": {
+          "original": {
+            "body": "Csoportos létszámcsökkentést tervez az amerikai Flex, ami a sárvári telephelyen dolgozó mintegy 1400 munkavállalóból több száz embert érint, miután a Flextronics International Kft. december 1-jén tájékoztatta a Vas Megyei Kormányhivatalt. A gyakorlatban ez azt jelenti, hogy a munkavállalók képviselőivel konzultációt kezdeményeznek az átszervezésről, amelynek során a kormányhivatal munkaerőpiaci tájékoztatókkal, önéletrajzírással, álláskeresési tanácsadással és pszichológiai segítséggel támogatja az érintetteket. A Flex 1995 óta működik a Sárvári Ipari Parkban, és az értesülések szerint a gyártás egy része Ukrajnába kerülhet át, míg a megmaradó kapacitással orvostechnikai eszközök előállítását tervezik."
+          },
+          "tolkien": {
+            "title": "A sárvári csarnokok árnyéka: a Flex népének megpróbáltatásai",
+            "body": "A sárvári ipari birodalom mélyén, ahol a Flex nevet viselő amerikai óriás vállalat 1995 óta építette műhelyeit, sötét fellegek gyülekeznek, ugyanis december elején hivatalossá vált a csoportos létszámcsökkentés terve. Az üzem ezernégyszáz fős sárvári népéből több százan veszíthetik el kenyerüket, miután a Flextronics International Kft. december 1-jén benyújtott nyilatkozatával megindította a konzultációk útját a Vas Megyei Kormányhivatal felé. E döntés nyomán a megrendült munkások számára a hivatal próbák seregét – munkaerőpiaci útmutatást, önéletrajzíró szertartásokat, tanácsadást és szükség esetén pszichológusok mentális pajzsát – nyújtja az új ösvények keresésében."
+          },
+          "reito": {
+            "title": "Sárvári műszakváltás: az amerikai Flex búcsúkoncertje a munkahelyekkel",
+            "body": "A sárvári ipari park veterán lakója, az amerikai Flex úgy döntött, hogy hónapok huzavonája után december 1-jén hivatalosan is bejelenti a Vas Megyei Kormányhivatalnál: csoportos létszámcsökkentésre készül a telephelyén. A gyakorlati következmény az, hogy az üzem jelenlegi 1400 dolgozójából több százan kényszerülnek új horizontok után nézni, miközben a Flextronics International Kft. konzultációt kezdeményez a képviselőikkel. A mentőövként érkező Vas Megyei Kormányhivatal gyorsan be is veti a teljes arzenálját: csoportos önéletrajzírással, munkaerőpiaci eligazítással, egyéni tanácsadással és szükség esetén pszichológussal próbálja tompítani a sorscsapást."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -7442,7 +7882,42 @@
       "categories": [
         "f1"
       ],
-      "image": "https://cdn.origo.hu/2026/10/a8Q1aZc8zP0tCrcWY-hntalPYjraglSg7PRlF2vPG-E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8wMS8xODEzNmVlMzVmNjkzYmQ1YWUzZjYxZWZiZGY5YzBmNzJlZGVkOWM2OWVlMTZhYTJhNTRlMzI4ZjFiZGRiZjdl.jpg"
+      "image": "https://cdn.origo.hu/2026/10/a8Q1aZc8zP0tCrcWY-hntalPYjraglSg7PRlF2vPG-E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8wMS8xODEzNmVlMzVmNjkzYmQ1YWUzZjYxZWZiZGY5YzBmNzJlZGVkOWM2OWVlMTZhYTJhNTRlMzI4ZjFiZGRiZjdl.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Piros zászló Abu-Dzabiban, soha nem látott meglepetéssel ért véget az F1-es időmérő",
+        "url": "https://www.origo.hu/sport/f1/2026/12/forma-1-es-abu-dzabi-nagydij-isack-hadjar-pole-pozicio",
+        "published": "Sat, 05 Dec 2026 15:17:33 +0000",
+        "categories": [
+          "f1"
+        ],
+        "image": "https://cdn.origo.hu/2026/10/a8Q1aZc8zP0tCrcWY-hntalPYjraglSg7PRlF2vPG-E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8wMS8xODEzNmVlMzVmNjkzYmQ1YWUzZjYxZWZiZGY5YzBmNzJlZGVkOWM2OWVlMTZhYTJhNTRlMzI4ZjFiZGRiZjdl.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/sport/szerzo/klar-bence-1",
+          "https://www.origo.hu/sport/f1/2026/12/forma-1-es-abu-dzabi-nagydij-isack-hadjar-pole-pozicio/kommentek",
+          "https://www.origo.hu/sport/cimke/forma-1-2",
+          "https://www.origo.hu/sport/cimke/max-verstappen",
+          "https://www.origo.hu/sport/cimke/forma-1-abu-dzabi-nagydij",
+          "https://www.origo.hu/sport/cimke/idomero"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0cd2c4c2bb3acad97e78361c134495dea2777136df75ea3d3295ec9008737083",
+        "variants": {
+          "original": {
+            "body": "A Forma-1-es Abu-Dzabi Nagydíj időmérőjén a Red Bull francia pilótája, a 22 éves Isack Hadjar szerezte meg a pole pozíciót, miután pályafutása során először ért el első helyet az edzésen, mögötte pedig Kimi Antonelli és George Russell végzett, míg Max Verstappen a negyedik helyről indulhat a vasárnapi futamon. A Q2-ben Gabriel Bortoleto autója, az Audi meghibásodott és piros zászlós megszakítást idézett elő, ami miatt a brazil pilóta összetörten a 16. helyről rajtol majd. A szezonzáró verseny programja vasárnap 14 órakor rajtol a Yas Marina versenypályán, a főesemény pedig 58 körös lesz a Forma-1-es hétvégén."
+          },
+          "tolkien": {
+            "title": "A Yas Marina aranyveretű porondja: Hadjar diadalútja",
+            "body": "A Forma-1-es Abu-Dzabi Nagydíj időmérőjének viadalán a Red Bull ifjú francia harcosa, a 22 esztendős Isack Hadjar aratott soha nem látott győzelmet, mikor pályafutása során először ragadta magához a pole pozíciót, mögötte Kimi Antonelli és George Russell dicsőségével, míg Max Verstappen a negyedik rajthelyre kényszerült a szezonzáró csatában. A viharos Q2 viadalarénájában Gabriel Bortoleto fémtestű Audi steedje megadta magát, s a piros zászló villanása nyomán a brazil vitéz összetörten a tizenhatodik pozícióból vág neki a holnapi küzdelemnek. A Yas Marina szent mezőjén a 58 körös főesemény vasárnap délután két órakor veszi kezdetét a Forma-1-es idény zárásaként. Miként a McLaren győzelmi vágyai és Hamilton ferraris portyái elcsendesedtek, a bajnoki viadal ezen állomásán a sors könyvébe vésték az új bajnok nevét."
+          },
+          "reito": {
+            "title": "Piros zászló és csodagyerek: Hadjar megleckéztette a mezőnyt",
+            "body": "A Forma-1-es Abu-Dzabi Nagydíj időmérőjén a Red Bull 22 éves francia titánja, Isack Hadjar húzta be a pole pozíciót, megszerezve pályafutása első elsőségét, míg mögötte Antonelli és Russell sorakozott fel, Max Verstappen pedig a negyedik rajthelyre szorult a szezonzárón. A Q2 mókásnak aligha nevezhető pillanatában Gabriel Bortoleto Audi kocsija adta meg magát, piros zászlót és egy mélyen letört brazil pilótát maga után hagyva, aki így csak a 16. helyről kezdi a vasárnapot. A Yas Marina aszfaltcsíkján a Forma-1-es mezőny vasárnap 14 órakor indítja el az 58 körös főfutamot."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -7498,7 +7973,42 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/hgl7_5YgsSl5fgj4IF0NgZMx_UxardJDNwHfimX4HDI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS83MjA4MmFlMTgxOTU2Y2I3OGFjYjJmZjI4ODI1ZmY1OWYzM2NiZWExYThhOTA2MWYwMmRlMjliZDBmYTc3YTMy.jpg"
+      "image": "https://cdn.origo.hu/2026/12/hgl7_5YgsSl5fgj4IF0NgZMx_UxardJDNwHfimX4HDI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS83MjA4MmFlMTgxOTU2Y2I3OGFjYjJmZjI4ODI1ZmY1OWYzM2NiZWExYThhOTA2MWYwMmRlMjliZDBmYTc3YTMy.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Piros lap a Chelsea-Liverpool rangadón, Szoboszlaiék súlyos pofont kaptak",
+        "url": "https://www.origo.hu/sport/sport-futball/2026/12/chelsea-liverpool-premier-league-3-0-hazai-gyozelem",
+        "published": "Sat, 05 Dec 2026 14:26:50 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/hgl7_5YgsSl5fgj4IF0NgZMx_UxardJDNwHfimX4HDI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS83MjA4MmFlMTgxOTU2Y2I3OGFjYjJmZjI4ODI1ZmY1OWYzM2NiZWExYThhOTA2MWYwMmRlMjliZDBmYTc3YTMy.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/sport/szerzo/klar-bence-1",
+          "https://www.origo.hu/sport/sport-futball/2026/12/chelsea-liverpool-premier-league-3-0-hazai-gyozelem/kommentek",
+          "https://www.origo.hu/sport/cimke/premier-league",
+          "https://www.origo.hu/sport/cimke/szoboszlai-dominik",
+          "https://www.origo.hu/sport/cimke/chelsea-fc",
+          "https://www.origo.hu/sport/cimke/liverpool-fc"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "496bab70815ee3b9c7d1006e44a271aa9a51950c1385707cdf415ee95a26e6ac",
+        "variants": {
+          "original": {
+            "body": "A Chelsea-Liverpool labdarúgó-mérkőzésen, amelyen hazai részről a belföldi futballkapcsolatok szempontjából is kiemelt figyelmet érdemlő magyar játékosok, Szoboszlai Dominik és Kerkez Milos is pályára léptek, a Chelsea 3-0-ás győzelmet aratott a Stamford Bridge-en. A találkozón Caicedo a 17. percben szerzett vezetést, majd a 60. percben Barcola kiállítása miatt emberhátrányba került a Liverpool, végül a hajrában Emegha és Estevao is betalált."
+          },
+          "tolkien": {
+            "title": "A Stamford Bridge árnyai és a Vörösök bukása",
+            "body": "A Chelsea és a Liverpool harcmezején, ahol a belföldi porondon edződött magyar vitézek, Szoboszlai Dominik és Kerkez Milos is a gyepen küzdöttek, a londoni seregek 3-0 arányú, súlyos vereséget mértek ellenfelükre. A küzdelem tizenhetedik tavaszán Caicedo fejese törte meg a csendet, majd az idő forgásában Barcola sötét mezbe öltözött sárgái pecsételték meg a Vörösök sorsát egy piros lappal a hatvanadik minutumban. A gyakorlati következményként a hazaiak vasmarokkal tartották az uralmat, míg a hajrá viharaiban Emegha és Estevao kardcsapásai végleg porig sújtották a vendégeket. Az ütközet végén a liverpooli had nem talált utat a kapu felé, és fejet hajtott a Stamford Bridge urai előtt."
+          },
+          "reito": {
+            "title": "Felejthetetlen pofon a Stamford Bridge-en: Caicedoék állva hagyták a Liverpoolt",
+            "body": "A Chelsea-Liverpool futballringben, ahol a belföldi szurkolók örömére Szoboszlai Dominik és Kerkez Milos is ott szuszogott a pályán, a hazaiak végül 3-0-val küldték haza a Vörösöket. A 17. percben Caicedo fejelt egy olyan gólt, amitől a léc is megremegett, a 60. percben pedig Barcola intézte el saját csapatát egy gyors, két sárgás piros lappal."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
