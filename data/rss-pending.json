@@ -1116,7 +1116,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "61e61ac6a84575f5"
+      }
     },
     {
       "source": "444.hu",
@@ -6589,7 +6594,38 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Atlanta Hawks – Philadelphia 76ers élő",
+        "url": "https://nbanews.hu/atlanta-hawks-philadelphia-76ers-elo/",
+        "published": "Fri, 04 Dec 2026 23:30:00 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/atlanta-hawks-philadelphia-76ers-ctd4taxaodi/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a40f78c2b7be475c87405b82490a952def618464309c2b97b00f8d6b85ed4b68",
+        "variants": {
+          "original": {
+            "body": "Az Atlanta Hawks és a Philadelphia 76ers összecsapásán a State Farm Arenában az Atlanta Hawks a negyedik negyed közepén 92–86-ra vezet, miután ebben a játékrészben fordított a 76ers ellen. A mérkőzés tétjét jelzi az is, hogy a felek 2026. március 7-i találkozóját 125–116-ra nyerte az Atlanta, az egymás elleni mérlegben pedig a Hawks vezet 5–0-ra. A találkozó folyamatosan frissülő adatai szerint a vendégek oldaláról James huszonöt pontnál jár, és a Philadelphia egyetlen triplával utolérheti az ellenfelét."
+          },
+          "tolkien": {
+            "title": "A State Farm Aréna csarnokában acél feszül",
+            "body": "Az Atlanta Hawks és a Philadelphia 76ers harcosai csaptak össze a State Farm Aréna falai között, ahol a negyedik negyed derekán a Hawks viszi a prímet 92–86 arányban, miután büszkén fordították meg a csata kerekét. Az idők könyvében megíratott, hogy a korábbi, 2026. március 7-i viadalt is az Atlanta nyerte 125–116-ra, s az egymás elleni mérlegben a Hawks ötszörös győzelemmel büszkélkedhet a porondon. James harminc pajtása közül huszonöt pontot zsebelt be, míg a Philadelphia tábora egyetlen lángoló triplával veheti újra nyomukba magát."
+          },
+          "reito": {
+            "title": "Kosarak cirkusza a State Farm porondján",
+            "body": "Az Atlanta Hawks és a Philadelphia 76ers összecsapásán a State Farm Arénában a hazaiak a negyedik negyed közepén 92–86-ra léptek meg, miután egy ügyes fordulattal átvették a karmesteri pálcát a 76ers ellen. A statisztika könyve makacsul őrzi a 2026. március 7-i 125–116-os atlantarőst, miközben az örökmérlegben a Hawks 5–0-ra vezeti a küzdelmet. James eddig huszonöt pontot garasoskodott össze, a Philadelphia pedig egyetlen szügyig érő triplával még lőtávolon belül marad."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
