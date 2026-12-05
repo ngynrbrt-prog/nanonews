@@ -62,7 +62,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Dante_Moore_Oregon_2026_%2855232585830%29.jpg/960px-Dante_Moore_Oregon_2026_%2855232585830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Dante_Moore_Oregon_2026_(55232585830).jpg",
+        "author": "Oregon National Guard",
+        "credit": "https://www.flickr.com/photos/32031029@N03/55232585830/",
+        "title": "Dante Moore Oregon 2026 (55232585830).jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "version": 5,
+        "queryKey": "0316121c9152ac46"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -149,7 +160,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "e735fad7778f888b"
+      }
     },
     {
       "source": "Origo.hu",
@@ -205,7 +221,38 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796297211-temp-97iqdrjbvhfidaldobf_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796297211-temp-97iqdrjbvhfidaldobf_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Busz helyett síléccel közlekedett, és hetvenévesen még síversenyekre járt",
+        "url": "https://telex.hu/eszkombajn/2026/12/05/daradics-anna-panni-neni-sieles-csikszereda",
+        "published": "Sat, 05 Dec 2026 07:03:12 +0100",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://assets.telex.hu/images/20261203/1796297211-temp-97iqdrjbvhfidaldobf_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/tamas-zsofia-transtelex",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "dde116d20f87cdbb16c86aba4595176747e0de7c9cecf71236baf7e7a045096e",
+        "variants": {
+          "original": {
+            "body": "A téli sportok rovatába tartozó cikk szerint az 1913-ban született, csíkszeredai Drócsa Anna, vagyis Daradics Panni életét végigkísérte a síelés, amelyet családi körben, több mint ötven éven át versenyszerűen is űzött. Az 1938-ban síugrásban is országos bajnoki címet szerző sportoló a téli időszakban a Csíkszereda melletti Szécsényből rendszeresen síléccel járt be a nagyjából öt kilométerre fekvő városba vásárlásra, előadásra vagy kórusra, és még hetvenévesen is megnyerte az Egészség Maratonja tömegsportrendezvény 50 év feletti kategóriáját az Informația Harghitei 1986-os beszámolója alapján. A gyakorlati következmény az, hogy Panni néni példája és a helyi síversenyek, valamint a túramozgalmak részletei fennmaradtak a korabeli sajtóban, 2019-ben pedig emléktúrát is szerveztek a tiszteletére a Csíkszéki Erdélyi Kárpát Egyesület Boldogasszony Papucsa Baráti köreként. A beszámolóból az is kiderül, hogy egykori versenyzésre használt fa síléceit unokái és dédunokái megőrizték, és ma fogasként, valamint polcként vannak kiállítva korábbi házában."
+          },
+          "tolkien": {
+            "title": "A havas lejtők fejedelmi asszonya, ki síléceken rótta az idő útjait",
+            "body": "A téli sportok rovatának krónikája feljegyzi, hogy Drócsa Anna, kitépve nevét a porladó évekből, Csíkszereda szülötteként a fagyos csúcsok bajnokává emelkedett, ki családi vérvonalának tűzét viselve több mint ötven tavaszon át hódolt a csúszás dicsőségének, s 1938-ban a síugrás aranyát is magáénak tudhatta. A hó birodalmában e bátor asszony Szécsény szikrázó bérkei közül nem szekéren, hanem sílécek szárnyán érkezett a várbeli népek közé, vásárra, dalra és gyűlésre sietve, s még hetvenévesen is diadalt aratott az Egészség Maratonja viadalán. Ennek szent gyümölcse, hogy az idő vasfoga nem tudta kikezdeni emlékét, s az utódok csarnokában fa fegyverei – egykori sílécei – ma polcként és fogasként őrzik a letűnt csaták emlékét, mely tiszteletére 2019-ben a Csíkszéki Erdélyi Kárpát Egyesület Boldogasszony Papucsa Baráti köre szentelt emléktúrát a Melegárok csendes ösvényein. Az ősvonalak soha el nem múló példája ez, mely mélyen bevésődött a Hargita lábánál élők emlékezetébe, hirdetve, hogy a lélek lángja a hómezők hátán sem alél el."
+          },
+          "reito": {
+            "title": "A szécsényi gyorsvonat, amely két lécen közlekedett és hetvenen túl sem váltott bérletet",
+            "body": "A téli sportok rovatának krónikája szerint a csíkszeredai születésű Daradics Panni – leánykori nevén Drócsa Anna – nem holmi kényelmes városi omnibuszra bízta a sorsát, hanem több mint ötven éven át síléceken tarolt a versenyeken, sőt, 1938-ban még a síugró bajnoki aranyat is behúzta a családja körében. A gyakorlati bravúr az volt, hogy a téli hónapokban a Szécsényből Csíkszeredába vezető ötkilométeres távot rendszeresen sílécen tette meg, ha vásárolni, kórusra vagy előadásra igyekezett, sőt, még hetvenévesen is megnyerte az Egészség Maratonja 50 év feletti kategóriáját az 1986-os sajtóhírek szerint. A történet pikantériája, hogy a korabeli sajtóban legendává vált sportoló egykori fa sílécei ma sem porosodnak haszontalanul, hiszen unokái és dédunokái egyszerűen fogasként és polcként állították ki őket a háza falai között, míg a tiszteletére 2019-ben a Csíkszéki Erdélyi Kárpát Egyesület Boldogasszony Papucsa Baráti köre indított emléktúrát. Így esett, hogy Panni néni még emeként is túlélt minden menetrendet, bebizonyítva, hogy a hó nem akadály, csupán pálya."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -216,7 +263,65 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c40e88b6-2d22-4107-b6a5-e0f1520bf5df.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c40e88b6-2d22-4107-b6a5-e0f1520bf5df.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Árulkodó, hogy a püspökök olyasmit kifogásolnak az isztambuli egyezményben, amit korábban a Fidesz-KDNP látott bele",
+        "url": "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+        "published": "Sat, 05 Dec 2026 06:00:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c40e88b6-2d22-4107-b6a5-e0f1520bf5df.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.magyarkurir.hu/hazai/az-mkpk-allasfoglalasa-az-isztambuli-egyezmeny-ratifikacios-eljarasanak-megkezdese-kapcsan",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+          "https://hvg.hu/cegauto/20261204_bkk-mikulastroli",
+          "https://hvg.hu/360/20261204_dylan-moran-interju-stand-up",
+          "https://hvg.hu/itthon/20261204_ev-szava-kifejezese-szavazas",
+          "https://hvg.hu/gazdasag/20261204_fitch-2026-december-minosites",
+          "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+          "https://hvg.hu/kkv/20261204_gyori-audi-eto-kc-ugyvezeto-sportigazgato-lemondas-gorbicz-anita",
+          "https://hvg.hu/360/20261204_magyar-peter-nemzeti-infrastruktura-alap-franciaorszag-livret-a-szabad-piac-alapitvany",
+          "https://pulzus.hvg.hu/egeszseg/20261204_tudorak-dohanyzas-legszennyezettseg-radon-genetika-diagnozis",
+          "https://hvg.hu/itthon/20261204_magyar-peter-matolcsy-adam-kiadatas-oroszorszag",
+          "https://hvg.hu/kkv/20261204_matolcsy-adam-scope-ratings-skygreen-buildings-leminosites",
+          "https://hvg.hu/itthon/20261204_megtiltottak-ket-hianycikknek-szamito-gyogyszer-kivitelet",
+          "https://hvg.hu/cegauto/20261204_elektromos-roller-maygar-kozlony-kormanyrendelet",
+          "https://hvg.hu/gazdasag/20261204_fradi-mvm-szponzor-logo-leragasztas-reakcio",
+          "https://hvg.hu/itthon/20261204_a-pofatlan-tarhalasnak-is-van-hatara-kiakadt-a-nyugdijasokra-dorgicse-polgarmestere",
+          "https://hvg.hu/360/20261204_ai8-xeropan-interju-nyelvtanulas-jovoje-appok",
+          "https://hvg.hu/itthon/20261204_baka-andras-osztrak-kozmedia-orf-jogallamisag",
+          "https://hvg.hu/vilag/20261204_donald-trump-volt-nemzetbiztonsagi-tanacsado-john-bolton-birosagi-itelet-bortonbuntetes",
+          "https://hvg.hu/elet/20261204_amig-nem-tisztazza-magat-heder-barna-nem-megy-a-tv2-hoz",
+          "https://hvg.hu/itthon/20261204_economist-magyar-peter-kormanya-elemzes-lapszemle",
+          "https://hvg.hu/itthon/20261204_vezetes-kozben-telefonalt-a-gyori-buszsofor-a-mav-csoport-vizsgalatot-inditott",
+          "https://pulzus.hvg.hu/pszichologia/20261204_ezt-tegyuk-es-ne-tegyuk-ha-depresszios-egy-szerettunk-babarczy-eszter",
+          "https://hvg.hu/360/20261204_hvg-kulturalis-ajanlo-czobel-bela-giulia-caminito-heysel-85",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "e77ab2bccc14132cde50beba2ff26671d4b7387d5c08cc3c4903d88c18511baf",
+        "variants": {
+          "original": {
+            "body": "A Magyar Katolikus Püspöki Konferencia (MKPK) december 2-i ülését követően állásfoglalásban tiltakozott az isztambuli egyezmény ratifikálási eljárásának megkezdése és a sürgősségi kontracepció (esemény utáni tabletta) vény nélküli hozzáférhetősége ellen, amelyekről Magyar Péter november 12-én jelentette be, hogy a kormány kezdeményezi, illetve visszavezetni tervezi azokat. A testület szerint az egyezmény általuk genderideológiának nevezett nemi szerepfelfogása elmosná a nemek közötti lényegi különbségeket és veszélyeztetné a család alapjait, a vénykötelesség eltörlése pedig orvosi szempontból ártalmas lehet a kiskorú nőkre, és utat nyithat a szexuális szabadosság felé. Magyar Péter a püspökök kifogásaira reagálva visszautasította, hogy a csak férfiakból álló testület ideológiai kérdések mögé bújva támadja a nők védelmét szolgáló jogszabályokat. A hazai közélet ezen vitái közvetlenül érintik a magyar társadalom törvényhozási folyamatait, az egyházi állásfoglalásokat és a kormányzati intézkedések körüli belföldi politikai csatákat."
+          },
+          "tolkien": {
+            "title": "A püspökök pajzsfala az egyezmény romjain",
+            "body": "A Magyar Katolikus Püspöki Konferencia decemberi gyűlésén mély aggodalommal emelte fel szavát az isztambuli egyezmény ratifikációja ellen, melyet november 12-én hirdettek meg a magyar hazában. A szent atyák úgy látják, hogy a szövegbe rejtett ideológiai árnyak elmosnák a teremtett nemek szent határait, és megrendítenék a családok ősi bástyáit. Hasonlóan sötét veszedelemként tekintenek az esemény utáni tabletta vénykötelességének eltörlésére, mert az szerintük méregként áradna a kiskorú leányok testébe, utat nyitva a gátlástalan szabadosság tüzes sivatagába. A fejedelmi szóvivő, Magyar Péter azonban pajzsát le nem engedve utasította vissza a férfiakból álló testület bírálatát, mintha csak a nők védelmének pallosát forgatná az egyházi szigor ellen."
+          },
+          "reito": {
+            "title": "Papok a porondon: Egyezmény és tabletta kereszttűzben",
+            "body": "December 2-án a Magyar Katolikus Püspöki Konferencia sietett bejelenteni, hogy mélyen ellenzi az isztambuli egyezmény ratifikálását és az esemény utáni tabletta vény nélküli szárnyra bocsátását, amiket Magyar Péter november 12-én lengetett be kormányzati szinten. A testület szerint az egyezmény genderideológiája olyan finoman mossa el a nemek határait, mint egy rosszul mosott ing, míg a tabletta szabadságát úgy festették le, mint ami hirtelen túl sok hormont zúdít a tinédzserekre, utat engedve a szexuális szabadosságnak. Magyar Péter eközben nem tétlenkedett, és gyorsan visszalőtt, közölve, hogy a kizárólag férfiakból álló gárda csak az ideológiák mögé bújva tüzel a nők védelmére hivatott törvényekre. Így kerekedik a hazai palettán egy olyan tüzes belföldi adok-kapok, ahol az egyház és a politika egyetlen tabletta és egyezmény miatt ugrik egymás torkának."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -236,7 +341,35 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/sF1lrklvsx3mqrF1L6iKPBgLp9GuO15vUwLuyx7Ege8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvMjI5M2YwNTY4MjNmODkxNTU5NjU3ZWZjMzY4YTkwZjQyYjEyMTNjYzU1YWYzZjNiZjc2NjBiYjdlNGEwOGEwYw.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/sF1lrklvsx3mqrF1L6iKPBgLp9GuO15vUwLuyx7Ege8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvMjI5M2YwNTY4MjNmODkxNTU5NjU3ZWZjMzY4YTkwZjQyYjEyMTNjYzU1YWYzZjNiZjc2NjBiYjdlNGEwOGEwYw.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Nyers Ádám: Kirobbanthatatlan kezdő akarok lenni!",
+        "url": "https://nemzetisport.hu/labdarugo-nb-i/2026/12/nyers-adam-kirobbanthatatlan-kezdo-akarok-lenni",
+        "published": "Sat, 05 Dec 2026 06:12:18 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/sF1lrklvsx3mqrF1L6iKPBgLp9GuO15vUwLuyx7Ege8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvMjI5M2YwNTY4MjNmODkxNTU5NjU3ZWZjMzY4YTkwZjQyYjEyMTNjYzU1YWYzZjNiZjc2NjBiYjdlNGEwOGEwYw.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "f88f005c9a526f168173494ea6ae345687c46491dcd448d80bcb67be3dd81daa",
+        "variants": {
+          "original": {
+            "body": "Nyers Ádám, az NB I-ben szereplő MTK Budapest 18 éves csatára a Nemzeti Sportnak adott interjúban kijelentette, hogy kirobbanthatatlan kezdő akar lenni a csapatban. A játékos az utóbbi két bajnokin, a PAFC és az Újpest ellen is gólt szerzett, és elégedett a nyári kispesti klubváltásával. A veszélyzónában álló MTK Budapest a bajnokság 16. fordulójában, december 5-én, szombaton 19.15-kor a tabellán utolsó Nyíregyháza Spartacus FC otthonában lép pályára."
+          },
+          "tolkien": {
+            "title": "A Hungária körút ifjú bajnoka harcba száll a kezdőcsapat trónjáért",
+            "body": "Az MTK Budapest tizennyolc éves csatára, Nyers Ádám a Felcsút és az Újpest kapuját is bevéve hirdette meg diadalmas menetelését, kijelentve, hogy kirobbanthatatlan kezdő akar lenni az élvonal sasbércein. Az ifjú harcos nyáron hagyta el Kispest bástyáit, hogy a főváros hullámzó tengerén, a Kopaszi-gát csendes szigetén leljetek otthonra, ahol a sérülések sötét viharai után új erőre kapott. Most az új vezér, Szabics Imre keze alatt csiszolja fegyvereit, miközben a veszélyzónából küzdi fel magát a csapat. A sorsdózer december 5-én, szombaton 19.15-kor a Nyíregyháza Spartacus FC földjén mérettetik meg, hogy a piros-kékek serege elindulhasson a dicsőség magaslatai felé."
+          },
+          "reito": {
+            "title": "A csirkesütő csatár, aki kispesti raktárból tör az MTK csúcsaira",
+            "body": "Nyers Ádám, az MTK Budapest 18 éves csatára a Nemzeti Sportnak nyilatkozva megüzente, hogy kirobbanthatatlan kezdő akar lenni az NB I-ben. A Kispestről nyáron igazolt ifjú titán nemcsak a védőket, de a konyhát is meghódította: barátnőjétől leslesve az air fryert, már csirkét, rizst és lazacot is varázsol az asztalra a Kopaszi-gátnál. Két bokalökéses sérülés és egy U19-es horvátországi kanyar után most Szabics Imre edző mellett csiszolja a lövőtechnikáját a mindennapi edzéseken. A küldetés december 5-én, szombaton 19.15-kor folytatódik, amikor a veszélyzónás MTK a tabellán utolsó Nyíregyháza Spartacus FC vendégeként lép pályára."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -256,7 +389,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Már tanácselnökké kinevezése másnapján lemondott Varga Zs. András egyik bizalmasa a Kúrián",
+        "url": "https://444.hu/2026/12/05/mar-tanacselnokke-kinevezese-masnapjan-lemondott-varga-zs-andras-egyik-bizalmasa-a-kurian?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Sat, 05 Dec 2026 07:00:33 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "cadebc9136b5bc96f71f4f192cb631a9e87d08684ef8d94d374251f928706cb7",
+        "variants": {
+          "original": {
+            "body": "Belföldön, a Kúrián egy harmadik, korábban nem ismert aggályos vezetői kinevezés is napvilágra került, miután a Varga Zs. András elnök által november 10-én pályázat nélkül tanácselnökké kinevezett dr. Idzigné dr. Novák Marianna Csilla bizalmas a belső viták nyomán már másnap, november 11-én lemondott tisztségéről. Ez a gyors távozás a gyakorlatban azt jelentette, hogy az érintett bíró mindössze egyetlen napig töltötte be a posztot a kialakult kollégiumi ellentétek hatására. Az eset tovább mélyítette a legfelsőbb bírói szerv válságát, amellyel összefüggésben az Országos Bírói Tanács hat tagja a köztársasági elnökhöz fordult a Kúria elnökének méltatlanság vizsgálata és felmentése érdekében."
+          },
+          "tolkien": {
+            "title": "A harmadik pecsét feltörése és a tisztség gyors alkonya a Kúria palotájában",
+            "body": "A Kúria sötétlő falai között újabb vihar tépázta meg a bírói rendet, mikor Varga Zs. András legfőbb bíró a hatalom titkos ösvényein, pályázat nélkül emelte tanácselnöki méltóságra hűséges bizalmasát, dr. Idzigné dr. Novák Marianna Csillát. November tizedikének napján pecsételtetett az új rend, ám a belső csarnokok mélyén felsejlő elégedetlenség vihara oly gyorsan csapott le, hogy a kinevezett tisztsége már a következő nap hajnalán, november tizenegyedikén füstté vált és elenyészett. E mulandó dicsőség nyomán a bírák tanácsa szigorú ítéletért kiáltva az államfő trónjához járult, hogy a Kúria ura felett méltatlansági pálcát törjenek."
+          },
+          "reito": {
+            "title": "Egynapos tisztség és forró talaj: a Kúria leggyorsabb lemondása",
+            "body": "A Kúria élén álló Varga Zs. András november 10-én egy elegánsnak szánt mozdulattal, pályázat nélkül ültette fel bizalmasát, dr. Idzigné dr. Novák Marianna Csillát a tanácselnöki székbe, ám a meglepetésbuli olyan jól sikerült, hogy a friss vezető már november 11-én, azaz szűk huszonnégy óra múlva le is mondott a posztról. Ez a villámgyors hátraarc a gyakorlatban azt eredményezte, hogy a kinevezés papírja aligha száradt meg, máris szétfoszlott a belső kollégiumi viharban. A hirtelen jött távozás pont arra volt elég, hogy tovább borzolja a kedélyeket az Országos Bírói Tanács asztalánál, ahol a tagok rögtön az államfőhöz rohantak, hogy hivatalosan is megvizsgáltassák a Kúria elnökének méltóságát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -294,7 +455,42 @@
       "categories": [
         "f1"
       ],
-      "image": "https://cdn.origo.hu/2026/12/NZAtbcammHqZYgQVYl9_oFxvC1k3a_MtPuQZfuMtl7k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNC9iMzYyNDdiOTFkZmUwNzVlZDU0YzYzMDJhZjhmYjY2ZjY2NzYyOWM2MzdkMThjNDdkM2QyN2Y1YWI4YTI1MjZj.jpg"
+      "image": "https://cdn.origo.hu/2026/12/NZAtbcammHqZYgQVYl9_oFxvC1k3a_MtPuQZfuMtl7k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNC9iMzYyNDdiOTFkZmUwNzVlZDU0YzYzMDJhZjhmYjY2ZjY2NzYyOWM2MzdkMThjNDdkM2QyN2Y1YWI4YTI1MjZj.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Tragédia rázta meg Verstappent az F1-es szezonzáró előtt, Hamiltont helyretette a Ferrari",
+        "url": "https://www.origo.hu/sport/f1/2026/12/forma-1-abu-dzabi-nagydij-szezonzaro-felvezeto",
+        "published": "Sat, 05 Dec 2026 06:00:00 +0000",
+        "categories": [
+          "f1"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/NZAtbcammHqZYgQVYl9_oFxvC1k3a_MtPuQZfuMtl7k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNC9iMzYyNDdiOTFkZmUwNzVlZDU0YzYzMDJhZjhmYjY2ZjY2NzYyOWM2MzdkMThjNDdkM2QyN2Y1YWI4YTI1MjZj.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/sport/szerzo/klar-bence-1",
+          "https://www.origo.hu/sport/f1/2026/12/forma-1-abu-dzabi-nagydij-szezonzaro-felvezeto/kommentek",
+          "https://www.origo.hu/sport/cimke/forma-1-2",
+          "https://www.origo.hu/sport/cimke/max-verstappen",
+          "https://www.origo.hu/sport/cimke/forma-1-abu-dzabi-nagydij",
+          "https://www.origo.hu/sport/cimke/lewis-hamilton"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "03f46d7367a527642d5ff921a4da2e0e07e52bff3e7ca0f999740aa71c772ece",
+        "variants": {
+          "original": {
+            "body": "A 2026-os Forma-1-es Abu-Dzabi Nagydíj előtt a közel-keleti háborús helyzet ellenére elhárult minden akadály a rendezés elől, így a program szombaton 11.30-kor a harmadik gyakorlással folytatódik, az időmérő 15 órakor, az 58 körös főfutam pedig vasárnap 14 órakor rajtol a Yas Marina versenypályán. A szezonzárón Max Verstappen sisakján egy különleges matricával állít emléket elhunyt rokonának, Johan Geenennek, míg a Ferrarinál Fred Vasseur csapatfőnök helyretette Lewis Hamiltont, mondván a pilóta nem a csapatfőnök vagy a vezető tervező. A Mercedes csapatfőnöke, Toto Wolff amiatt aggódik, hogy a pályán található sok lassú kanyar kihívás elé állítja az autójukat, miközben a katari hétvégén a friss világbajnok Kimi Antonelli diadalmaskodott. Az egyéni összetettben a második helyet megszerező Verstappen a pénteki első szabadedzésen a leggyorsabb volt, a másodikat pedig a Ferrarival Charles Leclerc zárta, a második gyakorlást viszont Lando Norris nyerte."
+          },
+          "tolkien": {
+            "title": "A Yas Marina árnyai és a viharos szezonzáró krónikája",
+            "body": "A közel-keleti háborús veszedelmek vihara elcsitult, így a 2026-os Forma-1-es Abu-Dzabi Nagydíj kapui megnyíltak a harcosok előtt, hogy szombaton 11.30-kor a harmadik gyakorlással, 15 órakor az időmérővel, vasárnap 14 órakor pedig az 58 körös főfutammal megvívassanak a Yas Marina aszfaltján. Max Verstappen szívét gyász sötétítette el Johan Geenen elvesztése miatt, így a bajnok rokonának emlékével, különleges sisakdíszben hajt fejet, míg a Ferrari udvarában Fred Vasseur hatalmának kardjával igazította helyre a hétszeres bajnok Lewis Hamiltont, emlékeztetve őt határai korlátaira. Toto Wolff, a csillagok ezüstös seregének vezére aggodalommal tekint a lassú kanyarok labyrinthusára, amelyek próbára teszik a gépeket, miközben a katari viadal aranyát Kimi Antonelli viszi magával, és a sebes körök zajában Verstappen, Leclerc, valamint Norris csapatai mérkőznek meg a dicsőségért."
+          },
+          "reito": {
+            "title": "Sisakmatricák és helyreigazítások: így indult a szezonzáró cirkusz",
+            "body": "A közel-keleti háborús puskapor szaga után végre eldőlt, hogy a 2026-os Forma-1-es Abu-Dzabi Nagydíj megrendezését semmi sem állítja meg, így a száguldó cirkusz szombaton 11.30-kor a harmadik gyakorlással, 15 órakor az időmérővel, vasárnap 14 órakor pedig egy 58 körös főfutammal csap bele a lecsóba a Yas Marina pályán. Max Verstappen éppen csak kipihente a gólyahírt, máris gyászolnia kellett rokonát, Johan Geenent, akinek emlékére egyedi matricával a sisakján vág neki a hétvégének, miközben a Ferrarinál Fred Vasseur csapatfőnök elegáns mozdulattal tette a helyére Lewis Hamiltont, leszögezve, hogy a brit nem a stratégiai részleg feje vagy a főnök. Toto Wolff attól retteg, hogy a Mercedes a lassú kanyarok Bermuda-háromszögében téved el, míg Katarban a friss bajnok Kimi Antonelli aratott diadalmas győzelmet, a szabadedzéseken pedig Verstappen és Lando Norris is villantott egyet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -305,7 +501,37 @@
       "categories": [
         "environment"
       ],
-      "image": "https://cdn.origo.hu/2026/12/8ZzAq_txFGt_30Ko1qmNz5vekmx71adx5hL6K-unpJA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS81NjQ3NmQyY2EzNmU4ZGViYTIwYmUyZWE4ZmUxNzc2MGQ1ZjMwN2U1ZDJlMmNmZDNiNjllNTM2NGNiMzYwN2Qw.jpg"
+      "image": "https://cdn.origo.hu/2026/12/8ZzAq_txFGt_30Ko1qmNz5vekmx71adx5hL6K-unpJA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS81NjQ3NmQyY2EzNmU4ZGViYTIwYmUyZWE4ZmUxNzc2MGQ1ZjMwN2U1ZDJlMmNmZDNiNjllNTM2NGNiMzYwN2Qw.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Egész nap fagyhat, ónos szitálás és havazás is jöhet – mutatjuk a hétvége időjárását",
+        "url": "https://www.origo.hu/itthon/2026/12/fagy-onos-szitalas",
+        "published": "Sat, 05 Dec 2026 05:45:00 +0000",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/8ZzAq_txFGt_30Ko1qmNz5vekmx71adx5hL6K-unpJA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMS81NjQ3NmQyY2EzNmU4ZGViYTIwYmUyZWE4ZmUxNzc2MGQ1ZjMwN2U1ZDJlMmNmZDNiNjllNTM2NGNiMzYwN2Qw.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/idojaras-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "712544ea783d6349c894c8b78660d65debe1553edc922ebc5ec3816878b6eccb",
+        "variants": {
+          "original": {
+            "body": "December első hétvégéjén a HungaroMet előrejelzése szerint borult, párás, helyenként tartósan ködös idő várható, ami miatt a Környezetvédelem területén fagyos, ónos szitálással, hószállingózással, valamint az utakon és járdákon képződő vékony, nehezen észrevehető jégréteggel járó téli időjárás érinti az országot. A délutáni órákban a hőmérséklet többfelé még fagypont fölé sem emelkedik, és az ország nagy részén mínusz 5 és 0 fok közötti legmagasabb nappali hőmérséklet alakul ki. Vasárnap, december 6-án a hajnali mínusz 8 és 0, valamint a délutáni mínusz 4 és plusz 2 fok közötti értékek mellett a zúzmara helyenként fehérbe öltözteti a tájat, míg szerdától némi enyhülés körvonalazódik a legenyhébb országrészekben akár 5 fokos maximumokkal."
+          },
+          "tolkien": {
+            "title": "A Fagy és Köd Birodalma",
+            "body": "December első hétvégéjén a HungaroMet szavai szerint nehéz fagy és makacs köd borul a földre, amelynek zord Környezetvédelem alá eső vidékein ónos szitálás, hószállingózás és az utakon nesztelenül terjeszkedő, vékony jégréteg nehezíti az élők útját. A napfény csak ritkán töri át az északi vidékek páncélját, míg az ország nagy részén a hőmérséklet mínusz 5 és 0 fok között reked a nap során. Mikulás napján, december 6-án a zúzmara ezüstös leple öltözteti fehérbe a tájat a hajnali mínusz 8 és 0, valamint a délutáni mínusz 4 és plusz 2 fok közötti fagyos órákban. Szerda elteltével aztán lassan enyhülni kezd az idő, és a legkegyesebb tájakon akár az 5 fokot is elérheti a hőmérséklet, bár az éjszakai fagyok árnyéka megmarad."
+          },
+          "reito": {
+            "title": "Ahol a Mikulás is vastag kabátban kopogtat",
+            "body": "December első hétvégéjén a HungaroMet jelentése szerint a tél teljes erővel csap le, és a Környezetvédelem frontján borult, párás, ködös napokkal, ónos szitálással, hószállingózással, valamint az utakon és járdákon sunciskodó, vékony jégréteggel teszi próbára az embereket. A hőmérséklet napközben is makacsul mínusz 5 és 0 fok között ragad, az autósok legnagyobb örömére. December 6-án, vasárnap a hajnali mínusz 8 fokos fagyok után délután sem várható hatalmas trópusi hőség, csupán mínusz 4 és plusz 2 fok közötti maximumok, miközben a zúzmara fehérbe öltözteti a tájat. Szerdáig azért nem kell megolvadni, de a hét közepén a legenyhébb helyeken már akár az 5 fokot is elérheti a hőmérséklet, mielőtt éjszaka újra fagyosra fordulna a helyzet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
