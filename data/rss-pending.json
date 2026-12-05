@@ -40,7 +40,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Red_Bull_ice.jpg/960px-Red_Bull_ice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Red_Bull_ice.jpg",
+        "author": "Klaas van Buiten",
+        "credit": "Own work",
+        "title": "Red Bull ice.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "164019f1739a207d"
+      }
     },
     {
       "source": "HVG",
@@ -471,7 +482,12 @@
         "world-market",
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/b/i/k/bikapiac-tozsde-reszvenypiac-tokepiac-befektetes-rali-hozam-reszveny-szazalek-874882.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/b/i/k/bikapiac-tozsde-reszvenypiac-tokepiac-befektetes-rali-hozam-reszveny-szazalek-874882.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -483,7 +499,12 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/v/a/s/vasut-vasutvonal-vasuti-kozlekedes-felsovezetek-infrastruktura-kozlekedes-vonat-tomegkoz-851040.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/v/a/s/vasut-vasutvonal-vasuti-kozlekedes-felsovezetek-infrastruktura-kozlekedes-vonat-tomegkoz-851040.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
