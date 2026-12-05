@@ -134,7 +134,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg/960px-Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Tottenham_Hotspur,_12_March_2022_(05).jpg",
+        "author": "Ardfern",
+        "credit": "Own work",
+        "title": "Manchester United v Tottenham Hotspur, 12 March 2022 (05).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "c6c8ef72ed354a26"
+      }
     },
     {
       "source": "HVG",
@@ -443,7 +454,18 @@
       "categories": [
         "man-united"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/M__ouvxtuL4KHCfCP5cKRDSLrrxioDuHj0tUIF-eJDQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYTI2M2NjYWJlMmZjNWYzODI0ZjYwYTk4NzRiMzg0MzFhZWQwNGUyM2JlZTg4YzkyMzI2MTI5NTg5MGIzYTEzNA.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/M__ouvxtuL4KHCfCP5cKRDSLrrxioDuHj0tUIF-eJDQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYTI2M2NjYWJlMmZjNWYzODI0ZjYwYTk4NzRiMzg0MzFhZWQwNGUyM2JlZTg4YzkyMzI2MTI5NTg5MGIzYTEzNA.webp",
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Manchester_United_v_Hull_City%2C_January_2017_%2819%29.JPG/960px-Manchester_United_v_Hull_City%2C_January_2017_%2819%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Hull_City,_January_2017_(19).JPG",
+        "author": "Ardfern",
+        "credit": "Own work",
+        "title": "Manchester United v Hull City, January 2017 (19).JPG",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "4331ffec616eff6c"
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -578,7 +600,12 @@
       "categories": [
         "property"
       ],
-      "image": "https://assets.telex.hu/images/20261203/1796301004-temp-0cjen1rfupl78cfcinf_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261203/1796301004-temp-0cjen1rfupl78cfcinf_cimlap-normal.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -607,7 +634,12 @@
       "categories": [
         "technology"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c27f5f2b-a940-4c39-be64-e9b64f049188.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c27f5f2b-a940-4c39-be64-e9b64f049188.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -627,7 +659,12 @@
       "categories": [
         "sports-business"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/09fa8269-448f-48c6-9258-f6a7219e481e.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/09fa8269-448f-48c6-9258-f6a7219e481e.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -683,7 +720,12 @@
       "categories": [
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
