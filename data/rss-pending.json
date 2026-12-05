@@ -589,7 +589,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/New_York_City_%28New_York%2C_USA%29%2C_Wall_Street_--_2012_--_6614.jpg/960px-New_York_City_%28New_York%2C_USA%29%2C_Wall_Street_--_2012_--_6614.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg",
+        "author": "Dietmar Rabich",
+        "credit": "Own work",
+        "title": "New York City (New York, USA), Wall Street -- 2012 -- 6614.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "adce38b25a68cb68"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -675,7 +686,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "d9c458df1ca6ea0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -2189,7 +2205,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -2529,7 +2550,67 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e8c856f0-7094-4059-94d7-f627f4471b83.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e8c856f0-7094-4059-94d7-f627f4471b83.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Magyarország elhatárolódott a Fidesz-kormány gyógyászati kannabiszt ellenző 2020-as ENSZ szavazatától",
+        "url": "https://hvg.hu/elet/20261205_magyarorszag-elhatarolodott-a-fidesz-kormany-gyogyaszati-kannabiszt-ellenzo-2020-as-ensz-szavazatatol",
+        "published": "Sat, 05 Dec 2026 20:11:50 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e8c856f0-7094-4059-94d7-f627f4471b83.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://drogriporter.hu/magyarorszag-elhatarolodott-a-fidesz-kormany-gyogyaszati-kannabiszt-ellenzo-2020-as-ensz-szavazatatol/",
+          "https://orvosikannabisz.com/hirek/median-a-magyarok-81-szazaleka-tamogatja-az-orvosi-kannabiszt/",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/elet/20261205_a-szuloknek-es-a-nagyszuloknek-a-legnehezebb-karacsonyi-ajandekot-venni",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_vasarnapi-ebed-heti-betevo",
+          "https://pulzus.hvg.hu/egeszseg/20261205_unnepi-menu-amelybe-nem-kell-belefaradni",
+          "https://hvg.hu/itthon/20261205_baka-andras-jogallam-sulyok-tamas-eltavolitasa",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/itthon/20261205_szalay-bobrovniczky-csadi-misszio",
+          "https://hvg.hu/itthon/20261205_fidesz-ruszin-szendi-csadi-misszio",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/360/20261205_hvg-nike-valsag-eliott-hill-sport-bajnokok-ligaja-szponzorok-befektetok",
+          "https://hvg.hu/szerzok/meszaros-marton-balazs",
+          "https://hvg.hu/itthon/20261205_torok-gabor-nem-kert-magyar-peter-fagyijabol",
+          "https://hvg.hu/elet/20261205_no-ne-humorizaljon-viszont-ahhoz-meg-nem-vagy-eleg-szep-hogy-csak-ugy-legyel-vagtak-abel-anitahoz-az-rtl-ben",
+          "https://hvg.hu/vilag/20261205_kivegeztek-a-fort-hood-i-tomeggyilkost",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/elet/20261205_kihuztak-az-otos-lotto-nyeroszamait",
+          "https://hvg.hu/sport/20261205_halalos-utest-kapott-a-lengyel-pusztakezes-harcos",
+          "https://hvg.hu/cimke/kozlekedes",
+          "https://hvg.hu/cegauto/20261205_menet-kozben-rugott-a-szembejovo-autok-fele-a-kung-fu-rolleres-szigetszentmikloson",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/elet/20261205_4-6-os-villamos-balhe-verekedes-felmeztelen-ferfi",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "95679d37c9e950946a6870b35ff8045e5b5fc4aa7732007eed8bed8632e33387",
+        "variants": {
+          "original": {
+            "body": "Az új magyar kormány képviselője december 3-án Bécsben, az ENSZ Kábítószerügyi Bizottságának ülésén hivatalosan elhatárolódott a Fidesz-kormány 2020-as ENSZ-szavazatától, amellyel az EU közös álláspontjával szemben elutasította a WHO gyógyászati kannabiszra vonatkozó javaslatát. Ennek a lépésnek a keretében Magyarország orvosolta a bíróság által megállapított, uniós jogot sértő kötelezettségszegését, miután az EU Bírósága idén januárban úgy döntött, hogy az ország megsértette az uniós jogot a korábbi szavazásával. Az új magyar kormány képviselője elkötelezte magát amellett, hogy a jövőben kiegyensúlyozott, bizonyítékokon alapuló és emberi jogi szemléletű drogpolitikát folytat, összhangban a hazai közeggel, ahol a Medián 2026 nyarán közzétett kutatása szerint a felnőtt lakosság 79 százaléka támogatja a gyógyászati kannabisz szabályozott hozzáférhetőségét."
+          },
+          "tolkien": {
+            "title": "A bécsi nagytanács fordulata: árnyék vetül a régi pecsétre",
+            "body": "Hat esztendő elteltével a magyar kormány követe Bécs szent gyűlésén, az ENSZ Kábítószerügyi Bizottságának ülésén december 3-án hivatalosan megtagadta a Fidesz-kormány egykori, oroszokkal és kínaiakkal egy ütemre emelt szavazatát, amellyel egykor elvetették a WHO gyógyászati kannabiszra vonatkozó javaslatát. Ez a bátor pálfordulás gyógyír lett az EU Bírósága által idén januárban kimondott kötelezettségszegési sebre, amelyet az unió közös törvényeit megkerülő, egykori vakmerő döntés mért rá az országra. Az új kormány követe ekkor szent esküvel fogadta, hogy a jövőben kiegyensúlyozott, bizonyítékokon alapuló és emberi jogi szemléletű ösvényt jár a drogpolitika viharos mezsgyéjén. E változás visszhangzik a magyar nép körében is, hiszen a Medián 2026 nyarán közzétett krónikája szerint a felnőtt népesség 79 százaléka már a gyógyászati kannabisz szabályozott hazai kapuit nyitná meg."
+          },
+          "reito": {
+            "title": "Hajrá, Bécs: a magyar diplomácia hirtelen balra kanyarodik a kannabisz-ügyben",
+            "body": "December 3-án Bécsben az új magyar kormány képviselője elegáns mozdulattal kihátrált a Fidesz-kormány 2020-as, orosz-kínai baráti körben leadott ENSZ-szavazata mögül, amellyel korábban sikeresen szembementek az EU közös álláspontjával és a WHO gyógyászati kannabiszt pártoló javaslatával. Ezzel a bátor manőverrel sikeresen kipipálták az EU Bíróságának idén januári határozatát, amely hivatalosan is kimondta, hogy Magyarország megsértette az uniós jogot a hat évvel ezelőtti gombnyomással. Az ENSZ Kábítószerügyi Bizottságának ülésén a küldött most megígérte, hogy jövőre már egy kiegyensúlyozott, bizonyítékokon alapuló és emberi jogi szemléletű drogpolitikát vezetnek elő. Nem mintha a nép ne lenne nyitott: a Medián 2026 nyári közvélemény-kutatása szerint a magyar felnőtt lakosság 79 százaléka már rég támogatja a gyógyászati kannabisz szabályozott hazai elérését."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2558,7 +2639,67 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bd7e95ca-645c-44f4-bc86-f7e14cbdee2a.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bd7e95ca-645c-44f4-bc86-f7e14cbdee2a.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A Fidesz lemondatná Ruszin-Szendit a csádi misszió miatt",
+        "url": "https://hvg.hu/itthon/20261205_fidesz-ruszin-szendi-csadi-misszio",
+        "published": "Sat, 05 Dec 2026 19:39:05 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bd7e95ca-645c-44f4-bc86-f7e14cbdee2a.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/gazdasag/20260909_orban-gaspar-csad-tevefarm",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/elet/20261205_a-szuloknek-es-a-nagyszuloknek-a-legnehezebb-karacsonyi-ajandekot-venni",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_vasarnapi-ebed-heti-betevo",
+          "https://pulzus.hvg.hu/egeszseg/20261205_unnepi-menu-amelybe-nem-kell-belefaradni",
+          "https://hvg.hu/itthon/20261205_baka-andras-jogallam-sulyok-tamas-eltavolitasa",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/itthon/20261205_szalay-bobrovniczky-csadi-misszio",
+          "https://hvg.hu/itthon/20261205_fidesz-ruszin-szendi-csadi-misszio",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/360/20261205_hvg-nike-valsag-eliott-hill-sport-bajnokok-ligaja-szponzorok-befektetok",
+          "https://hvg.hu/szerzok/meszaros-marton-balazs",
+          "https://hvg.hu/itthon/20261205_torok-gabor-nem-kert-magyar-peter-fagyijabol",
+          "https://hvg.hu/elet/20261205_no-ne-humorizaljon-viszont-ahhoz-meg-nem-vagy-eleg-szep-hogy-csak-ugy-legyel-vagtak-abel-anitahoz-az-rtl-ben",
+          "https://hvg.hu/vilag/20261205_kivegeztek-a-fort-hood-i-tomeggyilkost",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/elet/20261205_kihuztak-az-otos-lotto-nyeroszamait",
+          "https://hvg.hu/sport/20261205_halalos-utest-kapott-a-lengyel-pusztakezes-harcos",
+          "https://hvg.hu/cimke/kozlekedes",
+          "https://hvg.hu/cegauto/20261205_menet-kozben-rugott-a-szembejovo-autok-fele-a-kung-fu-rolleres-szigetszentmikloson",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/elet/20261205_4-6-os-villamos-balhe-verekedes-felmeztelen-ferfi",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "e72eb7d900390cf083e234fe70977e9cea4f08259b61a87dff875d159c119b59",
+        "variants": {
+          "original": {
+            "body": "A Fidesz a csádi misszió körüli viták miatt szólította fel lemondásra Ruszin-Szendi Romulusz volt vezérkari főnököt, aki a kormánypárt közleménye szerint korábban még támogatott egy hasonló külföldi szerepvállalást. A belföldi politikai csatározásban Havasi Bertalan, Orbán Viktor szóvivője arra hivatkozott, hogy a folyamatot Ruszin-Szendi indította el és felügyelte, míg a volt vezérkari főnök ezt visszautasította, rámutatva, hogy a misszió hivatalos elindítására 2023. szeptember 19-én kelt levelében a csádi elnök kérte fel Magyarországot, ami az ő 2023. április 27-i felmentése utánra datálódik."
+          },
+          "tolkien": {
+            "title": "A csádi küldetés árnyai és a vezér sorsa",
+            "body": "A Fidesz hatalmas serege és szószólói a csádi misszió viharos ügye miatt emeltek szót Ruszin-Szendi Romulusz ellen, belföldi földön követelve a volt vezérkari főnök távozását és tányérsapkájának letételét. Miközben a régmúlt csarnokaiból előkerült dokumentumok arra hivatkoznak, hogy a tábornok és hűséges munkatársai maguk kezdeményezték az Orbán Gáspár nevéhez köthető küldetés ösvényeit, Ruszin-Szendi kardját emelve utasította vissza a vádakat. Emlékezetes maradt, hogy Novák Katalin egykoron, 2023. április 27-én mentette fel őt tisztségéből, míg maga a csádi felkérés levele csak 2023."
+          },
+          "reito": {
+            "title": "Támaszd le a tányérsapkát, tábornok úr!",
+            "body": "A Fidesz szombati közleményében nyomban lemondásra szólította fel Ruszin-Szendi Romulusz volt vezérkari főnököt a csádi misszió körüli hangzavarban, mondván, korábban még maga dicsérte a harci tapasztalatok megszerzését külföldön. A belföldi adok-kapok tüzes mezején Havasi Bertalan és Szalay-Bobrovniczky Kristóf arra terelte a gyanút, hogy a tábornok és emberei kezdeményezték az Orbán Gáspár nevéhez kötött ügyet, dokumentumokra hivatkozva. Ruszin-Szendi azonban nem hagzta ezt szó nélkül, és emlékeztetett: 2023. április 27-én Novák Katalin törvénytelenül elküldte őt, a csádi elnök hivatalos felkérése pedig csak 2023."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2596,7 +2737,35 @@
       "categories": [
         "nba"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/0_RXKMp3VTwEMDkT6qN2CaBt3NkWuYxkQtot9qdUnZw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvZjQxNTg5MDQxNzY0NGRjNWZlZmFlYTlhYjMwNzg2ZjBhMjAyNjg2OGYwNjAwMDgyZGVkM2NjZTdjNzU4YzFhMg.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/0_RXKMp3VTwEMDkT6qN2CaBt3NkWuYxkQtot9qdUnZw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvZjQxNTg5MDQxNzY0NGRjNWZlZmFlYTlhYjMwNzg2ZjBhMjAyNjg2OGYwNjAwMDgyZGVkM2NjZTdjNzU4YzFhMg.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "A címvédő Pécs megszakította a Sopron győzelmi sorozatát a női kosárlabda NB I-ben",
+        "url": "https://nemzetisport.hu/kosarlabda/2026/12/a-cimvedo-pecs-megszakitotta-a-sopron-gyozelmi-sorozatat-a-noi-kosarlabda-nb-i-ben",
+        "published": "Sat, 05 Dec 2026 19:32:06 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/0_RXKMp3VTwEMDkT6qN2CaBt3NkWuYxkQtot9qdUnZw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvZjQxNTg5MDQxNzY0NGRjNWZlZmFlYTlhYjMwNzg2ZjBhMjAyNjg2OGYwNjAwMDgyZGVkM2NjZTdjNzU4YzFhMg.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "da5bfeb2ba3d2ebd47712711a5070ccb70f561b3fc70f44e004152d2af6382f8",
+        "variants": {
+          "original": {
+            "body": "A női kosárlabda NB I 10. fordulójában az NKA Universitas Pécs hazai pályán, 900 néző előtt 72–65-re legyőzte a Sopron Basketet, megszakítva ezzel a vendégek győzelmi sorozatát. A pécsi csapat legeredményesebb játékosaként Studer Ágnes 23 pontot szerzett, míg a mérkőzés végén a házigazda bírta jobban a hajrá erejével. A forduló további eredményei: DVTK Hun-Therm–TFSE 67–65, VBW CEKK Cegléd–ELTE BEAC Újbuda 87–62, Tarr KSC Szekszárd–ETO Basket 79–37, valamint Vasas Akadémia–BKG-Prima Natura Szigetszentmiklós 80–71."
+          },
+          "tolkien": {
+            "title": "A pécsi csarnok árnyai között megremegett a soproni dicsőség koszorúja",
+            "body": "A női kosárlabda NB I tizedik viadalán az NKA Universitas Pécs csapata kilencszáz lélek tekintetétől kísérve csapott össze a Sopron Basket seregével, hogy végül 72–65 arányban felülkerekedve törje ketté a vendégek diadalmas menetelését. A csata hevületében Studer Ágnes huszonhárom pont fényével vezette harcba a hazaiakat, kiknek ifjú bajnokai az utolsó percek viharában kerekedtek felül. E szent ligában a többi erőd is megvívta a maga harcát: a DVTK 67–65-re győzte le a TFSE-t, a Cegléd 87–62-re verte a BEAC-ot, Szekszárd csapata 79–37-re tiporta az ETO-t, míg a Vasas 80–71-gyel múlta felül a Szigetszentmiklós legényeit."
+          },
+          "reito": {
+            "title": "Amikor a Pécs lemetszette a Sopron győzelmi szárnyait a kosárlabda csatatéren",
+            "body": "A női kosárlabda NB I 10. fordulójában az NKA Universitas Pécs 900 szemtanú gyűrűjében 72–65-re kénre térdre kényszerítette a Sopron Basketet, véget vetve utóbbi veretlen szériájának. A hazai oldalon Studer Ágnes 23 ponttal szórta meg a gyűrűt, míg a végjátékban a pécsi izmok bírták jobban szusszal a pofonokat. A többi pályán sem unatkoztak a felek: a DVTK 67–65-re gyűrte le a TFSE-t, a Cegléd 87–62-re mosta le a BEAC-ot, Szekszárd 79–37-re masírozott át az ETO-n, a Vasas pedig 80–71-gyel intézte el a Szigetszentmiklóst."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2652,7 +2821,76 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/a/b/b/abbasz-aragcsi-irani-kulugyminiszter-875656.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/a/b/b/abbasz-aragcsi-irani-kulugyminiszter-875656.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Döntött a rezsim: hét feltétellel ülnének asztalhoz az Egyesült Államokkal",
+        "url": "https://www.portfolio.hu/global/20261205/dontott-a-rezsim-het-feltetellel-ulnenek-asztalhoz-az-egyesult-allamokkal-881650",
+        "published": "Sat, 05 Dec 2026 20:45:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/a/b/b/abbasz-aragcsi-irani-kulugyminiszter-875656.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://english.alarabiya.net/News/middle-east/2026/12/05/iran-ready-for-diplomacy-if-us-agrees-to-tehran-s-demands-araghchi-says",
+          "https://www.portfolio.hu/global/20261205/sulyos-tamadas-erte-kijevet-kozos-europai-fellepesek-keszulnek-oroszorszag-ellen-haborus-hireink-szombaton-881580",
+          "https://www.portfolio.hu/global/20261205/modelleztek-a-legrosszabb-forgatokonyvet-igy-vegzodne-oroszorszag-tamadasa-az-egyik-balti-allam-ellen-881648",
+          "https://www.portfolio.hu/global/20261205/uzent-a-kreml-putyin-hamarosan-dont-az-ukrajnai-bekerol-de-egy-dolgot-leszogeztek-881646",
+          "https://www.portfolio.hu/global/20261205/kiszivargott-a-sajatjai-lohettek-le-az-egyesult-allamok-vadaszgepet-881638",
+          "https://www.portfolio.hu/cimke/irán",
+          "https://www.portfolio.hu/cimke/háború",
+          "https://www.portfolio.hu/cimke/diplomácia",
+          "https://www.portfolio.hu/cimke/hormuzi-szoros",
+          "https://www.portfolio.hu/cimke/tárgyalás",
+          "https://www.portfolio.hu/cimke/közel-kelet",
+          "https://www.portfolio.hu/cimke/külügyminiszter",
+          "https://www.portfolio.hu/cimke/teherán",
+          "https://www.portfolio.hu/cimke/béketárgyalás",
+          "https://www.portfolio.hu/cimke/Egyesült Államok",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20261205/olyan-vihar-tunt-fel-a-terkepen-amire-a-meresek-kezdete-ota-nem-volt-pelda-881644",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261205/szembesitettek-magyar-petert-torok-gaborral-talalkozott-a-miniszterelnok-881642",
+          "https://www.portfolio.hu/gazdasag/20261205/megindult-az-elso-szallitmany-magyar-buszok-menthetnek-eletet-a-haboru-sujtotta-ukrajnaban-881640",
+          "https://www.portfolio.hu/global/20261205/egesz-europaban-csodajara-jartak-a-sikersztorinak-ez-megsem-volt-eleg-tudathasadas-miatt-bukott-a-baloldal-881504",
+          "https://www.portfolio.hu/global/20261205/varatlan-bejelentest-tett-trump-hamarosan-ujra-targyaloasztalhoz-ulhet-a-vilag-legsotetebb-diktaturajanak-vezetojevel-881636",
+          "https://www.portfolio.hu/global/20261205/moszkva-meghuzta-a-voros-vonalat-ezt-soha-nem-fogja-megengedni-oroszorszag-881634",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261205/drasztikus-fordulatot-lengetett-be-az-europai-atomhatalom-minisztere-beavatkozhat-a-nato-ukrajnaban-881654",
+          "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-alkotmanyozasra-hiv-magyar-peter-atalakitja-a-kormany-a-kozetkeztetest-es-a-bkk-t-881576",
+          "https://www.portfolio.hu/gazdasag/20261205/magyar-peter-bejelentest-tett-elindul-az-alkotmanyozas-ilyenre-meg-nem-volt-pelda-az-orszagban-881652",
+          "https://www.portfolio.hu/global/20261205/dontott-a-rezsim-het-feltetellel-ulnenek-asztalhoz-az-egyesult-allamokkal-881650",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "53ebcdc4ba9507d3afa758c52543da2d724ab3a999ea2f66031493284bb903bc",
+        "variants": {
+          "original": {
+            "body": "Irán és az Egyesült Államok között a háború lezárásáról szóló diplomáciai kapcsolatok felvételéről tárgyaltak, és Aragcsi külügyminiszter bejelentette, hogy a rezsim hét feltételhez köti az asztalhoz ülést, amelyek teljesítése a Hormuzi-szoros újranyitását célozza. A gyakorlati következmény az, hogy Irán mind a megbeszélések újraindulására, mind a háború folytatására alaposan felkészült, így a diplomáciai közeledés a washingtoni döntéstől és a hét követelés elfogadásától függ. A nemzetközi külpolitikához kapcsolódó események a két ország viszonyát érintik, miközben a felek a katonai és diplomáciai forgatókönyvekre egyaránt készen állnak."
+          },
+          "tolkien": {
+            "title": "A Hormuzi kapuk árnyékában: Hét pecsét és a hatalmak üzenete",
+            "body": "A mélyből feltörő háború zaja közepette Irán és az Egyesült Államok hatalmas birodalmai keresik a béke ösvényét, miközben Aragcsi tárcavezető felemelt szavával hirdette meg a rezsim hét szigorú törvényét, amely a diplomáciai kapcsolatok kapuját nyithatná meg. E fenséges és veszélyes alkuk legfőbb célja a tengeri áramlatokat foglyul ejtő Hormuzi-szoros szent vizeinek és kapuinak felszabadítása, hogy újra szabadon járhassanak a hajók. A birodalom mindkét ösvényre – a fegyverek tüzes viharára és az asztal melletti békére – pajzzsal és karddal felkészült, s a sors most a messzi Washington akaratától függ. Ez a nemzetközi küzdőtér a távoli királyságok sorsát formálja, hol az óriások összecsapása és az egyezezések súlya határozza meg a holnapot."
+          },
+          "reito": {
+            "title": "Hét feltétel a békéért: Amikor Teherán és Washington ultimatumot táncol",
+            "body": "Itt van a klasszikus kérdés, hogy mikor ül asztalhoz Irán és az Egyesült Államok, mire Aragcsi külügyminiszter elegánsan előhúzott egy csinos, hétpecsétes listát a zakójából, jelezve, hogy kész a diplomáciai románc, ha Washington teljesíti a rezsim összes szigorú követelését. A nemzetközi diplomácia ezen sakklépésének fő díja és értelme a Hormuzi-szoros újranyitása lenne, mielőtt még a homok teljesen elborítaná a tárgyalóasztalokat. A gyakorlatban ez azt jelenti, hogy Teherán nem bízik a vak szerencsében, és a békés csevegés mellett a háború folytatására is katonás rendben begyakorolta a lépéseket. A külföldi ügyek színpadán zajló adok-kapok most pontosan onnan folytatódik, ahol a felek a fegyvereket és a feltéményeket egymás orra alá dörgölik."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -2672,7 +2910,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/BfRzSeCHWmUEUXLgTizCqNyEDjlMMaArpHkQa2iiaao/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS8wNTNlNjc3NjkyMzgwOTcwNDU2OTBiMmMzM2RmZGVjOGNlYTk5NmZkZTA2ZTIxMGQxNGMwOWVmMGFiNDg2N2Fl.jpg"
+      "image": "https://cdn.origo.hu/2026/12/BfRzSeCHWmUEUXLgTizCqNyEDjlMMaArpHkQa2iiaao/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS8wNTNlNjc3NjkyMzgwOTcwNDU2OTBiMmMzM2RmZGVjOGNlYTk5NmZkZTA2ZTIxMGQxNGMwOWVmMGFiNDg2N2Fl.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Megölte a menekülő magyar betörőt a nyugdíjas, az osztrák bíróság mégis felmentette – videó",
+        "url": "https://www.origo.hu/kek-hirek/2026/12/nyugdijas-lelotte-menekulo-magyar-betorot-ausztria",
+        "published": "Sat, 05 Dec 2026 20:01:52 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/BfRzSeCHWmUEUXLgTizCqNyEDjlMMaArpHkQa2iiaao/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS8wNTNlNjc3NjkyMzgwOTcwNDU2OTBiMmMzM2RmZGVjOGNlYTk5NmZkZTA2ZTIxMGQxNGMwOWVmMGFiNDg2N2Fl.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/nyugdijas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fc068ea6f0ab1e0d5c116e3ab2a9b57ae33f973484e7425a247e86fc71792332",
+        "variants": {
+          "original": {
+            "body": "Az osztrák legfelsőbb bíróság jogerősen felmentette azt a 66 éves salzburgi nyugdíjast, aki 2025 júliusának végén halálosan megsebesített egy otthonába betörő magyar férfit. A döntés következtében a férfi végleg elkerüli a büntetést a gyilkossági vád alól, miután a bíróság elfogadta az önvédelemre hivatkozó érvelését. A belföldi vonatkozású ügyben az RTL Híradó riportja és Borbély Zoltán ügyvéd nyilatkozata rávilágított, hogy Magyarországon – ahol a jogos védelmi helyzet a támadás veszélyének megszűnéséig, például a menekülés kezdetéig tart – egy ilyen hátba lövéses esetért aligha született volna felmentő határozat. Az eset során a nyugdíjas otthonának tornácán zsebre tette a fenyegetést, majd pisztolyért ment, és a kert végében menekülő páros után lőve kétszer elsütötte a fegyverét, halálos fejsérülést okozva."
+          },
+          "tolkien": {
+            "title": "A salzburgi küszöb árnyéka és az osztrák igazság kardja",
+            "body": "Az osztrák legfelsőbb bíróság jogerős ítéletében teljes felmentést adott egy 66 éves salzburgi nyugdíjasnak, akinek portájára 2025 júliusának végén egy magyar férfi és egy nő tört be. E végzetes határozat értelmében a vérontás vádja alól feloldozott idős ember megmenekült a börtöntől, miután a bírák helybenhagyták az önvédelem pajzsára emelt érvelését. E messze földön visszhangzó belföldi esemény sötét ellentétben áll a magyar törvények szigorával, ahol az RTL Híradó és Borbély Zoltán szavai szerint a jogos védelem lángja kihunyna, mihelyst a támadó meghátrál és futásnak ered. A ház tornácáról fegyverrel visszatérő gazda a kert mélyére menekülő rablók után lőtt, s a fémgolyó égi csapásként véget vetett a magyar betörő életének."
+          },
+          "reito": {
+            "title": "Célzott lövés a kert végében: Salzburgi büntetlen séta",
+            "body": "Az osztrák legfelsőbb bíróság jogerősen felmentette azt a 66 éves salzburgi nyugdíjast, aki 2025 júliusának végén halálosan megsebesített egy hozzá betörő magyar férfit. A váratlan fordulat eredményeként a fegyverét elsütő idős férfi minden következmény nélkül megúszta az egészet, miután a bíróság szentírásnak tekintette az önvédelmi meséjét. Ez a belföldi botrány – az RTL Híradó és Borbély Zoltán szakértője szerint – Magyarországon azonnal zárójelet kapott volna, hiszen nálunk a futó vendég hátba lövése kifejezetten rossz belépő a jogos védelem klubjába. A történet ott vált abszurddá, hogy a betörők elkezdték a távolságot növelni a kert végében, miközben a remegő kezű nyugdíjas a házból előkeresett pisztollyal mégis pontosan fejen találta a menekülőt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -2683,7 +2951,41 @@
       "categories": [
         "tennis"
       ],
-      "image": "https://cdn.origo.hu/2026/12/BzbJmZIITSqYqcFCSFmVKpcrF5bX0xvifvZZan_CF5Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi85OTJjMTExODRlNTZmYmZkOGEyMzVkYWM4NDE1ZTdhMTQ0ZDlmNTU0ZmM5ZGU1NjQ2OTU5MDE1YTM0MjAzYTE4.jpg"
+      "image": "https://cdn.origo.hu/2026/12/BzbJmZIITSqYqcFCSFmVKpcrF5bX0xvifvZZan_CF5Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi85OTJjMTExODRlNTZmYmZkOGEyMzVkYWM4NDE1ZTdhMTQ0ZDlmNTU0ZmM5ZGU1NjQ2OTU5MDE1YTM0MjAzYTE4.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Kitüntették, majd teniszezés közben összeesett: váratlanul meghalt a 23 éves futballista",
+        "url": "https://www.origo.hu/sport/sport-egyeni/2026/12/alessandro-scialanga-halal-lecce",
+        "published": "Sat, 05 Dec 2026 20:00:00 +0000",
+        "categories": [
+          "tennis"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/BzbJmZIITSqYqcFCSFmVKpcrF5bX0xvifvZZan_CF5Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMi85OTJjMTExODRlNTZmYmZkOGEyMzVkYWM4NDE1ZTdhMTQ0ZDlmNTU0ZmM5ZGU1NjQ2OTU5MDE1YTM0MjAzYTE4.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/sport/szerzo/szabo-tamas",
+          "https://www.origo.hu/sport/sport-egyeni/2026/12/alessandro-scialanga-halal-lecce/kommentek",
+          "https://www.origo.hu/sport/cimke/alessandro-scialanga",
+          "https://www.origo.hu/sport/cimke/lecce-2",
+          "https://www.origo.hu/sport/cimke/halal-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d57ee4e670118872202be95045bef82ee812bc0167bcb19a5a8db9db806832d8",
+        "variants": {
+          "original": {
+            "body": "Mindössze 23 évesen, hirtelen rosszullét következtében elhunyt Alessandro Scialanga, a Lecce korábbi utánpótlás-labdarúgója, aki olaszországi szülővárosában, egy helyi sportlétesítményben teniszezés közben esett össze. A tragikus sportesemény során hiába próbált rajta segíteni a barátja a helyszíni defibrillátorral, és bár a halál pontos okát nem hozták nyilvánosságra, a Daily Star értesülései szerint szívmegállás is felmerült. A bal oldali védőként játszó sportoló korábban a 2020/2021-es idényben megnyerte a Primavera 2 bajnokságot a Lecce utánpótláscsapatával, később pedig az Egyesült Államokban a Northern Michigan University csapatkapitányaként futballozott. Néhány nappal korábban, november 28-án még Sutriban tüntették ki a sportban elért eredményeiért, Sutri polgármestere, Matteo Amori pedig a temetés napjára gyásznapot hirdetett."
+          },
+          "tolkien": {
+            "title": "A hirtelen sötétbe borult pályák gyásza",
+            "body": "A sors hirtelen csapása éri el a huszonhárom esztendős ifjút, Alessandro Scialangát, a Lecce egykori labdarúgóját, aki olaszországi szülővárosában, egy helyi sportlétesítményben teniszezés közben esik össze. A zöld gyepről a teniszütők csendes mezsgyéjére tévedő, bal oldali védőként szolgáló harcos életét már a helyszínen felhasznált defibrillátor sem mentheti meg a gyors beavatkozás ellenére. Az emlék, amelyet a 2020/2021-es Primavera 2 bajnokság aranyló győzelmében és az amerikai Northern Michigan University csapatkapitányi trónján hagyott, kitörölhetetlen marad társai szívében. Néhány nappal november 28-i sutri kitüntetése után a temetés napján gyásznap fedi majd a várost, míg korábbi klubja, a Lecce mély fájdalommal siratja el őt."
+          },
+          "reito": {
+            "title": "Kupa a polcon, végzet a pályán",
+            "body": "Huszonhárom évesen, szinte percekkel a sutri kitüntetése után tragikus fordulatot vett Alessandro Scialanga, a Lecce volt utánpótlás-labdarúgójának sorsa, amikor olaszországi szülővárosában, teniszezés közben összeesett. Bár a helyszínen tartózkodó barátja azonnal megragadta a defibrillátort, a gyors beavatkozás sem tudta megfordítani a végzetes kimenetelt, amelynek hátterében a sajtóhírek szerint szívmegállás is állhat. A bal oldali védőként korábban a 2020/2021-es Primavera 2 trófeáját elhódító, majd az USA-ban a Northern Michigan University csapatkapitányi posztját is betöltő játékos emlékére Sutri polgármestere, Matteo Amori gyásznapot hirdetett a temetés napjára. A Lecce korábbi büszkesége így örökre búcsúzik a pályáktól, miközben a klub és a szülőváros egyaránt gyászolja a fiatal sportolót."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -2694,7 +2996,40 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/M7Ad6m1oaVFK6_P95gLI__ZzrMkopTqIW3atgTBhU88/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS8xYzAwYjZkOTZkNDJlNjM3MDM4NTJlZTZmNWI1NjZlOWMyNTIyNzc3ZGEwYmRiZDBiMzdhNWQyZjkwZDQwMzNi.jpg"
+      "image": "https://cdn.origo.hu/2026/12/M7Ad6m1oaVFK6_P95gLI__ZzrMkopTqIW3atgTBhU88/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS8xYzAwYjZkOTZkNDJlNjM3MDM4NTJlZTZmNWI1NjZlOWMyNTIyNzc3ZGEwYmRiZDBiMzdhNWQyZjkwZDQwMzNi.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "„Mi történt tábornok úr?” - a honvédelmi miniszter azonnali lemondását követeli a Fidesz",
+        "url": "https://www.origo.hu/belpol/2026/12/fidesz-ruszin-szendi-romulusz-miniszter-lemondas",
+        "published": "Sat, 05 Dec 2026 19:52:39 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/M7Ad6m1oaVFK6_P95gLI__ZzrMkopTqIW3atgTBhU88/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS8xYzAwYjZkOTZkNDJlNjM3MDM4NTJlZTZmNWI1NjZlOWMyNTIyNzc3ZGEwYmRiZDBiMzdhNWQyZjkwZDQwMzNi.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/fidesz-3",
+          "https://www.origo.hu/belpol/2026/12/ruszin-szendi-romulusz-mali",
+          "https://www.origo.hu/belpol/2026/12/csadi-misszio-figyelemeltereles-magyar-peter-nagy-ervin",
+          "https://www.origo.hu/belpol/2026/12/ruszin-szendi-korabbi-nyilatkozata-kellemetlen-helyzetbe-hozta-magyar-petert"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4491070f89dbba3917c88ea372ccdfb17119f5cc2000709f21e2d9f9998e524a",
+        "variants": {
+          "original": {
+            "body": "A Fidesz követeli Ruszin-Szendi Romulusz azonnali lemondását, miután a honvédelmi miniszter korábban egy interjúban a csádi misszió és a magyar katonák külföldi bevetése mellett érvelt. A kormánypárt közleménye szerint a politikus 2024 áprilisában az Ultrahang adásában még azt mondta, hogy a katonáknak szükségük van külföldi harci tapasztalatra, és az ország érdekeit is biztosítani kell a világ más pontjain. A Fidesz a mostani nyilatkozatok fényében kínos hazugsággal és lebukással vádolja a volt vezérkari főnököt, aki korábban elismerte a küldetések kockázatait is. A hazai politikai életet és a honvédelmi vezetést érintő ügyben a kormánypárt nyíltan számon kéri a tárcavezetőt."
+          },
+          "tolkien": {
+            "title": "A tányérsapka árnyéka – A csádi küldetés emlékezete",
+            "body": "A Fidesz emlékezetes krónikája követeli Ruszin-Szendi Romulusz azonnali távozását, miután a honvédelmi miniszter korábbi szavai fénylő bizonyítékként bukkantak elő a múlt homályából. A 2024 áprilisában, az Ultrahang tanácskozásán elhangzott beszédben a főkatona még maga hirdette, hogy a fegyverforgatóknak távoli földrészeken, gyúlékony homoktengerek mentén kell edzeniük erejüket. Akkor még méltltatón beszélt arról, hogy Csád befogadó földjén magyar katonák oltalmazzák a hazai érdekeket, büszkén vállalva a küldetések súlyos kockázatát is. Most azonban a politikai csarnokok falai között felemlített szavak súlya alatt a Fidesz nyíltan kérdőjelezi meg a vezér méltóságát, mélyen elítélve a hirtelen jött feledékenységet."
+          },
+          "reito": {
+            "title": "A tányérsapka utolsó vágása – Amikor a tábornok feledékennyé vált",
+            "body": "A Fidesz azonnali hatállyal benyújtotta a számlát, és követeli Ruszin-Szendi Romulusz honvédelmi miniszter lemondását egy gáláns, de annál kínosabb emlékezetkihagyás miatt. A kormánypárt előkapta a 2024 áprilisában, az Ultrahang mikrofonjai előtt elejtett mondatokat, amikor a volt vezérkari főnök még teli torokból dicsérte a csádi missziót és a távoli afrikai homokos gyakorlótereket. Akkor még zökkenőmentesnek tűnt a sivatagi kaland, ahol a katonák büszkén esküdtek fel a kockázatokra a hazai érdekek védelmében. Most viszont a hirtelen jött feledékenység és a lebukás után a Fidesz joggal teszi fel a kérdést: nem itt lenne az ideje, hogy a tábornok úr magára vegye a tányérsapkáját és távozzon a színpadról?"
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -2723,7 +3058,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/PyunH97brSzjw-qd3eeWjQpMnVdwk6xHvbFSkNaQUVk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS82MDE4NWUxNWNhNDc0OGU5NmQwMzc2MDNhNjU5NTVkY2MyZTQxMmI1Yjg0YmRmNTRhYzE3YzAxZGZiZTAxN2Iy.jpg"
+      "image": "https://cdn.origo.hu/2026/12/PyunH97brSzjw-qd3eeWjQpMnVdwk6xHvbFSkNaQUVk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS82MDE4NWUxNWNhNDc0OGU5NmQwMzc2MDNhNjU5NTVkY2MyZTQxMmI1Yjg0YmRmNTRhYzE3YzAxZGZiZTAxN2Iy.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "„Ezzel mi nem tudunk betelni” – korábban még dicsérte a Fidesz-kormányt Göröghné Bocskai Éva",
+        "url": "https://www.origo.hu/belpol/2026/12/goroghne-bocskai-eva-ovoda-felujitas-hajduboszormeny",
+        "published": "Sat, 05 Dec 2026 19:31:32 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/PyunH97brSzjw-qd3eeWjQpMnVdwk6xHvbFSkNaQUVk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS82MDE4NWUxNWNhNDc0OGU5NmQwMzc2MDNhNjU5NTVkY2MyZTQxMmI1Yjg0YmRmNTRhYzE3YzAxZGZiZTAxN2Iy.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/tisza-kormany"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "51426520477ae59e790b17773f8dc01dc36725ac4efb1cf10dbb80e81e7cce3a",
+        "variants": {
+          "original": {
+            "body": "Németh Balázs Fidesz-képviselő egy régi felvételt hozott nyilvánosságra a Tisza Párt politikusáról, Göröghné Bocskai Éváról, aki korábban hajdúböszörményi óvodavezetőként még elismerően nyilatkozott a Fidesz-kormányok alatt megújult óvodaépületről. A videó szerint a politikus korábban életének legboldogabb napjaként említette az intézmény átadását, míg a jelenlegi parlamenti vitákban az elmúlt 16 évet tatárjáráshoz hasonlította. Ezenfelül a Tisza Párt képviselője az utóbbi napokban amiatt is a figyelem középpontjába került, mert bizottsági ülés levezetése közben elsírta magát, valamint az iskolaérettségi törvénymódosítás vitájában kis Maugliknak nevezte az óvodába érkező gyermekek több mint felét."
+          },
+          "tolkien": {
+            "title": "A múlt árnyai és a böszörményi falak krónikája",
+            "body": "E napokban fény derült egy rég eltemetett tekercsre, melyben Göröghné Bocskai Éva, a Tisza Párt asszonya még egykor, óvoda vezetőjeként énekelte zengedező dicséretét a Fidesz-kormányok által megújult hajdúböszörményi hajlékról. Németh Balázs harcos kürtje által e régi szózat elhangzott, szembesítve őt azzal, hogy míg rég a világ legboldogabb emberének mondta magát e csodás falak miatt, ma már a kormányzás másfél évtizedét pusztító tatárjárásnak nevezi a parlament csarnokában. A krónika tovább fűződik e viharos napokhoz, mikor is a tiszás asszony bizottsági ülést nem bírva könnyekre fakadt, majd a gyermekek sorsáról szóló vitában kis Mauglik néven illette az óvodákba érkező ifjak felét."
+          },
+          "reito": {
+            "title": "Hajdúböszörményi csodák: amikor a tatárjárásból tiszta boldogság lesz",
+            "body": "Németh Balázs kormánypárti képviselő előásott egy olyan archív felvételt, amelyen a Tisza Párt színeiben politizáló Göröghné Bocskai Éva – korábbi hajdúböszörményi óvodavezetőként – még az egekbe dicsérte a Fidesz-kormányok idején megújult óvodát. A videó tanúsága szerint a politikus anno élete legboldogabb napjaként élt meg egy intézményátadást, szemben a jelenlegi parlamenti szónoklataival, ahol az elmúlt tizenhat évet egyenesen tatárjárásként vizionálja. A hazai közélet rohanó színpadán ez a fordulat csupán a kezdet volt, hiszen a képviselő nemrég egy kudarcba fulladt bizottsági ülés után az Országgyűlésben is sírásra fakadt, majd az iskolaérettségi törvény vitájában a gyerekek több mint felét kis Maugliknak nevezte."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
