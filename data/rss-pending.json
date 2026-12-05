@@ -822,7 +822,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "2490060978c9b9ac"
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -3740,7 +3745,35 @@
       "categories": [
         "f1"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/ze9YWqLlrVDiEYg0x4Fo_Qst4pvtiEyPPxcLI-lX_XI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvZGNkNGYxMmNmMGYxZmRlOGEyNDJiZmY1MmIzNzE1NjVjODg5MWUxMWNiNDBlNGRjMmIxZTA1ZThjMjQ5OWMzZA.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/ze9YWqLlrVDiEYg0x4Fo_Qst4pvtiEyPPxcLI-lX_XI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvZGNkNGYxMmNmMGYxZmRlOGEyNDJiZmY1MmIzNzE1NjVjODg5MWUxMWNiNDBlNGRjMmIxZTA1ZThjMjQ5OWMzZA.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "A McLaren továbbra is szárnyal Abu-Dzabiban, a Mercedes is csatlakozott az élen zajló csatába",
+        "url": "https://nemzetisport.hu/f1/2026/12/a-mclaren-es-a-red-bull-folytatja-az-elen-a-kuzdelmet-abu-dzabi-nagydij-3-szabadedzes",
+        "published": "Sat, 05 Dec 2026 11:35:08 +0000",
+        "categories": [
+          "f1"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/ze9YWqLlrVDiEYg0x4Fo_Qst4pvtiEyPPxcLI-lX_XI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDQvZGNkNGYxMmNmMGYxZmRlOGEyNDJiZmY1MmIzNzE1NjVjODg5MWUxMWNiNDBlNGRjMmIxZTA1ZThjMjQ5OWMzZA.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "4d7c97df3a441c04b8a0851b6740362b1e147613d1460b1799b646dfb38732af",
+        "variants": {
+          "original": {
+            "body": "Az Abu-dzabi Nagydíj harmadik szabadedzésén Lando Norris és a McLaren zárta az élen az időmérős szimulációkat az F1-es mezőnyben. A gyakorlás eredményeként Norris 16 századmásodperccel előzte meg a második helyre érkező George Russellt, míg a harmadik pozíciót Oscar Piastri szerezte meg. A wokingi csapat ezzel az élre állt, a Mercedes csatlakozott az élen zajló csatába, a Red Bull és a Ferrari pedig a hátvédsorban vagy a középmezőnyben keresi a tempóját. A szurkolók és a szakértők így a McLaren, a Mercedes és a Red Bull küzdelmére figyelhetnek a hétvégi folytatásban."
+          },
+          "tolkien": {
+            "title": "A wokingi szárnyalás és a tűz birodalmának vihara Abu-Dzabi homokján",
+            "body": "Az Abu-dzabi Nagydíj harmadik szabadedzésének viharos porában Lando Norris és a McLaren emelkedett a legmagasabb csúcsra a Forma-1 sebes száguldóinak harcában. A wokingi bajnok tizenhat századmásodperccel múlta felül a robogó acélvassal közeledő George Russellt, míg harmadikként Oscar Piastri lova nyargalt át a célvonalon. A Mercedes vaskocsi serege visszatért a nagy ütközetbe, míg a vörös bikák és a maranellói parazsak rontott körökkel próbálják igazítani megtépázott pajzsaikat. E fegyverforgató viadalban az első hat helyet a McLaren, a Mercedes és a Red Bull harcosai láncolták magukhoz az idő és a sebesség oltárán."
+          },
+          "reito": {
+            "title": "A McLaren csendben rakétát gyújtott, a Mercedes meg a kanyrból köszönt be",
+            "body": "Az Abu-dzabi Nagydíj harmadik szabadedzésén Lando Norris és a McLaren osztotta le a lapokat a Forma-1 aszfaltján, miután az időmérős szimuláció végén az élen végeztek. A wokingi fenegyerek tizenhat századdal alázta meg a második helyre befutó George Russellt, míg Oscar Piastri a bronzérmes kényelembe parkolta a wokingi gépet. A Mercedes hirtelen előrántotta a túlélőcsomagot, így a németek is ott lihegnek az élen, miközben a Red Bull és a Ferrari sofőrjei a hibák sűrűjében keresik a kiutat. Az első hat helyen a McLaren, a Mercedes és a Red Bull duói osztoztak meg, bebizonyítva, hogy a pályán senki sem jött sétálni."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -3970,7 +4003,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -4796,7 +4834,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -4982,7 +5025,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5204,7 +5252,68 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/46516fc8-97d0-4a99-a524-290e8297a64e.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/46516fc8-97d0-4a99-a524-290e8297a64e.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Így építették Orbán és miniszterei a NER-t: nyilvánosak a 2012-es kormányülések összefoglalói",
+        "url": "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+        "published": "Sat, 05 Dec 2026 12:02:01 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/46516fc8-97d0-4a99-a524-290e8297a64e.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://kormany.hu/kormanyulesek2012",
+          "https://hvg.hu/itthon/20260930_orba-viktor-kormany-2010-kormanyules-osszefoglalo-kozzetetel",
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_szongoth-doman-jegkorong-magyar-valogatott-soo-greyhounds",
+          "https://hvg.hu/szerzok/horn-andrea",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+          "https://hvg.hu/360/20261205_varkapitanysag-vitezy-david-fegyverneky-sandor-budavari-palotanegyed-epitkezesei",
+          "https://hvg.hu/itthon/20261205_hosszu-katinka-akademia-szentendre-nem-nyilvanos-hatarozat",
+          "https://hvg.hu/kkv/20261205_fudan-egyetem-tudas-ter-trunk-tamas",
+          "https://hvg.hu/elet/20261205_warren-buffett-temetes",
+          "https://hvg.hu/itthon/20261204_ev-szava-kifejezese-szavazas",
+          "https://hvg.hu/360/20261205_faz-ugynokaktak-magyarorszagon-mult-szembenezes-nemzetkozi-lapszemle",
+          "https://hvg.hu/gazdasag/20261205_vitezy-bkk-tokeemeles-allami-tulajdon",
+          "https://hvg.hu/gazdasag/20261205_revesz-mariusz-koltsegvetes-aktiv-magyarorszag",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/itthon/20261204_a-pofatlan-tarhalasnak-is-van-hatara-kiakadt-a-nyugdijasokra-dorgicse-polgarmestere",
+          "https://pulzus.hvg.hu/egeszseg/20261205_led-vilagitas-fenyelnyelo-uvegek-atp-feny",
+          "https://hvg.hu/cegauto/20261205_81-es-ut-defekt-kislany-rosszul-lett-ujraelesztes",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "2d9982c17eef3effbd2245702819e23fe9142a7dad0977f828fd59f3baa4b989",
+        "variants": {
+          "original": {
+            "body": "A Miniszterelnökség nyilvánosságra hozta a 2012-es kormányülések összefoglalóit, érintve a belföldi államigazgatást, a közszolgáltatásokat, a törvényelőkészítéseket és a gazdasági intézkedéseket. A dokumentumokból megismerhetők a Nemzeti Együttműködés Rendszerének kiépítése idején zajlott döntések hátterei, köztük a rezsicsökkentés, a földforgalmi szabályozás, a MOL Nabucco-részesedése, valamint az oktatási és nyugdíjrendszer átalakítása. A hazai közszolgáltatások és intézmények átszervezése során tárgyaltak az új Büntető Törvénykönyvről, a Polgári Törvénykönyvről, a Klebelsberg Intézményfenntartó Központ felállításáról, valamint a felsőoktatási reformok elleni diáktüntetésekről is. Az iratokban részletezett gazdasági és belpolitikai témák között szerepeltek a túlzottdeficit-eljárások, a forint árfolyama, a magánnyugdíjpénztárak államosítása és az Alkotmánybíróság jogköreinek szűkítése."
+          },
+          "tolkien": {
+            "title": "A Tanácskozások Tekercsei: Felföldek és Törvények Sorsa",
+            "body": "A Miniszterelnökség karaktereinek nyilvános határozatai feltárták a Nemzeti Együttműködés Rendszerének kiépítése idején, 2012-ben született belföldi döntések rejtett krónikáit. Az ország sorsát formáló iratok böngészése révén láthatóvá vált a hazai államigazgatás átalakulása, a földek sorsa, a rezsicsökkentés magja, valamint a Klebelsberg Intézményfenntartó Központ születése. A mélyből feltörő gazdasági viharok, a túlzottdeficit igája, a magánnyugdíjak elragadása és a felsőoktatás ellen vonuló ifjak tüntetései mind e korszak viharos napjait kísérték. Az Alaptörvény árnyékában új kódexek, a Nabucco elfeledett részvényei és az Alkotmánybíróság szűkülő ösvényei rajzolták újjá a magyar belföld arcát."
+          },
+          "reito": {
+            "title": "Miniszteri iratok a padlásról: Így gombolta át a NER a magyar ugar gombjait 2012-ben",
+            "body": "A Miniszterelnökség kitette az ablakba a 2012-es belföldi kormányülések összes pecsétes papírját, hogy mindenki lássa, hogyan gyúrták át a hazai államigazgatást és a közszolgáltatásokat. Az iratbörzén kiderül, miként készítették elő a földtörvényt, a rezsicsökkentést, a Klebelsberg-központot és a békésnek épp nem mondható diákmozgalmakat toborzó felsőoktatási reformokat. Miközben a MOL hiába kínálgatta a Nabucco-részesedését egy válaszra süket minisztériumnak, a kormány a túlzottdeficit-eljárással, a magánnyugdíjak államosításával és az Alkotmánybíróság jogköreinek szűkítésével sakkozott. Az új Btk."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -5215,7 +5324,66 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/5e6ef3a4-4739-4e0a-8450-3dac6752cf16.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/5e6ef3a4-4739-4e0a-8450-3dac6752cf16.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Annyira ordít, hogy orosz koholmány a lejárató anyag Macronról és Burnhamről, hogy már-már vicces",
+        "url": "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+        "published": "Sat, 05 Dec 2026 11:55:47 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/5e6ef3a4-4739-4e0a-8450-3dac6752cf16.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_szongoth-doman-jegkorong-magyar-valogatott-soo-greyhounds",
+          "https://hvg.hu/szerzok/horn-andrea",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+          "https://hvg.hu/360/20261205_varkapitanysag-vitezy-david-fegyverneky-sandor-budavari-palotanegyed-epitkezesei",
+          "https://hvg.hu/itthon/20261205_hosszu-katinka-akademia-szentendre-nem-nyilvanos-hatarozat",
+          "https://hvg.hu/kkv/20261205_fudan-egyetem-tudas-ter-trunk-tamas",
+          "https://hvg.hu/elet/20261205_warren-buffett-temetes",
+          "https://hvg.hu/itthon/20261204_ev-szava-kifejezese-szavazas",
+          "https://hvg.hu/360/20261205_faz-ugynokaktak-magyarorszagon-mult-szembenezes-nemzetkozi-lapszemle",
+          "https://hvg.hu/gazdasag/20261205_vitezy-bkk-tokeemeles-allami-tulajdon",
+          "https://hvg.hu/gazdasag/20261205_revesz-mariusz-koltsegvetes-aktiv-magyarorszag",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/itthon/20261204_a-pofatlan-tarhalasnak-is-van-hatara-kiakadt-a-nyugdijasokra-dorgicse-polgarmestere",
+          "https://pulzus.hvg.hu/egeszseg/20261205_led-vilagitas-fenyelnyelo-uvegek-atp-feny",
+          "https://hvg.hu/cegauto/20261205_81-es-ut-defekt-kislany-rosszul-lett-ujraelesztes",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4894bd94f49422990bce081bca743e3c8716a6a4531291057f667bb2204e81ee",
+        "variants": {
+          "original": {
+            "body": "Kelet-Magyarországon jó hatmilliárd forintnyi kétes eredetű pénz került elő, és Orbán Viktor volt miniszterelnök öccse is börtönbe került, amelynek nyomán a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal vezetője, Unger Anna az AFP-nek nyilatkozva kijelentette, hogy senki sem érezheti magát érinthetetlennek. A külföldi hírügynökségnek adott interjú szerint az NVVH tevékenysége nélkülözhetetlen a demokrácia visszaállításához, a tisztességes versenyhez, valamint a jogállam megóvásához. Unger hozzátette, hogy intézményük nem rendez kirakatpereket, hanem egyszerűen felderíti a tapasztalt visszaéléseket. Az eset nemzetközi visszhangja és a hazai vagyonvédelmi intézkedések külföldi hírügynökségi szerepléte szorosan kapcsolódik a külföldi hírek világához."
+          },
+          "tolkien": {
+            "title": "A keleti kincsek árnyéka és a birodalmi száműzetés krónikája",
+            "body": "Kelet rögös földjén hatmilliárd aranyat érő, kétes ékességű vagyon bukkant elő, miközben a volt uralkodó testvére is a börtön mélyének vendégévé vált; e sötét időkben emelte fel szavát Unger Anna, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal vezére az AFP birodalmi hírnökei előtt. A külföld távoli tájairól hallatszó szózat hirdeti, hogy amíg e hivatal áll, senki sem bízhat a mentesség páncéljában, mert e küzdelem nélkülözhetetlen a szabad birodalom újjászületéséhez. A törvénytelen kincsek hahordói elnyerik büntetésüket, hogy a hatalom igazságos versenye megmaradjon, és a jogállam roskatag oszlopai ne dőljenek romba. E messze földön visszhangzó események a külföldi birodalmak krónikáiba írják be magukat, megmutatva a határokon túlra is nyúló igazság tüzét."
+          },
+          "reito": {
+            "title": "Hat milliárd és a rács mögötti csendes magány esete",
+            "body": "Kelet-Magyarországon valaki nagyon elszámolta magát, amikor jó hatmilliárd forintnyi kétes eredetű pénz bukkant elő, és az exminiszterelnök öccse is átköltözött a börtön hűvös falai közé; az AFP mikrofonjai előtt pedig Unger Anna, a Nemzeti Vagyonvisszaszerzési és Vagyonvédelmi Hivatal főnöke osztotta az észt a nemzetközi porondon. A külföldi hírek csatornáin is futó történet szereplője kerek perec kijelentette, hogy náluk senki sem ússza meg, és ameddig az NVVH létezik, a vagyonmentés nem egy kávéházi délután. A Hivatal feje szerint szó sincs kirakatperekről, csupán arról, hogy ha meglátnak egy gyanús centet, azt könyörtelenül felderítik a tisztességes verseny és a jogállam megmentésére. Ez a határokon túlra is átcsorduló, nemzetközi hírügynökségnek adott nyilatkozat pont annyira tartozik a külföldi hírek rovatába, mint egy messziről jött ember tévedése."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -5235,7 +5403,66 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/346b86a5-03fe-4c1d-8c58-3f95a5899f0c.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/346b86a5-03fe-4c1d-8c58-3f95a5899f0c.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "„Hatéves korom óta ez a célom” – interjú Szongoth Dománnal, az NHL közelébe került magyar hokitehetséggel",
+        "url": "https://hvg.hu/360/20261205_szongoth-doman-jegkorong-magyar-valogatott-soo-greyhounds",
+        "published": "Sat, 05 Dec 2026 11:30:00 Z",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/346b86a5-03fe-4c1d-8c58-3f95a5899f0c.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_szongoth-doman-jegkorong-magyar-valogatott-soo-greyhounds",
+          "https://hvg.hu/szerzok/horn-andrea",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+          "https://hvg.hu/360/20261205_varkapitanysag-vitezy-david-fegyverneky-sandor-budavari-palotanegyed-epitkezesei",
+          "https://hvg.hu/itthon/20261205_hosszu-katinka-akademia-szentendre-nem-nyilvanos-hatarozat",
+          "https://hvg.hu/kkv/20261205_fudan-egyetem-tudas-ter-trunk-tamas",
+          "https://hvg.hu/elet/20261205_warren-buffett-temetes",
+          "https://hvg.hu/itthon/20261204_ev-szava-kifejezese-szavazas",
+          "https://hvg.hu/360/20261205_faz-ugynokaktak-magyarorszagon-mult-szembenezes-nemzetkozi-lapszemle",
+          "https://hvg.hu/gazdasag/20261205_vitezy-bkk-tokeemeles-allami-tulajdon",
+          "https://hvg.hu/gazdasag/20261205_revesz-mariusz-koltsegvetes-aktiv-magyarorszag",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/itthon/20261204_a-pofatlan-tarhalasnak-is-van-hatara-kiakadt-a-nyugdijasokra-dorgicse-polgarmestere",
+          "https://pulzus.hvg.hu/egeszseg/20261205_led-vilagitas-fenyelnyelo-uvegek-atp-feny",
+          "https://hvg.hu/cegauto/20261205_81-es-ut-defekt-kislany-rosszul-lett-ujraelesztes",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "6f3cb26f3b7c2c4ea47f89499369dd17f87b1104b81817f91280a3ce2fcdb3ec",
+        "variants": {
+          "original": {
+            "body": "A téli sportok világában az NHL közelébe került magyar hoki tehetség, Szongoth Domán a kanadai életéről, a negyedik soros szerepléséről és a gólcsend megtöréséről nyilatkozott. Több mint húsz meccs után megszerezte az első gólját, majd három héttel később már négynél tartott, miközben az amerikai online középiskolai tanulmányait is végzi és egy kanadai családnál lakik. A jégkorongozó a kanadai csapatánál a nehéz időszakok mentális kezeléséről, a gyorsabb játékstílushoz való alkalmazkodásról és a feszített tempójú heti három meccses menetrendről is beszámolt. A sportoló a mindennapokban a csapattársakkal való programok mellett a vacsorát biztosító vendéglátóinál él, akiknél két alapvető szabály vonatkozik a fogadására."
+          },
+          "tolkien": {
+            "title": "A jég mezeinek vándora",
+            "body": "A téli sportok fagyos csarnokainak küzdelmében Szongoth Domán magyar hokitehetség lépked az észak-amerikai ligák küszöbén, méghozzá a jégmezők új kihívásait keresve. Hosszú csönd után gyúlt meg az első gól szikrája a jégen, melyet hamarosan újabb találatok követtek a viharos küzdelmek közepette. A messzi észak honában, kanadai földön család oltalma és vacsorája várja a vándort a napi jeges és száraz próbák után, miközben a gyorsabb jég játékában csiszolja tudását. Az érettségi kapujában álló ifjú a negyedik sor magányából tör előre, hogy a kemény munka gyümölcseként beteljesítse hatéves kora óta dédelgetett sorsát."
+          },
+          "reito": {
+            "title": "Négy gól, egy kanadai család és a negyedik sor rejtélye",
+            "body": "A téli sportok leggyorsabb pódiumán Szongoth Domán magyar jégkorongozó éppen Kanadában hajkurássza az NHL-t, miközben a negyedik sorból indulva próbál megállni a a kisebb pályák vadnyugati tempójában. Több mint húsz meccses gólcsend után három hét alatt vágott négyet a hálóba, bebizonyítva, hogy a kapufák bombázása után a kemény munka is kifizetődik. Az észak-amerikai mindennapokban heti három meccs, online középiskolai tanulás és egy olyan kanadai szállásadó család jutott neki, amelynek a szigorú szabályok szerint kötelező meleg vacsorát tálalnia a sokat evő hokisnak. A finnországi önállóság után itt már csak a reggeliről és az ebédről kell gondoskodnia, miközben a vendéglátók havonta kapott kis költségtérítése inkább önkéntes befektetésnek tűnik a hatalmas étvágy mellett."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -5247,7 +5474,67 @@
         "belfold",
         "films"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/81dbfe36-d13e-48cf-a33e-fbd025df26fd.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/81dbfe36-d13e-48cf-a33e-fbd025df26fd.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "„Ugye igaz, hogy maguknál, Magyarországon nem voltak igazán kegyetlenek a török urak?”",
+        "url": "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+        "published": "Sat, 05 Dec 2026 11:30:00 Z",
+        "categories": [
+          "belfold",
+          "films"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/81dbfe36-d13e-48cf-a33e-fbd025df26fd.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/tudomany/20261203_praktikus-mobilos-kiegeszitok-karacsonyra",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_szongoth-doman-jegkorong-magyar-valogatott-soo-greyhounds",
+          "https://hvg.hu/szerzok/horn-andrea",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261204_fidesz-orban-viktor-kilepesi-stop",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+          "https://hvg.hu/360/20261205_varkapitanysag-vitezy-david-fegyverneky-sandor-budavari-palotanegyed-epitkezesei",
+          "https://hvg.hu/itthon/20261205_hosszu-katinka-akademia-szentendre-nem-nyilvanos-hatarozat",
+          "https://hvg.hu/kkv/20261205_fudan-egyetem-tudas-ter-trunk-tamas",
+          "https://hvg.hu/elet/20261205_warren-buffett-temetes",
+          "https://hvg.hu/itthon/20261204_ev-szava-kifejezese-szavazas",
+          "https://hvg.hu/360/20261205_faz-ugynokaktak-magyarorszagon-mult-szembenezes-nemzetkozi-lapszemle",
+          "https://hvg.hu/gazdasag/20261205_vitezy-bkk-tokeemeles-allami-tulajdon",
+          "https://hvg.hu/gazdasag/20261205_revesz-mariusz-koltsegvetes-aktiv-magyarorszag",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/itthon/20261204_a-pofatlan-tarhalasnak-is-van-hatara-kiakadt-a-nyugdijasokra-dorgicse-polgarmestere",
+          "https://pulzus.hvg.hu/egeszseg/20261205_led-vilagitas-fenyelnyelo-uvegek-atp-feny",
+          "https://hvg.hu/cegauto/20261205_81-es-ut-defekt-kislany-rosszul-lett-ujraelesztes",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5c9409bf5ea00982d5187eb5790456716edfc6b750d123fc6d9329d0115ffccf",
+        "variants": {
+          "original": {
+            "body": "Isztambul Balat és a szomszédos Fener negyedében az utóbbi időben jelentősen megnőtt a bel- és külföldi vendégek száma, ami a terület újjáéledését, a házak renoválását és a fiatalok odaköltözését eredményezte. Ez a hirtelen turisztikai fellendülés annak köszönhető, hogy a környéken több mozifilmet és tévésorozatot forgattak, köztük a Magyarországon is népszerű Cukur (Gödör) című szériát, amely egy maffiacsalád hatalmának megtartásáért vívott küzdelmét mutatja be. A török sorozatgyártás hatalmas méreteket ölt, hiszen évente több száz epizód készül, és a produkciókat már mintegy 170 országban, világszerte mintegy egymilliárd ember követi. A hírhez kapcsolódóan az olvasók figyelmébe ajánlanak egy tíz dalból álló listát is azok számára, akik a karácsonyi készülődés során az ismerős slágerektől eltérő zenei hangulatra vágynak."
+          },
+          "tolkien": {
+            "title": "A holtak házaitól a zengő képernyőkig: Balat és Fener ébredése",
+            "body": "Isztambul ősi körein túl, Balat és a szomszédos Fener elfeledettnek hitt, egykori görög és zsidó negyedében hirtelen megsokszorozódtak a messziről jött vándorok, új életet lehelve a megfáradt falakba. Ez a csodás ébredés a mozgóképek mágiájának fakad, hiszen e szűk utcákon forgatták a távoli Magyarországon is jól ismert Cukur (Gödör) című krónikát, amely egy hatalmát védelmező maffiacsalád küzdelmeit tárja fel. Az Ázsia és Európa határán fekvő birodalom műhelyeiből évi százával áradnak ki a filmepizódok, s e mozgó képek hálóját ma már százhetven országban, mintegy egymilliárd lélek követi kitartó figyelemmel. A messzi dallamok ösvényén pedig tíz új ének várja azokat, kik az ünnepi készülődés idején a megszokott karácsonyi slágerek zajától eltérő muzsikára szomjaznak."
+          },
+          "reito": {
+            "title": "Gödrök, maffiák és egymilliárd néző – Így hódít Isztambul a képernyőről",
+            "body": "Isztambul Balat és a szomszédos Fener negyede egyszerre jött lázba, miután a korábban csupán néhány színes házzal büszkélkedő utcákat elözönlötték a bel- és külföldi turisták, renoválási lázat és beköltözési hullámot indítva el. A feltámadt népszerűség hátterében a kamerák világa áll, élén a Magyarországon is befutott Cukur (Gödör) című sorozattal, amely egy hatalmáért harcoló maffiacsalád sorsát lapozza fel a nézők előtt. Törökországban ráadásul futószalagon jönnek a produkciók: évente több száz epizód készül, amelyek a korábbi dél-amerikai szappanoperákat kiütve már 170 országban és mintegy egymilliárd ember képernyőjén futnak. Akit pedig a forgatások után elkapna a téli hangulat, az tíz olyan dalt is kap a karácsonyi készülődéshez, amelyek garantáltan nem a rádiókból ránk zúduló szokásos slágerek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -5267,7 +5554,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Szalay-Bobrovniczky szerint nem Orbán Gáspár, hanem a jelenlegi honvédelmi miniszter kezdeményezte a csádi missziót",
+        "url": "https://444.hu/2026/12/05/szalay-bobrovniczky-szerint-nem-orban-gaspar-hanem-a-jelenlegi-honvedelmi-miniszter-kezdemenyezte-a-csadi-missziot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Sat, 05 Dec 2026 12:55:42 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "c2d90a1efd9e89a96753a49e17fb48253df4c1d8171c049e7c7a4b0fdb0fc0cd",
+        "variants": {
+          "original": {
+            "body": "Szalay-Bobrovniczky Kristóf honvédelmi miniszter és a Fidesz az MTI-hez eljuttatott közleményében kijelentette, hogy nem Orbán Gáspár, hanem a jelenlegi honvédelmi miniszter (Magyar Péter) és munkatársai, valamint a katonai szakmai vezetés kezdeményezte a csádi missziót. Ezzel a belföldi politikai vitával kapcsolatban a miniszter jelezte, hogy vállalja a megjelenést bármely bizottság előtt a történések megvilágítására és a valótlanságok cáfolatára. A Fidesz közleményére Ruszin-Szendi Romulusz korábbi vezérkari főnök is reagált péntek éjjel, visszautasítva, hogy ő készítette volna elő vezérkari főnökként a csádi missziót, és hozzátette, hogy ha Orbán Gáspár parancsot hajtott volna végre, az előkészítés és az elfecsérelt milliárdok nem történhettek volna meg. A hazai belpolitikai fejlemények közepette Szalay-Bobrovniczky hangsúlyozta, hogy önös belpolitikai célok gyengítik Magyarország biztonságát, és emberéletek is kockán foroghatnak a meggondolatlan cselekedetek miatt."
+          },
+          "tolkien": {
+            "title": "A homok birodalmának árnyai és a hatalom szavai",
+            "body": "A magyar hazai tájak belföldi mezején új vihar kavargott, mikor Szalay-Bobrovniczky Kristóf a Fidesz küldötteként felharsant az MTI csarnokában, hirdetve, hogy nem a volt miniszterelnök ifjú sarja, Orbán Gáspár, hanem maga a jelenlegi honvédelmi miniszter indította útnak a csádi missziót. Ez a belföldi belharc az ország békéjét veszélyezteti, hol a miniszter szavai szerint emberéletek és a hazai védelem pajzsa forognak kockán az önös célok viharaiban. A messziről jött Ruszin-Szendi Romulusz, a hon egykori fegyveres vezére péntek éjjel vicsorogva vetette vissza a vádat, mondván, nem ő hordozta a csádi terv terhét, s az elpazarolt kincsek árnyéka a korábbi parancsok hiányát kiáltja. A miniszter végül felemelt fegyverrel állt ki a nép elé, vállalva, hogy bármely igazságosztó bizottság elé járul a vádak sötét ködének eloszlatására."
+          },
+          "reito": {
+            "title": "A csádi kaland, amit hirtelen senki sem akart megrendelni",
+            "body": "A hazai belföldi porondon Szalay-Bobrovniczky Kristóf és a Fidesz nyomta meg a vészcsengőt az MTI-n keresztül, amikor betűbe öntötték: nem Orbán Gáspár, hanem a jelenlegi honvédelmi miniszter és csapata hozta tető alá a hírhedt csádi missziót. Ebből a ritka ujjmutogatós belföldi társasjátékból az következik, hogy a felelősség forró krumpliját most hirtelen mindjárt másnak akarják a kezébe nyomni, miközben a miniszter szerint emberéletek lógnak a mérlegen. Péntek éjjel aztán Ruszin-Szendi Romulusz is kifordult a sarokból, közölve, hogy bizony ő aztán nem készítette elő vezérkari főnökként ezt a csodás afrikai utat, sőt, ha Orbán Gáspár tényleg csak parancsot teljesített volna, akkor nem égtek volna el milliárdok. A béke kedvéért a volt miniszterelnök fia körüli vitában Szalay-Bobrovniczky most tüstént jelentkezett, hogy bámelyik bizottság előtt szívesen elmeséli, ki is indította valójában ezt az egészet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -5279,7 +5594,39 @@
         "technology",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2252563154-tanulas-oktatas-laptop-diak-konyv-toll-szemuveg-okostelefon-home-office-875232.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2252563154-tanulas-oktatas-laptop-diak-konyv-toll-szemuveg-okostelefon-home-office-875232.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Gyorstalpaló a jövő pénzügyi innovációiról: új fogalmakkal ismerkednek Európa bankjai",
+        "url": "https://www.portfolio.hu/bank/20261205/gyorstalpalo-a-jovo-penzugyi-innovacioirol-uj-fogalmakkal-ismerkednek-europa-bankjai-881244",
+        "published": "Sat, 05 Dec 2026 13:00:00 +0100",
+        "categories": [
+          "technology",
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2252563154-tanulas-oktatas-laptop-diak-konyv-toll-szemuveg-okostelefon-home-office-875232.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/palko-istvan",
+          "https://profil.portfolio.hu/portfolio-signature/csomagok"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "37c41632a9096d0e01328bdeca30ed14c0b23072bc328c961ab2cdf9ea25cecc",
+        "variants": {
+          "original": {
+            "body": "Az Európai Bankhatóság (EBA) által ismertetett friss felmérés szerint az európai bankok és pénzforgalmi szolgáltatók egyre több feladatot bíznak mesterséges intelligenciára, de kis számú, túlnyomórészt Európai Unión kívüli technológiai szolgáltatóra támaszkodnak. Ennek következtében a megkérdezett pénzügyi intézmények több mint 72 százaléka használja ugyanannak a modellfejlesztőnek a termékeit, több mint 44 százalékuk pedig közvetlen üzleti kapcsolatot alakít ki a modellfejlesztőkkel. A technológiai fejlesztésekkel és a hazai pénzpiaci szereplők helyzetével foglalkozó cikk folytatódása a Portfolio Signature előfizetői számára érhető el. A Signature PRO szolgáltatás havi díja 2 990 forint, míg az egyéves hozzáférés díja 29 845 forint, ami 10 havi díjért cserébe 12 havi szolgáltatást biztosít az olvasóknak."
+          },
+          "tolkien": {
+            "title": "A távoli tornyok igézete: amikor a pénz birodalma idegen varázslókra bízza sorsát",
+            "body": "Az Európai Bankhatóság (EBA) friss krónikája szerint az európai bankok és pénzforgalmi szolgáltatók mind több terhet ruháznak a mesterséges intelligencia rejtélyes gépezeteire, ám e gigászi feladatokhoz csupán maroknyi, túlnyomórészt az EU határain túl lakozó technológiai céhre támaszkodnak. E rejtett szálak miatt a megkérdezett intézmények több mint 72 százaléka egyetlen modellfejlesztő portékáját forgatja, míg több mint 44 százalékuk közvetlen szövetséget is köt e messzi mesterekkel. E technológiai fejlődés és a pénzügyi birodalmak sorsfordító újításai ezen írásban tárulnak fel, amelynek folytatását a Portfolio Signature kapuin belül, havi 2 990 forintos, vagy az egyéves, 29 845 forintos – tíz hónap áráért tíz-két holdhónapnyi bölcsességet adó – kulccsal érhetik el az olvasók."
+          },
+          "reito": {
+            "title": "Kölcsönkenyér visszajár: az európai bankok felülnek a külsős intelligencia gyorsvonatára",
+            "body": "Az Európai Bankhatóság (EBA) friss jelentése alapján az európai bankok és pénzforgalmi szolgáltatók egyre több feladatot passzolnak át a mesterséges intelligenciának, miközben vakon bíznak egy maroknyi, nagyrészt az EU-n kívüli technológiai cégben. Ennek a technológiai házasságnak az eredménye, hogy a megkérdezett intézmények több mint 72 százaléka ugyanannak a modellfejlesztőnek a termékeit használja, több mint 44 százalékuk pedig közvetlen üzleti kötelékbe is lép a fejlesztőkkel. A hazai és európai pénzpiaci újítások kulisszatitkait boncolgató cikk a Portfolio Signature előfizetőinek szánt menü, ahol a Signature PRO havi 2 990 forintért, az éves bérlet pedig 29 845 forintért – tíz hónap áráért tizenkettőt kínálva – nyitja meg a teljes tartalom kapuját."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
