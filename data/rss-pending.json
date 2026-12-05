@@ -325,7 +325,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "cc68c9fb958fdd5a"
+      }
     },
     {
       "source": "Origo.hu",
@@ -476,15 +481,15 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/M__ouvxtuL4KHCfCP5cKRDSLrrxioDuHj0tUIF-eJDQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYTI2M2NjYWJlMmZjNWYzODI0ZjYwYTk4NzRiMzg0MzFhZWQwNGUyM2JlZTg4YzkyMzI2MTI5NTg5MGIzYTEzNA.webp",
       "commonsPhoto": {
-        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Manchester_United_v_Hull_City%2C_January_2017_%2819%29.JPG/960px-Manchester_United_v_Hull_City%2C_January_2017_%2819%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-        "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Hull_City,_January_2017_(19).JPG",
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Manchester_United_v_Arsenal%2C_2_December_2021_%2847%29.jpg/960px-Manchester_United_v_Arsenal%2C_2_December_2021_%2847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Arsenal,_2_December_2021_(47).jpg",
         "author": "Ardfern",
         "credit": "Own work",
-        "title": "Manchester United v Hull City, January 2017 (19).JPG",
+        "title": "Manchester United v Arsenal, 2 December 2021 (47).jpg",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "version": 5,
-        "queryKey": "4331ffec616eff6c"
+        "queryKey": "21ec3d07b1c26960"
       },
       "prepared": {
         "source": "Nemzeti Sport",
@@ -1467,7 +1472,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2124,7 +2134,62 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/741af776-ee37-42df-a174-69830f3e2009.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/741af776-ee37-42df-a174-69830f3e2009.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Önvédelemnek minősítették a magyar betörő lelövését, felmentették az osztrák nyugdíjast",
+        "url": "https://hvg.hu/vilag/20261205_onvedelemnek-minositettek-a-magyar-betoro-leloveset-felmentettek-az-osztrak-nyugdijast",
+        "published": "Sat, 05 Dec 2026 18:44:05 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/741af776-ee37-42df-a174-69830f3e2009.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/elet/20261205_a-szuloknek-es-a-nagyszuloknek-a-legnehezebb-karacsonyi-ajandekot-venni",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_vasarnapi-ebed-heti-betevo",
+          "https://pulzus.hvg.hu/egeszseg/20261205_unnepi-menu-amelybe-nem-kell-belefaradni",
+          "https://hvg.hu/itthon/20261205_baka-andras-jogallam-sulyok-tamas-eltavolitasa",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/itthon/20261205_szalay-bobrovniczky-csadi-misszio",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/360/20261205_hvg-nike-valsag-eliott-hill-sport-bajnokok-ligaja-szponzorok-befektetok",
+          "https://hvg.hu/itthon/20261205_torok-gabor-nem-kert-magyar-peter-fagyijabol",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/elet/20261205_no-ne-humorizaljon-viszont-ahhoz-meg-nem-vagy-eleg-szep-hogy-csak-ugy-legyel-vagtak-abel-anitahoz-az-rtl-ben",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/sport/20261205_halalos-utest-kapott-a-lengyel-pusztakezes-harcos",
+          "https://hvg.hu/vilag/20261205_onvedelemnek-minositettek-a-magyar-betoro-leloveset-felmentettek-az-osztrak-nyugdijast",
+          "https://hvg.hu/cegauto/20261205_menet-kozben-rugott-a-szembejovo-autok-fele-a-kung-fu-rolleres-szigetszentmikloson",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/elet/20261205_4-6-os-villamos-balhe-verekedes-felmeztelen-ferfi",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "04238fb8a01044fe207346654e72915ab303bb185755abbd91731a24fa72c0aa",
+        "variants": {
+          "original": {
+            "body": "Az osztrák legfelsőbb bíróság jogerősen felmentette azt a 66 éves osztrák nyugdíjast, aki 2025 nyarán halálosan megsebesített egy menekülő magyar betörőt a hazai belföldi eseményektől eltérő ausztriai ügyben. A gyakorlati következmény az, hogy a bíróság elfogadta az önvédelemre hivatkozó érvelést a testvérének születésnapi bulijáról hazaérkező férfival szemben, aki késsel való fenyegetés miatt hozott pisztollyal lőtt utánuk a tornácáról. A betörőt találat érte, aki a kórházba szállítás után meghalt, egy magyar ügyvéd szerint azonban Magyarországon valószínűleg más ítélet született volna."
+          },
+          "tolkien": {
+            "title": "A tornác őre és a végzetes lövés",
+            "body": "Az osztrák legfelsőbb bíróság jogerősen felmentette az akkor 66 éves osztrák nyugdíjast, aki 2025 nyarán halálosan megsebesítette a háza tornácáról menekülő magyar betörőt a belföldi igazságszolgáltatás határain túl átnyúló ügyben. A harcias ítélet nyomán a bíróság szentként tisztelte az önvédelemre hivatkozó érvelést, miután a fivére ünnepéről hazatérő férfi a fegyveréért indult a késsel fenyegető éjszakai alakok láttán. A sorsfordító lövés eltalálta a futó tolvajt, aki a kórház kapujában lehelte ki lelkét, míg egy magyar jogtudor bölcs szavai szerint e cselekedet a magyar rögökön más sorsra jutott volna."
+          },
+          "reito": {
+            "title": "Születésnapi parti pisztollyal hangolva",
+            "body": "Az osztrák legfelsőbb bíróság jogerősen felmentette azt a 66 éves osztrák nyugdíjast, aki 2025 nyarán halálosan megsebesített egy menekülő magyar betörőt a belföldi hírektől független, szomszédos jogi viharban. A meglepő gyakorlati fordulat az volt, hogy a bíróság simán benyelte az önvédelemre hivatkozó magyarázatot, amikor a tesója szülinapi bulijáról hazaballagó veterán meglátta a tornácán pakoló párost. Miután a házból előkerült a pisztoly, a menekülőkre leadott lövések közül az egyik célba talált, így a betörő a kórházban fejezte be pályafutását, bár egy magyar ügyvéd szerint otthon ezért aligha járt volna taps."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2144,7 +2209,35 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/PGBvjMgkwAtuysTBGRIcGc9T3AkFJL98bzieYcyRbhM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvNTJiYmU0YmMyZDM0NTI4OWIzNjEzYzc1NzRjYWU5Mjc3MzUwYTExYjJiY2ZiZWYwMDBiNTU5YjZmYTgwYmIzZA.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/PGBvjMgkwAtuysTBGRIcGc9T3AkFJL98bzieYcyRbhM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvNTJiYmU0YmMyZDM0NTI4OWIzNjEzYzc1NzRjYWU5Mjc3MzUwYTExYjJiY2ZiZWYwMDBiNTU5YjZmYTgwYmIzZA.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Óriási gyorskorcsolya-világcsúcs férfi 10 000 méteren",
+        "url": "https://nemzetisport.hu/teli-sportok/2026/12/oriasi-gyorskorcsolya-vilagcsucs-ferfi-10-000-meteren",
+        "published": "Sat, 05 Dec 2026 19:11:00 +0000",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/PGBvjMgkwAtuysTBGRIcGc9T3AkFJL98bzieYcyRbhM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvNTJiYmU0YmMyZDM0NTI4OWIzNjEzYzc1NzRjYWU5Mjc3MzUwYTExYjJiY2ZiZWYwMDBiNTU5YjZmYTgwYmIzZA.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "b1ca8b220d85c80d1c208075d73ed1312125b8395e10a8cda75040265c53f0e0",
+        "variants": {
+          "original": {
+            "body": "A milánói-cortinai téli olimpián ebben a számban győzedelmeskedő húszéves korcsolyázó a Thialf jégcsarnokban rendezett viadal második napján férfi 10 000 méteren óriási világcsúcsot ért el. A sportoló a 25 kört 12:23.47 perc alatt teljesítve több mint két másodperccel megdöntötte az olasz Davide Ghiotto 2025 januárja óta fennálló korábbi rekordját. A versenyen a lengyel Vladimir Semirunniy végzett a második helyen 14.45 másodperc hátránnyal, míg a harmadik pozíciót Davide Ghiotto szerezte meg 12:40.91 perces idővel. Ezzel a teljesítménnyel a téli sportok csúcsteljesítményei közé írta be magát a friss világrekorder."
+          },
+          "tolkien": {
+            "title": "A Jég szentélyének új uralkodója és a tízezer méter vihara",
+            "body": "A milánói-cortinai téli olimpia fagyos bajnoka, egy húszéves korcsolyázó a sportág szent mekkájában, a Thialf jégcsarnokának csillogó porondján porrá zúzta a férfi 10 000 méter eddigi határait. A viadal második napján, a huszonöt körös küzdelem során 12:23.47 perc alatt repült végig a jégen, így több mint két másodperccel szárnyalta túl az olasz Davide Ghiotto 2025 januárja óta félt kincsét, a korábbi rekordot. A fagyos viadalban a lengyel Vladimir Semirunniy lett a második tizenhatod másodperceket messze hagyó, 14.45 másodperces lemaradással, míg a harmadik hely glóriája Ghiottónak jutott 12:40.91 perces teljesítménnyel. E fejedelmi téli sportteljesítmény újjáformálta a jeges krónikák könyvét, új csillagot állítva a jégmezők egére."
+          },
+          "reito": {
+            "title": "Tízezer méter gyorskorszak: amikor a stopperóra is levegőért kapkod",
+            "body": "A milánói-cortinai téli olimpia aranyérmes húszéves korcsolyázója a sportág mekkájában, a Thialf jégcsarnok hűtőházában tette simára a férfi 10 000 méteres mezőnyt a viadal második napján. A huszonöt kört 12:23.47 perc alatt ledaráló bajnok több mint két másodperccel gyalulta le az olasz Davide Ghiotto 2025 januárja óta jegyzett csúcsát, miközben a mezőny többi tagja csak kapkodta a levegőt. A célvonalnál a lengyel Vladimir Semirunniy érkezett meg másodikként, méghozzá kényelmes, 14.45 másodperces hátránnyal, a bronzérmes pedig maga a letaszított csúcstartó, Ghiotto lett 12:40.91 perccel. Ezzel a téli sportok asztalánál kiderült, hogy a stoppernek sem volt ideje kávézni, amíg a friss rekord megszületett."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2191,7 +2284,35 @@
       "categories": [
         "f1"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/5URWcPvsVV5VCeJuLNsrotSPxHRBqVv_SPRWJyZtQ1k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvOWZiMjgwM2VhMDQ0NjU4MzQzNzE3NDY1ZTQ1YWRlYmMyOWVlMmNjNDIxNjdkOTZmNjQ2NmU5NDFiY2ZiM2U2Mg.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/5URWcPvsVV5VCeJuLNsrotSPxHRBqVv_SPRWJyZtQ1k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvOWZiMjgwM2VhMDQ0NjU4MzQzNzE3NDY1ZTQ1YWRlYmMyOWVlMmNjNDIxNjdkOTZmNjQ2NmU5NDFiY2ZiM2U2Mg.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Hamiltont lenyűgözte Hadjar: Pozitív változások történtek azzal, hogy megszabadultak az öregtől",
+        "url": "https://nemzetisport.hu/f1/2026/12/hamiltont-lenyugozte-hadjar-pozitiv-valtozasok-tortentek-azzal-hogy-megszabadultak-az-oregtol",
+        "published": "Sat, 05 Dec 2026 18:38:05 +0000",
+        "categories": [
+          "f1"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/5URWcPvsVV5VCeJuLNsrotSPxHRBqVv_SPRWJyZtQ1k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvOWZiMjgwM2VhMDQ0NjU4MzQzNzE3NDY1ZTQ1YWRlYmMyOWVlMmNjNDIxNjdkOTZmNjQ2NmU5NDFiY2ZiM2U2Mg.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "a628352ae01e8ac31bd0f193fcec29eae94acf7562cf1489ec3258300ebaed6b",
+        "variants": {
+          "original": {
+            "body": "A 2026-os Formula–1-es Abu-dzabi Nagydíj időmérő edzésén a Red Bull pilótája, Isack Hadjar szerezte meg pályafutása első pole pozícióját az 1:23.956-os idejével, míg a bajnoki harcban álló riválisok közül a Mercedes kettőse a 2. és 3., Max Verstappen a 4., a wokingiak pedig az 5. és 8. helyen zártak."
+          },
+          "tolkien": {
+            "title": "A vörös bikák trombitája harsan: az ifjú bajnok trónra lép Abu-Dhabi homokján",
+            "body": "A porlepte idők végén, az Abu-Dhabi sivatag acélos arénájában a Red Bull ifjú bajnoka, Isack Hadjar magához ragadta a sors kardját, és 1:23.956-os szent köridővel érdemelte ki élete első F1-es rajtelsőségét. Ez a dicsőséges diadal azt jelenti, hogy a vasárnapi csatában ő vetheti elsőként árnyékát a riválisokra, miközben a wokingi seregek és a Mercedes fémnyugvású lovagjai – köztük a negyedikként célzó Max Verstappen – kénytelenek a porból figyelni a trónkövetelő lépteit. Az éj leple alatt a Mercedes és a Ferrari is fegyvert kovácsolt a holnapi viadalra, Lewis Hamilton pedig csodálattal adózott a vörös bikák új urának, aki megtörte a múlt árnyait. E szent pályán tizenegy esztendeje kizárólag az élről induló aratott győzelmet, így Hadjar büszke szárnyalása sorsfordító előnyt ajándékoz a Red Bullnak a McLaren elleni végső ütközetben."
+          },
+          "reito": {
+            "title": "Hadjar fejest ugrik a történelembe, míg a mezőny a stopperórával birkózik",
+            "body": "Isack Hadjar a Red Bull volánja mögött csúza-búza nélkül beletrafált a valóságba, és 1:23.956 alatt lehozza az F1-es pályafutása első rajtelsőségét az Abu-dzabi Nagydíj időmérőjén. Ezzel a bravúrral a franciának jutott a legszebb pozíció: vasárnap onnan indulhat, ahol az elmúlt tizenegy év statisztikája szerint szinte ki van bérelve a győzelem, hátat fordítva a wokingiak és Max Verstappen negyedik helyen bukdácsoló kompániájának. A Mercedesnél Russell és Antonelli a jövő évi alkatrészekkel zsonglőrködve hozta a 2-3. helyet, míg a mezőny többi része a kerekek blokkolásával és az akkumulátorok lemerülésével viaskodott a sötétedő aszfalton."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2202,7 +2323,49 @@
       "categories": [
         "man-united"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/FtbpZeWkLgBvsIFkhwez2jlKRUEsyxu5k3gBgqZZ8b4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYzQwMGRiNmQxYjgzODcwZmFjMGZmOWQ1ZWIxNjQyYWU3MTY5NDdlNDFmZDcxNmZhMzM3ZDM4YTU5OThlODJkOA.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/FtbpZeWkLgBvsIFkhwez2jlKRUEsyxu5k3gBgqZZ8b4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYzQwMGRiNmQxYjgzODcwZmFjMGZmOWQ1ZWIxNjQyYWU3MTY5NDdlNDFmZDcxNmZhMzM3ZDM4YTU5OThlODJkOA.webp",
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg/960px-Manchester_United_v_Tottenham_Hotspur%2C_12_March_2022_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_v_Tottenham_Hotspur,_12_March_2022_(05).jpg",
+        "author": "Ardfern",
+        "credit": "Own work",
+        "title": "Manchester United v Tottenham Hotspur, 12 March 2022 (05).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "4331ffec616eff6c"
+      },
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "A Manchester United augusztus után nyert újra bajnokit",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2026/12/a-manchester-united-augusztus-utan-nyert-ujra-bajnokit",
+        "published": "Sat, 05 Dec 2026 18:34:15 +0000",
+        "categories": [
+          "man-united"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/FtbpZeWkLgBvsIFkhwez2jlKRUEsyxu5k3gBgqZZ8b4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYzQwMGRiNmQxYjgzODcwZmFjMGZmOWQ1ZWIxNjQyYWU3MTY5NDdlNDFmZDcxNmZhMzM3ZDM4YTU5OThlODJkOA.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.nemzetisport.hu/angol-labdarugas/2026/12/a-chelsea-vegig-jobb-volt-a-liverpoolnal-harom-gollal-gyozott",
+          "https://www.nemzetisport.hu/angol-labdarugas/2026/12/az-aston-villa-a-padlorol-felallva-szerzett-pontot-a-crystal-palace-ellen"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "dbcd5a0f62226fb6adae061ef5a3bff75a8af6df6b97b7e5de531731d7c5d820",
+        "variants": {
+          "original": {
+            "body": "A Manchester United játékosait és stábját érintő carringtoni tüntetés miatt bő másfél órás késéssel kezdődött a Coventry elleni bajnoki mérkőzés. A Mauricio Pochettino által irányított csapat a mérkőzésen Matheus Cunha két és Bruno Fernandes egy góljával 3-1-re legyőzte Frank Lampard együttesét, így az augusztus 30. óta nyeretlen Manchester United augusztus után győzött újra a Premier League-ben. A találkozón a vendégek részéről Jack Rudoni büntetőből szépített a második félidő elején."
+          },
+          "tolkien": {
+            "title": "A vörös ördögök diadala",
+            "body": "A carringtoni kapuk előtt gyülekező, maszkos sereg eltorlaszolta a Manchester United csapatbuszának útját, és hosszas várakozásra kényszerítette a játékosokat meg a stábot a Coventry elleni ütközet előtt. A viharos késés azonban éppen Mauricio Pochettino hadát tüzelte fel, amely Matheus Cunha villámgyors találataival és Bruno Fernandes góljával már a szünetre háromgólos fenséges előnyre tett szert. Frank Lampard csapata csupán Jack Rudoni tizenegyeséből származó szépítésére volt képes a második játékrészben. Így törte meg a hosszú sötétséget a Manchester United, amely augusztus 30."
+          },
+          "reito": {
+            "title": "Késős busz, gyors gólok: így nyert a United",
+            "body": "Közel nyolcvan maszkos tüntető rendezett úttorlaszt a carringtoni edzőközpontnál, hogy megállítsa a Manchester United buszát a Coventry elleni meccs előtt, mire a kezdés bő másfél órát csúszott. Ez a kis kényszerpihenő azonban csodát tett Mauricio Pochettino legénységével: Matheus Cunha kétszer, Bruno Fernandes pedig egyszer talált be a szünetig, ízekre szedve Frank Lampard védelmét. Jack Rudoni ugyan megpróbált kozmetikázni egy tizenegyessel a második félidő elején, de a Coventrynek esélye sem maradt a pontszerzésre. Ezzel a 3-1-es sikerrel a Manchester United augusztus 30."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2231,7 +2394,77 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/k/r/e/kreml-664699.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/k/r/e/kreml-664699.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Üzent a Kreml: Putyin hamarosan dönt az ukrajnai békéről, de egy dolgot leszögeztek",
+        "url": "https://www.portfolio.hu/global/20261205/uzent-a-kreml-putyin-hamarosan-dont-az-ukrajnai-bekerol-de-egy-dolgot-leszogeztek-881646",
+        "published": "Sat, 05 Dec 2026 19:58:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/k/r/e/kreml-664699.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://newsukraine.rbc.ua/news/kremlin-announces-decision-on-future-of-peace-1796489224.html",
+          "https://www.portfolio.hu/global/20261205/sulyos-tamadas-erte-kijevet-kozos-europai-fellepesek-keszulnek-oroszorszag-ellen-haborus-hireink-szombaton-881580",
+          "https://www.portfolio.hu/global/20261205/modelleztek-a-legrosszabb-forgatokonyvet-igy-vegzodne-oroszorszag-tamadasa-az-egyik-balti-allam-ellen-881648",
+          "https://www.portfolio.hu/global/20261205/egesz-europaban-csodajara-jartak-a-sikersztorinak-ez-megsem-volt-eleg-tudathasadas-miatt-bukott-a-baloldal-881504",
+          "https://www.portfolio.hu/cimke/európa",
+          "https://www.portfolio.hu/cimke/Kreml",
+          "https://www.portfolio.hu/cimke/emmanuel macron",
+          "https://www.portfolio.hu/cimke/vlagyimir putyin",
+          "https://www.portfolio.hu/cimke/háború",
+          "https://www.portfolio.hu/cimke/oroszország",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/béketárgyalás",
+          "https://www.portfolio.hu/cimke/dmitrij peszkov",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/gazdasag/20261205/megindult-az-elso-szallitmany-magyar-buszok-menthetnek-eletet-a-haboru-sujtotta-ukrajnaban-881640",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261205/kiszivargott-a-sajatjai-lohettek-le-az-egyesult-allamok-vadaszgepet-881638",
+          "https://www.portfolio.hu/global/20261205/varatlan-bejelentest-tett-trump-hamarosan-ujra-targyaloasztalhoz-ulhet-a-vilag-legsotetebb-diktaturajanak-vezetojevel-881636",
+          "https://www.portfolio.hu/global/20261205/moszkva-meghuzta-a-voros-vonalat-ezt-soha-nem-fogja-megengedni-oroszorszag-881634",
+          "https://www.portfolio.hu/gazdasag/20261205/varatlan-fordulat-a-gigantikus-uzletben-kiszorulhat-a-mol-az-orosz-erdekeltseg-megszerzeseert-folyo-harcbol-881632",
+          "https://www.portfolio.hu/befektetes/20261205/512-szazalekos-rali-varhat-erre-a-reszvenyre-a-profik-szerint-raadasul-elobb-mint-gondolnad-878386",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/gazdasag/20261205/bejelentette-a-tiszas-kepviselo-felujitjak-budapest-egyik-szegyenfoltjat-881630",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261205/uzent-a-kreml-putyin-hamarosan-dont-az-ukrajnai-bekerol-de-egy-dolgot-leszogeztek-881646",
+          "https://www.portfolio.hu/gazdasag/20261205/olyan-vihar-tunt-fel-a-terkepen-amire-a-meresek-kezdete-ota-nem-volt-pelda-881644",
+          "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-alkotmanyozasra-hiv-magyar-peter-atalakitja-a-kormany-a-kozetkeztetest-es-a-bkk-t-881576",
+          "https://www.portfolio.hu/gazdasag/20261205/szembesitettek-magyar-petert-torok-gaborral-talalkozott-a-miniszterelnok-881642",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "3baa9e7fcc82e031ffaaf7a1ffe9dfdc6bc99ab722d880324c779f67e6f92f24",
+        "variants": {
+          "original": {
+            "body": "Az orosz államfő nemsokára döntést hoz az ukrajnai fegyveres konfliktus lezárását célzó béketárgyalások folytatásáról, és kizárólag ő határozza meg, hogy az európaiak milyen módon vehetnek részt ebben a folyamatban. A Kreml külföldi ügyei és az európai vezetők részvétele a konfliktus rendezésében azért került terítékre, mert a szóvivő szerint a kontinens vezetői csak időt akarnak nyerni, hogy 2029-re – a nukleáris képességek megerősítését is magában foglalva – felkészüljenek. Emiatt a Kreml teljesen értelmetlennek találja az európai vezetőkkel való multilaterális tárgyalást, amelynek szükségességét Emmanuel Macron francia elnök és Andy Burnham brit miniszterelnök kiszivárgott, a nyugati hatalmak által hamisítványnak nevezett telefonbeszélgetése nyomán vetették el. A szóvivő hangsúlyozta, hogy mindez a személyes véleménye, de a sajtóban keringő hívásleirat alapján mélyebben megértették bizonyos európai vezetők hozzáállását."
+          },
+          "tolkien": {
+            "title": "A Kremlin Trónusának Döntése és a Nyugati Fejedelmek Útjai",
+            "body": "Az orosz uralkodó hamarosan ítéletet hoz az ukrajnai fegyveres konfliktus lezárását célzó béketárgyalások sorsáról, és egyedül az ő akarata pecsételi meg, miként vehetnek részt a kontinens népei a békekötés ösvényein. A külső birodalmak ügyei és a külföldi fejedelmek részvétele azért árnyékolta be a horizontot, mert a szóvivő szavai szerint a nyugati vezetők csupán az időt akarják nyerni, hogy 2029-re fegyverbe szálljanak és megerősítsék nukleáris hatalmukat. E sötét sejtések miatt a Kreml teljesen hiábavalónak ítéli a többes körben folytatott alkukat az európai uralkodókkal, akiket Emmanuel Macron francia elnök és Andy Burnham brit miniszterelnök kiszivárgott, ám a nyugati hatalmak által hamisnak nevezett üzenetei lepleztek le. A szóvivő e magányos szavakat mint saját látomását tárta elénk, ám a krónikákból kiolvasott hívás nyomán mélyebben megismerték a nyugati fejedelmek rejtett szándékait."
+          },
+          "reito": {
+            "title": "A Kreml Telefonbetyárjai és a 2029-es Időnyerő Kaland",
+            "body": "Az orosz államfő hamarosan asztalra csap az ukrajnai fegyveres konfliktus lezárását célzó béketárgyalások ügyében, és kizárólag ő osztja majd ki a lapokat arról, hogy az európaiak egyáltalán labdába rúghatnak-e a rendezésben. A külföldi diplomáciai manőverek és a kontinens vezetőinek részvétele abból a moszkvai meggyőződésből táplálkozik, hogy a fejesek csupán az órákat pergetik, hogy 2029-re atomfegyverestül kifesthessék a honvédelmet. Emiatt a Kremlnél lapátra tettek minden multilaterális egyeztetést, miután Emmanuel Macron francia elnök és Andy Burnham brit miniszterelnök kitudódott telefonbeszélgetése – amit a nyugatiak persze hamisítványnak kiáltottak ki – kitette az ablakba a nyugatiak valódi arcát. A szóvivő ugyan bőszen hozzátette, hogy ez csak a saját magánvéleménye, de a sajtóból kihalászott leirat alapján már kristálytisztán látja, kikkel is van dolguk a tárgyalóasztalnál."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
