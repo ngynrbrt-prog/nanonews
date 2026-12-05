@@ -219,7 +219,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_1.jpg/960px-Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Abdul_El-Sayed_meet-and-greet_by_Conlan_Houston_1.jpg",
+        "author": "Conlan Houston",
+        "credit": "https://www.flickr.com/photos/197161005@N08/54881519957/",
+        "title": "Abdul El-Sayed meet-and-greet by Conlan Houston 1.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "9cb6f21f88ed83de"
+      }
     },
     {
       "source": "HVG",
@@ -314,7 +325,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "5e482a7f50883a8f"
+      }
     },
     {
       "source": "Origo.hu",
@@ -443,7 +459,35 @@
       "categories": [
         "como"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/gYsAUtMcADSj-TFVZCcR8vrc_OxDGXWfzkINSElpAaY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvZmRlMzFhZmVmNDI3NzA5YTk5YWY2NmI0ODFjYmY4OWI3Nzk4MzQxNjI5ZjY4ZjNlMjhkZjI3OGZiZjAxODcwOA.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/gYsAUtMcADSj-TFVZCcR8vrc_OxDGXWfzkINSElpAaY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvZmRlMzFhZmVmNDI3NzA5YTk5YWY2NmI0ODFjYmY4OWI3Nzk4MzQxNjI5ZjY4ZjNlMjhkZjI3OGZiZjAxODcwOA.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "A kupa után a bajnokságban is kikapott a Como",
+        "url": "https://nemzetisport.hu/olasz-labdarugas/2026/12/a-kupa-utan-a-bajnoksagban-is-kikapott-a-como",
+        "published": "Sat, 05 Dec 2026 16:07:36 +0000",
+        "categories": [
+          "como"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/gYsAUtMcADSj-TFVZCcR8vrc_OxDGXWfzkINSElpAaY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvZmRlMzFhZmVmNDI3NzA5YTk5YWY2NmI0ODFjYmY4OWI3Nzk4MzQxNjI5ZjY4ZjNlMjhkZjI3OGZiZjAxODcwOA.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "be9a47ef8edeceb15e2fc3f0fd96a2471e22a7a41793d5220fb836d11dc18738",
+        "variants": {
+          "original": {
+            "body": "A Como labdarúgócsapata 2–0-ra kikapott a Monzától idegenben az olasz Serie A 14. fordulójában, miután szerdán az Olasz Kupából is kiestek. Cesc Fabregas együttese nem tudta megfordítani a mérkőzést, így a hazaiak szerezték meg a győzelmet a 29. percben szerezett Gustavo Varela-góllal és az 56."
+          },
+          "tolkien": {
+            "title": "A Como sötét árnyai a monzai mezőkön",
+            "body": "Az olasz Serie A tizennegyedik fordulójának napján a Como csapata mély árnyékba borult a Monza elleni idegenbeli ütközetben, miután szerdán már a kupa harcmezőjén is elbuktak. Cesc Fabregas serege nem lelte dicső játékját, míg a hazaiak harcosai Gustavo Varela huszonkilencedik percben zendülő találatával és Ricardo Mangas ötvenhatodik percben érkező, győzedelmet pecsételő góljával fojtották meg ellenfelük reményeit. Demba Thiam kapus pajzsként védte kapuját Assane Diao rohama idején, és Anasztasziosz Duvikasz fejese is célt tévesztett a viharos küzdelemben. A Monza így büszkén ragadta magához a három pont dicsőségét, míg a Como csupán üres kézzel távozott a csatatérről."
+          },
+          "reito": {
+            "title": "Kétlépéses kiütés Monzában, avagy a Como sima balhéja",
+            "body": "A Serie A 14. fordulójában a Como csapata látogatást tett Monzában, ahol a szerdai kupakiesés után szombat délután ismét elszenvedett egy 2–0-ás vereséget. Cesc Fabregas legénysége az első félidőben még csak a saját árnyékát sem találta, míg a hazaiak nevében Gustavo Varela a 29. percben, Ricardo Mangas pedig az 56."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -465,7 +509,35 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "version": 5,
         "queryKey": "4331ffec616eff6c"
-      }
+      },
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Tüntetők akadályozták a Manchester United csapatbuszát – másfél órás késéssel kezdődik a Coventry elleni bajnoki",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2026/12/tuntetok-akadalyozzak-a-manchester-united-csapatbuszat-masfel-oras-kesessel-kezdodik-a-coventry-elleni-bajnoki",
+        "published": "Sat, 05 Dec 2026 15:54:07 +0000",
+        "categories": [
+          "man-united"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/M__ouvxtuL4KHCfCP5cKRDSLrrxioDuHj0tUIF-eJDQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDUvYTI2M2NjYWJlMmZjNWYzODI0ZjYwYTk4NzRiMzg0MzFhZWQwNGUyM2JlZTg4YzkyMzI2MTI5NTg5MGIzYTEzNA.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "d4b5c289aa9a1615f2dfa4550681c472072da2e8e9478b0741da8f968fa31c6e",
+        "variants": {
+          "original": {
+            "body": "Közel 80 csuklyás, fekete maszkot viselő tüntető torlaszolta el a Manchester United csapatbuszát a klub edzőközpontja előtt, megakadályozva a játékosok elindulását az Old Traffordra a Coventry elleni Premier League-mérkőzésre. A szurkolói tiltakozás miatt a meccs az előre tervezett 16:00 helyett közép-európai idő szerint 17.35-kor kezdődött, miután a rendőrök megtisztították az utat és a busz 16.44-kor megérkezett a stadionba. A manchesteri rendőrök összecsaptak a tiltakozókkal, és Mauricio Pochettino vezetőedző is próbált szót érteni a tömeggel, míg a klub hivatalos közleményben tájékoztatott az előre nem látható okok miatti késésről. Bruno Fernandeséknek a rendőri segítség és az út szabaddá tétele után végül sikerült megérkezniük, így a Coventry City és a Premier League által is megerősített új időpontban elindulhatott a találkozó."
+          },
+          "tolkien": {
+            "title": "A Vörös Ördögök szekere a fekete maszkos árnyak gyűrűjében",
+            "body": "Közel nyolcvan csuklyás, ébenfekete lepelbe öltözött alak vetette árnyékát a Manchester United edzőközpontjának kapujára, eltorlaszolva a csapatbusz útját az Old Trafford felé vezető úton. A manchesteri rendőrség kardja csattant a tiltakozókkal vívott harcban, miközben maga a vezetőedző, Mauricio Pochettino is az elégedetlen tömeg elé járult, hogy szót értsen a vihar kavaróival. A szent ligetből kirajzó Bruno Fernandesék fegyverként hordozott lábbal várták a harcot, ám a rend karhatalma végül megtisztította az utat a vörösök szekere előtt. A busz így végül megérkezett a szent stadion falai alá, és a Coventry elleni viadal közép-európai idő szerint 17.35-kor, a sors által kijelölt új órában kezdetét vette."
+          },
+          "reito": {
+            "title": "Feketemaszkos blokád és drága percek: így késett a Manchester United",
+            "body": "Közel nyolcvan darab csuklyás, fekete maszkos fenegyerek rendezett negyedéves akadályversenyt a Manchester United edzőközpontja előtt, miközben eltorlaszolták a csapatbuszt az Old Trafford felé vezető aszfalton. A manchesteri zsaruk örömmel bekapcsolódtak a buliba egy kis összecsapás erejéig, sőt még maga a vezetőedző, Mauricio Pochettino is beállt tárgyalni a méregdrága kerítésen túl rekedt tömeggel. Bruno Fernandesék a rendőri felvezetésnek köszönhetően végül kimenekültek a katlanból, így a délután négyre tervezett Coventry elleni bajnoki kereken 17:35-kor rajtolhatott el, miután a busz 16:44-kor megérkezett a célállomásra. A klub elegáns közleményben tudatta a világgal az „előre nem látható okokat”, miközben a Premier League és a Coventry is áldását adta a csúszás utáni új kezdési időpontra."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -601,11 +673,37 @@
         "property"
       ],
       "image": "https://assets.telex.hu/images/20261203/1796301004-temp-0cjen1rfupl78cfcinf_cimlap-normal.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Telex",
+        "title": "Lakáspiac: egyre hosszabb időre adósodunk el, és ezzel az eladók járnak jól",
+        "url": "https://telex.hu/nevertek/2026/12/05/eladosodas-eladok-lakashitel-ingatlan-bankmonitor",
+        "published": "Sat, 05 Dec 2026 17:52:29 +0100",
+        "categories": [
+          "property"
+        ],
+        "image": "https://assets.telex.hu/images/20261203/1796301004-temp-0cjen1rfupl78cfcinf_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/cserep-mate",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5e06879da0a306da89e2f016df180d37f9b1490d19bacc146657de4c8486faa3",
+        "variants": {
+          "original": {
+            "body": "Magyarországon az új lakáshitelek átlagos futamideje 22,8 évre nőtt 2026 harmadik negyedévében, miközben a hitelfedezeti mutatók is emelkedtek az Otthon Start program és az elszálló lakásárak hatására. A hosszabb futamidő és az alacsonyabb kamat nagyobb hitelösszeget tesz elérhetővé, ám a támogatás nagyjából fele a lakásárakba beépülve az eladóknál csapódott le. A KSH adatai szerint a használt lakások négyzetméterára 2021 második negyedéve óta 97 százalékkal nőtt, ami kikényszerítette az adósok eladósodását, de a futamidők emelkedése elérte a banki korlátokat és a 25-30 éves programmaximumokat. Az ingatlanpiaci folyamatok azt mutatják, hogy a további áremelkedést egyre inkább korlátozni fogják a hitelfelvételi lehetőségek határai."
+          },
+          "tolkien": {
+            "title": "A futó idők láncai és a kőbe vésett árak birodalma",
+            "body": "Íme a Névérték krónikája az új lakáshitelek sorsáról, hol az idők hálójában az átlagos futamidő huszonkét évre és nyolc hónapra nyúlt Magyarországon 2026 harmadik negyedévében. A korábbi békeévtizedek tizennégy esztendeje eltűnt, s az Otthon Start tüzes szikrája nyomán az adósok mélyebb adósságverembe ereszkednek, hogy elérjék a dráguló falakat. Ám a kapott kincs fele nem a vándorok zsebében maradt, hanem felemésztetett a kőmívesek és eladók által sulykolt, magasabb árak tornyában. A hitel terhe immár a bankok szigorú korlátaihoz és a végső határok kapujához érkezett, hol a jövő árnyai megálljt parancsolnak a drágulás viharának."
+          },
+          "reito": {
+            "title": "Hosszú hitel, rövid öröm: mire a bank leint, a lakásár már a mennyben jár",
+            "body": "Magyarországon az új lakáshitelek átlagos futamideje büszkén kúszott fel 22,8 évre 2026 harmadik negyedévében, ami szép kis rekord a 2010-es évek 14 évéhez képest. A vevők azt hitték, jól járnak az Otthon Start olcsóbb törlesztőjével, de a zsebre vágott támogatás nagyjából fele azonnal beépült a lakásárakba, így a pénz elegánsan átvándorolt az eladók számlájára. A KSH adatai szerint a használt lakások négyzetméterára 97 százalékkal nőtt 2021 óta, ezért a családok csak úgy tudtak lépést tartani, hogy a hitelfedezeti mutatókat is kifeszítették és majdnem minden második szerződésnél a banki érték 70 százalékát fejeltték meg. Mivel a futamidők már szinte cska a támogatott 25 év vagy a banki 30 éves plafont figyelik, a hitelfelvételi lehetőségek hamarosan véget vetnek a további szárnyalásnak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -635,11 +733,72 @@
         "technology"
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c27f5f2b-a940-4c39-be64-e9b64f049188.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "HVG",
+        "title": "Videó: 2,8 milliárd égitestről jöttek meg az adatok, magyar kutatók is segítettek a feldolgozásukban",
+        "url": "https://hvg.hu/tudomany/20261205_gaia-urtavcso-meresek-adatok-feldolgozasa-magyar-kutatok",
+        "published": "Sat, 05 Dec 2026 17:03:00 Z",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c27f5f2b-a940-4c39-be64-e9b64f049188.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/cimke/gaia",
+          "https://hvg.hu/tudomany/20261125_voyager-1-urszonda-adatok-hianya-hiba-nasa",
+          "https://www.facebook.com/hvg.tech",
+          "https://hvg.hu/tudomany/20261205_brit-kemfonok-oroszorszag-dezinformacio-ai-mesterseges-intelligencia-dohai-forum",
+          "https://hvg.hu/tudomany/20261205_mesterseges-intelligencia-valosaghu-kep-eleres-terjedes",
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/tudomany/20261204_iran-raketa-tamadas-adatkozpont-egyesult-allamok",
+          "https://hvg.hu/360/20261204_ai8-xeropan-interju-nyelvtanulas-jovoje-appok",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_hvg-nike-valsag-eliott-hill-sport-bajnokok-ligaja-szponzorok-befektetok",
+          "https://pulzus.hvg.hu/egeszseg/20261205_unnepi-menu-amelybe-nem-kell-belefaradni",
+          "https://hvg.hu/itthon/20261205_baka-andras-jogallam-sulyok-tamas-eltavolitasa",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/itthon/20261205_szalay-bobrovniczky-csadi-misszio",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/360/20261205_christiania-dania-koppenhaga-anarchia-hippik-demokracia-europa-alternativ-tarsadalmi-kiserlet",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261205_honaprol-honapra-csokken-a-korhazban-varakozo-csecsemok-szama",
+          "https://hvg.hu/cimke/egeszsegugy",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/360/20261205_202649-ukrajna-kontra-oroszorszag-halottak-es-sebesultek-eloero-szamhaboru",
+          "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/sport/20261205_a-manchester-united-szurkoloinak-elege-van-elalltak-a-csapatbusz-utjat",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/sport/20261205_halalos-utest-kapott-a-lengyel-pusztakezes-harcos",
+          "https://hvg.hu/cegauto/20261205_menet-kozben-rugott-a-szembejovo-autok-fele-a-kung-fu-rolleres-szigetszentmikloson",
+          "https://hvg.hu/elet/20261205_4-6-os-villamos-balhe-verekedes-felmeztelen-ferfi",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ad07276873b6bf57e39ae851fd90e5d486d85ff8234348489f8ba3c796a98e04",
+        "variants": {
+          "original": {
+            "body": "A negyedik adatközlés (DR4) keretében a HUN-REN Csillagászati és Földtudományi Kutatóközpont (CSFK) és a nemzetközi Adatfeldolgozó és -Elemző Konzorcium (DPAC) hozzáférhetővé tette az ESA Gaia űrtávcsövének 2014. július 25. és 2020. január 20."
+          },
+          "tolkien": {
+            "title": "A csillagok énekes krónikája",
+            "body": "A mély éj birodalmában a HUN-REN CSFK bölcsei és a nemzetközi DPAC seregének fiai feltárták az ESA Gaia nevű égi vándorának negyedik, hatalmas adatközlését (DR4), amely a 2014. július 25. és 2020. január 20."
+          },
+          "reito": {
+            "title": "Kétmilliárd csillag nem hazudik",
+            "body": "A HUN-REN CSFK és a nemzetközi DPAC csapata a Gaia űrtávcső 2014. július 25. és 2020. január 20."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -660,11 +819,66 @@
         "sports-business"
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/09fa8269-448f-48c6-9258-f6a7219e481e.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "HVG",
+        "title": "Innen szép nyerni: elhozhatják a BL-labdák a Nike feltámadását?",
+        "url": "https://hvg.hu/360/20261205_hvg-nike-valsag-eliott-hill-sport-bajnokok-ligaja-szponzorok-befektetok",
+        "published": "Sat, 05 Dec 2026 17:00:00 Z",
+        "categories": [
+          "sports-business"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/09fa8269-448f-48c6-9258-f6a7219e481e.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.nytimes.com/athletic/7785010/2026/11/16/nike-uefa-ball-champions-league/",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/tudomany/20261205_ai-hasznalata-online-vasarlas-veszelyes-weboldalak-ajanlasa",
+          "https://hvg.hu/elet/20261204_alternativ-karacsonyi-dalok-keszulodeshez",
+          "https://hvg.hu/360/20261205_hvg-nike-valsag-eliott-hill-sport-bajnokok-ligaja-szponzorok-befektetok",
+          "https://pulzus.hvg.hu/egeszseg/20261205_unnepi-menu-amelybe-nem-kell-belefaradni",
+          "https://hvg.hu/itthon/20261205_baka-andras-jogallam-sulyok-tamas-eltavolitasa",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/itthon/20261205_szalay-bobrovniczky-csadi-misszio",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-csadi-misszio-reagalas-havasi-es-szalay-bobrovniczky",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/360/20261205_christiania-dania-koppenhaga-anarchia-hippik-demokracia-europa-alternativ-tarsadalmi-kiserlet",
+          "https://hvg.hu/360/20261205_informatika-informatikus-szakok-egyetem-diploma2027-eigner-gyorgy-obudai-egyetem",
+          "https://hvg.hu/szerzok/balla-istvan",
+          "https://hvg.hu/cegauto/20261205_uj-auto-piac-eladasok-markak-modellek-toplistak-tobbeves-csucs",
+          "https://hvg.hu/itthon/20261205_fidesz-tagad-orban-kilepesi-stop",
+          "https://hvg.hu/itthon/20261205_honaprol-honapra-csokken-a-korhazban-varakozo-csecsemok-szama",
+          "https://hvg.hu/cimke/egeszsegugy",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/360/20261205_202649-ukrajna-kontra-oroszorszag-halottak-es-sebesultek-eloero-szamhaboru",
+          "https://hvg.hu/360/20261205_nvvh-oroszorszag-europa-macron-burnham-kompromat-eu-bovites-nemzetkozi-lapszemle",
+          "https://hvg.hu/360/20261205_arulkodo-jelek-olyanok-ellen-tiltakoznak-a-magyar-puspokok-amit-korabban-csak-a-fidesz-kdnp-latott-bele-az-isztambuli-egyezmenybe",
+          "https://hvg.hu/sport/20261205_a-manchester-united-szurkoloinak-elege-van-elalltak-a-csapatbusz-utjat",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/sport/20261205_halalos-utest-kapott-a-lengyel-pusztakezes-harcos",
+          "https://hvg.hu/cegauto/20261205_menet-kozben-rugott-a-szembejovo-autok-fele-a-kung-fu-rolleres-szigetszentmikloson",
+          "https://hvg.hu/elet/20261205_4-6-os-villamos-balhe-verekedes-felmeztelen-ferfi",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "07e69656fa7b1f46ba643f8706dfc4727d55bd0ae4e957aa2b313e53f50443fd",
+        "variants": {
+          "original": {
+            "body": "A Bajnokok Ligája, az Európa Liga és a Konferencia Liga hivatalos labdáit a következő szezontól a Nike gyártja, miután a sportszergyártó 25 év után elhódította a jogokat az Adidastól. A sportgazdasági szempontból is jelentős, 2031-ig, azaz négy évre szóló megállapodás brit sajtóértesülések szerint évi 45 millió dollárba, azaz több mint 15 milliárd forintba kerül a cégnek. A pályázaton a Nike túllicitálta az Adidast és a Pumát, miután az UEFA tavasszal azért írta ki a tendert, hogy növelje a bevételeit az európai klubokkal közösen létrehozott UC3 vállalaton keresztül. Az amerikai cég számára stratégiai jelentőségű a megállapodás, mivel az európai topligák és válogatott-megmérettetések terén a német versenytársak, az Adidas és a Puma osztják meg a piacot."
+          },
+          "tolkien": {
+            "title": "A Bajnokok Aranyának Új Kovácsa",
+            "body": "Az európai labdarúgás legfőbb szentélyében, a Bajnokok Ligájában húszöt esztendő után új kézbe kerül a játék tüzes gömbje, mi a Nike hatalmas birodalma hódította el a jogokat az Adidastól és a Pumától. Az UEFA tavasszal megnyitott kapuin át lépve a győztes amerikai óriás évi 45 millió aranydollárral, azaz több mint tizenötmilliárd forinttal adózik a frigyért, amely négy tavaszon és télen át, egészen 2031-ig köti őket e nemes feladathoz. E dicső sportsgazdasági diadallal a Nike nemcsak a csillagmintás ereklyéket szerzi meg a BL, az Európa Liga és a Konferencia Liga számára, de betör a német riválisok által eddig őrzött földekre is. A birodalom így keresi a feltámadást a futball zöld mezőin, hogy a bevételek aranyló patakját duzzassza."
+          },
+          "reito": {
+            "title": "A milliárdos guruló labdák csatája",
+            "body": "Huszonöt év hűség után az UEFA egy elegáns mozdulattal átpasszolta a Bajnokok Ligája, az Európa Liga és a Konferencia Liga labdáinak gyártási jogát a Nikének, amely túllicitálta az Adidast és a Pumát. A sportgazdaság asztalán lezsírtolt üzlet brit sajtóértesülések szerint évi 45 millió dollárba, azaz több mint 15 milliárd forintba fáj az amerikai gyártónak a 2031-ig tartó, négyéves ciklus alatt. Ezzel a húzással a Nike végre betör a német konkurensek által uralt európai topligák és válogatott-megmérettetések felségterületére, hogy feltámassza a márkát a csillagmintás portékával. Az UEFA pedig cserébe pontosan eléri a célját: növeli a bevételeit az UC3 nevű közös vállalkozáson keresztül."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -721,11 +935,34 @@
         "foreign"
       ],
       "image": "",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "444.hu",
+        "title": "A brit hírszerzés 1,6 milliósra becsüli az orosz emberveszteséget Ukrajnában",
+        "url": "https://444.hu/2026/12/05/a-brit-hirszerzes-16-milliosra-becsuli-az-orosz-emberveszteseget-ukrajnaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Sat, 05 Dec 2026 17:40:10 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "21fe7535f7eff760fca6dee08176003f89fa5127ed7a119a266cef114f6f3004",
+        "variants": {
+          "original": {
+            "body": "A brit hírszerzés vezetője, Blaise Metreweli a Dohai Fórum szombati nyitónapján jelentette be, hogy az ukrajnai háború kezdete óta Oroszország embervesztesége eléri az 1,6 milliót, amelyből 600 ezer a halott, és havonta 50 ezer katona esik el vagy sebesül meg. A külföldi eseményen elhangzottak szerint az orosz vezetés a győzelem elmaradását a civil lakosság büntetésével, rakéta- és dróntámadásokkal, valamint drasztikusan megnövelt dezinformációs és mesterséges intelligenciával támogatott propagandaköltségvetéssel ellensúlyozza, miközben idén Ukrajna területének alig 0,3 százalékát tudta elfoglalni. Az MI6 vezetője hozzátette, hogy Oroszországot szabotázsakciókkal, merényletekkel és európai kibertámadásokkal is vádolják, de Nagy-Britannia nem törekszik az ország stratégiai vereségére, mert az Oroszországi Föderáció esetleges szétesése a világ legnagyobb nukleáris robbanófej-arzenálja miatt globális biztonsági rémálom lenne."
+          },
+          "tolkien": {
+            "title": "A birodalom vérzete és a dörgő fegyverek árnyéka",
+            "body": "A messzi Dohai Fórum tanácskozásán Blaise Metreweli, a brit hírszerzés uralkodója emelte fel szavát a nemzetközi mezőn, hírül adva, hogy az ukrajnai harcmezők gigászi küzdelmében az orosz hadak embervesztesége elérte az 1,6 millió léleknyi pusztulást, melyből hatvanezer – nos, hatszázezer – vitéz lelte halálát, havonta ötvenezer áldozatot követelve. A külhoni földek sorsáról szóló krónika szerint a birodalom seregei csupán a földek puszta 0,3 százalékát kapták marmarközre az idén, míg a haragjukat a polgári népek otthonaira és létfontosságú csarnokaira zúdítják tüzes rakétákkal meg égi szárnyasokkal. Az MI6 feje megjegyezte, hogy a sötét mesterkedések, szabotázsok és a mesterséges intelligencia bűvös igéivel szőtt dezinformáció dacára sem sikerült megpecsételniük Moldovai, Örményország vagy Szerbia sorsát, sem Montenegró útját az unió kapujáig. Végül kinyilváníttatott, hogy Britannia nem áhítja e birodalom pusztulását, mert a birodalom széthullása és a világ legtöbb nukleáris magvára vigyázó kincstárának gazdátlanná válása olyan ősi és félelmetes rémálom lenne, melyet egyetlen birodalom sem viselhet el."
+          },
+          "reito": {
+            "title": "Ahol a számok beszélik a fura háborús valóságot",
+            "body": "A dohai fórumon Blaise Metreweli, a brit hírszerzés főnöke rukkolt elő a hideg tényekkel arról, hogy az orosz hadigépezet immár 1,6 milliós emberveszteséggel büszkélkedhet az ukrajnai frontokon, ahol havonta kereken 50 ezer katona esik ki a játékból, köztük 600 ezer halottal. A külföldi porondon leleplezett körkép szerint a moszkvai stratégák idén Ukrajna területének alig 0,3 százalékát tudták bekebelezni, miközben válaszként a drónos pusztításra és a mesterséges intelligenciával turbózott dezinformációs költségvetésre helyezték a hangsúlyt. Metreweli elmesélte azt is, hogy az európai kibertámadásokkal és merényletekkel vádolt Oroszországnak a nagyszabású titkos beavatkozások ellenére sem jött össze a moldovai, örmény meg szerbiai választások befolyásolása, sem Montenegró uniós csatlakozásának fúrása. A végső csavar pedig az, hogy Nagy-Britannia mindezek ellenére nem akarja az ország stratégiai vereségét, mert egy darabokra hulló, a Föld legtöbb nukleáris robbanófejét őrző Oroszországi Föderáció mindenkinek egy igazi biztonsági rémálom lenne."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -754,7 +991,40 @@
       "categories": [
         "films"
       ],
-      "image": "https://cdn.origo.hu/2026/12/1fC-9-WEdOdNqIR4LPK1XfFT44o4QlamEtX71e-hp00/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy81YjdkZWE0M2M1ZDU2NDhjZjg3OGUyMGZmNGNjM2JhMTA3Njc4N2IwMTc4NTY4YzJmYmIzODAyZTMzM2YwOWNk.jpg"
+      "image": "https://cdn.origo.hu/2026/12/1fC-9-WEdOdNqIR4LPK1XfFT44o4QlamEtX71e-hp00/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy81YjdkZWE0M2M1ZDU2NDhjZjg3OGUyMGZmNGNjM2JhMTA3Njc4N2IwMTc4NTY4YzJmYmIzODAyZTMzM2YwOWNk.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Egyre több titokra derül fény a Bosszúállók: Doctor Doom ébredés kapcsán – ezeket a részleteket minden rajongónak látnia kell",
+        "url": "https://www.origo.hu/filmklub/2026/12/bosszuallok-doctor-doom-ebredese",
+        "published": "Sat, 05 Dec 2026 16:45:00 +0000",
+        "categories": [
+          "films"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/1fC-9-WEdOdNqIR4LPK1XfFT44o4QlamEtX71e-hp00/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy81YjdkZWE0M2M1ZDU2NDhjZjg3OGUyMGZmNGNjM2JhMTA3Njc4N2IwMTc4NTY4YzJmYmIzODAyZTMzM2YwOWNk.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/bosszuallok",
+          "https://www.origo.hu/filmklub/2026/12/ricky-gervais-budapest-2027-filmek-sorozatok",
+          "https://www.origo.hu/filmklub/2026/11/kaley-cuoco-szuletesnap-2026",
+          "https://www.origo.hu/filmklub/2026/12/sissi-filmek-2-resz-evfordulo-romy-schneider"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ca54af489aad1aed1e16311893aa6465f263f05f3a54e3177512278ba61918cc",
+        "variants": {
+          "original": {
+            "body": "A Bosszúállók: Doctor Doom ébredése című Marvel-filmmel kapcsolatban kiderült, hogy a Russo fivérek a korábbi és a jelenlegi Marvel-filmekbe visszamenőlegesen jeleneteket adnak hozzá, megalapozva a december 17-én a honi filmszínházakban bemutatásra kerülő blockbuster sikerét. Ennek keretében a közel hárommilliárd dollárt termelt Bosszúállók: Végjátékot Végjáték ráadás címmel ismét moziműsorra tűzték négy extra jelenettel, amelyekben Loki, a saját maszkját készítő Doctor Doom, a multiverzum-összeomlást prognosztizáló képsorok, valamint Hulk elrablása is szerepel. A grátisz képkockák streamingen is megjelentek az októberben a Disney+-sorozatok kínálatában debütáló VízióKüldetés fináléjában, ahol Doctor Doom feltámasztja a Skarlát Boszorkányt, míg az idén nyáron bemutatott Pókember: Vadonatúj nap stáblista utáni jelenetében Doctor Strange esik Doom rabságába a Fantasztikus 4-es: Első lépésekben először felbukkanó gonosz történeteként. A filmek világát érintő visszamenőleges módosítások és extra jelenetek közvetlenül készítik elő a nézők számára a december 17-én érkező központi alkotást."
+          },
+          "tolkien": {
+            "title": "A Végzet Árnyéka és Fátum Doktor Visszatérése",
+            "body": "A Bosszúállók: Doctor Doom ébredése című Marvel-mozi és annak kibővült krónikái hírül adják, hogy a Russo fivérek vezetésével a régmúlt és a jelen filmjeinek szöveteibe is belenyúlnak a készítők, hogy megalapozzák a december 17-én a honi filmszínházakban kiteljesedő atombomba-blockbuster eljövetelét. Az évszázad ezen leginkább várt legendájához kapcsolódóan a közel hárommilliárd dollárt termelt Bosszúállók: Végjátékot Végjáték ráadás néven hívták útjára a vásznakra négy rejtélyes extra jelenettel, melyekben Loki lépte, Fátum doktor maszkjának kovácsolása, a multiverzum pusztulását hirdető látomások és Hulk elrablása sötétlenek. A bűvös képkockák elérték a Disney+ streaming birodalmát is, ahol az októberi VízióKüldetés fináléjában Doom maga kelti életre a holtak homályából a Skarlát Boszorkányt, míg a nyári Pókember: Vadonatúj nap végén Doctor Strange esik a Fátum bilincsébe a Fantasztikus 4-es: Első lépések után. E mérföldkövek és a múzeumokként őrzött korábbi filmek átformálása vértezik fel a rajongókat a decemberi végzet órájára."
+          },
+          "reito": {
+            "title": "A maszkos zsivány visszavág: mikor a Végjáték sem elég a békéhez",
+            "body": "A Bosszúállók: Doctor Doom ébredése című Marvel-film kapcsán kiderült, hogy a Russo fivérek semmit sem bíznak a véletlenre, és a december 17-én a honi filmszínházakban nyitó gigaprodukció érdekében még a múltat is átírják egy kis extra csinnadrattáért. A közel hárommilliárd dolláros Végjátékot Végjáték ráadás néven rángatták vissza a mozikba négy darab friss jelenettel, amiben Loki látogatása, Doom maszkfaragása, világvégi jóslatok és Hulk elrablása szolgáltatja a sort. A rendezők ráadásul nemcsak a vásznat, de a Disney+-t is megszállták az októberi VízióKüldetés végén, ahol Doom feltámasztja a Skarlát Boszorkányt, sőt, a nyári Pókember: Vadonatúj nap stáblistáján is beszippantja Doctor Strange-et a Fantasztikus 4-es: Első lépések után. Így aztán a nézőknek sincsen más dolguk, mint kapkodni a fejüket a mindenhonnan ránk bámuló fémálarcos főgonosz miatt, mielőtt decemberben lecsap a teljes történet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
