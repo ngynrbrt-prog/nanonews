@@ -1070,7 +1070,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "03dfe8d35d8dbc1a"
+      }
     },
     {
       "source": "Origo.hu",
