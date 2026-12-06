@@ -546,7 +546,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Vladimir_Putin_in_KGB_uniform.jpg/960px-Vladimir_Putin_in_KGB_uniform.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_in_KGB_uniform.jpg",
+        "author": "Kremlin.ru",
+        "credit": "http://putin.kremlin.ru/bio/page-3",
+        "title": "Vladimir Putin in KGB uniform.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "version": 5,
+        "queryKey": "348f202bfbd67c48"
+      }
     },
     {
       "source": "Origo.hu",
@@ -677,7 +688,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Vladimir_Putin_official_photo_08.jpg/960px-Vladimir_Putin_official_photo_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_official_photo_08.jpg",
+        "author": "Kremlin.ru",
+        "credit": "http://kremlin.ru/press/photo",
+        "title": "Vladimir Putin official photo 08.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "version": 5,
+        "queryKey": "2b0ef673ac439459"
+      }
     },
     {
       "source": "HVG",
@@ -1296,7 +1318,78 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-875674.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-875674.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Indul az alkotmányozás, áll a bál a honvédség missziója körül - Percről percre a Tisza-kormány lépéseiről vasárnap",
+        "url": "https://www.portfolio.hu/gazdasag/20261206/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-881678",
+        "published": "Sun, 06 Dec 2026 11:44:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-875674.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/percrol-percre/881678/ket-vasutallomas-ujult-meg-1069880",
+          "https://www.portfolio.hu/krtk/20261206/mikorra-lehet-euronk-sok-mulik-azon-milyen-gyorsan-csokkentheto-a-deficit-es-az-allamadossag-880460",
+          "https://www.portfolio.hu/gazdasag/20261026/ut-a-magyar-eurohoz-nezd-meg-most-a-portfolio-riportfilmjet-872122",
+          "https://www.portfolio.hu/percrol-percre/881678/magyar-peter-a-csadi-missziorol-1069876",
+          "https://www.facebook.com/reel/1138574715726664",
+          "https://www.portfolio.hu/gazdasag/20261206/erik-a-tisza-kormany-elso-igazi-meglepetese-881212",
+          "https://www.portfolio.hu/percrol-percre/881678/a-fidesz-alkotmanybirosaghoz-fordul-1069868",
+          "https://www.portfolio.hu/gazdasag/20261206/elszabadultak-az-indulatok-a-magyar-vonatokon-gyilkosnak-nevezik-a-dolgozokat-a-szakszervezet-segitseget-ker-881692",
+          "https://www.portfolio.hu/percrol-percre/881678/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-1069856",
+          "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-alkotmanyozasra-hiv-magyar-peter-atalakitja-a-kormany-a-kozetkeztetest-es-a-bkk-t-881576",
+          "https://www.portfolio.hu/cimke/kormány",
+          "https://www.portfolio.hu/cimke/politika",
+          "https://www.portfolio.hu/cimke/kormánydöntés",
+          "https://www.portfolio.hu/cimke/magyar kormány",
+          "https://www.portfolio.hu/cimke/belföld",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/gazdasag/20261206/vegveszelyben-a-kiszamlazhato-ora-az-ai-miatt-875296",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261206/veres-tuszejtes-tortent-egy-fontos-banyaban-kulfoldi-dolgozokat-vegeztek-ki-a-fegyveresek-881700",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/global/20261206/elismerte-zelenszkij-trump-csak-putyint-hivta-meg-a-csucstalalkozora-ukrajnat-nem-881698",
+          "https://www.portfolio.hu/global/20261206/magyarazkodasra-kenyszerult-a-francia-elnokjelolt-nem-ugy-gondolta-amit-ukrajna-jovojerol-mondott-881696",
+          "https://www.portfolio.hu/global/20261206/a-gazdag-vilag-szexualis-recesszioja-egyre-melyul-880960",
+          "https://www.portfolio.hu/gazdasag/20261206/warren-buffett-gondolkodasa-a-sajat-szavaival-880998",
+          "https://www.portfolio.hu/global/20261206/kimondta-zelenszkij-teljesen-hatastalan-amit-trump-csinal-igy-nem-lesz-beke-881694",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261206/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-881678",
+          "https://www.portfolio.hu/global/20261206/konganak-az-uressegtol-amerika-loszerraktarai-45-milliard-dollaros-lyukat-kell-betomni-881702",
+          "https://www.portfolio.hu/global/20261206/ossztuz-alatt-moszkva-iden-nem-lesz-vege-a-haborunak-hireink-az-orosz-ukran-haborurol-vasarnap-881676",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261205/itt-a-radikalis-nyugdijjavaslat-egy-huszarvagassal-atszabnak-az-egesz-magyar-nyugdijrendszert-881530",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "54169dcd2764c7af9d0cfde61897c50b09856317b4b032ab611a0cc168a0a692",
+        "variants": {
+          "original": {
+            "body": "Vitézy Dávid közlekedési miniszter jelentette be, hogy szerdától ismét az utasoké Esztergom-Kertváros és Leányvár felújított állomásépülete a belföldi vasúti közlekedésben. A fejlesztés nyomán az utasok újra birtokba vehetik a korszerűsített létesítményeket. A MÁV-csoport érintett területein a Vasutasok Szakszervezete levelében szólította fel a vezetőséget a vasutasok védelmére."
+          },
+          "tolkien": {
+            "title": "A Vasút Kapui Újra Nyílnak a Hazai Térségekben",
+            "body": "Így szólt a hír: Vitézy Dávid közlekedési miniszter küldötte jelentette, hogy szerdán Esztergom-Kertváros és Leányvár megújult állomásépületei visszatérnek a vándorok népéhez a belföldi rögökön. E szent és várt pillanattól fogva az utazók soraik újra elfoglalhatják a kőből és vasból épült csarnokokat. A vasútvonalak csendjében pedig a szakszervezetek hangja kiáltott fel, intve a vezetőket, hogy pajzsként védjék meg a nehéz időkben szolgáló embereket."
+          },
+          "reito": {
+            "title": "Várótermek Visszafoglalva és Forró Drótok a Vasútnál",
+            "body": "Vitézy Dávid közlekedési miniszter adta hírül, hogy szerdától hivatalosan is visszakapják az utasok Esztergom-Kertváros és Leányvár felújított állomásépületeit a belföldi utakon. Ettől a naptól kezdve a csarnokok ajtói nyitva állnak, így senki sem kényszerül a peronon ácsorogni. Közben a Vasutasok Szakszervezete is tollat ragadott, hogy nyomatékosan megkérje a MÁV-vezérkart: ne csak a menetrendet, de a személyzetet is védjék meg az elégedetlen utasok rohamától."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -1622,7 +1715,35 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/MOW9mc4JGyKnjgA0SpMFZKC8hRs74YgrbbT1_zh4WME/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDYvOThmYmJjZDc2OGFlNzYwOTYwMGVhODQxNDllYWNjYTYwYmQ5OGViNmZlMzYzZjhiODlhOTEzMWUzMDRlMTg4OQ.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/MOW9mc4JGyKnjgA0SpMFZKC8hRs74YgrbbT1_zh4WME/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDYvOThmYmJjZDc2OGFlNzYwOTYwMGVhODQxNDllYWNjYTYwYmQ5OGViNmZlMzYzZjhiODlhOTEzMWUzMDRlMTg4OQ.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "NHL: Ovecskin-gól az 1600. meccsén, ismét nyert a Colorado és a New Jersey",
+        "url": "https://nemzetisport.hu/amerikai-sportok/2026/12/nhl-sorozatban-hetedszer-nyert-a-colorado",
+        "published": "Sun, 06 Dec 2026 08:10:55 +0000",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/MOW9mc4JGyKnjgA0SpMFZKC8hRs74YgrbbT1_zh4WME/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDYvOThmYmJjZDc2OGFlNzYwOTYwMGVhODQxNDllYWNjYTYwYmQ5OGViNmZlMzYzZjhiODlhOTEzMWUzMDRlMTg4OQ.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "7d866245473a9d26f231aff0ff2fac9acafdfe6004276db95b22656d128c4851",
+        "variants": {
+          "original": {
+            "body": "Az észak-amerikai jégkorong-bajnokság (NHL) alapszakaszában a Téli sportok kedvelői számára is emlékezetes mérkőzést játszott a Washington Capitals, amely 10–3-ra győzött a Calgary Flames otthonában, Alekszandr Ovecskin 1600. meccsén. A 41 éves orosz játékos karrierje 931. góljával és 21 meccses gólcsendjének lezárásával járult hozzá a kiütéses sikerhez, míg újonc klubtársa, Cole Hutson öt gólpasszt jegyzett."
+          },
+          "tolkien": {
+            "title": "A jégmezők krónikája: Ovecskin ezredhatodik csatája",
+            "body": "A Téli sportok jeges csarnokaiban a Washington Capitals dicső hadinépe tíz arányú hárommal tiporta el a Calgary Flames otthonát, miközben Alekszandr Ovecskin elért a sorsfordító ezredhatodik mérkőzéséhez. A negyvenegy esztendős hős kilencszázharmincegyedik találatával törte meg a huszonegy csatán át fagyoskodó csendet, míg ifjú társa, Cole Hutson öt éles pengéjű gólpasszal segítette a diadalt az idény végén visszavonuló vezér oldalán. Ez a fényes győzelem örökrebevéste magát a bajnokság nagy könyvébe, míg a Colorado és a New Jersey csapatai is tovább szövik győzelmeik végtelennek tűnő láncát. E téli küzdelmek fagyos arénájában a jég hátán megvívott ütközetek újabb fejezettel gazdagították a bajnokság krónikáját."
+          },
+          "reito": {
+            "title": "Gólözön a jégen: Ovecskin nem kér a pihenőből",
+            "body": "A Téli sportok porondján a Washington Capitals alaposan elszámolta magát, amikor tíz góllal terhelte meg a Calgary Flames hálóját a jégen tartott idegenbeli túrán. A 41 éves Alekszandr Ovecskin a 1600. meccsén éppen a 21 találkozós böjtjét elégelte meg a 931. karriergóljával, miközben a pályán újonc Cole Hutson öt darab gólpasszal osztogatta a korongokat, mint egy nagylelkű szállodaigazgató."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -3117,7 +3238,67 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/841c9347-7f4d-444e-bea8-69566aedebc3.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/841c9347-7f4d-444e-bea8-69566aedebc3.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Izrael megölte a Hamász katonai vezetőjét",
+        "url": "https://hvg.hu/vilag/20261206_gaza-hamasz-katonai-parancsnok-izrael-likvidalas-legicsapas",
+        "published": "Sun, 06 Dec 2026 10:26:18 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/841c9347-7f4d-444e-bea8-69566aedebc3.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.bbc.com/news/articles/cmkgk17zkgqeo",
+          "https://hvg.hu/vilag/20261126_izrael-hamasz-gaza-benjamin-netanjahu-jiszrael-kac",
+          "https://hvg.hu/kultura/20261029_naza-dokumentumfilm-izrael-gaza-netanjahu-palesztinok-hamasz",
+          "https://hvg.hu/elet/20261206_karacsonyi-reklamok-advent-marketing-emlekezetes-kisfilmek",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/elet/20261205_a-szuloknek-es-a-nagyszuloknek-a-legnehezebb-karacsonyi-ajandekot-venni",
+          "https://hvg.hu/360/20261206_algeria-szinre-lep-marokko-es-azemirsegek-energiacsomopont-uj-szereposztas-hvg",
+          "https://hvg.hu/itthon/20261206_borzsony-eltunt-ket-fiatal",
+          "https://hvg.hu/360/20261206_luxushajozas-energiaarak-hormuzi-szoros-hvg",
+          "https://hvg.hu/itthon/20261206_magyar-peter-tortenelmi-pillanathoz-erkezunk",
+          "https://hvg.hu/itthon/20261206_vagyonosodasi-vizsgalat-fidesz-alkotmanybirosag",
+          "https://hvg.hu/360/20261206_volt-brit-ezredes-putyin-egy-ujabb-csernobilt-leplezhet",
+          "https://hvg.hu/vilag/20261206_a-cia-igazgatoja-elmondta-mi-teszi-putyint-egyedulallo-vezetove",
+          "https://hvg.hu/gazdasag/20261206_es-akkor-korrupcio-gdp-arres-elios-buffett-nike-energia",
+          "https://hvg.hu/itthon/20261206_mezokovesdi-tragedia-szidalmazott-vasutasok-szakszervezete-vsz-mav-nyilt-level-kiallas",
+          "https://hvg.hu/itthon/20261206_elgazolt-egy-embert-egy-szemelyvonat-budapesten",
+          "https://hvg.hu/elet/20261206_hadhazy-mav-patkanyirtas-elmaradt-valasz-magyarazat-eros-gyogyszerek-stresszes-karacsony-szilveszter-zavarok",
+          "https://hvg.hu/itthon/20261206_becs-noi-borton-megszokott-elitelt-magyar-no-gyilkossagi-kiserlet",
+          "https://hvg.hu/itthon/20261205_torok-gabor-nem-kert-magyar-peter-fagyijabol",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-romulusz-csadi-misszio-karmelita-szalay-bobrovniczky",
+          "https://hvg.hu/itthon/20261205_fidesz-ruszin-szendi-csadi-misszio",
+          "https://pulzus.hvg.hu/egeszseg/20261206_hvg-ultrafeldogozott-elelmiszerek-egeszseg-tenyek-tevhitek",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/vilag/20261205_ket-es-fel-ev-utan-norvegiaban-talaltak-ra-az-eltunt-finn-csaladra",
+          "https://hvg.hu/sport/20261205_magyar-noi-kezilabda-valogatott-europa-bajnoksag-szlovenia-dontetlen",
+          "https://hvg.hu/elet/20261205_no-ne-humorizaljon-viszont-ahhoz-meg-nem-vagy-eleg-szep-hogy-csak-ugy-legyel-vagtak-abel-anitahoz-az-rtl-ben",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fb22d265ac6d1b21b91379f4ceb6254b610e48e9699d6e23b395dac633841273",
+        "variants": {
+          "original": {
+            "body": "Az izraeli hadsereg (IDF) egy éjszakai légicsapás során végzett Nafiz Szabihhal, a Hamász katonai szárnyának vezetőjével Gázavárosban, amely nemzetközi visszhangot váltott ki, és amelyhez külföldi vonatkozású filmek és nyilatkozatok is kapcsolódnak. A támadás miatt bekövetkezett változás közvetlen gyakorlati következménye, hogy a 2023 októberében kezdődött gázai háború óta már az ötödik parancsnok vesztette életét a Hamász katonai szárnyának élén. A lakóépületet ért csapásban – amely a palesztin sajtó jelentései szerint összesen négy halálos áldozatot követelt – Szabih mellett életét vesztette Háled Abu Nadá és a felesége is. Az IDF közlése szerint a támadást megelőzően intézkedtek a civil lakosságot érő károk mérsékléséért precíziós fegyverek alkalmazásával és légi megfigyeléssel, míg Benjamin Netanjahu miniszterelnök és Jiszráél Kac védelmi miniszter vasárnapi közös nyilatkozatukban kijelentették, hogy a Hamász egyetlen vezetője sincs biztonságban és mindegyikükkel leszámolnak."
+          },
+          "tolkien": {
+            "title": "A sötétség éjszakája Gáza kapui előtt",
+            "body": "Az éj sötét leple alatt Izrael fegyveresei halálos csapást mértek Gázavárosban Nafiz Szabihra, a Hamász katonai szárnyának vezetőjére, megrázva a külhoni vidékeket és a nemzetközi világot is. E végzetes csapás nyomán a harcok viharában a Hamász fegyveres seregének már az ötödik fejedelme hullott el a 2023 októberében fellángolt háború napjai óta. A lakóházakat romba döntő éjszakai ostromban Szabih mellett életét vesztette Háled Abu Nadá és felesége is, a palesztin krónikák szerint összesen négy halálos áldozatot hagyva maga után. Az IDF ádáz serege precíziós fegyverekkel és éji leskelődéssel igyekezett mérsékelni a polgári lakosság vesztét, míg Benjámin Netanjahu vezér és Jiszráél Kac bástyaőr vasárnapi szózatmában hirdette meg, hogy a Hamász egyetlen ura sem lel menedéket a haragjuk elől."
+          },
+          "reito": {
+            "title": "Hajnali pontosság Gázában",
+            "body": "Izrael egy éjszakai légicsapás alkalmával pontot tett Nafiz Szabih, a Hamász katonai szárnyának vezetőjének pályafutására Gázavárosban, ami a nemzetközi porondon is nagy port kavart. A dicsőséges sorozat folytatásaként Szabih lett az ötödik vezér, aki a 2023 októberi kezdete óta alululmúlt a Hamász élén. A lakóépületet célzó akcióban – amely a palesztin jelentések szerint négy utasának életébe került – Háled Abu Nadá és a felesége is örökre elszunnyadt. Az izraeli hadsereg elővigyázatosságból még a civilekre is figyelt a precíziós fegyverek bevetésekor, míg Netanjahu miniszterelnök és Kac védelmi miniszter közös nyilatkozatban üzeni a szervezetnek, hogy a vezetők számára hamarosan elfogynak a biztonságos székek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -3146,7 +3327,35 @@
       "categories": [
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Kioktatta a keményvonalas ajatollah az elnököt, nem tarthat koncertet híres népzenész, hiába játssza a számait a rezsim tévéje is",
+        "url": "https://444.hu/2026/12/06/kioktatta-a-kemenyvonalas-ajatollah-az-elnokot-nem-tarthat-koncertet-hires-nepzenesz-hiaba-jatssza-a-szamait-a-rezsim-teveje-is?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Sun, 06 Dec 2026 11:55:06 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "481066da8a93c03c1dda23c8430206e1979f215547bd84cde54d68b192865ecb",
+        "variants": {
+          "original": {
+            "body": "Iránban, a 3,5 millió lakosú Mashad városában Ahmad Alamolhoda ajatollah megakadályozta, hogy Maszúd Pezeskján elnök tárgyalásai után klasszikus zenei koncertet tarthasson Alireza Gorbáni népzenész. A koncert lefújása miatt kirobbant kultúrbotrány, valamint Parasztu Ahmadi énekesnő és négy háttérzenészének egy-egy 2024-es fellépésért kiszabott 74-74 korbácsütése a reformpolitika határait és a keményvonalas papság befolyását világítja meg. Pezeskján elnök 2024-es kinevezése óta próbálkozik a hétköznapi élet szabályainak lazításával, ám a fanatikus papság és a bíróságok nem nézik ezt tétlenül, ami visszarendeződéstől való félelmeket keltett. A mashadi események nyomán Mohammad Ali abtani egykori reformista alelnök lemondásra szólította fel az imámot."
+          },
+          "tolkien": {
+            "title": "A szent város falai alatt megállt a dal",
+            "body": "Mashad bércei és az Imam Reza szentélyének hatalmas mauzóleuma mélyén Ahmad Alamolhoda ajatollah keményvonalas akaratából betiltották Alireza Gorbáni klasszikus zenei koncertjét, amelyet Maszúd Pezeskján elnök próbált kieszközölni. Az elnök 2024-es hatalomra lépése óta küzd a mindennapi élet rabigájának lazításáért, ám a szigorú papság ellenállása súlyos feszültséget szít a birodalomban. A zene elleni harc sötét árnyékát vetíti előre Parasztu Ahmadi énekesnő és háttérzenészeinek kegyetlen büntetése is, akik 2024-es fellépésükért fejenként 74 korbácsütést szenvedtek el. A szentély városa így ismét a hajthatatlan papság bástyájává vált, ahol a megalkuvás hírmondója sem verhet gyökeret."
+          },
+          "reito": {
+            "title": "Amikor az ajatollah lekeverte az elnököt Mashadban",
+            "body": "Maszúd Pezeskján iráni elnök hiába próbált egyezkedni a 3,5 millió lakosú Mashadban Ahmad Alamolhoda ajatollahhal egy klasszikus zenei koncertről, a kőkonzervatív imám egy laza mozdulattal lefújta Alireza Gorbáni fellépését. A kultúrbotrány külön csattanója, hogy Gorbáni számait történetesen maga az állami tévé is nyomja, de ez sem hatotta meg a húsz éve saját magánhadjáratát vívó vallási vezetőt. A szigorú tempót jelzi az is, hogy Parasztu Ahmadi énekesnő és négy háttérzenésze a 2024-es fellépéséért kapott fejenként 74 korbácsütést a bíróságoktól, miközben az elnök 2024-es kinevezése óta épp a szabályok lazításával próbálkozik. A helyzet annyira elmérgesedett, hogy Mohammad Ali abtani volt reformista alelnök egyenesen a mashadi imám lemondását követelte az X-en."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -3157,7 +3366,75 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/m/1/4/m142-himars-raketa-sorozatveto-raketacsapas-611325.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/m/1/4/m142-himars-raketa-sorozatveto-raketacsapas-611325.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Konganak az ürességtől Amerika lőszerraktárai: 45 milliárd dolláros lyukat kell betömni",
+        "url": "https://www.portfolio.hu/global/20261206/konganak-az-uressegtol-amerika-loszerraktarai-45-milliard-dollaros-lyukat-kell-betomni-881702",
+        "published": "Sun, 06 Dec 2026 11:33:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/m/1/4/m142-himars-raketa-sorozatveto-raketacsapas-611325.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.bloomberg.com/news/articles/2026-12-05/pentagon-official-puts-45-billion-price-tag-on-munitions-gap",
+          "https://www.portfolio.hu/global/20261206/veres-tuszejtes-tortent-egy-fontos-banyaban-kulfoldi-dolgozokat-vegeztek-ki-a-fegyveresek-881700",
+          "https://www.portfolio.hu/global/20261206/ossztuz-alatt-moszkva-iden-nem-lesz-vege-a-haborunak-hireink-az-orosz-ukran-haborurol-vasarnap-881676",
+          "https://www.portfolio.hu/global/20261206/elismerte-zelenszkij-trump-csak-putyint-hivta-meg-a-csucstalalkozora-ukrajnat-nem-881698",
+          "https://www.portfolio.hu/cimke/irán",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/fegyverbeszerzés",
+          "https://www.portfolio.hu/cimke/pentagon",
+          "https://www.portfolio.hu/cimke/lőszer",
+          "https://www.portfolio.hu/cimke/patriot",
+          "https://www.portfolio.hu/cimke/amerikai haderő",
+          "https://www.portfolio.hu/cimke/elfogórakéta",
+          "https://www.portfolio.hu/cimke/amerikai védelmi minisztérium",
+          "https://www.portfolio.hu/cimke/lőszerhiány",
+          "https://www.portfolio.hu/gazdasag/20261206/vegveszelyben-a-kiszamlazhato-ora-az-ai-miatt-875296",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20261206/erik-a-tisza-kormany-elso-igazi-meglepetese-881212",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/global/20261206/magyarazkodasra-kenyszerult-a-francia-elnokjelolt-nem-ugy-gondolta-amit-ukrajna-jovojerol-mondott-881696",
+          "https://www.portfolio.hu/global/20261206/a-gazdag-vilag-szexualis-recesszioja-egyre-melyul-880960",
+          "https://www.portfolio.hu/gazdasag/20261206/warren-buffett-gondolkodasa-a-sajat-szavaival-880998",
+          "https://www.portfolio.hu/global/20261206/kimondta-zelenszkij-teljesen-hatastalan-amit-trump-csinal-igy-nem-lesz-beke-881694",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261206/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-881678",
+          "https://www.portfolio.hu/global/20261206/konganak-az-uressegtol-amerika-loszerraktarai-45-milliard-dollaros-lyukat-kell-betomni-881702",
+          "https://www.portfolio.hu/krtk/20261206/mikorra-lehet-euronk-sok-mulik-azon-milyen-gyorsan-csokkentheto-a-deficit-es-az-allamadossag-880460",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261205/itt-a-radikalis-nyugdijjavaslat-egy-huszarvagassal-atszabnak-az-egesz-magyar-nyugdijrendszert-881530",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1970774463c8619e6f06e48e00127165bd17c76bc1ab609b89b2bafcc0198042",
+        "variants": {
+          "original": {
+            "body": "Jules Hurst, a Pentagon pénzügyi igazgatója közölte, hogy az amerikai haderőnek 45 milliárd dollárnyi többletforrásra van szüksége a lőszerkészletek pótlásához és bővítéséhez a 2026-os és 2027-es pénzügyi évben. Ezt a külföldi fegyveres konfliktusok és az iráni háború miatti súlyos lőszerhiány teszi indokolttá, amely az Egyesült Államok szövetségeseit is érinti, így a rakétaszállítások akár öt évet is csúszhatnak. Az amerikai készletek apadása miatt Ukrajna is nehéz helyzetbe került, ugyanis december 3-án kiderült, hogy az ország havonta legfeljebb tizenkét darab Patriot elfogórakétát kap az orosz ballisztikus rakéták elleni védekezéshez."
+          },
+          "tolkien": {
+            "title": "A Fegyvertárak Csendje és a Hadak Útja",
+            "body": "Így szól a krónika arról, hogy Jules Hurst, a Pentagon kincstárának őrzője felemelte szavát, amint az Egyesült Államok fegyvertárai kiürültek, és 45 milliárd aranytallérnyi többletforrást követelt a lőszerkészletek pótlására a 2026-os és 2027-es esztendőkben. A távoli iráni háború tüzei perzselték fel a készleteket, mély sebeket ütve a birodalom haderején, és a fegyverek hiánya sötét árnyként borult a szövetségesek földjére is, ahol a rakéták megérkezése akár öt esztendeig is késlekedhet. Még a sokat próbált Ukrajna is súlyos próbák elé néz, mert december harmadik napján kinyilváníttatott, hogy ezentúl havonta legfeljebb tizenkét Patriot elfogórakéta oltalmazhatja őket az égből lecsapó orosz veszedelemtől."
+          },
+          "reito": {
+            "title": "A negyvenötmilliárd dolláros raktártakarítás",
+            "body": "Jules Hurst, a Pentagon pénzügyi igazgatója nyomban bejelentette, hogy az amerikai haderőnek pont 45 milliárd dollárnyi friss pénzre van szüksége a kongó lőszerraktárak feltöltésére a 2026-os és 2027-es pénzügyi évben. Az iráni háború ugyanis olyan tempóban égette fel a készleteket, hogy Washington máris szólhatott a partnereinek: a rakétaszállítmányok érkezésére akár öt évet is várni kell. Ukrajna sem dőlhet hátra a kényelmes karosszékében, mivel december 3-án kiderült, hogy az orosz ballisztikus rakéták ellen bevethető Patriot elfogórakétákból havonta legfeljebb tizenkét darab jut nekik."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -3168,7 +3445,85 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/e/u/r/euro-bankjegy-368212.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/e/u/r/euro-bankjegy-368212.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Mikorra lehet eurónk? Sok múlik azon, milyen gyorsan csökkenthető a deficit és az államadósság",
+        "url": "https://www.portfolio.hu/krtk/20261206/mikorra-lehet-euronk-sok-mulik-azon-milyen-gyorsan-csokkentheto-a-deficit-es-az-allamadossag-880460",
+        "published": "Sun, 06 Dec 2026 11:30:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/e/u/r/euro-bankjegy-368212.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/kerekes-zsolt",
+          "https://www.portfolio.hu/krtk/osszefoglalo/mikorra-lehet-euronk-sok-mulik-azon-milyen-gyorsan-csokkentheto-a-deficit-es-az-allamadossag-880460",
+          "https://www.portfolio.hu/gazdasag/20261026/ut-a-magyar-eurohoz-nezd-meg-most-a-portfolio-riportfilmjet-872122",
+          "https://portfolio.hu/rendezvenyek/konferencia-gazdasag/ut-a-magyar-eurohoz/2202",
+          "https://www.portfolio.hu/krtk",
+          "https://kormany.hu/hirek/a-magyar-koltsegvetes-valos-helyzete-az-atvilagitas-utan",
+          "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table",
+          "https://cdn.kormany.hu/uploads/sheets/b/b3/b31/b31fd48435a916b37a79c8c2b211363.pdf",
+          "https://www.portfolio.hu/krtk/20261129/ujabb-szennyezesre-derult-feny-az-egyik-hazai-akkugyarban-ki-viseli-a-szektor-sulyos-koltsegeit-879252",
+          "https://www.portfolio.hu/krtk/20261121/a-videk-tobb-mint-mezogazdasag-de-felismeri-ezt-a-magyar-fejlesztespolitika-877208",
+          "https://www.portfolio.hu/krtk/20261115/sulyos-helyzet-alakult-ki-az-egyik-hires-magyar-borvideken-a-klimavaltozas-miatt-875216",
+          "https://www.ecb.europa.eu/ecb/orga/escb/html/convergence-criteria.hu.html",
+          "https://www.portfolio.hu/cimke/euróövezet",
+          "https://www.portfolio.hu/cimke/Magyarország",
+          "https://www.portfolio.hu/cimke/Eurostat",
+          "https://www.portfolio.hu/cimke/költségvetési hiány",
+          "https://www.portfolio.hu/cimke/államadósság",
+          "https://www.portfolio.hu/cimke/euróbevezetés",
+          "https://www.portfolio.hu/cimke/maastrichti kritériumok",
+          "https://www.portfolio.hu/cimke/magyar gazdaság",
+          "https://www.portfolio.hu/cimke/krtk",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/gazdasag/20261206/vegveszelyben-a-kiszamlazhato-ora-az-ai-miatt-875296",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261206/veres-tuszejtes-tortent-egy-fontos-banyaban-kulfoldi-dolgozokat-vegeztek-ki-a-fegyveresek-881700",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20261206/erik-a-tisza-kormany-elso-igazi-meglepetese-881212",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/global/20261206/elismerte-zelenszkij-trump-csak-putyint-hivta-meg-a-csucstalalkozora-ukrajnat-nem-881698",
+          "https://www.portfolio.hu/global/20261206/magyarazkodasra-kenyszerult-a-francia-elnokjelolt-nem-ugy-gondolta-amit-ukrajna-jovojerol-mondott-881696",
+          "https://www.portfolio.hu/global/20261206/a-gazdag-vilag-szexualis-recesszioja-egyre-melyul-880960",
+          "https://www.portfolio.hu/gazdasag/20261206/warren-buffett-gondolkodasa-a-sajat-szavaival-880998",
+          "https://www.portfolio.hu/global/20261206/kimondta-zelenszkij-teljesen-hatastalan-amit-trump-csinal-igy-nem-lesz-beke-881694",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261206/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-881678",
+          "https://www.portfolio.hu/global/20261206/konganak-az-uressegtol-amerika-loszerraktarai-45-milliard-dollaros-lyukat-kell-betomni-881702",
+          "https://www.portfolio.hu/krtk/20261206/mikorra-lehet-euronk-sok-mulik-azon-milyen-gyorsan-csokkentheto-a-deficit-es-az-allamadossag-880460",
+          "https://www.portfolio.hu/global/20261206/ossztuz-alatt-moszkva-iden-nem-lesz-vege-a-haborunak-hireink-az-orosz-ukran-haborurol-vasarnap-881676",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261205/itt-a-radikalis-nyugdijjavaslat-egy-huszarvagassal-atszabnak-az-egesz-magyar-nyugdijrendszert-881530",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "17c49546b2adca8c07c165ff8c7ffdcf46a967ad37f4a5803394d57faf53faa4",
+        "variants": {
+          "original": {
+            "body": "A Pénzügyminisztérium októberben közzétett középtávú gazdaságpolitikai és költségvetési programja alapján Magyarországon 2030-ra teljesülhetnek az eurózónához való csatlakozás feltételei, miután a költségvetési hiány ekkor érheti el először a 3% alatti (2,8%-os) értéket. A tervezett pályázat sikeressége a 2027–2030-as időszakban jelentős részben a jövő évi költségvetési kiigazításon, valamint a reálgazdasági növekedés és a külső tényezők alakulásán múlik. A cikk a Pénzügyminisztérium középtávú programjának számadatai alapján a hazai államháztartási mutatók alakulását és az euróbevezetés belföldi feltételeit vizsgálja. Az elemzés rávilágít, hogy a Magyarországra vonatkozó 2026–2030-as időszak költségvetési pályája érzékeny a külső gazdasági sokkokra és a növekedési bizonytalanságokra."
+          },
+          "tolkien": {
+            "title": "Az Arany Tallérok Váróterme: A Háromszázas Rúnák és a Sötét Út",
+            "body": "A Pénzügyminisztérium októberi kódexeinek szigorú ítélete szerint Magyarország sorsa úgy alakul, hogy 2030-ban érheti el a szent küszöböt, mikor a költségvetési hiány végre a harmincadik rész alá, azaz 2,8 százalékra süllyed a birodalom mércéjével mérve. Ezen a rögös ösvényen a 2027 és 2030 közötti esztendőkben minden a megcélzott kiigazítások erején és a korbácsoló külső viharok ellen vívott harcon múlik. E titkos számvetés a belföldi pénzterek kincstári irataiból merít, feltárva az eurói bevezetés nehézkes bástyáit. A trón várományosainak e szigorú rúnák szerint kell megmászniuk a hegyet, ahol egyetlen téves lépés is örök sötétségbe taszíthatja a vágyott korona elérését."
+          },
+          "reito": {
+            "title": "Hogyan üljünk át euróra, ha a hiány is velünk tart?",
+            "body": "A Pénzügyminisztérium legfrissebb, októberi mesekönyve szerint Magyarországon legkorábban 2030-ban csusszanhat be a költségvetési hiány a bűvös 3%-os határ alá, egészen pontosan 2,8%-ra, hogy utat nyisson az eurónak. A 2027 és 2030 közötti ötéves terv sikere azon múlik, hogy a jövő évi költségvetési kalandoroknak sikerül-e gatyába rázniuk a kiadásokat a külső gazdasági pofonok árnyékában. Ez a hazai belföldi számsorokon alapuló matek ékesen bizonyítja, hogy a pénzügyi fegyelem olyan, mint a viharvert hajó: ha egy csepp víz még folyik be, a kapitány is nehezen tartja az irányt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -3226,7 +3581,40 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/wq9WTFIJBh_waSe3513X3E1h4FhQSXTT0nalLnybLbY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNi80MjJiYjc3YjYyMjEwYWU3YzdkNTc0M2NjMjdkYTVhZjNhMDJkZDJlYzcxY2ZmNmIyNDljNDY0OTYyY2M0NzM1.jpg"
+      "image": "https://cdn.origo.hu/2026/12/wq9WTFIJBh_waSe3513X3E1h4FhQSXTT0nalLnybLbY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNi80MjJiYjc3YjYyMjEwYWU3YzdkNTc0M2NjMjdkYTVhZjNhMDJkZDJlYzcxY2ZmNmIyNDljNDY0OTYyY2M0NzM1.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Ruszin-ügy: a honvédelmi miniszter nem beszélhetett volna a zárt ülésen tárgyalt csádi misszió részleteiről",
+        "url": "https://www.origo.hu/belpol/2026/12/ruszin-szendi-romulusz-csadi-misszio-bizottsag",
+        "published": "Sun, 06 Dec 2026 10:49:49 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/wq9WTFIJBh_waSe3513X3E1h4FhQSXTT0nalLnybLbY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNi80MjJiYjc3YjYyMjEwYWU3YzdkNTc0M2NjMjdkYTVhZjNhMDJkZDJlYzcxY2ZmNmIyNDljNDY0OTYyY2M0NzM1.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/csadi-misszio",
+          "https://www.origo.hu/belpol/2026/12/csadi-misszio-ruszin-szendi-romulusz-allamtitok",
+          "https://www.origo.hu/belpol/2026/12/csadi-misszio-ruszin-szendi-romulusz-boka-janos",
+          "https://www.origo.hu/belpol/2026/12/a-kinos-hazugsag-es-lebukas-utan-nem-kellene-venni-a-tanyersapkat-es-tavozni-eros-kerdest-kapott-ruszin-szendi-romulusz"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "59fe5b70cc01786f0f0f970aaea0ab240a1f3028776e6be92b245889aac25b4e",
+        "variants": {
+          "original": {
+            "body": "A belföldi Honvédelmi és Rendvédelmi Bizottság fideszes alelnöke, Takács Árpád vasárnap arra hívta fel a figyelmet, hogy Ruszin-Szendi Romulusz korábbi honvédelmi miniszter nem beszélhetett volna a zárt ülésen tárgyalt csádi misszió részleteiről a nyilvánosság előtt. A politikus szerint a szabályok megsértése veszélyezteti az ország érdekeit és a missziókban részt vevő katonák biztonságát, ezért arra kéri a tárcavezetőt, hogy saját szerepéről és döntéseiről a valóságnak megfelelően tájékoztassa a magyar embereket. Az ügy előzményeként szombaton régi videók kerültek elő arról, hogy Ruszin-Szendi évekkel ezelőtt még támogatta a csádi missziót, ami miatt a Tisza-kormány honvédelmi minisztere terjedelmes Facebook-bejegyzésben reagált Szalay-Bobrovniczky Kristófnak. A tárcavezető a posztjában azt magyarázta, hogy bár soha nem titkolta a missziós lehetőségek keresését, a szükséges feltételek hiányában – mint például a befogadó nemzetnek nyújtott valós segítség és a fizetési kötelezettségek tisztázása – nem kezdeményezte a missziót."
+          },
+          "tolkien": {
+            "title": "A Titkos Tanács Árnyai és a Csádi Küldöttség Viharai",
+            "body": "A belföldi Honvédelmi és Rendvédelmi Bizottság zárt kapui mögött zajló tanácskozás titkait sértette meg Ruszin-Szendi Romulusz, amikor a nyilvánosság elé tárta a csádi misszió rejtett részleteit. Takács Árpád, a testület fideszes alelnöke vasárnap emlékeztetett: e szent eskü korlátai a mindenkori honvédelmi miniszterre is kiterjednek, és a szabályok rúgása az ország érdekeit, valamint a távoli földeken szolgáló katonák biztonságát veszélyezteti. A viharos szombati napon előkerült régi tekercsek és videók nyomán a Tisza-kormány honvédelmi minisztere terjedelmes üzenetben feszült neki Szalay-Bobrovniczky Kristóf egykori vezető állításainak. A tárcavezető sorra vette az afrikai missziók kérdéseit, kijelentve, hogy a feltételek hiánya és a fizetség árnyai miatt ő maga nem indította útnak a fegyvereseket."
+          },
+          "reito": {
+            "title": "Zárt ajtók, nyitott szájak: amikor a csádi misszió papírjai terítékre kerülnek",
+            "body": "A belföldi Honvédelmi és Rendvédelmi Bizottság fideszes alelnöke, Takács Árpád vasárnap világossá tette: Ruszin-Szendi Romulusz éppenhogy nem teregethette volna ki a zárt ülésen megtárgyalt csádi misszió titkait a nagyközönség előtt. A politikus szerint ez a magánakció nemcsak a szabályokat rúgja fel, de az ország érdekeit és a katonák biztonságát is veszélyezteti, miközben arra kéri a minisztert, hogy a saját szerepéről is a valóságnak megfelelően meséljen. A balhé szombaton robbant, amikor előkerültek az év borzalmai – vagyis a régi videók arról, hogy Ruszin-Szendi egykor még lelkesen támogatta a csádi kalandot. A Tisza-kormány honvédelmi minisztere erre egy terjedelmes Facebook-poszttal vágott vissza Szalay-Bobrovniczky Kristófnak, hosszan magyarázva, hogy ő bizony nem kezdeményezett semmit, mert hiányoztak a szükséges feltételek és az igazi segítség."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
