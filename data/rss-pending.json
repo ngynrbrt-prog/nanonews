@@ -334,7 +334,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kaja_Kallas%2C_High_Representative_of_the_Union%2C_and_Vice-President_of_the_European_Commission_-_P064583-775481_%28cropped%29.jpg/960px-Kaja_Kallas%2C_High_Representative_of_the_Union%2C_and_Vice-President_of_the_European_Commission_-_P064583-775481_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Kaja_Kallas,_High_Representative_of_the_Union,_and_Vice-President_of_the_European_Commission_-_P064583-775481_(cropped).jpg",
+        "author": "© European Union, 2026",
+        "credit": "https://audiovisual.ec.europa.eu/en/photo/P-064583~2F00-02",
+        "title": "Kaja Kallas, High Representative of the Union, and Vice-President of the European Commission - P064583-775481 (cropped).jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "version": 5,
+        "queryKey": "8f3b9d5903fd9189"
+      }
     },
     {
       "source": "HVG",
@@ -1072,7 +1083,12 @@
         "property",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/m/a/t/matthew-baldwin-europai-bizottsag-875586.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/m/a/t/matthew-baldwin-europai-bizottsag-875586.jpg",
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1092,7 +1108,80 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/p/a/t/patcliffe-putyin-cia-hirszerzes-875676.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/p/a/t/patcliffe-putyin-cia-hirszerzes-875676.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kimondta a hírszerzési vezető: Putyin egyedülállóan türelmes vezető, egyhamar biztosan nem lesz vége a háborúnak",
+        "url": "https://www.portfolio.hu/global/20261206/kimondta-a-hirszerzesi-vezeto-putyin-egyedulalloan-turelmes-vezeto-egyhamar-biztosan-nem-lesz-vege-a-haborunak-881682",
+        "published": "Sun, 06 Dec 2026 08:28:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/p/a/t/patcliffe-putyin-cia-hirszerzes-875676.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/global/20261206/ossztuz-alatt-moszkva-iden-nem-lesz-vege-a-haborunak-hireink-az-orosz-ukran-haborurol-vasarnap-881676",
+          "https://www.portfolio.hu/global/20261206/kimondta-zelenszkij-teljesen-hatastalan-amit-trump-csinal-igy-nem-lesz-beke-881694",
+          "https://www.portfolio.hu/global/20261206/sulyos-ugy-bukott-ki-lehet-hogy-amerika-veletlenul-lelotte-a-sajat-f-16-osat-881688",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/cia",
+          "https://www.portfolio.hu/cimke/irán",
+          "https://www.portfolio.hu/cimke/vlagyimir putyin",
+          "https://www.portfolio.hu/cimke/oroszország",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/dróntámadás",
+          "https://www.portfolio.hu/cimke/amerikai hírszerzés",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/cimke/John Ratcliffe",
+          "https://www.portfolio.hu/global/20261206/ha-ezt-meglepik-orokre-a-feje-tetejere-fordulhat-amerika-dramai-terv-lapul-trump-ellenfeleinek-zsebeben-881088",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+          "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+          "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+          "https://www.portfolio.hu/befektetes/20261205/ijeszto-dolog-tortenik-a-bitcoin-piacan-megmozdultak-az-alvo-milliardok-881662",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261206/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-881678",
+          "https://www.portfolio.hu/gazdasag/20261206/elszabadultak-az-indulatok-a-magyar-vonatokon-gyilkosnak-nevezik-a-dolgozokat-a-szakszervezet-segitseget-ker-881692",
+          "https://www.portfolio.hu/gazdasag/20261206/ai-ugynokok-gyorsitjak-a-penzugyi-forradalmat-tavol-keleti-kozpontok-irhatjak-at-a-globalis-szabalyokat-879754",
+          "https://www.portfolio.hu/global/20261206/fegyverkezik-amerika-felfoghatatlan-osszeg-kerult-az-asztalra-ez-kell-a-haboruk-megnyeresehez-881686",
+          "https://www.portfolio.hu/global/20261206/evtizedek-ota-nem-latott-katasztrofat-hozott-az-el-nino-halalos-aldozatokat-is-szedett-a-szelsoseges-idojarasi-jelenseg-881684",
+          "https://www.portfolio.hu/ingatlan/20261206/evi-150-milliard-euro-hianyzik-emiatt-vonna-be-brusszel-magantoket-a-lakasepitesbe-881496",
+          "https://www.portfolio.hu/global/20261206/kimondta-a-hirszerzesi-vezeto-putyin-egyedulalloan-turelmes-vezeto-egyhamar-biztosan-nem-lesz-vege-a-haborunak-881682",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c1c467a703fa66ab08c6b76fe73d6fee19e3411dd2f9430efe3525402bcf8875",
+        "variants": {
+          "original": {
+            "body": "John Ratcliffe a Kalifornia állambeli Ronald Reagan Elnöki Könyvtárban rendezett panelbeszélgetésen kijelentette, hogy Vlagyimir Putyin orosz elnök egyedülálló türelmével és hatalmas emberi áldozatok árán is végigharcolná a telet, miközben az amerikai hírszerzés szerint patthelyzet alakult ki, és az ukránok meg tudják tartani állásaikat. A helyzet gyakorlati következménye, hogy a Kremlre nehezedő Moszkvát és Szentpétervárt sújtó ukrán dróncsapások, valamint az elhúzódó gazdasági nehézségek előbb-utóbb tárgyalásokra kényszeríthetik az orosz elnököt, aki eddig elutasította ezeket a diplomáciai lehetőségeket. A nemzetbiztonsági vezetők éves találkozóján elhangzottak alapján az amerikai hírszerzés Oroszország mellett Iránt és Kínát nevezte meg olyan rivális államként, amelyek vezetőiben a legkevésbé bíznak. Az Iránra vonatkozó amerikai stratégia szerint a gazdasági nyomás és a kikötők blokádja fel fogja őrülni az iszlám köztársaságot, amely a nukleáris program feladásával maradhat talpon."
+          },
+          "tolkien": {
+            "title": "A türelem árnyéka és a téli harcmezők krónikája",
+            "body": "A kaliforniai szentély falai között, a nemzetbiztonsági fejedelmek tanácsán John Ratcliffe kinyilatkoztatta, hogy a Kreml ura, Vlagyimir Putyin egyedülálló türelemmel és a honfitársaira mért mérhetetlen áldozatok árán is kész végigharcolni a fagyos hónapokat. E fagyos napok mélyén azonban a frontok sötét patthelyzetbe merevedtek, és az ukrán védőbástyák rendíthetetlenül tartják magukat a viharban. A birodalom központjait sújtó tüzes dróncsapások és a lassan felőrlő gazdasági ostrom végül arra kényszeríthetik a magányos uralkodót, hogy hajtson fejet a korábban megvetett diplomáciai utak előtt. A távoli Irán kapui előtt is hasonló vihar készül: a gazdasági nyomás nehéz láncai lassan, de biztosan őrlik fel a birodalmat, míg a nukleáris lángok el nem hamvadnak."
+          },
+          "reito": {
+            "title": "Téli álom helyett frontvonal: így osztják ki a lapokat a hírszerzés asztalán",
+            "body": "John Ratcliffe a kaliforniai Ronald Reagan Elnöki Könyvtárban terítette ki a kártyákat, amikor kijelentette, hogy Vlagyimir Putyin a világ legtürelmesebb vezetőjeként tervezi végigülni a telet, miközben Oroszország éppen nem áll jól a táblán. A gyakorlatban ez azt jelenti, hogy a Moszkvát és Szentpétervárt csípő ukrán dróncsapások és a rendíthetetlen ukrán védelem hamarosan rákényszeríthetik a Kreml urát a korábban lapáttal eltolt diplomáciai lehetőségek átgondolására. A távol-keleti és közel-keleti frontokon sem jobb a helyzet, hiszen Ratcliffe szerint Irán hamarosan kifogy a tartalékokból az amerikai blokád és gazdasági nyomás miatt, hacsak nem adják fel önként a nukleáris programjukat. A hab a tortán, hogy a három nagy rivális – Irán, Oroszország és Kína – közül a hírszerző vezető egyetlenegynek sem adná a pénzét őrzésre."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1112,7 +1201,78 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-875674.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-875674.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Indul az alkotmányozás, áll a bál a honvédség missziója körül - Percről percre a Tisza-kormány lépéseiről vasárnap",
+        "url": "https://www.portfolio.hu/gazdasag/20261206/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-881678",
+        "published": "Sun, 06 Dec 2026 09:19:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-875674.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://www.portfolio.hu/gazdasag/20261206/elszabadultak-az-indulatok-a-magyar-vonatokon-gyilkosnak-nevezik-a-dolgozokat-a-szakszervezet-segitseget-ker-881692",
+          "https://www.portfolio.hu/percrol-percre/881678/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-1069856",
+          "https://www.portfolio.hu/gazdasag/20261205/tisza-kormany-alkotmanyozasra-hiv-magyar-peter-atalakitja-a-kormany-a-kozetkeztetest-es-a-bkk-t-881576",
+          "https://www.portfolio.hu/cimke/kormány",
+          "https://www.portfolio.hu/cimke/politika",
+          "https://www.portfolio.hu/cimke/kormánydöntés",
+          "https://www.portfolio.hu/cimke/magyar kormány",
+          "https://www.portfolio.hu/cimke/belföld",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/global/20261206/ha-ezt-meglepik-orokre-a-feje-tetejere-fordulhat-amerika-dramai-terv-lapul-trump-ellenfeleinek-zsebeben-881088",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+          "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+          "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+          "https://www.portfolio.hu/befektetes/20261205/ijeszto-dolog-tortenik-a-bitcoin-piacan-megmozdultak-az-alvo-milliardok-881662",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261206/ossztuz-alatt-moszkva-iden-nem-lesz-vege-a-haborunak-hireink-az-orosz-ukran-haborurol-vasarnap-881676",
+          "https://www.portfolio.hu/global/20261206/kimondta-zelenszkij-teljesen-hatastalan-amit-trump-csinal-igy-nem-lesz-beke-881694",
+          "https://www.portfolio.hu/gazdasag/20261206/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-881678",
+          "https://www.portfolio.hu/gazdasag/20261206/ai-ugynokok-gyorsitjak-a-penzugyi-forradalmat-tavol-keleti-kozpontok-irhatjak-at-a-globalis-szabalyokat-879754",
+          "https://www.portfolio.hu/global/20261206/sulyos-ugy-bukott-ki-lehet-hogy-amerika-veletlenul-lelotte-a-sajat-f-16-osat-881688",
+          "https://www.portfolio.hu/global/20261206/fegyverkezik-amerika-felfoghatatlan-osszeg-kerult-az-asztalra-ez-kell-a-haboruk-megnyeresehez-881686",
+          "https://www.portfolio.hu/global/20261206/evtizedek-ota-nem-latott-katasztrofat-hozott-az-el-nino-halalos-aldozatokat-is-szedett-a-szelsoseges-idojarasi-jelenseg-881684",
+          "https://www.portfolio.hu/ingatlan/20261206/evi-150-milliard-euro-hianyzik-emiatt-vonna-be-brusszel-magantoket-a-lakasepitesbe-881496",
+          "https://www.portfolio.hu/global/20261206/kimondta-a-hirszerzesi-vezeto-putyin-egyedulalloan-turelmes-vezeto-egyhamar-biztosan-nem-lesz-vege-a-haborunak-881682",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "58d88add8e97424b1f5053cd387c4fdf5f98772704bcfca51136b08d5cb29838",
+        "variants": {
+          "original": {
+            "body": "Levélben szólította fel a Vasutasok Szakszervezete (VSZ) a MÁV-csoport vezérigazgatóját és a személyszállítási vezérigazgatót arra, hogy nyilvánosan utasítsák vissza a mezőkövesdi vonatbaleset utáni méltatlan vádaskodást, álljanak ki a vasutasok mellett, és minden eszközzel védjék meg őket az utasok dühétől. A hazai belföldi vasúti közlekedést és a MÁV munkatársait érintő megmozdulás célja, hogy a vezetőség határozottan elhatárolódjon a balesetet követő támadásoktól és garantálja a dolgozók biztonságát. A szakszervezet ezzel a lépéssel reagált a mezőkövesdi eseményeket követő feszült helyzetre. A belföldi vasúti szektort érintő fejlemények alapvetően befolyásolhatják a munkavállalók mindennapi védelmét."
+          },
+          "tolkien": {
+            "title": "A Vasutasok Pajzsa és a Mezőkövesdi Vihar",
+            "body": "A Vasutasok Szakszervezete felemelte szavát a MÁV-csoport vezérigazgatója és a személyszállítási vezérigazgató előtt, kérve, hogy töröljék le a mezőkövesdi vonatbaleset sötét árnyékát a dolgozók arcáról, és mint acélfal védjék meg őket az utasok haragjától. A belföldi vasutak birodalmában, e hazai utakon járó hűséges szolgák felett sötét viharfelhők gyülekeznek a vádaskodások miatt. A vezetőségnek most pajzsot kell emelnie, hogy megóvja a belföldi sínek népét a méltatlan vihartól. Ez a harc eldönti, vajon béke költözik-e ismét a hazai acélutakra, vagy lángra kap a harag."
+          },
+          "reito": {
+            "title": "A MÁV-Cirkusz és a Mezőkövesdi Pofonok",
+            "body": "A Vasutasok Szakszervezete (VSZ) nyílt levéllel rontott rá a MÁV-csoport vezérigazgatójára és a személyszállítási vezérigazgatóra, követelve, hogy azonnal mossák tisztára a mezőkövesdi vonatbaleset után alaptalanul megvádolt vasutasokat, és állják el az utasok dühének útját. A hazai belföldi vasúti hálózaton kitört paprikás hangulatban a vezetőségnek kell eldöntenie, hogy kiáll-e a frontvonalban rohangáló dolgozók mellett. A belföldi sínek világában ezzel a bravúrral próbálják megfékedni a forrongó indulatokat, mielőtt még mindenki a mozdonyra vonakodna szállni. A levél írói nem kerteltek, azonnali védelmet követeltek a belföldi vonalak sokat próbált hőseinek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -1160,11 +1320,36 @@
         "technology"
       ],
       "image": "https://cdn.origo.hu/2026/06/4wY0pyW_JVeQKkPR948URp8wlAW0GYTiGuxA3XUh9mw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wNi8yOS80ZjJiMzcwZTExODY5MjVhYjY2YmY1MGJkOGIwNjZiZGQ3YjlkMGU5MmRiZDg5MTdlMGM5MmMwZjBjMWQ2ODEz.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Milliók életét változtathatja meg a kutatók legújabb felfedezése",
+        "url": "https://www.origo.hu/tudomany/2026/12/depresszio-gyogyszer-terapia-kutatas",
+        "published": "Sun, 06 Dec 2026 07:00:00 +0000",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://cdn.origo.hu/2026/06/4wY0pyW_JVeQKkPR948URp8wlAW0GYTiGuxA3XUh9mw/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wNi8yOS80ZjJiMzcwZTExODY5MjVhYjY2YmY1MGJkOGIwNjZiZGQ3YjlkMGU5MmRiZDg5MTdlMGM5MmMwZjBjMWQ2ODEz.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/vizsgalat"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b8ad7db0d34b99714976e770feaa25e7bf8de99d278ca4a76d7c545890bb11d9",
+        "variants": {
+          "original": {
+            "body": "A PLOS Mental Health tudományos folyóiratban december 2-án megjelent áttekintő tanulmány szerzői hét korábbi kutatás eredményeit elemezve a ketamin és az ismétlődő transzkraniális mágneses stimuláció (rTMS) együttes alkalmazásának hatékonyságát és biztonságosságát vizsgálták a kezelésrezisztens depresszióban szenvedőknél. Ez a technológiai fejlesztéseket és a gyógyászat jövőjét érintő kutatás azért jelentős, mert a két eljárás egymást erősítő hatása révén a vizsgált esetek hatodában a depressziós tünetek enyhüléséről vagy megszűnéséről számoltak be, és a tünetmentesség akár két évnél is tovább fennmaradt. Az eredmények között az öngyilkossági gondolatok mérséklődése, valamint a koncentráció és a mindennapi életben való boldogulás javulása is szerepelt. Bár káros hatásokról nem számoltak be, a szerzők hangsúlyozták, hogy nagyobb, kontrollált klinikai vizsgálatokra van szükség annak megállapításához, hogy a kombinált terápia valóban hatékonyabb-e az önálló alkalmazásnál."
+          },
+          "tolkien": {
+            "title": "A lélek nehéz kapuinak kulcsa: Mágnesesség és ketamin szövetsége",
+            "body": "A PLOS Mental Health krónikájában, mely december 2-án látta napvilágot, hét korábbi kutatás írásait vizsgálták a tudósok, hogy feltárják a ketamin és az ismétlődő transzkraniális mágneses stimuláció (rTMS) együttes erejét a mély depresszió sötétjében vergődők számára. E technológiai megújulás és gyógyító művészet révén a mágneses impulzusok az agy rejtett ösvényeit formálják, míg a fénylő érzéstelenítőként ismert ketamin órákon belül ébredő reményt hoz. A két gyógymód összefonódása a vizsgálatok hatodában a tünetek enyhülését vagy eloszlását hozta, s a mentesség békéje két esztendőn túl is kitartott, elűzve a halál árnyékát és megújítva a koncentráció erejét. Noha a krónikák eddig rontásról nem adtak hírt, a bölcsek arra intenek, hogy nagyobb próbatételekre van szükség e kettős fegyver igazolásához."
+          },
+          "reito": {
+            "title": "Ahol a mágneses hullám találkozik a ketaminnal: Fejtörés a kezelésrezisztens sötétségben",
+            "body": "A PLOS Mental Health december 2-i oldalain hét korábbi kutatást turkáltak át a szerzők, hogy megnézzék, mi sül ki a ketamin és az ismétlődő transzkraniális mágneses stimuláció (rTMS) közös bevetéséből a makacs depresszió ellen. Ez a technológiai bravúr ott avatkozik be, ahol a hagyományos módszerek csődöt mondtak: az elektromágneses impulzusok az agy hangulatszabályozó gombjait nyomogatják, míg a bódítóként ismert ketamin órákon belül felpörgeti a hatást. A tesztek során a hét esetből hatban tünetenyhülést vagy teljes megszűnést hozott a duó, sőt, a gyógyulás néha még két év után sem kopott le, miközben az öngyilkossági gondolatok is háttérbe szorultak. Bár eddig senki sem kiáltott katasztrófát a káros mellékhatások miatt, a kutatók azonnal lehűtötték a kedélyeket: komolyabb klinikai vizsgálatok nélkül ez még csak az ígéretes kezdet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -1212,7 +1397,39 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261206/1796545894-temp-b4f2tf44lhlo9ppphgh_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261206/1796545894-temp-b4f2tf44lhlo9ppphgh_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Alkotmánybírósághoz fordult a Fidesz-KDNP a vagyonosodási vizsgálatról szóló törvény miatt",
+        "url": "https://telex.hu/belfold/2026/12/06/alkotmanybirosaghoz-fordult-a-fidesz-kdnp-kozvagyon-vedelme-kepviselok-vagyona",
+        "published": "Sun, 06 Dec 2026 09:34:46 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261206/1796545894-temp-b4f2tf44lhlo9ppphgh_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/molnar-zoltan",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "14e2f771c89db829a0630556e12689a5f66bdb03414e0161b338410bb59f5bf1",
+        "variants": {
+          "original": {
+            "body": "Az Alkotmánybírósághoz fordult a Fidesz-KDNP frakciószövetség a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről és az ezekhez szükséges törvények módosításáról szóló törvény, valamint az adózás rendjéről szóló törvény egyes rendelkezései miatt, amelyek lehetővé teszik a NAV egyedi kockázatelemzési eljárását az ellenzéki országgyűlési képviselők, EP-képviselők, kormányzati tisztségviselők és hozzátartozóik ellen. A Baka András köztársasági elnök által korábban visszadobott, majd a Tisza Párt többsége által november elején újra elfogadott jogszabály alapján a NAV a vagongyarapodás, ingatlanok, pénz, befektetések és megtakarítások alapján vizsgálódik, adóellenőrzést indíthat, vagy bűncselekmény gyanúja esetén feljelentést tehet. A Fidesz szerint a szabályozás alaptörvény-ellenes, mert az érintettek nem értesülnek az eljárásról, nem gyakorolhatnak eljárási jogokat, és nincsen jogorvoslati lehetőségük. A párt parlamenti frakciója vasárnap reggel hozta nyilvánosságra a lépést, amely a parlamentben elfogadott vagyonosodási vizsgálatok ellen irányul."
+          },
+          "tolkien": {
+            "title": "Az Alkotmány szentélyének kapujában: Ítéletet kérnek a titkos méregetés törvénye felett",
+            "body": "Az Alkotmánybíróság magas küszöbére lépett a Fidesz-KDNP frakciószövetsége a vasárnap reggeli órákban, hogy az ellenzéki országgyűlési képviselők, európai parlamenti képviselők, a miniszterelnök, a miniszterek, államtitkárok, közigazgatási államtitkárok, miniszterelnöki biztosok, kormánybiztosok, miniszteri biztosok, valamint hozzátartozóik ellen irányuló, a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről és az ezekhez szükséges törvények módosításáról szóló törvény, valamint az adózás rendjéről szóló törvény egyes rendelkezései miatt az Alaptörvény-ellenesség pecsétjét követelje. A November elején a Tisza Párt többsége által az Országgyűlésben újra elfogadott, Baka András köztársasági elnök által korábban már visszadobott jogszabály nyomán a Nemzeti Adó- és Vámhivatal viharos gyorsasággal támaszthat egyedi kockázatelemzési eljárást, hogy a vagyont, ingatlanokat és pénzeket mérlegre téve adóellenőrzést vagy nyomozó hatósági feljelentést szüljön. A hon atyjai és harcosai e sötét bírák elől védelmet keresnek, mert a törvény homályában az érintett lélek nem értesül a vádakról, és nincsen jogorvoslat pajzsa a keze ügyében a parlamenti csarnokokból indult küzdelemben."
+          },
+          "reito": {
+            "title": "A NAV láthatatlan rostája és a frakció rohamcsapata az Alkotmánybíróság kapujában",
+            "body": "Vasárnap reggel a Fidesz-KDNP frakciószövetsége az Alkotmánybírósághoz szaladt panaszkodni a közvagyon védelmét és a közbizalom helyreállítását szolgáló egyes intézkedésekről és az ezekhez szükséges törvények módosításáról szóló törvény, valamint az adózás rendjéről szóló törvény miatt, mivel azok nyomán a NAV egyedi kockázatelemzésbe kezdhet az országgyűlési képviselők, európai parlamenti képviselők, a miniszterelnök, a miniszterek, államtitkárok, közigazgatási államtitkárok, miniszterelnöki biztosok, kormánybiztosok, miniszteri biztosok és a hozzátartozóik zsebében. A november elején a Tisza Párt többsége által átszavazott, Baka András köztársasági elnök által korábban egyszer már visszadobott jogszabály azt eredményezi, hogy az adóhivatal emberei a vagyon, az ingatlanok és a befektetések nyomán adóellenőrzést indíthatnak, vagy bűncselekmény gyanúja esetén feljelentést tehetnek. A parlament falai között kitűnően mutat a panasz, miszerint az érintettek mit sem tudnak a vizsgálatról, és jogorvoslat híján legfeljebb a levegőbe bámulhatnak, miközben a politikai vagyonosodási frontvonal újraéled."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1232,7 +1449,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261206/1796543677-temp-25fiqn5p4u3t3aldban_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261206/1796543677-temp-25fiqn5p4u3t3aldban_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Megkövette Magyarország az ENSZ drogügyi bizottságát, amiért korábban kiszavazott az EU-tagállamok közül",
+        "url": "https://telex.hu/belfold/2026/12/06/kannabisz-termekek-ensz-szervezet-kotelezettsegszeges",
+        "published": "Sun, 06 Dec 2026 08:58:27 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261206/1796543677-temp-25fiqn5p4u3t3aldban_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/molnar-zoltan",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b5cf7cbaf30c6425e6c09f6f7de8c1b1e5b38d839816defa84341d465dad0099",
+        "variants": {
+          "original": {
+            "body": "Magyarország képviselője az ENSZ kábítószerügyi bizottságának 69. ülésén bejelentette, hogy az új magyar kormány kiegyensúlyozott, bizonyítékokon alapuló és emberi jogi szemléletű drogpolitikát folytat, elismerve korábbi kötelezettségszegését. A lépésre azért került sor, mert az Európai Unió Bírósága januárban úgy döntött, Magyarország megsértette az uniós jogot, amikor 2021-ben az EU-tagállamok közös álláspontja ellenében szavazott a gyógyászati célú kannabisz átsorolásáról szóló ENSZ-szavazáson. Az új kormány Bécsben ígéretet tett arra, hogy a jövőben az EU drogstratégiájával és a kábítószer-kereskedelem elleni uniós cselekvési tervvel összhangban alakítja politikáját, miközben a gyógyszerészeti vagy orvosi célú hozzáférést is támogatja."
+          },
+          "tolkien": {
+            "title": "A bécsi gyűlés krónikája: hol az új kor hajnalán hódolattal hajtott fejet a hazai hatalom",
+            "body": "Az ENSZ kábítószerügyi bizottságának 69. szent gyűlésén Magyarország követe bejelentette, hogy az új kormány békésebb, bizonyítékokon alapuló és emberi jogi szemléletű drogpolitikát kovácsol, ígéretet téve a régi utak elhagyására. E mély változás azután érkezett el, hogy az Európai Unió Bírósága januárban éles szigorral ítélte el az országot a 2021-es, uniós akarat elleni különválás vétkes napjaiért. A birodalom törvényeit megszegő korábbi lépések árnyékából kilépve az új vezetők most Bécsben bűnbánó szövetséget kötöttek az EU drogstratégiájával és cselekvési tervével."
+          },
+          "reito": {
+            "title": "Az ENSZ-pódium tékozló fia: amikor a magyar diplomácia bocsánatért járult a bécsi porondra",
+            "body": "Magyarország képviselője az ENSZ kábítószerügyi bizottságának 69. ülésén elegáns mozdulattal elismerte a kötelezettségszegést, és ígéretet tett a hazai drogpolitika teljes ráncfelvarrására. A mea culpa hátterében nem holmi hirtelen megvilágosodás, hanem az Európai Unió Bíróságának januári ítélete állt, amely feketén-fehéren kimondta: nem volt túl jó ötlet 2021-ben keresztbe feküdni a gyógyászati célú kannabiszról szóló uniós konszenzusnak. Az új kormány így Bécsben mélyen meghajolt, és ünnepélyesen megfogadta, hogy mostantól szigorúan az EU drogstratégiájának kottájából zenél."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1253,7 +1501,66 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/10cb7b1c-2cc6-4d5c-825c-7335617d05c1.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/10cb7b1c-2cc6-4d5c-825c-7335617d05c1.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Stresszes karácsony, erős gyógyszerek, szilveszteri ünnepségsorozat és konstans zavar miatt nem válaszolt a MÁV munkatársa Hadházy kérdésére",
+        "url": "https://hvg.hu/elet/20261206_hadhazy-mav-patkanyirtas-elmaradt-valasz-magyarazat-eros-gyogyszerek-stresszes-karacsony-szilveszter-zavarok",
+        "published": "Sun, 06 Dec 2026 08:01:38 Z",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/10cb7b1c-2cc6-4d5c-825c-7335617d05c1.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.facebook.com/hadhazyakos/posts/pfbid02AWjnCPLCxApeSNGJYX8CBnZ6wF9KVRt7JmWGFwEeiT1iqDXAAyJaTEgVbCGLm9hPl",
+          "https://hvg.hu/elet/20261206_karacsonyi-reklamok-advent-marketing-emlekezetes-kisfilmek",
+          "https://hvg.hu/elet/20261205_mezeskalacs-karacsony-recept-mezes-sutemeny-keksz-diszites-ajandek",
+          "https://hvg.hu/elet/20261205_a-szuloknek-es-a-nagyszuloknek-a-legnehezebb-karacsonyi-ajandekot-venni",
+          "https://hvg.hu/360/20261206_luxushajozas-energiaarak-hormuzi-szoros-hvg",
+          "https://hvg.hu/gazdasag/20261206_es-akkor-korrupcio-gdp-arres-elios-buffett-nike-energia",
+          "https://hvg.hu/itthon/20261206_magyar-peter-tortenelmi-pillanathoz-erkezunk",
+          "https://hvg.hu/elet/20261206_hadhazy-mav-patkanyirtas-elmaradt-valasz-magyarazat-eros-gyogyszerek-stresszes-karacsony-szilveszter-zavarok",
+          "https://hvg.hu/vilag/20261206_a-cia-igazgatoja-elmondta-mi-teszi-putyint-egyedulallo-vezetove",
+          "https://hvg.hu/itthon/20261205_ruszin-szendi-romulusz-csadi-misszio-karmelita-szalay-bobrovniczky",
+          "https://hvg.hu/itthon/20261205_fidesz-ruszin-szendi-csadi-misszio",
+          "https://hvg.hu/360/20261205_vasarnapi-ebed-heti-betevo",
+          "https://pulzus.hvg.hu/egeszseg/20261206_hvg-ultrafeldogozott-elelmiszerek-egeszseg-tenyek-tevhitek",
+          "https://hvg.hu/itthon/20261206_becs-noi-borton-megszokott-elitelt-magyar-no-gyilkossagi-kiserlet",
+          "https://hvg.hu/itthon/20261205_torok-gabor-nem-kert-magyar-peter-fagyijabol",
+          "https://hvg.hu/itthon/20261206_elgazolt-egy-embert-egy-szemelyvonat-budapesten",
+          "https://hvg.hu/itthon/20261205_kormanyulesek-osszefoglaloi-2012-nyilvanos",
+          "https://hvg.hu/elet/20261205_no-ne-humorizaljon-viszont-ahhoz-meg-nem-vagy-eleg-szep-hogy-csak-ugy-legyel-vagtak-abel-anitahoz-az-rtl-ben",
+          "https://hvg.hu/360/20261205_hvg-moziturizmus-idegenforgalomnoveles-filmkultura-filmforgatas",
+          "https://hvg.hu/sport/20261205_magyar-noi-kezilabda-valogatott-europa-bajnoksag-szlovenia-dontetlen",
+          "https://hvg.hu/360/20261205_hvg-felragaszthato-napelem-panel",
+          "https://hvg.hu/elet/20261205_isszamenne-dolgozni-a-nyugdijas-haziorvos-nem-engedi-az-onkormanyzat",
+          "https://hvg.hu/vilag/20261205_ket-es-fel-ev-utan-norvegiaban-talaltak-ra-az-eltunt-finn-csaladra",
+          "https://hvg.hu/vilag/20261205_kivegeztek-a-fort-hood-i-tomeggyilkost",
+          "https://hvg.hu/sport/20261205_halalos-utest-kapott-a-lengyel-pusztakezes-harcos",
+          "https://hvg.hu/360/20261203_hvg-49-fulszoveg-nagy-ervin-es-atuljatszott-szerep",
+          "https://hvg.hu/360/20261203_202649-fejes-peter-legfobb-ugyesz-polterarol-aranykonvojrol-hitelessegrol-tenyeket-figyelek",
+          "https://hvg.hu/360/20261202_rogan-antal-kertesz-balazs-bizalmi-vagyonkezelo-svajc-vagyonado",
+          "https://hvg.hu/360/20261203_tota-w-arpad-nagy-ervin-itel-a-nep-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "62fdeb742917889c50acae8b4149e4e4ffc16c32e2ee66ca29d826b0e988eaf5",
+        "variants": {
+          "original": {
+            "body": "A MÁV egyik munkatársa a karácsonyi stressz, erős gyógyszerek, a szilveszteri ünnepségsorozat és konstans zavar miatt nem válaszolt Hadházy Ákos volt független országgyűlési képviselő egy évvel ezelőtt beadott közérdekű adatigénylésére. A mulasztás miatt Hadházy panaszt nyújtott be a Nemzeti Adatvédelmi és Információszabadság Hatóságnál, miután a Rákosrendezőn zajló patkányirtás dokumentumait kérte ki a környékbeli lakók panaszai nyomán. A MÁV közlése szerint ők kétszer végeztek rágcsálóirtást 2025-ben, és állítják, hogy elküldték a dokumentumokat, a patkányok pedig véleményük szerint a városból mentek be Rákosrendezőre. A MÁV-ot a cikk szerint továbbra is Hegyi Zsolt vezeti."
+          },
+          "tolkien": {
+            "title": "A vasút krónikái: A gyógyszerek árnyéka és a rákosrendezői rágcsálók sötét serege",
+            "body": "A MÁV munkavállalója a karácsony zord idejének terhe alatt, erős orvosságok bűvöletében és a szilveszteri vigadalmak forgatagában, konstans zavar közepette hallgatott, amikor Hadházy Ákos volt független képviselő egy évvel ezelőtt benyújtotta közérdekű adatigénylését. E hallgatás fellegei miatt Hadházy a Nemzeti Adatvédelmi és Információszabadság Hatósághoz fordult panasszal, hogy napfényre hozza a Rákosrendező földjén dúló patkányirtás rejtett iratait, amelyeket a lakók panaszai hívtak életre. A MÁV mindeközben úgy nyilatkozott, hogy 2025-ben kétszer is megvívták harcukat a rágcsálókkal, sőt állításuk szerint az iratokat is elküldték, miközben a patkányok serege nem tőlük, hanem magából a városból áramlott be a területre. A vasút birodalmát e napokban is az a Hegyi Zsolt kormányozza, aki a krónikák szerint éveken át dicsérte a vasút jövőjét."
+          },
+          "reito": {
+            "title": "A gyógyszerezett vasutas esete a rákosrendezői patkányhadsereggel és a hűvös adatokkal",
+            "body": "A MÁV bátor munkatársa a karácsonyi ünnepkör stressze, erős gyógyszerek, a szilveszteri mulatságok és a konstans zavar hármas szorításában egyszerűen elfelejtett válaszolni Hadházy Ákos volt független képviselő egy évvel ezelőtti közérdekű adatigénylésére. A válasz elmaradása tüstént arra indította Hadházyt, hogy panaszt nyújtson be a Nemzeti Adatvédelmi és Információszabadság Hatósághoz a Rákosrendezőn zajló patkányirtás titkolt dokumentumai ügyében, amiket a környékbeliek panaszai tettek aktuálissá. A MÁV ezzel szemben magabiztosan közölte: ők kétszer is írtották a rágcsálókat 2025-ben, az iratokat elküldték, a patkányok pedig egyébként sem tőlük, hanem a váci útvonalak helyett a városból mentek be a vasútállomásra. A MÁV élén mindeközben változatlanul az a Hegyi Zsolt áll, aki a forrás szerint korábban zengett ódákat a vasút állapotáról."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -1291,7 +1598,35 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/MOW9mc4JGyKnjgA0SpMFZKC8hRs74YgrbbT1_zh4WME/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDYvOThmYmJjZDc2OGFlNzYwOTYwMGVhODQxNDllYWNjYTYwYmQ5OGViNmZlMzYzZjhiODlhOTEzMWUzMDRlMTg4OQ.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/MOW9mc4JGyKnjgA0SpMFZKC8hRs74YgrbbT1_zh4WME/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDYvOThmYmJjZDc2OGFlNzYwOTYwMGVhODQxNDllYWNjYTYwYmQ5OGViNmZlMzYzZjhiODlhOTEzMWUzMDRlMTg4OQ.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "NHL: sorozatban hetedszer nyert a Colorado",
+        "url": "https://nemzetisport.hu/amerikai-sportok/2026/12/nhl-sorozatban-hetedszer-nyert-a-colorado",
+        "published": "Sun, 06 Dec 2026 08:26:55 +0000",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/MOW9mc4JGyKnjgA0SpMFZKC8hRs74YgrbbT1_zh4WME/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDYvOThmYmJjZDc2OGFlNzYwOTYwMGVhODQxNDllYWNjYTYwYmQ5OGViNmZlMzYzZjhiODlhOTEzMWUzMDRlMTg4OQ.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "671ffa94c23154699cc08fc524545e3e69184a8442eaf57dfca42e8c204d49c8",
+        "variants": {
+          "original": {
+            "body": "A Colorado Avalanche 4–3-ra nyert hosszabbításban a New York Rangers vendégeként az NHL alapszakaszában, ezzel sorozatban hetedszer győzött a jégkorongligában. Ezzel a sikerrel a Colorado a New Jersey Devilsszel holtversenyben birtokolja az NHL leghosszabb aktív veretlenségi sorozatát, és a Nyugati főcsoport 4. helyére lépett. A mérkőzés során a hazai New York Rangers kétszer is vezetett (2–1-re és 3–2-re), de a vendégek mindkétszer egyenlítettek, majd a túlórában kerekedtek felül a téli sportok eseményén."
+          },
+          "tolkien": {
+            "title": "A Hegyek Vére a Jég Mezején",
+            "body": "A Colorado Avalanche csapata a jégkorong jeges csatamezején sorozatban hetedszer aratott diadalmas győzelmet, mikor hosszabbítás után 4–3 arányban felülkerekedett a New York Rangers vendégeként. Ezzel a fegyverténnyel a Colorado csapata a New Jersey Devilsszel vállvetve őrzi az NHL leghosszabb aktív veretlenségi láncát, felkapaszkodva a Nyugati főcsoport büszke negyedik fokára. Bár a hazaiak falanxai kétszer is magukhoz ragadták a vezetést 2–1-re, majd 3–2-re, a jeges vihar nem tört meg a téli sportok viadalában. A messzi északi csarnokok jégén más óriások is harcba szálltak: a Carolina a Toronto Maple Leafs ellen győzött 4–3-ra hosszabbításban, míg a nyugati trónus őrzője, a Minnesota 2–1-re verte meg a Philadelphia együttesét."
+          },
+          "reito": {
+            "title": "Hosszabbítás a jégen: a Colorado hetedszer is betalált",
+            "body": "A Colorado Avalanche hokisai 4–3-ra győztek hosszabbításban a New York Rangers vendégeként az NHL-ben, így sorozatban hetedszer húzták be a győzelmet a jégen. Ezzel a bravúrral a Colorado csatlakozott a New Jersey DevillShez, és együtt ülik a leghosszabb aktív veretlenségi széria trónját, míg a tabellán a Nyugati főcsoport 4. helyére parkoltak le. A New York-iak persze mindent megpróbáltak, és kétszer is vezettek 2–1-re, majd 3–2-re, de a téli sportok ezen estéjén ez sem volt elég a végső sikerhez."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -1320,7 +1655,35 @@
       "categories": [
         "nba"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/YWntBOt7DEa57MlC4__GEo-1P-zkMNnnti3lS0Lwkk8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDYvN2FjMDJmNDE4ZjJhNzU2Yzk4YzAzMTlmODUxMGVkOGM5MmQwMzM2ZTU5NmM5Yjk3YzIxYjY2OWViNTU2MDQzYQ.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/YWntBOt7DEa57MlC4__GEo-1P-zkMNnnti3lS0Lwkk8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDYvN2FjMDJmNDE4ZjJhNzU2Yzk4YzAzMTlmODUxMGVkOGM5MmQwMzM2ZTU5NmM5Yjk3YzIxYjY2OWViNTU2MDQzYQ.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "NBA-kupa: 14 pontos vendégsikerek, a Boston és a Memphis is továbbjutott",
+        "url": "https://nemzetisport.hu/amerikai-sportok/2026/12/nba-kupa-14-pontos-vendegsikerek-a-boston-es-a-memphis-is-tovabbjutott",
+        "published": "Sun, 06 Dec 2026 07:58:07 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/YWntBOt7DEa57MlC4__GEo-1P-zkMNnnti3lS0Lwkk8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMDYvN2FjMDJmNDE4ZjJhNzU2Yzk4YzAzMTlmODUxMGVkOGM5MmQwMzM2ZTU5NmM5Yjk3YzIxYjY2OWViNTU2MDQzYQ.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "8e1d647649e67f3e266fb3995ee0d39abaee3797aaf52942cf53fae8fcd25158",
+        "variants": {
+          "original": {
+            "body": "Az NBA-kupa negyeddöntőjében a Boston Celtics 117–103-ra győzött a Detroit Pistons otthonában, míg a Memphis Grizzlies 102–88-ra nyert a Portland Trail Blazers vendégeként, így mindkét csapat 14 pontos vendégsikerrel jutott tovább az elődöntőbe. A Bostonban Jayson Tatum 27 ponttal, Payton Pritchard 23 ponttal, Jordan Walsh 17 ponttal és Paul George 16 ponttal járult hozzá a győzelemhez, míg a memphisi oldalon a kispadról beszálló Cam Spencer 24 pontot szerzett, a portlandi Ja Morant pedig 26, Deni Avdija pedig 23 pontot dobott. A Boston az elődöntőben az Atlantával találkozik, a Memphis pedig hazai pályán fogadhatja a San Antoniót. Az elődöntős mérkőzéseket magyar idő szerint december 9-én, hajnalban rendezik meg."
+          },
+          "tolkien": {
+            "title": "A kosarak csarnokának bajnokai: tűz és diadal az NBA-kupa mezsgyéjén",
+            "body": "A Boston Celtics csapata Jayson Tatum vezetésével hódította meg a parkettet, mikor a Detroit Pistons ellen ötvenkilenc-ötvenegyes sötét hátrányból feltámadva, végül száztizenhét-százhármas diadalra váltotta sorsát az NBA-kupa küzdelmében. E dicső fegyverkezésben Payton Pritchard, Jordan Walsh és Paul George ereje is egybefonódott, míg a Memphis Grizzlies csapata ugyancsak idegen földön aratott százkettő-nyolcvannyolc arányú győzelmet a Portland Trail Blazers ellen, a kispadról viharként betörő Cam Spencer vezérletével. E harcok gyümölcseként a Boston az Atlantás viadal felé veszi útját, a Memphis pedig saját falai között várja a San Antonio büszke seregét. A végzetes összecsapások napja magyar idő szerint december kilencedikének hajnalán virrad majd rájuk."
+          },
+          "reito": {
+            "title": "Tizennégy pontos pofonok a palánk alatt: így ment tovább a Boston és a Memphis",
+            "body": "Az NBA-kupa negyeddöntőjében a Boston Celtics 117–103-ra elkalapálta a Detroit Pistost, miután a félidőben még 59–51-re hátrányban lévő vendégek Jayson Tatum, Payton Pritchard, Jordan Walsh és Paul George révén teljesen átírták a meccs képét. Nem maradt le a komédiából a Memphis Grizzlies sem, amely a Portland Trail Blazers otthonában aratott 102–88-as győzelmet, köszönhetően részben a kispadról csodákat tévő, öt triplát szóró Cam Spencernek, mit sem törődve Ja Morant 26 és Deni Avdija 23 pontjával. Ezzel a bravúrral a Boston az Atlantával, a Memphis pedig otthon a San Antonióval csap össze a következő körben. A tétre menő küzdelem elődöntőit magyar idő szerint december 9-én, hajnalban bonyolítják le."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "NBAnews.hu",
@@ -1331,7 +1694,56 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "A Boston visszavágott a Detroitnak, és története során először NBA-kupa-elődöntős",
+        "url": "https://nbanews.hu/boston-celtics-detroit-pistons-nba-kupa-elodonto-tatum/",
+        "published": "Sun, 06 Dec 2026 08:09:25 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/detroit-pistons-boston-celtics-ctd4wo31a5t/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://nbanews.hu/basketball/player/jayson-tatum-n4wjlxqwra/",
+          "https://nbanews.hu/basketball/player/payton-pritchard-skcb2xiocq/",
+          "https://nbanews.hu/basketball/player/jordan-walsh-124ed81vl2x/",
+          "https://nbanews.hu/basketball/player/cade-cunningham-tmv598dmh7/",
+          "https://nbanews.hu/basketball/player/daniss-jenkins-123u30ltcrn/",
+          "https://nbanews.hu/basketball/player/ausar-thompson-13evfmfafbd/",
+          "https://x.com/JetBlue",
+          "https://t.co/6od41DTmAC",
+          "https://x.com/celtics/status/2129423119899336797",
+          "https://t.co/OfxGR43kuJ",
+          "https://x.com/celtics/status/2129404966326489367",
+          "https://nbanews.hu/wp-content/uploads/2026/12/Kepernyokep-2026-12-06-090726.png",
+          "https://nbanews.hu/detroit-pistons-boston-celtics-elo/",
+          "https://nbanews.hu/meccsek/",
+          "https://nbanews.hu/joel-embiid-vallomas-serulesek-philadelphia-76ers/",
+          "https://nbanews.hu/szerzo/fodor-mate/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9c827b62675eb226ab148724785843976d78d4d3c1dc2e30e94fe2599492e53f",
+        "variants": {
+          "original": {
+            "body": "A Boston Celtics 117–103-ra legyőzte a sérülésektől sújtott Detroit Pistont az NBA-kupa negyeddöntőjében, így története során először jutott be a sorozat elődöntőjébe. A második félidőben fordító vendégeknél Jayson Tatum 27 pontot szerzett, míg Payton Pritchard 23, Jordan Walsh 17, Paul George pedig 16 ponttal és 10 lepattanóval járult hozzá a sikerhez; a hazai oldalon Ausar Thompson tripla duplát (18 pont, 13 lepattanó, 10 gólpassz), Daniss Jenkins 22, Isaiah Joe pedig 21 pontot termelt. A győzéssel a Celtics bejutott a december 8-i, keddi elődöntőbe, ahol az Atlanta Hawks otthonában lép pályára, míg a kupagyőztes december 11-én az indianapolisi Hinkle Fieldhouse-ban küzd meg a trófeáért. A novemberi nehézségek után magára talált Boston a védekezésével és a kiegyensúlyozottabb támadójátékával biztosította be a továbbjutását, míg a Pistons számára a vereséggel véget ért a kupaszereplés."
+          },
+          "tolkien": {
+            "title": "A zöld-fehér sereg diadala az északi bástyák ostromán és az NBA-kupa kapujában",
+            "body": "A Boston Celtics csapata 117–103 arányban felülkerekedett a Detroit Pistons alakulatán az NBA-kupa negyeddöntőjének csatájában, ezzel történetük során először hágva fel a sorozat elődöntőjének szent hegyére. A harc mezőjén Jayson Tatum 27 ponttal vezérelte népét, míg hűséges bajtársai, Payton Pritchard 23, Jordan Walsh 17, Paul George pedig 16 ponttal és 10 pajzsként gyűjtött lepattanóval segítette a diadalútot. A pokoli küzdelemben a hazaiak oldaláról Ausar Thompson 18 ponttal, 13 lepattanóval és 10 gólpasszal tündöklő tripla duplát rótt a krónikákba, Daniss Jenkins 22, Isaiah Joe pedig 21 pontot hajított, ám a harc végén mégis a zöldek énekelhettek győzelmi éneket. A megtiport, sebesült detroiti sereg ellen aratott győzelem megnyitotta a kaput az Atlanta Hawks elleni december 8-i, keddi ütközet felé, amelynek győztesére december 11-én az indianapolisi Hinkle Fieldhouse arénájában a trófeáért folyó utolsó csata vár."
+          },
+          "reito": {
+            "title": "Tatumék meccsfordító manővere: a Boston először rontott be az NBA-kupa elődöntőjébe",
+            "body": "A Boston Celtics 117–103-as pofonnal intézte el a Detroit Pistont az NBA-kupa negyeddöntőjében, így a klub történetében először nézhet az elődöntős fények elé. A nagyszünetben még a hazaiak örültek a 59–51-es vezetésnek, ám a Boston a második félidőben sebességet váltott, és Jayson Tatum 27, Payton Pritchard 23, Jordan Walsh 17, valamint Paul George 16 pontos (plusz 10 lepattanós) termésével átgázolt a riválison. A detroiti oldalon a fogyatkozó rotáció és a sérülések ellenére Ausar Thompson egy 18 pontos, 13 lepattanós, 10 gólpasszos tripla duplával, Daniss Jenkins 22, míg Isaiah Joe 21 ponttal próbálta menteni a menthetőt, de a fordulás után a Pistons mezőnymutatója 40 százalék alá zuhant. A sikerrel a Celtics megváltotta a jegyét a december 8-i, keddi, Atlanta Hawks elleni idegenbeli elődöntőre, ahol a győztes majd december 11-én az indianapolisi Hinkle Fieldhouse-ban harcolhat a trófeáért."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -1342,7 +1754,48 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Sérülés miatti időhúzásért kapott 50 ezer dolláros büntetést, pedig tényleg megsérült",
+        "url": "https://fuzovelkifele.com/2026/12/serules-miatti-idohuzasert-kapott-50-ezer-dollaros-buntetest-pedig-tenyleg-megserult/?utm_source=rss&utm_medium=rss&utm_campaign=serules-miatti-idohuzasert-kapott-50-ezer-dollaros-buntetest-pedig-tenyleg-megserult",
+        "published": "Sun, 06 Dec 2026 08:03:14 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/hashtag/Saints",
+          "https://x.com/hashtag/Bengals",
+          "https://t.co/7vqW8w2831",
+          "https://x.com/MikeGarafolo/status/2129304808670773734",
+          "https://fuzovelkifele.com/tag/new-orleans-saints/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "11a56148d4dd5cce42eb30f8127269ac0347aa53749e870048250ab6251405e6",
+        "variants": {
+          "original": {
+            "body": "Az NFL 50 ezer dollárra büntette Tyler Shough-ot, a New Orleans Saints sérült irányítóját, mert a liga szerint sérülést színlelve, szándékosan húzta az időt a Cincinnati Bengals elleni mérkőzésen Spencer Rattler pályára lépése előtt. A gyakorlati következmény az, hogy a játékosnak fizetnie kell, miközben a valóságban ténylegesen megsérült a válla, idén már nem léphet pályára, és fellebbezést tervez. Az eset miatt Kellen Moore vezetőedző 100 ezer dollárt, Doug Nussmeier támadókoordinátor 50 ezer dollárt, a Saints csapata pedig 350 ezer dollárt kell fizessen, így a büntetések teljes összege eléri az 550 ezer dollárt. Az NFL-ben játszó irányítót és stábját érintő büntetés ellen a játékosok szakszervezete, azaz JC Tretter, az NFLPA ügyvezető igazgatója is felemelte a szavát, mert értelmetlennek tartja egy valóban sérült sportoló megbüntetését."
+          },
+          "tolkien": {
+            "title": "A megtört kar krónikája az NFL mezsgyéjén",
+            "body": "Az NFL birodalmában súlyos ítélet sújtotta Tyler Shough-ot, a New Orleans Saints irányítóját, akire ötvenezer aranyat, azaz dollárt mértek ki a Cincinnati Bengals elleni harcmezőn, mondván, hogy a földre rogyva színlelt bajt. Ám a sors keserű iróniája, hogy a baj nem álarc volt, hanem véres valóság: a harcos válla kettétört, így az évad további viadalaitól el kell búcsúznia, s fellebbezésre szánja el magát. E sötét napon nemcsak ő bűnhődik, hanem Kellen Moore vezér száz-, Doug Nussmeier hadnagy ötvenezer dollárral, míg maga a Saints nemzetség háromszázötvenezüsttel adózik, így a veszteség összesen ötszázötvenezerre rúg. A játékosok céhe, a JC Tretter vezette szövetség pedig felháborodással szemléli, amint a sebesült hősöket sújtják a hatalom lángpallosai."
+          },
+          "reito": {
+            "title": "Félmillió dolláros földre érkezés a gyepen",
+            "body": "Az NFL hivatalos szervei 50 ezer dolláros számlát nyújtottak be Tyler Shough-nak, a New Orleans Saints irányítójának, amiért a Cincinnati Bengals elleni meccsen a földre rogyott ahelyett, hogy saját lábán hagyta volna el a játékteret. A következmény az, hogy a pénztárcája vékonyodik, holott a válla ténylegesen feladta a szolgálatot, így idén már biztosan nem oszt több lapot a pályán, sőt, fellebbezni is akar. Nem ő az egyetlen áldozat a balhéban, hiszen Kellen Moore vezetőedző 100 ezer, Doug Nussmeier támadókoordinátor 50 ezer, maga a Saints franchise pedig 350 ezer dollárt fizet, így a büntetés összesen szép kerek 550 ezer dollárra hízott. Az NFLPA ügyvezető igazgatója, JC Tretter sem érti a logikát abban, hogy miért kell büntetni azt, akit egyébként is hordágyra vagy vizsgálatra kell vinni a sérülése miatt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -1353,7 +1806,43 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Doubs és Harvey visszatér, két linebacker kidőlt",
+        "url": "https://fuzovelkifele.com/2026/12/doubs-es-harvey-visszater-ket-linebacker-kidolt/?utm_source=rss&utm_medium=rss&utm_campaign=doubs-es-harvey-visszater-ket-linebacker-kidolt",
+        "published": "Sun, 06 Dec 2026 07:50:56 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "feca624fd33030d5392fe416e8ed2a869141c436f93f8fd0584784ef32595209",
+        "variants": {
+          "original": {
+            "body": "A mai meccsek előtt több változás történt a játékoskeretekben: a New England Patriots aktiválta az elkapó Romeo Doubsot a sérültlistáról a Buffalo Bills ellen, a Tampa Bay Buccaneers ugyanezt tette Jalen McMillan elkapóval a Los Angeles Chargers ellen, a Denver Broncos pedig RJ Harvey futót hozza vissza a Dolphins ellen. A keretmozgások révén ezek a játékosok ismét bevethetők, így növelhetik csapataik támadópotenciálját a soron következő mérkőzéseken. Ezzel paralel az Atlanta Falcons sérültlistára tette Divine Deablo linebackert, akinek a hiányában a védelem irányítását Kendall Daniels veszi át, míg a Detroit Lions Malcolm Rodriguez linebackert vesztette el bokasérülés miatt."
+          },
+          "tolkien": {
+            "title": "A holtak mezsgyéjéről visszatérők és a harcmezőn elhulló bajnokok krónikája",
+            "body": "A New England Patriots zászlaja alatt Romeo Doubs elkapó tér vissza a gyepre a Buffalo Bills elleni viadalra, miután október 18-a óta harcképtelen volt vállsérülése miatt. Ugyanígy a Tampa Bay Buccaneers hadtestében Jalen McMillan is felépült térd- és vádlisérüléséből, hogy a Los Angeles Chargers ellen harcoljon, míg a Denver Broncos táborában RJ Harvey futó éled újjá a Dolphins elleni ütközetre. E fegyverforgatók visszatérése új erőt önt a seregekbe, ám a sötétség is szedi áldozatait: az Atlanta Falcons mély vizébe hullott Divine Deablo linebacker, ki legalább négy viadalra kidőlt, míg a Detroit Lions bástyája, Malcolm Rodriguez is elbukott a bokáját sújtó seb miatt."
+          },
+          "reito": {
+            "title": "Cserepad a purgatóriumban: hol csillognak a visszatérők, és hol kong az üresség",
+            "body": "A New England Patriotsnál Romeo Doubs október 18. óta pihentetett válla végre gyógyírt nyert, így a Buffalo Bills ellen ismét az elkapásokért felel, miközben a Tampa Bay Buccaneersnél Jalen McMillan is előkerült a sérültlistáról a Los Angeles Chargers ellen, miután eddig csupán kétszer jutott szóhoz az idényben. A Denver Broncos sem maradt ki a szórásból, hiszen RJ Harvey futó a Dolphins ellen ismét rohamozhat a nyolcadik hét előtti sérülése után. Ezzel szemben az Atlanta Falconsnál Divine Deablo linebacker négy meccsre szóló pihenőre kényszerült, helyét a védelem élén Kendall Daniels veszi át, a Detroit Lions pedig Malcolm Rodriguez boka-sérülésével kénytelen szembenézni a tizenegy lejátszott meccs után."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1364,7 +1853,81 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/z/e/l/zelenszkij-public-domain-766681.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/z/e/l/zelenszkij-public-domain-766681.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kimondta Zelenszkij: teljesen hatástalan, amit Trump csinál - Így nem lesz béke",
+        "url": "https://www.portfolio.hu/global/20261206/kimondta-zelenszkij-teljesen-hatastalan-amit-trump-csinal-igy-nem-lesz-beke-881694",
+        "published": "Sun, 06 Dec 2026 09:25:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/z/e/l/zelenszkij-public-domain-766681.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/source",
+          "https://unn.ua/news/zelenskyi-zaklykav-trampa-zminyty-dialoh-iz-putinym-na-tysk",
+          "https://www.portfolio.hu/global/20261206/ossztuz-alatt-moszkva-iden-nem-lesz-vege-a-haborunak-hireink-az-orosz-ukran-haborurol-vasarnap-881676",
+          "https://www.portfolio.hu/global/20261206/sulyos-ugy-bukott-ki-lehet-hogy-amerika-veletlenul-lelotte-a-sajat-f-16-osat-881688",
+          "https://www.portfolio.hu/global/20261206/fegyverkezik-amerika-felfoghatatlan-osszeg-kerult-az-asztalra-ez-kell-a-haboruk-megnyeresehez-881686",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/Kreml",
+          "https://www.portfolio.hu/cimke/vlagyimir putyin",
+          "https://www.portfolio.hu/cimke/oroszország",
+          "https://www.portfolio.hu/cimke/ukrajna",
+          "https://www.portfolio.hu/cimke/volodimir zelenszkij",
+          "https://www.portfolio.hu/cimke/béketárgyalás",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/cimke/ukrán elnök",
+          "https://www.portfolio.hu/cimke/Egyesült Államok",
+          "https://www.portfolio.hu/global/20261206/ha-ezt-meglepik-orokre-a-feje-tetejere-fordulhat-amerika-dramai-terv-lapul-trump-ellenfeleinek-zsebeben-881088",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+          "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+          "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+          "https://www.portfolio.hu/befektetes/20261205/ijeszto-dolog-tortenik-a-bitcoin-piacan-megmozdultak-az-alvo-milliardok-881662",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261206/kimondta-zelenszkij-teljesen-hatastalan-amit-trump-csinal-igy-nem-lesz-beke-881694",
+          "https://www.portfolio.hu/gazdasag/20261206/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-881678",
+          "https://www.portfolio.hu/gazdasag/20261206/elszabadultak-az-indulatok-a-magyar-vonatokon-gyilkosnak-nevezik-a-dolgozokat-a-szakszervezet-segitseget-ker-881692",
+          "https://www.portfolio.hu/gazdasag/20261206/ai-ugynokok-gyorsitjak-a-penzugyi-forradalmat-tavol-keleti-kozpontok-irhatjak-at-a-globalis-szabalyokat-879754",
+          "https://www.portfolio.hu/global/20261206/evtizedek-ota-nem-latott-katasztrofat-hozott-az-el-nino-halalos-aldozatokat-is-szedett-a-szelsoseges-idojarasi-jelenseg-881684",
+          "https://www.portfolio.hu/ingatlan/20261206/evi-150-milliard-euro-hianyzik-emiatt-vonna-be-brusszel-magantoket-a-lakasepitesbe-881496",
+          "https://www.portfolio.hu/global/20261206/kimondta-a-hirszerzesi-vezeto-putyin-egyedulalloan-turelmes-vezeto-egyhamar-biztosan-nem-lesz-vege-a-haborunak-881682",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "354529c4172d2710acd5cda1ef33c24faf577a8fe69c732406e6b0f20f5e1380",
+        "variants": {
+          "original": {
+            "body": "Volodimir Zelenszkij ukrán államfő a Newsmax hírtelevíziónak adott interjújában jelentette ki az ukrán UNN hírügynökség beszámolója szerint, hogy teljesen hatástalan Donald Trump amerikai elnök finomabb és megengedőbb hangneme és tárgyalási stratégiája a Kremllel szemben. Kijev álláspontja szerint Washingtonnak stratégiát kell váltania, és az Egyesült Államok vezetőjének határozottabban kell fellépnie az orosz elnökkel szemben. Zelenszkij azt javasolta Trumpnak, hogy kényszerítse tárgyalóasztalhoz Putyint, ellenkező esetben Moszkva továbbra is nagyszabású csapásokkal fogja sújtani Ukrajnát. Az ukrán elnök hangsúlyozta, hogy a világ legerősebb hadseregével és gazdaságával rendelkező Egyesült Államok vezetőjének kell ezt meglépnie, mivel a jelenlegi tárgyalások nem hoznak áttörést."
+          },
+          "tolkien": {
+            "title": "A keleti trónus árnyéka és az alkuk törékeny kardja",
+            "body": "A hír távoli csarnokaiból, a Newsmax krónikájából és az UNN írnokainak jelentéséből eljutott hozzánk a szó: Volodimir Zelenszkij ukrán fejedelem kijelentette, hogy a hatalmas Egyesült Államok uralkodójának, Trumpnak a Kreml uralkodójával szembeni szelíd beszéde teljesen hatástalan az országa sorsát felemésztő háborúban. A vaspáncélos birodalom és a végtelen kincsek ura előtt álló feladat az, hogy kemény kézzel kényszerítse tárgyalóasztalhoz a sötétség vezérét, különben Moszkva harci gépezete továbbra is pusztító csapásokkal sújtja Ukrajna földjét. Az északi és keleti hatalmak vetélkedésében a küldöttek szava elbukott, így a világ legfőbb hatalmának új stratégiát kell választania, mert a béke reménye eddig nem hozott áttörést a fegyverek zajában."
+          },
+          "reito": {
+            "title": "A washingtoni udvariasság büntetése és a moszkvai válasz",
+            "body": "Zelenszkij úr a Newsmax kamerái előtt, az UNN lencséjén keresztül üzeni Washingtonba, hogy Donald Trump eddigi kedveskedő diplomáciája a Kreml urával nagyjából annyit ér, mint halottnak a csók. A Kijevből érkező számla szerint az Egyesült Államoknak, mint a bolygó legerősebb gazdasági és katonai cégének, ideje lenne végre határozottabban asztalra csapnia, és megzaboláznia Putyint. Ha Trump nem kényszeríti hamarosan tárgyalóasztalhoz a keleti szomszédot, akkor Moszkva továbbra is saját szájíze szerint osztja majd a nagyszabású csapásokat Ukrajna hátországában. A tárgyalások eddigi menete ugyanis csődtömegnek bizonyult, így Zelenszkij szerint sürgősen új, keményebb műveleti tervre lesz szükség a békéhez."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -1384,7 +1947,94 @@
       "categories": [
         "technology"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1693428074-automatizalas-digitalis-innovacio-intelligencia-jovo-laptop-mesterseg-777202.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1693428074-automatizalas-digitalis-innovacio-intelligencia-jovo-laptop-mesterseg-777202.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "AI-ügynökök gyorsítják a pénzügyi forradalmat – Távol-keleti központok írhatják át a globális szabályokat",
+        "url": "https://www.portfolio.hu/gazdasag/20261206/ai-ugynokok-gyorsitjak-a-penzugyi-forradalmat-tavol-keleti-kozpontok-irhatjak-at-a-globalis-szabalyokat-879754",
+        "published": "Sun, 06 Dec 2026 09:00:00 +0100",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1693428074-automatizalas-digitalis-innovacio-intelligencia-jovo-laptop-mesterseg-777202.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/horvath-marcell",
+          "https://www.portfolio.hu/gazdasag/osszefoglalo/ai-ugynokok-gyorsitjak-a-penzugyi-forradalmat-tavol-keleti-kozpontok-irhatjak-at-a-globalis-szabalyokat-879754",
+          "https://www.portfolio.hu/on-the-other-hand",
+          "https://www.mas.gov.sg/news/media-releases/2026/singapore-fintech-festival-2026-explores-rewiring-of-global-finance",
+          "https://www.portfolio.hu/gazdasag/20260630/nagy-atrendezodes-zajlik-a-nemzetkozi-penzvilagban-hongkong-es-szingapur-a-ket-fo-nyertes-845476",
+          "https://www.portfolio.hu/gazdasag/20260815/beelozte-tokiot-az-uj-azsiai-penzugyi-kozpont-853696",
+          "https://www.imf.org/en/publications/fandd/issues/2026/09/point-of-view-what-asia-brings-to-the-table-tan-su-shan",
+          "https://www.portfolio.hu/gazdasag/20261206/indul-az-alkotmanyozas-all-a-bal-a-honvedseg-misszioja-korul-percrol-percre-a-tisza-kormany-lepeseirol-vasarnap-881678",
+          "https://www.portfolio.hu/gazdasag/20261206/elszabadultak-az-indulatok-a-magyar-vonatokon-gyilkosnak-nevezik-a-dolgozokat-a-szakszervezet-segitseget-ker-881692",
+          "https://www.portfolio.hu/gazdasag/20261205/nagy-fordulat-johet-europaban-megis-megmenekulhetnek-a-benzines-es-dizelautok-881670",
+          "https://wp-contentful-test-static-content.worldpay.com/gpr/GPR2026-Digital-Medium-1.pdf",
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261125~26d1ade228.hu.html",
+          "https://aof.org.hk/docs/default-source/hkimr/applied-research-report/agairep.pdf",
+          "https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html",
+          "https://www.mastercard.com/hu/hu/news-and-trends/press/2026/june/worldline-ing-mastercard-agentic-payment.html",
+          "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260921~e754847a7b.sl.html",
+          "https://www.tencent.com/tencent-showcases-global-payment-connectivity-and-ai-powered-finance-at-hong-kong-fintech-week-2026/",
+          "https://www.dbs.com/newsroom/DBS_PayLah_connects_users_to_over_100_million_Alipay_and_Weixin_Pay_merchants_across_China",
+          "https://www.imf.org/en/publications/wp/issues/2026/07/17/the-changing-landscape-of-financial-integration-in-asia-pacific-577863",
+          "https://www.portfolio.hu/cimke/fintech",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/szingapúr",
+          "https://www.portfolio.hu/cimke/azonnali fizetési rendszer",
+          "https://www.portfolio.hu/cimke/fizetési rendszer",
+          "https://www.portfolio.hu/cimke/tokenizáció",
+          "https://www.portfolio.hu/cimke/digitális fizetés",
+          "https://www.portfolio.hu/cimke/on the other hand",
+          "https://www.portfolio.hu/cimke/AI-ügynök",
+          "https://www.portfolio.hu/global/20261206/ha-ezt-meglepik-orokre-a-feje-tetejere-fordulhat-amerika-dramai-terv-lapul-trump-ellenfeleinek-zsebeben-881088",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261205/rendkivuli-figyelmeztetest-adott-ki-az-fbi-vilagszerte-zajlanak-a-tamadasok-881674",
+          "https://www.portfolio.hu/global/20261205/65-nem-tortent-ilyen-az-egyesult-allamokban-kivegzoosztag-vegzett-a-tomeggyilkossal-881672",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/befektetes/20261205/kinos-fordulat-cafolta-trump-allitasat-a-vilag-legfontosabb-chipgyartoja-881668",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/befektetes/20261205/rendkivuli-lepesre-szanta-el-magat-a-vilag-legnagyobb-kriptotozsdeje-881666",
+          "https://www.portfolio.hu/befektetes/20261205/ujabb-csapas-johet-az-nvidianak-881664",
+          "https://www.portfolio.hu/befektetes/20261205/ijeszto-dolog-tortenik-a-bitcoin-piacan-megmozdultak-az-alvo-milliardok-881662",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261206/ossztuz-alatt-moszkva-iden-nem-lesz-vege-a-haborunak-hireink-az-orosz-ukran-haborurol-vasarnap-881676",
+          "https://www.portfolio.hu/global/20261206/kimondta-zelenszkij-teljesen-hatastalan-amit-trump-csinal-igy-nem-lesz-beke-881694",
+          "https://www.portfolio.hu/gazdasag/20261206/ai-ugynokok-gyorsitjak-a-penzugyi-forradalmat-tavol-keleti-kozpontok-irhatjak-at-a-globalis-szabalyokat-879754",
+          "https://www.portfolio.hu/global/20261206/sulyos-ugy-bukott-ki-lehet-hogy-amerika-veletlenul-lelotte-a-sajat-f-16-osat-881688",
+          "https://www.portfolio.hu/global/20261206/fegyverkezik-amerika-felfoghatatlan-osszeg-kerult-az-asztalra-ez-kell-a-haboruk-megnyeresehez-881686",
+          "https://www.portfolio.hu/global/20261206/evtizedek-ota-nem-latott-katasztrofat-hozott-az-el-nino-halalos-aldozatokat-is-szedett-a-szelsoseges-idojarasi-jelenseg-881684",
+          "https://www.portfolio.hu/ingatlan/20261206/evi-150-milliard-euro-hianyzik-emiatt-vonna-be-brusszel-magantoket-a-lakasepitesbe-881496",
+          "https://www.portfolio.hu/global/20261206/kimondta-a-hirszerzesi-vezeto-putyin-egyedulalloan-turelmes-vezeto-egyhamar-biztosan-nem-lesz-vege-a-haborunak-881682",
+          "https://www.portfolio.hu/befektetes/20261202/belenyulna-magyar-peter-a-lakossagi-megtakaritasokba-jon-az-orszagepito-alap-880658",
+          "https://www.portfolio.hu/gazdasag/20261201/sajtoertesules-kiderult-hol-bujkal-matolcsy-adam-ha-ez-igaz-hatalmas-kockazatot-vallalt-880552",
+          "https://www.portfolio.hu/global/20261202/megvolt-a-bemutatkozas-egyertelmu-uzenetet-kapott-ukrajna-europa-legujabb-vezetojetol-880818",
+          "https://www.portfolio.hu/unios-forrasok/20261203/egyetlen-huzassal-inthet-bucsut-a-magyar-kormany-a-milliardos-unios-buntetesnek-881018",
+          "https://www.portfolio.hu/gazdasag/20261201/osszeomolhat-a-kulcsfontossagu-oceani-aramlas-szetfagyhat-europa-880352",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261204/evek-ota-varunk-erre-a-penztaraknal-bucsuzik-az-orszag-a-papirnyugtatol-881460",
+          "https://www.portfolio.hu/podcast/20261204/kivarnak-a-magyar-cegek-vagy-van-mar-jele-az-elenkulesnek-a-vallalati-hitelpiacon-880800",
+          "https://www.portfolio.hu/podcast/20261203/egyenlobb-felteteleket-surget-az-erste-vezer-van-aki-fizet-bankadot-van-aki-nem-881094",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3030",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fe33474b61bf1647a8b6e80967e96f1199f0a087c3ded9695b530ad411ba48c3",
+        "variants": {
+          "original": {
+            "body": "A Singapore FinTech Festivalon a pénzügyi rendszert érintő technológiai fejlesztések és AI-ügynökök elterjedése kaptak hangsúlyt a Technológia és a Fejlesztések rovatok témái szerint. A rendezvényen bejelentett Agentic Money Sandbox keretében azt tesztelik majd, hogyan végezhetnek az AI-ügynökök fizetési és vállalati likviditáskezelési műveleteket meghatározott felhatalmazások és limitek mellett. A globális pénzügyi intézményekben gyorsan terjedő technológia hatására a banki belső működés és az ügyfelek tevékenységének támogatása is átalakul. A folyamat gyakorlati következménye, hogy az önállóan dolgozó AI-ügynökök átveszik az összetett munkafolyamatok végrehajtását, miközben a tranzakciók indításának és végrehajtásának szabványaiért ádáz verseny indult."
+          },
+          "tolkien": {
+            "title": "A digitális birodalmak hajnala és a száműzött fizetőeszközök krónikája",
+            "body": "A Szingapúr szent ligetében egybekelt pénzügyi tanács a Technológia és a Fejlesztések rovatok jegyében hirdette meg a világot megújító terveit. Az Agentic Money Sandbox titkos szentélyében megkezdték annak próbáját, hogy az okos gépezetek miként vigyék végbe a gazdagság áramlását szigorú korlátok fogságában. A gépi akarat küldöttei messze földen veszik át a nehéz terheket, átformálva a birodalmak kincstárainak ősi rendjét. E változás árnyékában új törvények születnek, amelyek eldöntik, ki uralkodik majd a jövő fizetési ösvényei felett."
+          },
+          "reito": {
+            "title": "Az AI-ügynökök behúzzák a kéziféket, miközben a pénz ugrásra kész",
+            "body": "A Szingapúrban összegyűlt pénzügyi különítmény a Technológia és a Fejlesztések rovatok nagy örömére rábólintott a jövő legújabb szédületes trükkjeire. Az Agentic Money Sandbox pporondján mostantól a mesterséges intelligenciák kapnak szabad kezet a likviditás kezelésére, természetesen szigorú pórázon és kikötött limitekkel. Nem kell attól tartani, hogy a robotok maguktól kifosztják a kasszát, mert a jóváhagyás továbbra is emberi kézben marad. A poén az egészben az, hogy míg Keleten a saját hálózataikat építik ki alapértelmezettként, addig a nyugati bankok is sorra kapcsolják be a generatív masinákat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
