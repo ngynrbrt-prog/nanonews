@@ -1742,7 +1742,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Pintada_a_Pedro_S%C3%A1nchez.jpg/960px-Pintada_a_Pedro_S%C3%A1nchez.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Pintada_a_Pedro_S%C3%A1nchez.jpg",
+        "author": "Francesc Fort",
+        "credit": "Own work",
+        "title": "Pintada a Pedro Sánchez.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "934715e6ec877bc8"
+      }
     },
     {
       "source": "Portfolio.hu",
