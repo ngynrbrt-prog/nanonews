@@ -783,7 +783,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sarkany.zalan.belgrade.2024.2.jpg/960px-Sarkany.zalan.belgrade.2024.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Sarkany.zalan.belgrade.2024.2.jpg",
+        "author": "Tánczos Anikó",
+        "credit": "Own work",
+        "title": "Sarkany.zalan.belgrade.2024.2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "c3584c3d9d742b92"
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -3534,7 +3545,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/10/2f7by8c_GC0bMgrtvp6FdO3K0AcpPZyuH6srh92egeU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8zMC81M2U5ZTNkMWE0NzA0MmY2MTAyOTljZWY0ZDMyZTJiMDA0YTc1ZGNmZjlhNzJmMmJmZTJkNGVkNzdjNjI0ZjQx.jpg"
+      "image": "https://cdn.origo.hu/2026/10/2f7by8c_GC0bMgrtvp6FdO3K0AcpPZyuH6srh92egeU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8zMC81M2U5ZTNkMWE0NzA0MmY2MTAyOTljZWY0ZDMyZTJiMDA0YTc1ZGNmZjlhNzJmMmJmZTJkNGVkNzdjNjI0ZjQx.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Orosz olaj: Orbán Viktorék a szankciók alóli mentességet, a Tisza-kormány viszont komoly pofont kapott Trumpéktól",
+        "url": "https://www.origo.hu/belpol/2026/12/tisza-kormany-orosz-olaj-haladek-mol-orban-trump",
+        "published": "Sun, 06 Dec 2026 11:08:23 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/10/2f7by8c_GC0bMgrtvp6FdO3K0AcpPZyuH6srh92egeU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8zMC81M2U5ZTNkMWE0NzA0MmY2MTAyOTljZWY0ZDMyZTJiMDA0YTc1ZGNmZjlhNzJmMmJmZTJkNGVkNzdjNjI0ZjQx.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/kormany-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b5a9b2af9d88a754ec4bde48ea4423c841144c12a3de00fddfddb7f47c661a19",
+        "variants": {
+          "original": {
+            "body": "November 17-én az Orbán Anita vezette Külügyminisztérium bejelentése szerint Amerika meghosszabbította Magyarország számára az orosz olaj vásárlásának szankciók alóli mentességét, ám a korábbi egyéves határidő helyett a Tisza-kormány mindössze négy hónapot kapott. Az Egyesült Államok 2025 októberében vezetett be szankciókat a Lukoil és a Rosznyefty ellen, ami közvetlenül fenyegette a Barátság vezetéken érkező magyar kőolajbeszerzés pénzügyi lebonyolítását. A márciusi új határidő komoly energiadiplomáciai vereséget jelent, mivel a Mol álláspontja szerint legfeljebb 2027 végére tudna felkészülni az orosz olajimport kivezetésére. A szűk, négy hónapos amerikai döntés hátterében a háttérforrások szerint az áll, hogy Washington bizalmatlan az új magyar vezetéssel szemben, és próbára akarja tenni a Tisza-kormányt."
+          },
+          "tolkien": {
+            "title": "A négy hónapra zsugorodott kegyelem krónikája",
+            "body": "November tizenhetedikén az Orbán Anita vezette Külügyminisztérium hírnökei adták hírül, hogy a távoli amerikai birodalom ura meghosszabbította Magyarország számára az orosz olaj vásárlásának szankciók alóli mentességét, ám a Tisza-kormány a várt egy év helyett csupán négy holdszakasznyi, szűkös haladékot kapott. Ez a parányi határidő mély sebeket üt a Barátság vezetéken érkező fekete kincs útján, miközben a Mol csak kétezer-hét utolsó napjaira ígérhetné meg az idegen forrásoktól való teljes függetlenséget. A washingtoni trónról érkező rövid időzítés nehéz láncként nehezedik az ország energiájára, mint tüzes próbák sorozata, mellyel a hatalom birtokosai mérik meg az új magyar vezetés erejét. Az óriások birodalmában kötött szigorú egyezmények így vetnek sötét árnyékot a belföldi tájakra, ahol a márciusi határidő kegyetlen fékeként keseríti meg a jövőt."
+          },
+          "reito": {
+            "title": "Olajcsapok és stopperórák: Washington négy hónapot mért a Tisza-kormányra",
+            "body": "November 17-én az Orbán Anita vezette Külügyminisztérium büszkén kürtölte világgá, hogy Amerika meghosszabbította Magyarország orosz olajvásárlási szankciómentességét, mire a Tisza-kormány azonnal kapott egy határozott pofont a várt egyéves bónusz helyett egy rohamléptekkel letelt, alig négy hónapos határidő képében. A Mol szakemberei eddig 2027 végéig tervezték az orosz kőolaj kivezetését a Barátság vezetéken, de az amerikai számláló már idén márciusban lejár, fittyet hányva a kőolajellátás logikájára. A Fehér Ház ezzel a szűkös időkerettel nemes egyszerűséggel leteszteli az új magyar vezetést, ami kicsit más megvilágításba helyezi a washingtoni tárgyalásokat, mint amikor a külügyminiszter még minden várakozást felülmúló sikerről mesélt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
