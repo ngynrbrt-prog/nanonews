@@ -1292,7 +1292,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/G%C3%A9rard_Depardieu_10_December_2010.jpeg/960px-G%C3%A9rard_Depardieu_10_December_2010.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:G%C3%A9rard_Depardieu_10_December_2010.jpeg",
+        "author": "premier.gov.ru",
+        "credit": "http://premier.gov.ru/events/news/13364/photolents.html",
+        "title": "Gérard Depardieu 10 December 2010.jpeg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "version": 5,
+        "queryKey": "7330d546403f01ff"
+      }
     },
     {
       "source": "HVG",
@@ -4185,7 +4196,46 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Bill Belichick visszatérhet az NFL-be?",
+        "url": "https://fuzovelkifele.com/2026/12/bill-belichick-visszaterhet-az-nfl-be/?utm_source=rss&utm_medium=rss&utm_campaign=bill-belichick-visszaterhet-az-nfl-be",
+        "published": "Sun, 06 Dec 2026 01:02:25 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://t.co/zdbDyEwFuk",
+          "https://t.co/KcoFhmHLS4",
+          "https://x.com/TomPelissero/status/2129216400581415143",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "afb91e25116534e7618c1cd9bf10fba5b37e52a7be049402ef55f8c53979e29e",
+        "variants": {
+          "original": {
+            "body": "Több NFL-csapat is felvette a kapcsolatot a North Carolina egyetemet jelenleg irányító Bill Belichick edzővel egy esetleges 2027-es profi visszatérés kapcsán, ami Tom Pelissero bennfentes szerint nagyon is valós forgatókönyv. A jelenleg 74 éves, ötéves, 50 millió dolláros szerződésének második évét töltő szakember megállapodását mindössze egymillió dolláros kivásárlási díjért lehetne felbontani, hogy újra az NFL-ben vállaljon munkát. A Patriots korábbi, hat Super Bowlt nyerő vezetőedzője 302 alapszakaszbeli győzelemmel áll az örökranglistán, így a visszatéréssel még megpróbálhatná megelőzni a 318 győzelemmel álló George Halast és a 328 győzelemmel éllovas Don Shulát. Az utolsó New England-i, 2023-as 4–13-as év, a 2024-es elutasított Atlanta Falcons-interjú és a North Carolina első, 4–8-as idénye azonban figyelmeztető jeleket is mutat az edzőpiaci hívószóként szolgáló legenda kapcsán."
+          },
+          "tolkien": {
+            "title": "A Mester visszatérésének árnyéka a profi ligák birodalmában",
+            "body": "Több NFL-csapat is megkereste a North Carolina egyetem trónját ülő, hetvennégy esztendős Bill Belichicket egy 2027-es, a hivatásos futball mezőseire való visszatérés sorsfordító lehetősége miatt. Tom Pelissero krónikás jelentése szerint ez a terv nagyon is valóságos ösvényen halad, amelyet csupán egy egymillió dolláros vételár zárolhat, elválasztva őt jelenlegi ötéves, ötvenmillió dolláros fogadalmától. A hat Super Bowl dicsőségét arató, a New England seregeit egykor vezérlő Mester háromezerkettő alapszakaszbeli győzelem magaslatáról tekint le, s még elérheti Don Shula és George Halas csúcsait, ha újra fegyvert ragad. Ám a harcmezők utolsó éveinek sötét vereségei, a Patriots négynél-tizenháromra végződött bukása és az egyetemi csapat négy-nyolcas mérlege mind intő jelek a legendás hadvezér újraéledő hadjárata előtt."
+          },
+          "reito": {
+            "title": "És akkor Belichick egyetlen milliót dobva talán mégis visszatér az NFL körhintájára",
+            "body": "Több NFL-csapat is becserkészte a North Carolina egyetem kispadját koptató Bill Belichicket egy lehetséges 2027-es profi visszatérés ügyében, Tom Pelissero szerint igencsak valós eséllyel. A hetvennégy éves mester jelenlegi ötéves, ötvenmillió dolláros szerződését csupán egy aprócska, egymillió dolláros kivásárlási díj választja el attól, hogy ismét az NFL porondján osztogassa az észt. A New England egykori hatodik Super Bowlig menetelő fenegyereke 302 alapszakaszbeli győzelemmel harmadik az örökranglistán, így még az sem kizárt, hogy Don Shula és George Halas nyomába ered, ha egy csapat leigazolja. Persze a legutóbbi 4–13-as Patriots-év, a 2024-es falconsi kosár és a North Carolina 4–8-as nyitánya finoman szólva is hagy némi kérdőjelet a 328 győzelem felé vezető rögös úton."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4196,7 +4246,47 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Justin Herbert visszatérhet!",
+        "url": "https://fuzovelkifele.com/2026/12/justin-herbert-visszaterhet/?utm_source=rss&utm_medium=rss&utm_campaign=justin-herbert-visszaterhet",
+        "published": "Sun, 06 Dec 2026 01:00:25 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://t.co/zdbDyEwFuk",
+          "https://t.co/PDtDmZCfoY",
+          "https://x.com/TomPelissero/status/2129268389449290007",
+          "https://fuzovelkifele.com/tag/los-angeles-chargers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f618d97080f3d8bd7c5eec753ff4b436cd593e7f6c671618fe38c19e2ff0c4e8",
+        "variants": {
+          "original": {
+            "body": "Justin Herbert, a Los Angeles Chargers irányítója sikeresen teljesítette az NFL agyrázkódási protokolljának lépéseit, így pályára léphet a csapata vasárnapi, Tampa Bay Buccaneers elleni mérkőzésén. Ez a visszatérés azt jelenti, hogy Herbert kihagyta a múlt heti, New England Patriots elleni vereséget, miután a 11. heti, New York Jets elleni meccs után agyrázkódás tüneteit jelentette, szerdán korlátozottan, csütörtökön és pénteken pedig már teljes értékű edzésmunkát végzett. A pénteki sérülésjelentésben még kérdőjeles státuszú irányító a 2026-os idényben eddig 10 kezdőmérkőzésből egyet nyert meg, 1851 passzolt yardot, nyolc touchdownt és 11 interceptiont jegyzett, passzai 62,4 százalékában volt pontos, valamint 39 sack érte, ami a második legtöbb a ligában."
+          },
+          "tolkien": {
+            "title": "A Fémbe Vert Sors Vérző Pajzsa",
+            "body": "Justin Herbert, a Los Angeles Chargers harcosa a viharok testén átverekedve magát sikeresen teljesítette az NFL agyrázkódási protokolljának próbáit, így fegyvert ragadhat és pályára léphet a csapata vasárnapi, Tampa Bay Buccaneers elleni ütközetében. Ez a fénylő visszatérés arra indítja őt, hogy maga mögött hagyja a New England Patriots ellen elszenvedett múlt heti gyászos vereséget, amelyre a New York Jets elleni 11. heti csata után fellépő sötét tünetek miatt kényszerült, miközben szerdán még bizonytalan léptekkel, csütörtökön és pénteken viszont már teljes erővel rótta a küzdőteret. Ezen a nehéz ösvényen a 2026-os idény viharaiban eddig 10 csatából mindössze egyet nyert meg, 1851 passzolt yardot, nyolc touchdownt, 11 interceptiont és 62,4 százalékos pontosságot hagyva maga mögött, miközben 39 acélcsapás – a liga második legtöbb sackje – sújtotta őt a romboló támadófal árnyékában."
+          },
+          "reito": {
+            "title": "A Szekerce Alól Feltámadt Irányító Kálváriája",
+            "body": "Justin Herbert, a Los Angeles Chargers sokat próbált irányítója átverekedte magát az NFL agyrázkódási protokolljának akadályain, és hivatalosan is bevethetővé vált a vasárnapi, Tampa Bay Buccaneers elleni összecsapásra. Ezzel a bravúrral maga mögött hagyja a New England Patriots elleni múlt heti kényszerpihenőt, amelyet a New York Jets elleni 11. heti meccs óta cipelő tünetek miatt szerdai korlátozott, majd csütörtöki és pénteki teljes edzésmunkával tornázott le magáról. A 2026-os szezon eddigi mérlege egy győzelem tíz kezdésből, 1851 passzolt yard, nyolc touchdown, 11 interception, 62,4 százalékos pontosság, valamint 39 darab gyönyörűen begyűjtött sack, ami a második legmagasabb szám az egész ligában."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -4207,7 +4297,47 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Deshaun Watson jó eséllyel a teljes 2027-es szezont kihagyja",
+        "url": "https://fuzovelkifele.com/2026/12/deshaun-watson-jo-esellyel-a-teljes-2027-es-szezont-kihagyja/?utm_source=rss&utm_medium=rss&utm_campaign=deshaun-watson-jo-esellyel-a-teljes-2027-es-szezont-kihagyja",
+        "published": "Sun, 06 Dec 2026 00:59:23 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://t.co/zdbDyExdjS",
+          "https://t.co/RxFLSI5WIM",
+          "https://x.com/TomPelissero/status/2129217860790886805",
+          "https://fuzovelkifele.com/tag/cleveland-browns/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4ad52ad1f37ca85e7ec3e80bc7969b1fd9e366c1b3f0a2013926ec8d5b2cd0fb",
+        "variants": {
+          "original": {
+            "body": "A Cleveland Browns irányítója, Deshaun Watson bal térdében elszakadt az elülső keresztszalag, és a sípcsontja is eltörött, ami miatt Tom Pelissero értesülései szerint jó eséllyel a teljes 2027-es szezont kihagyja, és a visszatérése legkorábban 2028-ban jöhet szóba. A 31 éves játékos hétfőn már átesett egy műtéten a törés és az oldalszalagok sérülése miatt, a következő hónapokban pedig egy újabb operáció vár rá a rehabilitáció során. A 2022 márciusában 5 évre és 230 millió dolláros, teljes egészében garantált szerződéssel érkezett irányító eddig 29 mérkőzésen volt kezdő a Brownsban, ahol a sérülése miatt a holtszezonban szinte biztosan elküldik, az idény hátralévő részében pedig Shedeur Sanders kap lehetőséget a rájátszásért folyó küzdelemben."
+          },
+          "tolkien": {
+            "title": "A clevelandi vár urának súlyos bukása",
+            "body": "Deshaun Watson, a Cleveland Browns irányítója oly mély sebeket szerzett a csatamezőn, hogy bal térdének elülső keresztszalagja elszakadt, és a sípcsontja is eltörött, így Tom Pelissero krónikája szerint a teljes 2027-es szezont a kispadról kényszerül nézni, míg visszatérhetése leghamarabb 2028-ban köszönthet be. A hős a hétfői napon már átesett az első sebészi beavatkozáson a törés és az oldalszalagok gyógyítására, ám a következő hónapokban újabb fájdalmas vágások várnak rá, hogy a sötét rehabilitációt végigjárja. A 2022-ben 230 millió aranytallérra valló, ötéves szerződéssel érkezett harcos csupán 29 viadalon vezette csatába a clevelandiakat, s mivel teste cserbenhagyta, a holtszezon viharai biztos kézzel söprik ki a csapatból. Míg a bajnok alászáll a homályba, a megfogyatkozott sereg élén Shedeur Sanders lép elő a hatrészes próbatételre a dicső playoff ösvényén."
+          },
+          "reito": {
+            "title": "Kétszázharmincmillió dolláros futballista a műtőasztalon: Watson kihagyja a jövő évet",
+            "body": "Deshaun Watson, a Cleveland Browns irányítója úgy lezúzta a bal térdét, hogy az elülső keresztszalagja bánta, a sípcsontja pedig eltörött, így Tom Pelissero jelentése alapján jó eséllyel a teljes 2027-es szezont a lelátón tölti, és legkorábban 2028-ban láthatjuk újra a pályán. A 31 éves klasszis hétfőn már befeküdt az első operációra a törés és az oldalszalagok miatt, de a java még hátravan, hiszen a következő hónapokban újabb kés alá kell feküdnie a teljes felépüléshez. A 2022-ben 5 évre 230 millió garantált dolláréthez jutott játékos 29 meccses clevelandi mérleggel és a sérülésével most már hivatalosan is a holtszezonbeli kirúgás felé menetel. Miközben a klub új QB után néz, a soron következő hat meccsen Shedeur Sanders próbálja megváltani a Brownst a rájátszásért zajló csatában."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
