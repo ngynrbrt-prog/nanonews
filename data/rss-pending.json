@@ -1137,7 +1137,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/New_York_Comic_Con_2022_-_Doctor_Doom_cosplay.jpg/960px-New_York_Comic_Con_2022_-_Doctor_Doom_cosplay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:New_York_Comic_Con_2022_-_Doctor_Doom_cosplay.jpg",
+        "author": "LostplanetKD73",
+        "credit": "Own work",
+        "title": "New York Comic Con 2022 - Doctor Doom cosplay.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "3e1777a669832775"
+      }
     },
     {
       "source": "Origo.hu",
@@ -4084,7 +4095,35 @@
       "categories": [
         "f1"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/LlkRXyZPlC9pU7tMRmw8Fw_LFBQoLjwAPMUlYqICS1M/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzgzYzk1MzNkZGEyNTQ0NWZiOGM5YWQ2Y2RkMzQzMmFj.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/LlkRXyZPlC9pU7tMRmw8Fw_LFBQoLjwAPMUlYqICS1M/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzgzYzk1MzNkZGEyNTQ0NWZiOGM5YWQ2Y2RkMzQzMmFj.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Vasárnapi sportműsor: Eb-selejtezős ellenfeleket kap a magyar válogatott",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2026/12/vasarnapi-sportmusor-eb-selejtezos-ellenfeleket-kap-a-magyar-valogatott",
+        "published": "Sat, 05 Dec 2026 22:59:48 +0000",
+        "categories": [
+          "f1"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/LlkRXyZPlC9pU7tMRmw8Fw_LFBQoLjwAPMUlYqICS1M/fill/1200/675/no/1/aHR0cHM6Ly9jbXNjZG4uYXBwLmNvbnRlbnQucHJpdmF0ZS9jb250ZW50LzgzYzk1MzNkZGEyNTQ0NWZiOGM5YWQ2Y2RkMzQzMmFj.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "5115c497045da77a8522fce80c57a0eb0a3e93c9ca9011a03a3ad22bc29c086e",
+        "variants": {
+          "original": {
+            "body": "A Nemzeti Sport vasárnapi sportműsora részletesen felsorolja a nap fontosabb hazai és nemzetközi eseményeit, köztük a 18.00-kor kezdődő belfasti sorsolást, amelyen a magyar labdarúgó-válogatott Eb-selejtezős ellenfeleit sorsolják ki a 2028-as Európa-bajnokságra. A kínálatban számos labdarúgó-bajnoki mérkőzés – például az NB I-es Kispest-Honvéd–Ferencváros találkozó és az Abu-dzabi Nagydíj Formula–1-es futama is szerepel. A program a televíziós közvetítési időpontokat is tartalmazza, így a szurkolók pontosan követhetik az M4 Sporton, az Arena4-en, a Match4-en és más csatornákon élőben sugárzott eseményeket. A nap folyamán a labdarúgás mellett jégkorong, kézilabda, kosárlabda, úszás, vízilabda és számos egyéb sportág viadalait is rendeznek."
+          },
+          "tolkien": {
+            "title": "A Sorsvetés Napja és a Stadionok Tüzének Krónikája",
+            "body": "Íme a vasárnap, midőn Belfast szürke falai között a sors asszonyai kötik meg a fonalat, hogy a magyar hadak új, 2028-as Európa-bajnoki vetélytársait megnevezzék. A zöld gyep mezein és a csarnokok szentélyeiben eközben eldől a küzdők sorsa, míg a Formula–1 tüzes szekerei Jasz Marinában robognak a leintés felé. Az M4 Sport, az Arena4 és a többi lángoló kristálygömb hűségesen közvetíti a viadalokat az otthon maradt népeknek. Kézilabda, jégkorong, vízilabda és úszás bajnokai vívják meg harcukat ezen a napon, mielőtt leszáll az éj."
+          },
+          "reito": {
+            "title": "Belfasti sorshúzás és turbófokozat: így telik a vasárnap",
+            "body": "Belfastban pontban 18.00-kor dől el, kikkel hozza össze a sors a magyar labdarúgó-válogatottat a 2028-as Európa-bajnoki selejtezőben. Nem kell attól tartani, hogy lemaradunk a lényegről, hiszen a tévéképernyők előtt ülve az M4 Sport, az Arena4 és a Match4 folyamatosan zúdítja ránk a meccseket az NB I-es gólzáportól kezdve az Abu-dzabi Nagydíj F1-es suhanásáig. Amíg a Honvéd a Fradival meccsel, a többi helyszínen jégkorongozók, kézilabdázók és úszók hajtanak az érmekért. Ezen a vasárnapon a kanapé is versenypályává változik, ahol a nézőknek legalább akkora tempót kell bírniuk, mint a pályán lévőknek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -4104,7 +4143,38 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Detroit Pistons – Boston Celtics élő",
+        "url": "https://nbanews.hu/detroit-pistons-boston-celtics-elo/",
+        "published": "Sun, 06 Dec 2026 00:00:00 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/detroit-pistons-boston-celtics-ctd4wo31a5t/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d45fa4c8633c09c78e8cd78cd6b3d315e7ce2a7e4e0f228daf1c7724758a3017",
+        "variants": {
+          "original": {
+            "body": "A Detroit Pistons és a Boston Celtics mérkőzéséről készült az NBA-csapatok adataiból, mesterséges intelligencia segítségével egy automatikusan generált előzetes a detroiti Little Caesars Arenában. Az összecsapás gyakorlati következményeként a szurkolók és elemzők ráláthatnak a két csapat statisztikáira, amelyek szerint az egymás elleni mérlegben a hazai Pistons vezet 4–1-re. A Pistons legutóbb 2026. október 20-án 121–113-ra nyert a Celtics ellen, míg az adatok legutóbbi frissítése magyar idő szerint 2026."
+          },
+          "tolkien": {
+            "title": "A bronz és a láng csarnokai: Detroit harcmezője",
+            "body": "A Detroit Pistons és a Boston Celtics viadaláról az NBA viharos mezején, gépi szellem igézetével született meg az összecsapás krónikája a detroiti Little Caesars Aréna falai között. E nemes küzdelem súlyos hozadéka, hogy a múlt árnyai fénnyel borulnak a jelenre, hiszen az egymás elleni harcok krónikájában a hazai Pistons dicsőségesen vezet 4–1-re. A föld ezen bajnokai legutóbb 2026. október 20-án küzdöttek meg egymással, amikor a Pistons 121–113 arányú diadalt aratott a Celtics felett."
+          },
+          "reito": {
+            "title": "Kosarak cirkusza: Amikor a gép írja a krónikát",
+            "body": "A Detroit Pistons és a Boston Celtics összecsapásáról egy mesterséges intelligencia által összetákolt előzetes rántja le a leplet az NBA porondján, a detroiti Little Caesars Arenában. A mérkőzés pikáns hozadéka, hogy a statisztikák könyörtelen világa szerint a hazai Pistons békésen, de határozottan vezet 4–1-re a Celtics ellen. A parkett ezen ismerősei legutóbb 2026. október 20-án futottak össze, akkor a Pistons 121–113-as eredménnyel gombolta le az ellenfelet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
