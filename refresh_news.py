@@ -17,7 +17,6 @@ TZ=ZoneInfo("Europe/Budapest")
 ISSUE_HOURS={5:1,16:2}
 SUMMARY_VERSION="short-v2.1-3-4"
 LIVE_STYLE_WINDOW=timedelta(hours=2)
-VERSE_STYLE_START=datetime(2026,12,7,16,0,tzinfo=TZ)
 VIVID_STYLE_START=datetime(2026,11,24,17,0,tzinfo=TZ)
 now=datetime.now(TZ)
 dispatch_mode=os.getenv("NANONEWS_MODE","test" if os.getenv("GITHUB_EVENT_NAME")=="workflow_dispatch" else "").strip().lower()
@@ -490,46 +489,6 @@ def classify_article(source, title, desc, link):
     return add_new_topics(title, desc, link, cats)
 
 
-def verse_rhyme(line):
-    words = re.findall(r"[a-záéíóöőúüű]+", line.casefold())
-    if not words:
-        return "", ""
-    word = words[-1]
-    ending = re.search(r"[aáeéiíoóöőuúüű][^aáeéiíoóöőuúüű]*$", word)
-    return word, ending.group() if ending else ""
-
-
-def verse_ready(variant):
-    body = variant.get("body", "")
-    title = variant.get("title")
-    if not isinstance(body, str) or not isinstance(title, str) or not title.strip():
-        return False
-    stanzas = re.split(r"\n[ \t]*\n+", body.strip())
-    if not 3 <= len(stanzas) <= 4 or len(body) > 1800:
-        return False
-    for stanza in stanzas:
-        lines = stanza.splitlines()
-        if len(lines) != 4:
-            return False
-        for offset in (0, 2):
-            first, second = map(verse_rhyme, lines[offset:offset+2])
-            if not first[1] or first[1] != second[1] or first[0] == second[0]:
-                return False
-    return True
-
-
-def story_styles(story):
-    return ("original", "tolkien", "verse" if story.get("thirdStyle") == "verse" else "reito")
-
-
-def style_ready(variants, style):
-    value = variants.get(style, {})
-    if style == "verse":
-        return verse_ready(value)
-    return bool(value.get("body", "").strip() and
-                (style == "original" or value.get("title", "").strip()))
-
-
 published_before=set()
 archived_similarity_records={}
 latest_official_at=None
@@ -689,20 +648,6 @@ def request_gemini(request, *, deadline=None):
                 raise
 
 
-VERSE_DIRECTION = """Írj magyar, humoros hírverset Karinthy Frigyes játékos, szatirikus hangját idézve, önálló címmel. Pontosan 3 vagy 4 négysoros versszakot írj. A body szövegben a sorokat sortörés, a versszakokat egy üres sor válassza el. Minden versszakban páros rím legyen (AABB). Egy rímpár két különböző szóval végződjön, amelyekben az utolsó magánhangzó és az utána álló hangok megegyeznek. Kerüld a puszta toldalékrímeket. Maradj 1800 karakter alatt.
-Az első versszakból derüljön ki, mi történt és kivel. A hír fő tényei, a fontos számok és az eredmény maradjanak pontosak. A humor a fogalmazásból és a tények közti kontrasztból fakadjon. Ne találj ki idézetet, részletet vagy szándékot. Tragikus vagy érzékeny hírnél használj visszafogott hangot, és ne viccelj az érintetteken."""
-
-
-def parse_verse(value):
-    title = re.sub(r"\s+", " ", str(value.get("title", ""))).strip()[:180]
-    body = "\n".join(line.strip() for line in str(value.get("body", "")).splitlines()).strip()
-    body = re.sub(r"\n{3,}", "\n\n", body)
-    variant = {"title": title, "body": body}
-    if not verse_ready(variant):
-        raise ValueError("Invalid verse structure or rhyme")
-    return variant
-
-
 def gemini_rewrites(story,article_text,api_key,vivid_styles=False,*,styles_only=False,deadline=None):
     if not article_text:
         raise ValueError("Article text unavailable; leaving source link as fallback")
@@ -710,28 +655,20 @@ def gemini_rewrites(story,article_text,api_key,vivid_styles=False,*,styles_only=
     basis="a cikk nyilvánosan elérhető törzsszövege"
     tolkien_direction=("merészen epikus, gazdag képekben és erőteljes ritmusban, ősi krónikák emelkedettségével; használj emlékezetes, költői címet és bátrabb, kevésbé visszafogott szóképeket. A képek és hasonlatok maradjanak egyértelműen költőiek, ne állítsanak új tényt." if vivid_styles else "határozottan emelkedett, ünnepélyes, régies krónikás hangú, gazdagabb ritmussal és választékos szóhasználattal")
     reito_direction=("szabadjára engedett, csattanós kalandregényes hangon: száraz humorral, pimasz fordulatokkal, merész kontrasztokkal, váratlan, de tényekhez kötött szóképekkel és emlékezetes címmel. A humor és a képek legyenek bátrabbak, de ne állítsanak új tényt." if vivid_styles else "markánsan csattanós, száraz humorú, pörgős kalandregényes hangon")
-    third_style = story_styles(story)[-1]
     requested = (
-        "két magyar nyelvű NANONews-változatot"
+        "kizárólag Tolkien és Rejtő magyar NANONews-változatot"
         if styles_only else "három magyar nyelvű NANONews-változatot"
     )
     output_fields = '"tolkien":{"title":"...","body":"..."}, "reito":{"title":"...","body":"..."}'
-    third_direction = f'A "verse" mezőhöz: {VERSE_DIRECTION}' if third_style == "verse" else (
-        f'A "reito" mezőhöz alkoss önálló címet és 3–4 mondatos, {reito_direction} átfogalmazást. '
-        'A humor a forrás tényeinek szellemes megfogalmazásából eredjen. Ne találj ki részleteket, '
-        'és ne idézz konkrét műrészletet.'
-    )
-    if third_style == "verse":
-        output_fields = output_fields.replace('"reito"', '"verse"')
     original_direction = ""
     if not styles_only:
         output_fields = '"original":{"body":"..."}, ' + output_fields
         original_direction = 'Az "original" mezőbe írj semleges, pontos, közérthető összefoglalót.\n'
     prompt=f"""Feladat: készíts {requested} ugyanarról a hírről.
-A prózai összefoglalók első mondatában nevezd meg, mi történt és pontosan kit vagy mit érint a változás. Ha a forrás megadja az érintett modelleket, szolgáltatásokat vagy a határidőt, írd ki őket konkrétan. A második mondatban tedd világossá a legfontosabb gyakorlati következményt. Kerüld a tartalmat nem közlő felvezetést.\nCsak a megadott forrás tényeit használd; ne adj hozzá következtetést, idézetet vagy kitalált részletet.
-{topic_summary_direction(story)}A prózai összefoglalók legyenek tartalmasak, 3–4 jól olvasható mondatban. Őrizd meg a cikk lényegi részleteit: ki érintett, mi történt, mi lett az eredmény vagy következmény, továbbá a forrásban szereplő fontos számokat, időpontokat és feltételeket. Ne hagyj ki olyan részletet, amely érdemben megváltoztatná a hír jelentését; ne találj ki tényt.
+Minden kért összefoglaló első mondatában nevezd meg, mi történt és pontosan kit vagy mit érint a változás. Ha a forrás megadja az érintett modelleket, szolgáltatásokat vagy a határidőt, írd ki őket konkrétan. A második mondatban tedd világossá a legfontosabb gyakorlati következményt. Kerüld a tartalmat nem közlő felvezetést.\nCsak a megadott forrás tényeit használd; ne adj hozzá következtetést, idézetet vagy kitalált részletet.
+{topic_summary_direction(story)}Minden kért összefoglaló legyen tartalmas, 3–4 jól olvasható mondatban. Őrizd meg a cikk lényegi részleteit: ki érintett, mi történt, mi lett az eredmény vagy következmény, továbbá a forrásban szereplő fontos számokat, időpontokat és feltételeket. Ne hagyj ki olyan részletet, amely érdemben megváltoztatná a hír jelentését; ne találj ki tényt.
 {original_direction}A "tolkien" mezőhöz alkoss önálló címet és 3–4 mondatos, {tolkien_direction} átfogalmazást. A cím is ezt a hangot tükrözze. A tények és azok viszonyai maradjanak pontosak; ne adj hozzá fantasy-elemet, új tényt, szereplői szándékot vagy nem igazolt következtetést.
-{third_direction}\nMinden kért változat legyen tényhű, és különbözzön a többitől. A válasz kizárólag JSON legyen:\n{{{output_fields}}}
+A "reito" mezőhöz alkoss önálló címet és 3–4 mondatos, {reito_direction} átfogalmazást. A humor kizárólag a forrásban szereplő tények szellemes egymás mellé állításából vagy megfogalmazásából eredjen. Ne találj ki jelenetet, párbeszédet, szereplői szándékot, reakciót, tanulságot vagy lezáró poént. Ez a hang legyen könnyed és földközeli, jól elkülönülve a Tolkien-féle emelkedettségtől. Ne idézz vagy másolj konkrét műrészletet, és ne változtass a tényeken.\nMinden kért változat legyen tényhű, és különbözzön a többitől. A válasz kizárólag JSON legyen:\n{{{output_fields}}}
 Forrás: {story["source"]}
 Eredeti cím: {story["title"]}
 Alapanyag ({basis}):
@@ -762,12 +699,6 @@ Alapanyag ({basis}):
     body=concise_sentences(value.get("body",""),4)
     if not title or not body:raise ValueError("Missing Tolkien rewrite")
     variants["tolkien"]={"title":title[:180],"body":body[:1400]}
-    if third_style == "verse":
-        try:
-            variants["verse"] = parse_verse(parsed.get("verse", {}))
-        except ValueError as exc:
-            print(f"Verse pending {story['url']}: {exc}")
-        return variants
     value=parsed.get("reito",{})
     reito_title=re.sub(r"\s+"," ",str(value.get("title",""))).strip()
     reito_body=concise_sentences(value.get("body",""),4)
@@ -783,7 +714,7 @@ def gemini_tolkien_rewrite(story,article_text,api_key,vivid_styles=False,*,deadl
     tolkien_direction=("merészen epikus, gazdag képekben és erőteljes ritmusban, ősi krónikák emelkedettségével; használj emlékezetes, költői címet és bátrabb, kevésbé visszafogott szóképeket. A képek és hasonlatok maradjanak egyértelműen költőiek, ne állítsanak új tényt." if vivid_styles else "emelkedett, ünnepélyes, régies krónikás hangú, választékos ritmusú")
     prompt=f"""Feladat: készíts kizárólag Tolkien hangulatú NANONews-változatot magyarul.
 Minden kért összefoglaló első mondatában nevezd meg, mi történt és pontosan kit vagy mit érint a változás. Ha a forrás megadja az érintett modelleket, szolgáltatásokat vagy a határidőt, írd ki őket konkrétan. A második mondatban tedd világossá a legfontosabb gyakorlati következményt. Kerüld a tartalmat nem közlő felvezetést.\nCsak a megadott forrás tényeit használd; ne adj hozzá következtetést, idézetet vagy kitalált részletet.
-{topic_summary_direction(story)}Adj új címet és 3–4 mondatos, {tolkien_direction} átfogalmazást; a ritmus különüljön el az Eredeti változattól. A cím is tükrözze ezt a hangot. Őrizd meg a cikk lényegi részleteit és minden ténykapcsolatot.
+{topic_summary_direction(story)}Adj új címet és 3–4 mondatos, {tolkien_direction} átfogalmazást; a ritmus különüljön el az Eredeti és a Rejtő-változattól. A cím is tükrözze ezt a hangot. Őrizd meg a cikk lényegi részleteit és minden ténykapcsolatot.
 Ne készíts Eredeti változatot, és ne adj hozzá fantasy-elemet vagy új tényt.
 A válasz kizárólag JSON legyen:
 {{"tolkien":{{"title":"...","body":"..."}}}}
@@ -845,39 +776,17 @@ Alapanyag ({basis}):
     body=concise_sentences(value.get("body",""),4)
     if not title or not body:raise ValueError("Missing Rejto rewrite")
     return {"title":title[:180],"body":body[:1400]}
-def gemini_verse_rewrite(story, article_text, api_key, vivid_styles=False, *, deadline=None):
-    if not article_text:
-        raise ValueError("Article text unavailable")
-    prompt = f"""{VERSE_DIRECTION}
-{topic_summary_direction(story)}
-A válasz kizárólag JSON legyen, a sortöréseket a JSON szabályai szerint jelöld:
-{{"verse":{{"title":"...","body":"..."}}}}
-Forrás: {story["source"]}
-Eredeti cím: {story["title"]}
-Alapanyag:
-{article_text[:18000]}"""
-    payload = json.dumps({"model": "gemini-3.5-flash-lite", "input": prompt, "store": False}).encode()
-    request = urllib.request.Request(
-        "https://generativelanguage.googleapis.com/v1beta/interactions", data=payload,
-        headers={"Content-Type": "application/json", "x-goog-api-key": api_key}, method="POST",
-    )
-    result = request_gemini(request, deadline=deadline)
-    raw = result.get("output_text") or "\n".join(
-        block.get("text", "")
-        for step in result.get("interaction", result).get("steps", [])
-        if step.get("type") == "model_output"
-        for block in step.get("content", [])
-        if block.get("type") == "text"
-    )
-    raw = re.sub(r"^\s*```(?:json)?|\s*```\s*$", "", raw.strip(), flags=re.I)
-    return parse_verse(json.loads(raw).get("verse", {}))
-
-
 # Reuse generated rewrites for unchanged stories so the free API quota is spent only on new/updated links.
 def needs_style_refresh(story):
     variants = story.get("variants", {})
-    return (story.get("summaryVersion") != SUMMARY_VERSION
-            or not all(style_ready(variants, style) for style in story_styles(story)))
+    tolkien = variants.get("tolkien", {})
+    reito = variants.get("reito", {})
+    return (
+        story.get("summaryVersion") != SUMMARY_VERSION
+        or not variants.get("original", {}).get("body")
+        or not tolkien.get("title") or not tolkien.get("body")
+        or not reito.get("title") or not reito.get("body")
+    )
 
 
 def refresh_live_story(story, api_key, vivid_styles, deadline):
@@ -894,8 +803,8 @@ def refresh_live_story(story, api_key, vivid_styles, deadline):
             variants = gemini_rewrites(story, article_text, api_key, vivid_styles, deadline=deadline)
         else:
             missing = [
-                style for style in story_styles(story)[1:]
-                if not style_ready(variants, style)
+                style for style in ("tolkien", "reito")
+                if not all(variants.get(style, {}).get(field) for field in ("title", "body"))
             ]
             if len(missing) == 2:
                 generated = gemini_rewrites(
@@ -903,14 +812,13 @@ def refresh_live_story(story, api_key, vivid_styles, deadline):
                 )
             else:
                 style = missing[0]
-                rewrite = {"tolkien": gemini_tolkien_rewrite, "reito": gemini_reito_rewrite,
-                           "verse": gemini_verse_rewrite}[style]
+                rewrite = gemini_tolkien_rewrite if style == "tolkien" else gemini_reito_rewrite
                 generated = {style: rewrite(story, article_text, api_key, vivid_styles, deadline=deadline)}
             variants = {
                 **variants,
                 **{style: {**variants.get(style, {}),
                            **{field: text for field, text in fields.items()
-                              if not style_ready(variants, style)}}
+                              if not variants.get(style, {}).get(field)}}
                    for style, fields in generated.items()},
             }
     except Exception as exc:
@@ -995,9 +903,7 @@ next_issue = min(
     for hour in ISSUE_HOURS
     if (slot := day.replace(hour=hour, minute=0, second=0, microsecond=0)) > now
 )
-target_slot = scheduled_at or (now if manual else next_issue)
-vivid_styles = target_slot >= VIVID_STYLE_START
-use_verse = target_slot >= VERSE_STYLE_START
+vivid_styles=(scheduled_at or (now if manual else next_issue))>=VIVID_STYLE_START
 # Keep items between issue runs, even when a source's RSS list rolls over.
 inbox_path=Path("data/rss-pending.json")
 snapshot_ref=os.getenv("NANONEWS_SNAPSHOT_REF")
@@ -1145,25 +1051,18 @@ if background:
 print("Assembling official edition from saved articles." if publish_only else "Starting article and style processing.", flush=True)
 
 def save_prepared_story(record, story):
-    variants = story.get("variants", {})
-    styles = story_styles(story)
-    required = styles[:2] if story.get("thirdStyle") == "verse" else styles
-    if all(style_ready(variants, style) for style in required):
+    if all(story.get("variants", {}).get(style, {}).get("body")
+           for style in ("original", "tolkien", "reito")):
         if not record.get("prepared") and (record.get("commonsPhoto") or {}).get("unavailable"):
             record.pop("commonsPhoto")
         record["prepared"] = story
         record["preparedVividStyles"] = vivid_styles
-        if all(style_ready(variants, style) for style in styles):
-            print(f"Prepared all three variants: {story['url']}")
+        print(f"Prepared all three variants: {story['url']}")
 
 
 def finish_preparation(record, story, future):
     try:
-        generated = future.result()
-        if story.get("variants"):
-            story["variants"] = {**story["variants"], "verse": generated}
-        else:
-            story["variants"] = generated
+        story["variants"] = future.result()
     except Exception as exc:
         print(f"Rewrite unavailable {story['url']}: {exc}")
     save_prepared_story(record, story)
@@ -1191,10 +1090,6 @@ for key, record in list(inbox.items()):
         if collect_new_edition:
             article_date=parse_published(prepared["published"])
             if article_date and (not previous_cutoff or previous_cutoff<article_date) and article_date<=cutoff:
-                if use_verse:
-                    variants = {style: variant for style, variant in prepared.get("variants", {}).items()
-                                if style != "reito"}
-                    prepared = {**prepared, "thirdStyle": "verse", "variants": variants}
                 prepared["categories"] = record["categories"]
                 if not prepared["categories"]:
                     continue
@@ -1205,20 +1100,6 @@ for key, record in list(inbox.items()):
                 if (photo := record.get("commonsPhoto")) and photo.get("image"):
                     prepared["commonsPhoto"] = photo
                 stories.append(prepared)
-        elif use_verse and not verse_ready(prepared.get("variants", {}).get("verse", {})):
-            published = parse_published(prepared.get("published"))
-            if (not record["categories"] or not published or published > now
-                    or (previous_cutoff and published <= previous_cutoff)):
-                continue
-            original = prepared.get("variants", {}).get("original", {}).get("body")
-            if original and prepared.get("contentBasis") == "article":
-                story = {**prepared, "thirdStyle": "verse"}
-                future = preparation_pool.submit(
-                    gemini_verse_rewrite, story, original, api_key, deadline=work_deadline,
-                )
-                preparations.append((record, story, future))
-                if len(preparations) == GEMINI_WORKERS:
-                    finish_preparation(*preparations.popleft())
         continue
     title=record["title"]
     link=record["link"]
@@ -1231,8 +1112,6 @@ for key, record in list(inbox.items()):
     if not collect_new_edition and not prepare_in_background:
         continue
     story={"source":source,"title":title,"url":link,"published":feed_published,"categories":cats,"image":record["image"],"summaryVersion":SUMMARY_VERSION}
-    if use_verse:
-        story["thirdStyle"] = "verse"
     article_text,article_published,source_links=("",None,None) if publish_only else fetch_article(link)
     if source_links is not None:
         story["sourceArticleLinks"]=source_links
@@ -1246,8 +1125,7 @@ for key, record in list(inbox.items()):
     story["contentBasis"]="article" if article_text else "title"
     story["sourceHash"]=hashlib.sha256(basis_text.encode("utf-8")).hexdigest()
     cached=previous.get(link,{})
-    if (cached.get("summaryVersion") == SUMMARY_VERSION and cached.get("sourceHash") == story["sourceHash"]
-            and all(style_ready(cached.get("variants", {}), style) for style in story_styles(story))):
+    if cached.get("summaryVersion")==SUMMARY_VERSION and cached.get("sourceHash")==story["sourceHash"] and cached.get("variants",{}).get("original",{}).get("body") and cached.get("variants",{}).get("tolkien",{}).get("body") and cached.get("variants",{}).get("reito",{}).get("body"):
         story["variants"]=cached["variants"]
     elif preparation_pool is not None and article_text:
         # The RSS inbox can contain both www and non-www URLs for a story.
@@ -1313,8 +1191,6 @@ for story in stories:
         remove_rss_excerpt(record)
 issue_number=None if manual else scheduled_issue_number
 edition={"updatedAt":now.isoformat(),"testEdition":manual,"issueNumber":issue_number,"stories":stories}
-if use_verse:
-    edition["thirdStyle"] = "verse"
 if publish_only:
     edition.update(scheduledAt=scheduled_at.isoformat(), contentCutoff=cutoff.isoformat())
     # Give overdue slots distinct archive names even when published in the same minute.

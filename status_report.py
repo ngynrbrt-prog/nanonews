@@ -92,10 +92,6 @@ def report(cutoff):
         if datetime.combine(cutoff.date() + timedelta(days=day), time(hour), TZ) > cutoff
     )
     vivid = next_issue >= rules["VIVID_STYLE_START"]
-    verse_start = live_rules.get("VERSE_STYLE_START")
-    next_uses_verse = bool(verse_start and next_issue >= verse_start)
-    pending_styles = (*STYLES[:2], "verse") if next_uses_verse else STYLES
-    live_styles = (*STYLES[:2], "verse") if live.get("thirdStyle") == "verse" else STYLES
     pending = load(rss_ref, "data/rss-pending.json")
     rows = {name: [0] * 7 for name in live_rules["feeds"]}
     missing_observed = missing_published = 0
@@ -128,10 +124,7 @@ def report(cutoff):
                 or item.get("preparedVividStyles") != vivid
                 or not prepared_at or not start < prepared_at <= cutoff):
             continue
-        variants = prepared.get("variants") or {}
-        ready = [has_text(variants, style) for style in pending_styles]
-        if next_uses_verse:
-            ready[2] = live_rules["verse_ready"](variants.get("verse", {}))
+        ready = [has_text(prepared.get("variants") or {}, style) for style in STYLES]
         for index, done in enumerate(ready, 2):
             row[index] += done
         row[5] += all(ready)
@@ -145,19 +138,15 @@ def report(cutoff):
         seen.add(key)
         variants = item.get("variants") or {}
         if (item.get("summaryVersion") != live_rules["SUMMARY_VERSION"]
-                or not all(has_text(variants, style) for style in live_styles)
-                or not all(has_text(variants, style, "title") for style in live_styles[1:])
-                or (live_styles[-1] == "verse" and not live_rules["verse_ready"](variants.get("verse", {})))):
+                or not all(has_text(variants, style) for style in STYLES)
+                or not all(has_text(variants, style, "title") for style in STYLES[1:])):
             rows[item["source"]][6] += 1
 
     rows["Összesen"] = list(map(sum, zip(*rows.values())))
-    headers = list(HEADERS)
-    if next_uses_verse:
-        headers[5] = "Elkészült Hír Versben"
-    lines = ["| " + " | ".join(headers) + " |", "|---|" + "---:|" * 8]
-    for name, (collected, eligible, original, tolkien, third, ready, waiting) in rows.items():
+    lines = ["| " + " | ".join(HEADERS) + " |", "|---|" + "---:|" * 8]
+    for name, (collected, eligible, original, tolkien, reito, ready, waiting) in rows.items():
         ratio = f"{100 * ready / eligible:.1f}%".replace(".", ",") if eligible else "—"
-        values = (name, collected, eligible, original, tolkien, third, ready, ratio, waiting)
+        values = (name, collected, eligible, original, tolkien, reito, ready, ratio, waiting)
         lines.append("| " + " | ".join(map(str, values)) + " |")
     rss_at = parse(git("show", "-s", "--format=%cI", rss_ref))
     return (
