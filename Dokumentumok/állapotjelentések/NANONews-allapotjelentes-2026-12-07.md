@@ -862,3 +862,63 @@ A rovattábla a délutáni számhoz alkalmas cikkeket összesíti a reggeli szá
 | Tőzsde | 0 |
 
 **Összesen 87 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
+
+## 15:00
+
+Mérési időszak 2026-12-07 07:41:30–2026-12-07 15:00. Mentés indítása 15:00:32. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/fadf1c9fcb4a83e56b1e65bb89c4d52361ee368f) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/fadf1c9fcb4a83e56b1e65bb89c4d52361ee368f/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Hír Versben | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 22 | 11 | 2 | 1 | 1 | 0 | 0 | 0,0% | 0 |
+| HVG | 43 | 15 | 0 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| Nemzeti Sport | 15 | 7 | 0 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| NBAnews.hu | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| Fűzővel kifelé! | 7 | 7 | 0 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| 444.hu | 10 | 4 | 0 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| Portfolio.hu | 20 | 13 | 0 | 0 | 0 | 0 | 0 | 0,0% | 1 |
+| Origo.hu | 38 | 8 | 0 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| Összesen | 157 | 67 | 2 | 1 | 1 | 0 | 0 | 0,0% | 1 |
+
+A december 7-i, 05:00-ra ütemezett hivatalos szám 07:41:30-kor jelent meg a GitHub Pages-en. Az éles oszlop a 14:05:44-kor közzétett változatban a reggeli kiadás három saját stílusát, köztük a Rejtő-változatot vizsgálja. [Első közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47765686829/job/146450386177) · [A méréskor használt közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47826660123/job/146654965086)
+
+A főtábla a nyolc megadott forrást összesíti. A többi figyelt forrásból 1 további cikk illett rovatba a mérési időszakban. Az éles oszlop az adott szám saját cikkrekordjait és az azokhoz tartozó kapcsolódó cikkeket vizsgálja. A stílusellenőrzés a mérési határig mentett kiadási rekordokra vonatkozik. Az éles szám kétórás leiratpótlási időablaka 2026-12-07 09:38:12-kor lezárult. Az oszlop a fennmaradt hiányokat mutatja. Az archívumra mutató hivatkozások a korábbi kiadásokhoz tartoznak. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 rovatba sorolható jelöltnél.
+
+### A következő kiadás adatállapota
+
+A következő hivatalos kiadás tervezett ideje **2026-12-07 16:00**. A kiadási kód a reggeli szám 05:00-s cikkidőhatárától vizsgálja a délutáni szám jelöltjeit. A főtábla gyűjtési időszaka a 07:41:30-as nyilvános közzétételkor kezdődik. A három változat az Eredeti, a Tolkien tollából és a Hír Versben. A mentés előzetes állapota **87 egyedi, rovatba illő cikk**, közülük **0** mindhárom stílussal és **2** érvényes Commons-képpel. A kiadásig frissebb mentés érkezhet. Az utolsó RSS-gyűjtés **2026-12-07 12:28:54**, az RSS-forráscommit ideje **2026-12-07 12:31:38**, a gyűjtés kora **151 perc 5 másodperc**. A képoszlop a mentett Commons-találatokat számolja.
+
+### Rovatok a következő kiadáshoz
+
+A rovattábla a délutáni számhoz alkalmas cikkeket összesíti a reggeli szám 05:00-s cikkidőhatára és a mérési határ között.
+
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 1 |
+| Bayern München | 0 |
+| Manchester United | 0 |
+| Como | 0 |
+| Premier League | 0 |
+| Bajnokok ligája | 1 |
+| F1 | 1 |
+| NBA | 5 |
+| NFL | 10 |
+| Seattle Seahawks | 1 |
+| Kerékpár | 3 |
+| Darts | 1 |
+| Sportgazdaság | 0 |
+| Téli sportok | 2 |
+| Környezetvédelem | 5 |
+| Filmek | 0 |
+| Ingatlan | 2 |
+| Technológia / Fejlesztések | 5 |
+| Tenisz | 0 |
+| Belföldi parlament | 17 |
+| Belföld | 34 |
+| Külföld | 20 |
+| Belföldi tőzsde | 1 |
+| Külföldi tőzsde | 2 |
+| Tőzsde | 0 |
+
+**Összesen 87 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
