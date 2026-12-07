@@ -1225,7 +1225,7 @@ A rovatok számai a kiadási cikkidőszakot és az összes figyelt forrást lefe
 
 ## 21:00
 
-Mérési időszak 2026-12-07 16:01:58–2026-12-07 21:00. Mentés indítása 21:05:19. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/fadf1c9fcb4a83e56b1e65bb89c4d52361ee368f) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/d42bf56fd46fe14234e023cac08bb67d285e9d93/data/latest.json)
+Mérési időszak 2026-12-07 16:01:58–2026-12-07 21:00. Mentés indítása 21:05:42. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/fadf1c9fcb4a83e56b1e65bb89c4d52361ee368f) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/d42bf56fd46fe14234e023cac08bb67d285e9d93/data/latest.json)
 
 | Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -1239,7 +1239,7 @@ Mérési időszak 2026-12-07 16:01:58–2026-12-07 21:00. Mentés indítása 21:
 | Origo.hu | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 10 |
 | Összesen | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 86 |
 
-A 16:00-ra tervezett délutáni szám 16:01:58-kor jelent meg a nyilvános felületen. Az éles oszlop a 20:02:09-kor közzétett állapotot állapotát veszi figyelembe. A nyilvános kiadásban ekkor még a Hír Versben volt a harmadik változat. A Rejtő Jenő-stílus visszaállítása már a main ágon volt, és a következő kiadás előkészítését ennek megfelelően mérjük. [Visszaállítás](https://github.com/ngynrbrt-prog/nanonews/commit/b17952f6899cef65e747919bd1f3f9d84a66fd16) Az összes figyelt forrásból 87 éles cikknek volt hiányos vagy elavult változata. [Első közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47848810658/job/146732077013) · [Határidőkori közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47897325410/job/146903747210)
+A 16:00-ra tervezett délutáni szám 16:01:58-kor jelent meg a nyilvános felületen. Az éles oszlop a 20:02:09-kor közzétett állapotot veszi figyelembe. A nyilvános kiadásban ekkor még a Hír Versben volt a harmadik változat. A Rejtő Jenő-stílus visszaállítása már a main ágon volt, és a következő kiadás előkészítését ennek megfelelően mérjük. [Visszaállítás](https://github.com/ngynrbrt-prog/nanonews/commit/b17952f6899cef65e747919bd1f3f9d84a66fd16) Az összes figyelt forrásból 87 éles cikknek volt hiányos vagy elavult változata. [Első közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47848810658/job/146732077013) · [Határidőkori közzététel](https://github.com/ngynrbrt-prog/nanonews/actions/runs/47897325410/job/146903747210)
 
 A főtábla a nyolc megadott forrást összesíti. Az éles oszlop az adott szám saját cikkrekordjait és az azokhoz tartozó kapcsolódó cikkeket vizsgálja. A stílusellenőrzés a mérési határig mentett kiadási rekordokra vonatkozik. Az éles szám kétórás leiratpótlási időablaka 2026-12-07 18:00:02-kor lezárult. Az oszlop a fennmaradt hiányokat mutatja. Az archívumra mutató hivatkozások a korábbi kiadásokhoz tartoznak. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 rovatba sorolható jelöltnél.
 
