@@ -50,9 +50,10 @@ for attempt in 1 2 3; do
 
   echo "Saving NANONews batch: $mode"
   git commit -m "NANONews: $mode"
-  if [[ "$mode" == background || "$mode" == post-publish ]]; then
+  if [[ "$mode" == official || "$mode" == background || "$mode" == post-publish ]]; then
     # Re-evaluate the live edition and its style window if another writer moved main.
     if git push origin HEAD:main; then
+      echo "Saved NANONews batch: $mode"
       exit 0
     fi
   elif git pull --rebase origin main; then

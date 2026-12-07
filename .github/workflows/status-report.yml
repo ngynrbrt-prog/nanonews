@@ -29,6 +29,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+      - name: Elmaradt kiadások pótlása
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        run: |
+          bash .github/scripts/refresh-batch.sh official 90s
+          bash .github/scripts/refresh-batch.sh official 90s
+
       - name: Generate and save report
         env:
           REPORT_CUTOFF: ${{ inputs.cutoff }}
