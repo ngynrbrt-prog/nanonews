@@ -480,3 +480,25 @@ A rovatok számai a kiadási cikkidőszakot és az összes figyelt forrást lefe
 
 **Összesen 0 egyedi besorolt cikk.** Egy cikk több rovatban is szerepelhet.
 
+## 03:00
+
+A mérési időszak budapesti idő szerint 2026-12-09 16:02:55 és 2026-12-10 03:00 között tartott. A következő kiadás tervezett ideje 2026-12-10 05:00.
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| HVG | 42 | 16 | 15 | 15 | 15 | 15 | 93,8% | 0 |
+| Nemzeti Sport | 26 | 11 | 3 | 3 | 3 | 3 | 27,3% | 0 |
+| NBAnews.hu | 1 | 1 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| Fűzővel kifelé! | 2 | 2 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| 444.hu | 11 | 2 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| Portfolio.hu | 19 | 13 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| Origo.hu | 49 | 11 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| Mafab | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| A Hetedik Sor Közepe | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| BringaSport | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| Összesen | 150 | 56 | 18 | 18 | 18 | 18 | 32,1% | 0 |
+
+Az RSS-adatok utolsó elérhető mentése 2026-12-09 22:55:27. Az ezután esetleg begyűjtött vagy elkészült, még nem rögzített adatok ismeretlenek. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 témába illő rekordnál fordult elő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/34d14c3d823a87dde4542bd77fecc5782405f44e) · [Kiadás állapota](https://github.com/ngynrbrt-prog/nanonews/commit/34d14c3d823a87dde4542bd77fecc5782405f44e)
+
+Mentés indítása budapesti idő szerint 2026-12-10 17:11:33.
