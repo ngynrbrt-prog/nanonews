@@ -47,7 +47,7 @@ A zónák közti hálózati hívásokat a böngésző vagy a runner indítja. A 
 
 ## Feldolgozás és jogosultságok
 
-1. A GitHub Actions ütemezetten vagy kézi indításra elindítja a workert. A worker lekéri és szűri az RSS-adatokat. A háttérfeldolgozás a tényleges megjelenéstől két órán át a legfrissebb hivatalos kiadás hiányos stílusváltozatait pótolja. A következő kiadás háttérelőkészítése akkor indul, amikor a pótlás elkészült vagy lejárt a kétórás időablak.
+1. A GitHub Actions ütemezetten vagy kézi indításra elindítja a workert. A worker lekéri és szűri az RSS-adatokat. A háttérfeldolgozás a tényleges megjelenéstől négy órán át a legfrissebb hivatalos kiadás hiányos stílusváltozatait pótolja. A következő kiadás háttérelőkészítése akkor indul, amikor a pótlás elkészült vagy lejárt a négyórás időablak.
 2. A worker a feldolgozandó cikk szövegével, szükség esetén az RSS-kivonattal hívja a Gemini API-t. A `GEMINI_API_KEY` a GitHub Actions titoktárolójából a Python-lépés környezeti változójaként érkezik. A kulcsot a futtató használja a Gemini felé küldött kérés hitelesítéséhez.
 3. A workflow `contents: write` jogosultsággal menti az adatfájlokat a főágra. A GitHub Pages a kiadási fájlokat közzéteszi, majd a böngésző HTTPS-en betölti őket.
 4. A háttérfeldolgozó a Wikimedia Commons API-ján keres képeket az éles és a készülő kiadás cikkeihez. Az ellenőrzött képek hivatkozását és jóváírását a JSON-adatok `commonsPhoto` mezőjébe menti.

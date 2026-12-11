@@ -102,14 +102,14 @@ A `.github/workflows/refresh.yml` óránként a :02, :07, :12, …, :57 percekre
 | Művelet | Ütemezés |
 |---|---|
 | RSS-lekérés mind a tíz forrásból | Óránként, az adott óra első elindult futásában. A kézi futás is ugyanazt az óránkénti korlátot követi |
-| Stílusátiratok feldolgozása | Ötpercenként. Az aktuális hivatalos kiadás hiányai a megjelenéstől számított két órán át elsőbbséget kapnak |
+| Stílusátiratok feldolgozása | Ötpercenként. Az aktuális hivatalos kiadás hiányai a megjelenéstől számított négy órán át elsőbbséget kapnak |
 | Hivatalos lapszám készítése | A reggeli vagy délutáni idősáv első megfelelő futásában |
 
 A rovatba nem sorolható RSS-rekordokat a frissítő legkésőbb a hétnapos határ utáni első sikeres mentéskor kiveszi a várólistából. A határt az észlelés és az elérhető publikációs idő közül a korábbitól számítja. Az új hivatalos lapszám miatti takarítás korábban is eltávolíthatja a rekordot. A Git előzményeiben a korábbi mentések megmaradnak.
 
 A rendszer az RSS-lekérés idejét és a begyűjtött cikkeket a `data/rss-pending.json` fájlban tárolja. A GitHub Actions az óra :02 percére ütemezi az első futást. Ha ez késik vagy kimarad, az adott óra első tényleges futása gyűjt. A stílusfeldolgozás a mentett cikkekből dolgozik az RSS-lekérések között is.
 
-A Gemini a hivatalos lapszám tényleges megjelenésétől számított két órában elsőként a szám hiányos vagy elavult Eredeti, Tolkien és Rejtő változatait pótolja. A sikeres pótlás az éles és az archív példányba is bekerül. Amint minden változat elkészül, vagy lejár a két óra, a háttérfeldolgozás a következő kiadáshoz várakozó új cikkekre vált. A lejáratkor fennmaradó hiányok kikerülnek a feldolgozási sorból. A kiadás a határidőig elmentett változatokkal jelenik meg.
+A Gemini a hivatalos lapszám tényleges megjelenésétől számított négy órában elsőként a szám hiányos vagy elavult Eredeti, Tolkien és Rejtő változatait pótolja. A sikeres pótlás az éles és az archív példányba is bekerül. Amint minden változat elkészül, vagy lejár a négy óra, a háttérfeldolgozás a következő kiadáshoz várakozó új cikkekre vált. A lejáratkor fennmaradó hiányok kikerülnek a feldolgozási sorból. A kiadás a határidőig elmentett változatokkal jelenik meg.
 
 ### Óránkénti állapotjelentések
 

@@ -16,7 +16,7 @@ from commons_photos import enrich_photos
 TZ=ZoneInfo("Europe/Budapest")
 ISSUE_HOURS={5:1,16:2}
 SUMMARY_VERSION="short-v2.1-3-4"
-LIVE_STYLE_WINDOW=timedelta(hours=2)
+LIVE_STYLE_WINDOW=timedelta(hours=4)
 VIVID_STYLE_START=datetime(2026,11,24,17,0,tzinfo=TZ)
 now=datetime.now(TZ)
 dispatch_mode=os.getenv("NANONEWS_MODE","test" if os.getenv("GITHUB_EVENT_NAME")=="workflow_dispatch" else "").strip().lower()
@@ -1012,7 +1012,7 @@ if prepare_in_background and latest_official_at:
         )
         prepare_in_background = not still_pending or time.monotonic() >= live_deadline
         if not prepare_in_background:
-            print("Live edition styles retain priority until the two-hour window closes.")
+            print("Live edition styles retain priority until the four-hour window closes.")
 
 photo_updates = {}
 if background and previous_edition and not previous_edition.get("testEdition"):
