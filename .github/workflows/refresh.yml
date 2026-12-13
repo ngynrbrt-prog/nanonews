@@ -10,6 +10,11 @@ on:
           - test
           - background
         default: test
+  push:
+    branches: [main]
+    paths:
+      - 'Dokumentumok/állapotjelentések/**'
+      - 'refresh_news.py'
   schedule:
     # Check styles every five minutes. The worker limits RSS collection to once per hour.
     - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
@@ -38,7 +43,7 @@ jobs:
           bash .github/scripts/refresh-batch.sh official 90s
 
       - name: RSS-gyűjtés és mentés
-        if: github.event_name == 'schedule'
+        if: github.event_name != 'workflow_dispatch'
         run: timeout --kill-after=5s 7m bash .github/scripts/refresh-batch.sh collect 5m
 
       - name: Stílusok feldolgozása és mentése
@@ -47,7 +52,7 @@ jobs:
           REQUEST_MODE: ${{ inputs.mode }}
         run: |
           set -euo pipefail
-          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+          if [[ "$GITHUB_EVENT_NAME" != workflow_dispatch ]]; then
             timeout --kill-after=5s 7m bash .github/scripts/refresh-batch.sh background 4m
           else
             timeout --kill-after=5s 7m bash .github/scripts/refresh-batch.sh "$REQUEST_MODE" 4m

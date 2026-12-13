@@ -953,43 +953,55 @@ for key,record in list(inbox.items()):
     if key in published_before or (previous_cutoff and (published or observed) and (published or observed)<=previous_cutoff):
         del inbox[key]
 
+def read_feed(source, url, timeout=20):
+    try:
+        request=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 NANONews RSS reader"})
+        with urllib.request.urlopen(request,timeout=timeout) as response:
+            root=ET.fromstring(response.read())
+        for item in root.findall(".//item"):
+            link=text(item.find("link"))
+            title=text(item.find("title"))
+            if not link or not title:
+                continue
+            key=story_key(link)
+            published=text(item.find("pubDate"))
+            published_at=parse_published(published)
+            if key in published_before or (previous_cutoff and published_at and published_at<=previous_cutoff):
+                continue
+            desc=text(item.find("description"))
+            existing=inbox.get(key)
+            record={
+                "source":source,
+                "published":published,
+                "observed":existing["observed"] if existing else now.isoformat(),
+                "title":title,
+                "link":link,
+                "categories":classify_article(source,title,desc,link),
+                "image":image_for(item,desc),
+            }
+            yield key, record
+    except Exception as exc:
+        print(f"Feed error {source} {url}: {exc}")
+
+
+def recover_feed(feed):
+    source, url = feed
+    return list(read_feed(source, url, timeout=10))
+
+
 if collect_rss:
     print("Starting RSS collection.", flush=True)
     inbox_state["lastRssCollection"]=now.isoformat()
-    for source,urls in feeds.items():
+    for source, urls in feeds.items():
         for url in urls:
-            try:
-                request=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 NANONews RSS reader"})
-                with urllib.request.urlopen(request,timeout=20) as response:
-                    root=ET.fromstring(response.read())
-                for item in root.findall(".//item"):
-                    link=text(item.find("link"))
-                    title=text(item.find("title"))
-                    if not link or not title:
-                        continue
-                    key=story_key(link)
-                    published=text(item.find("pubDate"))
-                    published_at=parse_published(published)
-                    if key in published_before or (previous_cutoff and published_at and published_at<=previous_cutoff):
-                        continue
-                    desc=text(item.find("description"))
-                    existing=inbox.get(key)
-                    record={
-                        "source":source,
-                        "published":published,
-                        "observed":existing["observed"] if existing else now.isoformat(),
-                        "title":title,
-                        "link":link,
-                        "categories":classify_article(source,title,desc,link),
-                        "image":image_for(item,desc),
-                    }
-                    if existing is None or any(existing.get(field)!=value for field,value in record.items()):
-                        if (existing and existing.get("title") == title
-                                and existing.get("commonsPhoto")):
-                            record["commonsPhoto"] = existing["commonsPhoto"]
-                        inbox[key]=record
-            except Exception as exc:
-                print(f"Feed error {source} {url}: {exc}")
+            for key, record in read_feed(source, url):
+                existing = inbox.get(key)
+                title = record["title"]
+                if existing is None or any(existing.get(field)!=value for field,value in record.items()):
+                    if (existing and existing.get("title") == title
+                            and existing.get("commonsPhoto")):
+                        record["commonsPhoto"] = existing["commonsPhoto"]
+                    inbox[key]=record
 
 def save_inbox():
     inbox_path.parent.mkdir(exist_ok=True)
@@ -1003,7 +1015,9 @@ if collect_only:
 
 style_updates = {}
 if prepare_in_background and latest_official_at:
-    elapsed = time.time() - latest_official_at.timestamp()
+    # A recovered issue first becomes readable when recovery completes.
+    style_start = parse_published(previous_edition.get("recoveredAt")) or latest_official_at
+    elapsed = time.time() - style_start.timestamp()
     remaining = LIVE_STYLE_WINDOW.total_seconds() - elapsed
     if 0 <= elapsed and remaining > 0:
         live_deadline = time.monotonic() + remaining
@@ -1173,6 +1187,32 @@ def sync_pending_archive():
         current_archive_path.write_text(json.dumps(archived,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     except Exception as exc:print(f"Could not sync changes to current issue archive: {exc}")
 
+# A missed collection must never advance the cutoff with an empty issue.
+# Recovery uses the source publication date and keeps the original slot.
+recovered = False
+if publish_only and not stories:
+    print("Empty snapshot. Checking dated RSS entries for the original issue window.")
+    sources = [(source, url) for source, urls in feeds.items() for url in urls]
+    seen = set()
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        for entries in pool.map(recover_feed, sources):
+            for key, record in entries:
+                published = parse_published(record["published"])
+                if not published or published > cutoff or not record["categories"] or key in seen:
+                    continue
+                seen.add(key)
+                stories.append({
+                    "source": record["source"], "title": record["title"],
+                    "url": record["link"], "published": record["published"],
+                    "categories": record["categories"], "image": record["image"],
+                    "contentBasis": "title", "summaryVersion": SUMMARY_VERSION,
+                    "sourceHash": hashlib.sha256(b"").hexdigest(),
+                })
+    if not stories:
+        print("::warning::No eligible stories. Keeping the last edition and retrying on the next run.")
+        raise SystemExit(0)
+    recovered = True
+
 if not stories and not publish_only:
     if not (style_updates or photo_updates):
         print("No current edition style or Commons photo updates to save.")
@@ -1194,6 +1234,8 @@ edition={"updatedAt":now.isoformat(),"testEdition":manual,"issueNumber":issue_nu
 if publish_only:
     edition.update(scheduledAt=scheduled_at.isoformat(), contentCutoff=cutoff.isoformat())
     # Give overdue slots distinct archive names even when published in the same minute.
+    if recovered:
+        edition["recoveredAt"] = now.isoformat()
     if snapshot_sha:
         edition["inboxSnapshot"] = snapshot_sha
     edition["archiveFile"] = f"{scheduled_at:%Y-%m-%d-%H%M}.json"
