@@ -10453,8 +10453,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "521d1223cabbdef8ca9457b417c49a473d1fa01e3f150c78bbfa2558ab0117ca",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -10640,7 +10640,20 @@
           },
           "archiveDate": "2026. 12. 12."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Fidesz a parlamenti patkóban, Héjj Dávid Ádám mellett helyezte el a pénteken 54 éves korában elhunyt Gyürk András volt EP-képviselő gyászkeretes képét, amiről a képviselők a hétfői ülés elején néma felállással emlékeztek meg. A belföldi parlament falai között ezzel búcsúzó politikusról kiderült, hogy testvére, Gyürk Dorottya közlése szerint évek óta fájdalmas betegségben és az abból fakadó depresszióban szenvedett, mielőtt elhunyt volna. Gyürk András 1998 és 2004 között országgyűlési képviselő, 2004-től haláláig európai parlamenti képviselő volt, emellett 2010 és 2022 között a Fidesz parlamenti választási kampányait is vezette. A belföldi politikai életben húsz éven át kampányokat szervező egykori pártvezető helyét az idei választáson már Orbán Balázs vette át, így 2010 óta először nem ő felelt a feladatért."
+        },
+        "tolkien": {
+          "title": "A Parlamenti Patkó Gyásza és a Hűséges Harcos Emlékezete",
+          "body": "A Fidesz rendületlen csarnokában, a parlamenti patkó szigorú ívén, Héjj Dávid Ádám szomszédságában állították ki a pénteken, ötvennégy tavaszát elhagyva elhunyt Gyürk András gyászkeretes képét, amely előtt a belföldi parlament néma gyászban hajtott fejet a hétfői nap virradtakor. E belföldi politikai mezők egykori vitéze, aki 1998-tól 2004-ig az országgyűlés tanácstermét, majd haláláig az európai birodalmak fórumait járta, testvére, Gyürk Dorottya tanúsága szerint éveken át súlyos kór és lelkét fojtogató sötétség árnyékában hordozta terhét. Két évtizeden át ő gyújtotta meg a győzelem fáklyáit a párt választási hadjárataiban, ám a 2010 óta tartó láncolat megszakadt, mikor a jövő csatáinak vezetését már Orbán Balázs vette át. A harcos elment, de a belföldi történelem márványába vésett emléke és a zászló, amely mellett mindvégig kitartott, örökre fennmarad."
+        },
+        "reito": {
+          "title": "Fényképek a patkóban: így búcsúzott a Fidesz kampánycápája",
+          "body": "A Fidesz nem cicózott, hanem kirakta a pénteken, 54 évesen elhunyt Gyürk András gyászkeretes fotóját a parlamenti patkóba, méghozzá Héjj Dávid Ádám mellé, a belföldi parlament képviselői pedig a hétfői ülés elején egy néma felállással nyugtázták a dolgot. A belföldi politikai porond egykori fenegyereke – aki 1998 és 2004 között parlamenti képviselő, 2004-től pedig európai tényező volt – testvére, Gyürk Dorottya vallomása szerint évek óta fájdalmas kórral és az azt kísérő depresszióval vívta a harcát. A pasas 2010-től 2022-ig zsinórban négy választási győzelmet hozott össze a Fidesznek kampányfőnökként, ám az idei évben már Orbán Balázs osztotta a lapokat, így 2010 óta először nem Gyürk vezényelt a belföldi hatalmi gépezet kulcsfontosságú színterén."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -10652,9 +10665,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-lg/d/u/p/duplazott-a-monzo-digitalis-bank-mar-2-milliard-fontot-er-316517.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "156b397622a1f7a96b81d84aa7ef2fd67a4650fe50f3d28929ab4329ef24687d",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "500 millió dolláros tőkebevonást hajtott végre a Monzo nevű brit fintech, amivel a külföldi terjeszkedést, köztük az európai piacokat célozzák meg. A hétfőn bejelentett, D. E. Shaw Ventures által vezetett finanszírozási kör komoly ugrást jelent a cég értékeltségében a 2024."
+        },
+        "tolkien": {
+          "title": "A Brit Hidak Vándorai: Ötszázmillió aranytallér az Óvilág kapuinál",
+          "body": "Új idők hajnalán félmilliárd dollárnyi friss tőkével indult rohamra a hagyományos bankok birodalma ellen a brit fintech, a Monzo, hogy seregeivel meghódítsa az európai királyságokat. A D. E. Shaw Ventures által vezetett hétfői szövetség és az Amex Ventures csatlakozása révén a pénzintézet hatalma magasra szökött a 2024."
+        },
+        "reito": {
+          "title": "Félmilliárd dollár a britektől: Így rohamozza meg Európát a Monzo",
+          "body": "Félmilliárd dollárnyi friss tőkével indult portyára a Monzo nevű brit fintech, hogy borsot törjön a hagyományos bankok orra alá az európai terjeszkedés során. A hétfőn bejelentett, D. E. Shaw Ventures által vezényelt tőkeinjekció kifejezetten jót tett a cég ázsiójának a 2024."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -10667,8 +10693,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261214/1797254938-temp-r69htcgpml9s3boagoo_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "bd614a770660e8c19d7fa242d9c873c959e895878efbfbbdde69d9ebed5e22c0",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -10798,7 +10824,20 @@
           "sourceHash": "9e60fe93216e3f427d22b5efb870baf5dac3bf9754150708629f6c0c9fd997ae",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Országgyűlésben Magyar Péter miniszterelnök az egészségügy helyzetéről, titkosszolgálati átvilágításokról és a Fidesz ÁVH-figyelőjéről beszélt, miközben a vitában Takács Péter, Rétvári Bence, Apáti István és Bóka János is felszólalt. A napirend előtti viták és felszólalások hatására a kórházak ellenőrzése, a titkosszolgálati jelentések kivizsgálása, valamint a jövő évi költségvetés tervezett parlamenti szavazásai kerültek előtérbe. A parlamenti ülésen a felek megvitatták a ZRI Závecz Research Intézet friss felmérését is, amely szerint a kormánypárt szavazóinak aránya csökkent. A képviselők az egészségügyi ellátórendszer állapotáról, az uniós források várható érkezéséről és a nemzetbiztonsági ügyek politikai felelősségéről is egyeztettek."
+        },
+        "tolkien": {
+          "title": "A Titkok Csarnokának Ítélete és a Kórházak Várkastélyai",
+          "body": "A törvényhozás kőcsarnokában Magyar Péter miniszterelnök emelte szavát az egészségügy romjai és a titkos szolgálatok sötét ösvényei ellen, megostromolva a Fidesz ÁVH-figyelőjének bűnös művét. A parlament bércein Takács Péter, Rétvári Bence, Apáti István és Bóka János küzdöttek szavak kardjával, míg a Závecz Research Intézet jósjelei a királyság népének vándorlásáról és a kormánypárt erőtlenedéséről meséltek. E viharos napon a gyógyítás csarnokainak sorsáról és a birodalmat átszövő titkok kivizsgálásáról mondatott ki az ítélet, mielőtt a jövő esztendő kincseiről és adóiról döntene a gyűlés. A korona és a nép sorsáért vívott csatában a múlandó korok árnyai és a megújulás ígéretai feszültek egymásnak."
+        },
+        "reito": {
+          "title": "Kórházi vizit, ÁVH-s kísértetek és a kassza kulcsa",
+          "body": "A parlamentben Magyar Péter miniszterelnök vette lajstromba a kórházak sorsát, a titkosszolgálati puskaporos hordókat és a Fidesz ÁVH-figyelőjének listáit, miközben a porondon Takács Péter, Rétvári Bence, Apáti István és Bóka János is ringbe szállt. A Závecz-féle friss körkép szerint a kormánypárt szavazótábora hirtelen megcsappant, mint a langyos sör a nyári napon, így aztán volt kinek izgulni a jövő évi költségvetés közeledő gombnyomásai előtt. A felek egymás fejéhez vágták a mentőautók korát, a minisztériumi bulik számláit meg a parlamenti székeket, miközben az uniós milliárdok épp a határban toporognak. Ebből a sűrű szócsatából a végén csak az derült ki, hogy a politika sosem unalmas, különösen ha szülinap meg számonkérés is jár hozzá."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -10810,8 +10849,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "b93c0b2c9c555c477742451a7292422ee29a4cac64f0c42c2dd404030af3a1e5",
       "relatedStories": [
         {
           "source": "HVG",
@@ -10881,7 +10920,20 @@
           },
           "archiveDate": "2026. 12. 14."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Egyhangúlag megszavazta az új izraeli kormány, a Gadi Eisenkot miniszterelnök vezette kabinet egy állami vizsgálóbizottság felállítását, amely a Hamász 2023. október 7-i terrortámadását övező biztonsági mulasztásokat tárja fel. Az intézkedés közvetlen gyakorlati következménye, hogy az öt tagból álló testület 2030-ig évi mintegy 30 millió sékellel (átszámítva nagyjából 3 milliárd forinttal) és 25 álláshellyel gazdálkodhat, működésének első évének végén pedig időközi jelentést kell benyújtania. A külföld rovatba tartozó nemzetközi vonatkozásként a vizsgálat érinti a Hamásznak juttatott katari pénzátutalások politikáját, valamint Izrael nemzetközi delegitimációját és a külföldi szereplők beavatkozását a nemzeti-állami narratívába, miután kiderült, hogy a leváltott Benjámin Netanjahu korábbi közvetlen kommunikációs munkatársai közül többen Katarból kaptak fizetést."
+        },
+        "tolkien": {
+          "title": "A múlt árnyai és a vizsgálat kardja Izrael földjén",
+          "body": "Az újonnan trónra lépő izraeli kormány, Gadi Eisenkot miniszterelnök vezetésével, egyhangú határozattal egy állami vizsgálóbizottság pallosát emelte magasba a Hamász 2023. október 7-i terrortámadásának sötét mulasztásai ellen. E szigorú végzés nyomán az öttagú testület 2030-ig évente harminc millió sékel – átszámítva nagyjából három milliárd forint – kincstári jusszal és huszonöt álláshellyel indul harcba az igazságért, hogy első évük delelőjén időközi tekercset mutassanak fel a népnek. A külhoni tájak viharait és a nemzetközi porond árnyékait idéző vizsgálat éles kardként sújt le a Hamásznak áramló katari kincsek titkaira, valamint azon idegen beavatkozásokra, melyek során a leváltott Benjámin Netanjahu közvetlen szószólói Katar aranyából kapták bérüket."
+        },
+        "reito": {
+          "title": "Ahol a sékelek beszélnek: vizsgálóbizottság indul Izraelben",
+          "body": "Az újdonsült izraeli kormány, élén a múlt héten hivatalba lépett Gadi Eisenkot miniszterelnökkel, egyhangúlag lenyomta a gombot egy állami vizsgálóbizottság felállítására, hogy végre kibogozzák a Hamász 2023. október 7-i terrortámadását megelőző tíz év összes biztonsági gubancát. A bürokratikus hadművelet gyakorlati szépsége, hogy az ötfős különítmény 2030-ig évi 30 millió sékellel – azaz kerek Perecben számolva nagyjából 3 milliárd forinttal – és 25 álláshellyel a háta mögött nyomozhat, és a tervek szerint már az első év végén le kell tennie egy időközi jelentést az asztalra. A nemzetközi színteret is megkavaró ügyben a testület azt is górcső alá veszi, hogy miként áramlott a katari pénz a Hamáshoz, és miért kaptak fizetést Katarból a leváltott Benjámin Netanjahu közvetlen kommunikációs emberei."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
