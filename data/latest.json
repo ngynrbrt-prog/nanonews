@@ -12,14 +12,27 @@
         "belfold"
       ],
       "image": "https://assets.telex.hu/images/20261213/1797171834-temp-kva5sg9umrc6dfflalf_cimlap-normal.jpg",
-      "contentBasis": "title",
+      "contentBasis": "article",
       "summaryVersion": "short-v2.1-3-4",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceHash": "7f41ea0e75b8a218e32b9dda386926224f91a4251c8f042da4b5506706ca25eb",
       "relatedStories": [],
       "commonsPhoto": {
         "unavailable": true,
         "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
+        "queryKey": "d0608c402be2852b"
+      },
+      "variants": {
+        "original": {
+          "body": "Ruszin-Szendi Romulusz honvédelmi miniszter bejelentette, hogy ötévi kihagyás után, 2027. augusztus 13–15. között a kecskeméti katonai repülőtéren ismét megrendezik a Nemzetközi Repülőnap és Haditechnikai Bemutatót, amely a hazai belföldi közönséget érinti. A rendezvényre elindult a jegyértékesítés, a napijegy 8 ezer forintba kerül, míg a 6 év alatti gyerekek, a katonák, a honvédségi dolgozók és velük egy lakcímen élő egyenes ági családtagjaik ingyenesen vehetnek részt."
+        },
+        "tolkien": {
+          "title": "A kecskeméti acélmadarak ébredése és a mennydörgő égbolt krónikája",
+          "body": "Öt esztendőnyi néma sötétség után Ruszin-Szendi Romulusz miniszter hírnöki szava nyomán újjáéled a dicső kecskeméti katonai repülőtér, és a belföldi népek szeme láttára felvirrad a 2027-es Nemzetközi Repülőnap és Haditechnikai Bemutató. A mindent eldöntő gyülekezet napjai 2027. augusztus 13. és 15."
+        },
+        "reito": {
+          "title": "Acélmadarak parádéja: Öt év csend után újra dübörög a kecskeméti beton",
+          "body": "Ruszin-Szendi Romulusz honvédelmi miniszter egy videóban rántotta le a leplet arról, hogy ötéves szünet után a belföldi nagyközönség legnagyobb örömére visszatér a kecskeméti katonai repülőtérre a Nemzetközi Repülőnap és Haditechnikai Bemutató. A 2027. augusztus 13–15. közötti eseményre már kaphatók a belépők, méghozzá 8 ezer forintos napijegyáron, bár a 6 éven aluliak, a honvédségi dolgozók, a katonák és a velük lakó egyenes ági rokonok ezt megússzák ingyen."
+        }
       }
     },
     {
@@ -464,9 +477,9 @@
         "foreign"
       ],
       "image": "https://assets.telex.hu/images/20261213/1797162665-temp-rc272k69qdmbefifnep_cimlap-normal.jpg",
-      "contentBasis": "title",
+      "contentBasis": "article",
       "summaryVersion": "short-v2.1-3-4",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceHash": "b0b2b2e36c2669fb6835aaa4173675e6484756e9e8512f0ef309810f2985172a",
       "relatedStories": [
         {
           "source": "HVG",
@@ -570,7 +583,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Vlagyimir Putyin orosz elnök bejelentette, hogy Oroszországban hadrendbe állították a Szarmat nevezetű új, interkontinentális ballisztikus rakétarendszert, amely külföldi fejleményként érinti az orosz fegyveres erőket és a nemzetközi biztonsági helyzetet. A folyékony hajtóanyagú, több mint 35 ezer kilométeres hatótávolságú és nukleáris robbanófejek célba juttatására tervezett fegyverrel kapcsolatban Putyin elmondta, hogy a rendszer képes kijátszani minden rakétavédelmi mechanizmust. A külföldi események sorában említett nyilatkozat azt is tartalmazza, hogy Oroszország tervezi a Szarmat további finomhangolását, az alkatrészek fejlesztését és új tesztrepülések végrehajtását."
+        },
+        "tolkien": {
+          "title": "A Szarmat árnyéka a sarkvidékeken túl",
+          "body": "Vlagyimir Putyin orosz elnök szavaival harci készenlétbe állt Oroszország új, mélységes pusztításra szánt Szarmat nevű interkontinentális ballisztikus rakétarendszere, amelynek földrészeket átívelő léptei érintik a nagyhatalmi erőtereket. A folyékony tűzzel táplált, gigantikus szerkezet átlépheti az Északi-sark és a Déli-sark fagyott birodalmát is, hogy több mint harmincetezer kilométeres utat megtéve hordozza halálos terhét. Ez a világ legnagyobb hatóerejű fegyvere, amelynek vasmarka elől elszáll minden védelmi pajzs, miközben az északi birodalom uralkodói újabb próbákra és finomhangolásokra készülnek."
+        },
+        "reito": {
+          "title": "A Szarmat bevetésen: gigantikus rakéta a távolból",
+          "body": "Vlagyimir Putyin bejelentése szerint Oroszország végre harci készenlétbe állította a Szarmat nevű csúcstechnológiás, interkontinentális ballisztikus rakétarendszert, ami alaposan feladja a leckét a nemzetközi porond szereplőinek. A folyékony hajtóanyagú monstrum több mint harmincetezer kilométeres hatótávolsággal büszkélkedhet, és Putyin állítása szerint játszi könnyedséggel veszi az akadályokat, legyen szó sarkvidéki túráról vagy bármilyen rakétavédelmi pajzsról. A földi ipari vállalatok és fegyveres erők ezzel pipálhatják is a feladatot, miközben Moszkva már a fegyver további finomhangolását és újabb tesztrepüléseit tervezgeti."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -2152,14 +2178,27 @@
         "foreign"
       ],
       "image": "https://assets.telex.hu/images/20261202/1796212229-temp-52u85r62d1m3canlhjc_cimlap-normal.jpg",
-      "contentBasis": "title",
+      "contentBasis": "article",
       "summaryVersion": "short-v2.1-3-4",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceHash": "0fbb8b38fcc755d4d4442751e5c69a384ec9984d70d40fd90e83fe97f3114523",
       "relatedStories": [],
       "commonsPhoto": {
         "unavailable": true,
         "version": 5,
         "queryKey": "4f53cda18c2baa0c"
+      },
+      "variants": {
+        "original": {
+          "body": "A SimplePay a Mastercarddal közös partnerprogramjával és különféle eszközökkel – mint a webinárok, podcastok, szakértői előadások, boltba szánt fizetésgyorsítók, a Simple Felfedező ajánlófelület és a Simple Bit hűségprogram – támogatja a vállalkozásokat. A program a tizenhárom partner – a Farm2Fork, a Pelenka.hu, a Equi Farm, a Babka, a Pomo D’Oro, a Batz, az Agyag, a Mesélő Föld, a Perfect Nails, a Szelenge, a Roll’n More, a Demeter és a Stiler – tapasztalataira építve segít a digitális fizetés és az adminisztráció kihívásainak leküzdésében. A SimplePay 2026. tavaszán készült reprezentatív felmérése szerint 10-ből 9 ember támogatja az elektronikus fizetési lehetőséget a készpénz mellett, ami leginkább a piaci árusoknál (52 százalék), a szépségiparban (39 százalék) és a házhoz kijáró szerelőknél (31 százalék) hiányzik."
+        },
+        "tolkien": {
+          "title": "A kereskedelem szentélyei és a digitális fizetés aranyláncai",
+          "body": "A SimplePay és a Mastercard szövetsége a vállalkozások segítésére lépett, tizenhárom kiválasztott céggel – a Farm2Fork, a Pelenka.hu, az Equi Farm, a Babka, a Pomo D’Oro, a Batz, az Agyag, a Mesélő Föld, a Perfect Nails, a Szelenge, a Roll’n More, a Demeter és a Stiler közösségével – kovácsolva egybe a tudást. A bölcsesség és a kereskedelem rögös útján webinárok, podcastok, valamint a Simple Felfedező és a Simple Bit hűségprogram lángja világít, míg a bolt küszöbén álló kirakatmatricák és padlómatricák jelzik a vándoroknak a tiszta fizetés útját. A 2026. tavaszi próbatétel és felmérés tanúsága szerint a nép tízből kilenc fia követeli a készpénz mellett a digitális fizetés varázsát, különösen a piaci árusok portáin, a szépség hölgyeinél és a portyázó szerelőknél."
+        },
+        "reito": {
+          "title": "Matrica a kirakatban, bit a zsebben: így hódít a kártyaolvasó",
+          "body": "A SimplePay és a Mastercard összefogott, hogy webinárokkal, podcastokkal, valamint padló- és kirakatmatricákkal rángassa ki a vállalkozásokat a konyhaasztal melletti kezdeti káoszból. A program tizenhárom bátor résztvevője – a Farm2Fork, a Pelenka.hu, az Equi Farm, a Babka, a Pomo D’Oro, a Batz, az Agyag, a Mesélő Föld, a Perfect Nails, a Szelenge, a Roll’n More, a Demeter és a Stiler – mutatja az utat a csekkek és a borravalók sűrűjében. A 2026. tavaszi reprezentatív felmérés szerint a nép tízből kilenc tagja azonnal lőne, ha nem működik a terminál, és a digitális fizetést leginkább a piaci árusoknál (52%), a szépségiparban (39%) és a szerelőknél (31%) hiányolja."
+        }
       }
     },
     {
@@ -2171,9 +2210,9 @@
         "films"
       ],
       "image": "https://assets.telex.hu/images/20261210/1796911248-temp-430tsbomh4nv9fiklha_cimlap-normal.jpg",
-      "contentBasis": "title",
+      "contentBasis": "article",
       "summaryVersion": "short-v2.1-3-4",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceHash": "fd2e6e6fe6291770d02dfc864bd40a094729ed461f854c4ac5208f74cdbb2152",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -2199,6 +2238,19 @@
         "unavailable": true,
         "version": 5,
         "queryKey": "4f53cda18c2baa0c"
+      },
+      "variants": {
+        "original": {
+          "body": "Az After hetente jelentkező streamingajánlója filmeket és sorozatokat mutat be Magyarországról is elérhető módon, köztük a Velencei Filmfesztiválon debütált NAZA című gázai háborús dokumentumfilmet, a The Guardian YouTube-csatornáján. A műsorban szerepel az első olyan, Jean-Michel Basquiatról szóló dokumentumfilm is, amelyet a művész örökösei hagytak jóvá, valamint egy négyrészes sorozat Justin Timberlake karrierjéről Fisher Stevens rendezésében. Ezen kívül bemutatásra kerül az Az ünnepelt című film Willem Dafoe-val, amelyben Marcos és lánya, Sofia sorsa követhető, valamint Sophie Romvari kanadai-magyar, kilencvenes évek végén játszódó, Blue Heron című önéletrajzi filmje a Cinego felületén. A cikkben szereplő filmek és sorozat megtekintése révén a nézők közvetlenül megismerhetik ezeket a friss dokumentum-, életrajzi és játékfilmes alkotásokat a megadott felületeken."
+        },
+        "tolkien": {
+          "title": "A celluloid krónikái: Fények és árnyak a mozgóképek birodalmában",
+          "body": "Az After heti krónikája elhozza a képernyőkre a Velencei Filmfesztivál sötét viharait megjárt NAZA című dokumentumfilmet, mely a Gáza földjén pusztító háború arcait tárja fel a The Guardian YouTube-csatornáján. A múlt homályából feltámad Jean-Michel Basquiat örökösök által jóváhagyott, ritka filmje, míg Fisher Stevens négy részen át szövő eposza Justin Timberlake közel harmincéves vándorútját énekli meg soha nem látott archív tekercsekkel. A hatalmas vagyonokat őrző Marcos és az ünnepelt görög hajómágnás birodalma Willem Dafoe arcával kel életre a filmvásznon, miközben Sophie Romvari kanadai-magyar krónikája a kilencvenes évek végi emlékek tengerén hajózik a Cinego rétegein át. E mozgóképes krónikák révén az utazók közvetlenül meríthetnek ezen alkotások történeteiből, megismerve a hősök küzdelmeit és a letűnt idők lenyomatait a megadott felületeken."
+        },
+        "reito": {
+          "title": "Turnémentés, örökösök és más apróságok a mozi körül",
+          "body": "Az After heti listája hozza a legfrissebb mozgóképes termést, élén a Velencei Filmfesztivált megjárt NAZA című dokumentumfilmmel, amely a The Guardian YouTube-csatornáján fut. Nem maradhat ki a sorból Jean-Michel Basquiat első olyan dokumentumfilmje sem, amelyet a család örömmel pecsételt meg, és Justin Timberlake sem, aki egy lebukás után most egy négyrészes, Fisher Stevens rendezte sorozatban kapja vissza harmincéves karrierjét. A filmek frontján ott van még az Az ünnepelt című mozi Willem Dafoe-val, ahol egy dollármilliomos hajómágnás próbálja kézben tartani lánya házassági terveit, valamint Sophie Romvari kanadai-magyar családi története, a Blue Heron a Cinego kínálatában. Ezen alkotások révén a nézők azonnal fejest ugrálhatnak a streamingoldalak kínálatába, és otthonról követhetik az említett filmek és sorozatok eseményeit."
+        }
       }
     },
     {
@@ -2349,9 +2401,9 @@
         "environment"
       ],
       "image": "https://assets.telex.hu/images/20261213/1797147036-temp-3rdi6ml2c9c2cnkbnab_cimlap-normal.jpg",
-      "contentBasis": "title",
+      "contentBasis": "article",
       "summaryVersion": "short-v2.1-3-4",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceHash": "7921155e91bad6e27b840a8195e3e0912e564dd33ca3da89dcbc71b393dd01f6",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -2433,6 +2485,19 @@
         "unavailable": true,
         "version": 5,
         "queryKey": "4f53cda18c2baa0c"
+      },
+      "variants": {
+        "original": {
+          "body": "Négy évnyi építkezés után megnyitották a világ legnagyobb vadátjáróját, amely az Egyesült Államok egyik legforgalmasabb, naponta 300 ezer járművet áteresztő, tízsávos 101-es autópályája felett húzódik. A Los Angeles közelében megvalósult, 114 millió dolláros beruházást a Wildlife Crossing Fund hozta létre állami forrásokból, nonprofit támogatásokból és adományokból, köztük Leonardo DiCaprio 2015-ös, 450 ezer dolláros hozzájárulásával. A fejlesztés elsődleges célja, hogy a környezetvédelem jegyében csökkentsék az élőhelyek széttöredezettségét és a közúti balesetek számát. Az állatok már a hivatalos átadási ceremónia előtt birtokba vették a területet."
+        },
+        "tolkien": {
+          "title": "A vadon hídja a vasfolyam felett",
+          "body": "Négy esztendő munkája nyomán megnyílt a világ legnagyobb vadátjárója, amely a tízsávos 101-es autópálya száguldó vasfolyama felett emelkedik, hogy védelmet nyújtson az átkelő állatoknak. A Los Angeles határában emelt, 114 millió dolláros szentély – amelyet állami kincsekből, adományokból és Leonardo DiCaprio 2015-ös, 450 ezer dolláros ajándékából épített a Wildlife Crossing Fund – a környezetvédelem szent célját szolgálja az élőhelyek széttöredezettségének és a vérzivataros közúti baleseteknek a megfékezésére. Ezen a naponta háromszázezer jármű által ostromolt útszakaszon a vadak anélkül vették birtokba a zöld hidat, hogy megvárták volna a hivatalos diadalmenetet. E fenséges építmény így őrködik a természeti táj épsége felett a gépkocsik szürke áradatában."
+        },
+        "reito": {
+          "title": "Nétszázezres forgalom ellenére átvehették a terepet a négylábúak",
+          "body": "Négy év izzadtságos építkezése után átadták a világ legnagyobb vadátjáróját, amely az USA egyik legforgalmasabb, naponta 300 ezer kocsit áteresztő, tízsávos 101-es autópályája felett ível át. A Wildlife Crossing Fund által Los Angeles mellett tető alá hozott, 114 millió dolláros projektből állami források, adományok és Leonardo DiCaprio 2015-ös, 450 ezer dolláros csekkje is kiveszi a részét a környezetvédelem jegyében az élőhelyek széttöredezettségének és a balesetek ritkítására. A papírmunkát és a ceremóniát ráadásul meg sem várták az érintettek, mert a vadak már az átadás előtt birtokba vették a betonból és földből gyúrt aszfaltfeletti oázist. Ez a gigantikus ugródeszka köti össze a kettészelt tájat a benzinszagú aszfaltcsík tetején."
+        }
       }
     },
     {
@@ -2444,14 +2509,27 @@
         "foreign"
       ],
       "image": "https://assets.telex.hu/images/20261212/1797069594-temp-lkmiq6sn16jc5gcfnip_cimlap-normal.jpg",
-      "contentBasis": "title",
+      "contentBasis": "article",
       "summaryVersion": "short-v2.1-3-4",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceHash": "25436f1bd6cb51773fec4b0ec13260439909bbf6c7614c9e911cbf6ab4d3016b",
       "relatedStories": [],
       "commonsPhoto": {
         "unavailable": true,
         "version": 5,
         "queryKey": "4f53cda18c2baa0c"
+      },
+      "variants": {
+        "original": {
+          "body": "Románia és Jugoszlávia megépítette a Vaskapu vízerőművet, ami tizennyolc település, köztük Ada Kaleh szigete és Orsova óvárosa elárasztásával, valamint több mint tizenhatetezer ember kitelepítésével járt. A nyolc éven át tartó, 1972-ben átadott szocialista óriásberuházás végső mérlegeként megváltozott a Duna vízszintje, új közutak és vasutak épültek, míg a ma is működő erőmű román és szerb oldalon jelentős mennyiségű elektromos áramot termel. A külföldi határfolyón megvalósult közös államközi projekt a két ország energiaigényének fedezése mellett a Vaskapu-szoros veszélyes és szűkös hajózási akadályainak felszámolását is szolgálta. A beruházás során mintegy száz ember vesztette életét munkabalesetekben, viperamarásokban és omlásokban, miközben a munkálatok tetőpontján több mint tízezer dolgozó vett részt a napi három műszakos kivitelezésben."
+        },
+        "tolkien": {
+          "title": "A Dunát megláncoló óriás: a Vaskapu alászállása",
+          "body": "Románia és Jugoszlávia népei nyolc esztendőn át küzdöttek az elemekkel, hogy hatalmas gátat emeljenek a Duna vad áradata fölé, felemésztve tizennyolc ősi települést és eltemetve Ada Kaleh szigetét meg Orsova köveit a mély vizek alatt. Az emberkéz alkotta hegyként tornyosuló szocialista csoda árán több mint tizenötezer léleknek kellett elhagynia otthonát, míg a munkát száz hűséges építő és katona élete pecsételte meg a kegyetlen sziklák között. E határfolyón fogant építmény mindmáig mérhetetlen áramot zúdít a román és a szerb földre, megtörve a Vaskapu-szoros hajdan áthatolhatatlan, vad örvényeit. A feszített tempójú napok és éjszakák során tízezernél is több munkás igázta le a folyamot, örökre átrajzolva a táj arcát az 1972-es diadalmas átadásig."
+        },
+        "reito": {
+          "title": "Tíz- ezer munkás, egy megzabolázott Duna: így épült a szocializmus vaskos gigásza",
+          "body": "Románia és Jugoszlávia nyolc év alatt zsebre vágta a Dunát, amikor felhúzta a Vaskapu vízerőművet, tizennyolc települést – köztük Orsova óvárosát és Ada Kaleh szigetét – pedig habozás nélkül a hullámok alá küldött. A 1972-ben átadott gigaprojekt nemcsak a hajózási akadályokat törölte el a vaskapui szorosban, hanem mintegy tizenötezer embert is költözésre bírtott, miközben a munkások hol fizetésért, hol a viperákkal és sziklaomlásokkal dacolva építették a jövőt. A két ország végül fele-fele arányban osztozott a költségeken és a gigászi árammennyiségen, miközben a román és szerb oldalon feszülő erőmű ma is ontja a kilowattórákat. A halálos áldozatokkal és mintegy tízezer fős személyzettel zajló építkezés után a Duna vizén átrajzolt térkép maradt, meg egy sereg olyan viadukt és alagút, amelyek még a fotósok szívét is megdobogtatták."
+        }
       }
     },
     {
@@ -3564,9 +3642,9 @@
         "belfold"
       ],
       "image": "https://assets.telex.hu/images/20261203/1796295076-temp-mtl2r467q922bnigdgf_cimlap-normal.jpg",
-      "contentBasis": "title",
+      "contentBasis": "article",
       "summaryVersion": "short-v2.1-3-4",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceHash": "6e6b2eb18170315d0bf63e7068cc1f028095de2bb9b5825318472648ba7c926d",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -3933,6 +4011,19 @@
         "unavailable": true,
         "version": 5,
         "queryKey": "4f53cda18c2baa0c"
+      },
+      "variants": {
+        "original": {
+          "body": "Az elmúlt hét hónapban a Tisza Párt kormányzása alatt a parlamenti működésben több ponton megmaradtak a korábbi, Fidesz által bevezetett gyakorlatok, így az ellenzéki javaslatok elutasítása, a bizottsági testületek sajátos kezelése és a gyorsított jogalkotás. A három hete benyújtott házszabály-módosítási javaslat februártól hetente csak egy alkalommal engedné a napirend előtti felszólalást a frakcióknak, rövidebbé tenné a vitákat, elvenné a magyar EP-képviselők felszólalási jogát, valamint szigorúbb büntetéseket vezetne be. A Médiatanácsba és a Független Közmédia Testületbe a tiszás többség szeptember óta több körben leszavazta a Fidesz és a KDNP jelöltjeit, míg a kivételes és sürgős eljárásokat a Tisza szintén gyakran alkalmazza. Ezzel a gyakorlattal a parlament tiszás többsége továbbra sem erősíti meg az ellenzék ellenőrző funkcióját, hanem a korábbi időszakhoz hasonlóan korlátozza azt."
+        },
+        "tolkien": {
+          "title": "A Hatalom Csarnokai és a Régi Út",
+          "body": "Az Országgyűlés kőből rakott csarnokaiban nem enyészett el a régi idők árnyéka, mert a Tisza Párt keze nyomán ugyanazok a törvények és szokások éledtek újjá, amelyeket egykor a Fidesz urai véstek kőbe. A háborítatlan többség kardcsörtetése eltiporja az ellenzék hangját, és a februártól érvénybe lépő új rend szerint a frakciók már csak ritka órákon emelhetik szavukat, míg a miniszterelnök korlátlanul szónokolhat a trónus magasságából. A Médiatanács és a Független Közmédia Testület kapui zárva maradtak a küldöttek előtt, mert a tiszás többség hatalmas pajzsként söpörte félre az ellenfelek jelöltjeit. Így a parlament nem a kormányzat éber ellenőrzésének szentélye maradt, hanem a mindenkori hatalmasok szózatának zengő tere, ahol a múlt bilincsei továbbra is fogva tartják a nép képviselőit."
+        },
+        "reito": {
+          "title": "Aki kapja, marja: parlamenti pofonok házon belül",
+          "body": "A Tisza Párt ugyan átláthatóbb parlamentet ígért, de a padsorokba visszatérve rögtön rájöttek, hogy a fideszes szekérút még mindig a legbiztosabb, ha gyorsan kell haladni. A februártól életbe lépő új házszabály-tervezet szerint a frakcióknak hetente már csak egyszer jut napirend előtti szó, miközben a miniszterelnök addig beszél, ameddig a tüdője bírja. A bizottságokban is hozták a kötelezőt: a 43 ellenzéki indítványból mindössze egyetlen egy ment át, míg a Médiatanácsba és a Független Közmédia Testületbe benyújtott ellenzéki jelöltek sorra lepattantak a tiszás többség vaskos falairól. Ezzel a tempóval – 11 kivételes és 15 sürgős eljárással a hátuk mögött – a Tisza elegánsan bebizonyította, hogy a fideszes módszerek legfőbb ellenszere éppen a sajátos újrahasznosításuk."
+        }
       }
     },
     {
@@ -3944,14 +4035,27 @@
         "belfold"
       ],
       "image": "https://assets.telex.hu/images/20261211/1796998979-temp-0c1g66paaacp3jepjpi_cimlap-normal.jpg",
-      "contentBasis": "title",
+      "contentBasis": "article",
       "summaryVersion": "short-v2.1-3-4",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceHash": "6c7ad15c5e491da4be6435786bd7b567c8df208c5430a75fe35e7093a4dac918",
       "relatedStories": [],
       "commonsPhoto": {
         "unavailable": true,
         "version": 5,
         "queryKey": "4f53cda18c2baa0c"
+      },
+      "variants": {
+        "original": {
+          "body": "A Truth Hounds és a Greenpeace Ukrajna jelentése szerint a Roszatom részese az Enerhodarban és a Zaporizzsjai Atomerőműben elkövetett jogsértéseknek, ami miatt a Greenpeace a magyar kormánytól a Roszatommal való minden kapcsolat megszüntetését és az atomenergiával való szakítást kéri. A jelentés feltárja a 2022. március 4-i megszállás részleteit, az ukrán dolgozók Roszatommal való szerződéskötésre kényszerítését, valamint a vállalat globális piaci pozícióit, mint a világ urándúsítási kapacitásának 44 százalékának ellenőrzését. A Roszatom 2020 októbere óta vesz részt az ENSZ Globális Megállapodásában, ugyanakkor a jelentés alapján a vállalat tevékenysége ellentétben áll a fenntarthatósági és emberi jogi elvekkel."
+        },
+        "tolkien": {
+          "title": "A Roszatom árnyéka és Enerhodar láncai",
+          "body": "A sötétség hatalmai 2022. március negyedik napján vetették ki hálójukat a Zaporizzsjai Atomerőmű bástyáira, mikor az orosz fegyveres erők fegyverrel taposták alá a világ első megszállott nukleáris citadelláját. A Truth Hounds és a Greenpeace Ukrajna krónikája feljegyzi, hogy a Roszatom szolgái nem csupán a reaktorok fémjeit igázták le, de börtönök hálóját fonták Enerhodar földjén, legalább kétszázhuszonhat ártatlant vetve bilincsbe a kínzás és a jogtiprás vermében. E sötét céh, amely a földi urándúsítás negyvennégy százalékát tartja vaskezében, s amely 2020 októbere óta az ENSZ Globális Megállapodásának palástja mögé rejtőzik, most a magyar hazát is behálózni kívánja új bástyák építésével."
+        },
+        "reito": {
+          "title": "Atomreaktorok és bilincsek: hogyan lett a Roszatom Enerhodar háziura",
+          "body": "Alekszandr Merten, a Paks II. projekt fővállalkozójának alelnöke szerint ugyan nem ildomos a gázló közepén lovakat váltani, de a Truth Hounds és a Greenpeace Ukrajna friss jelentése alapján a Roszatom inkább tankokkal és fogdákkal váltott stílust Enerhodarban. Miután az orosz erők 2022. március 4-én bevették a Zaporizzsjai Atomerőművet, a cég nemcsak a műszaki irányítást kaparintotta meg, hanem a helyi kasszát és a személyzeti politikát is kézbe vette, legalább 226 dokumentált jogellenes őrizetbe vétellel fűszerezve a mindennapokat."
+        }
       }
     },
     {
@@ -3963,10 +4067,23 @@
         "films"
       ],
       "image": "https://assets.telex.hu/images/20261210/1796896585-temp-aom8hl3pgbmnaibhjio_cimlap-normal.jpg",
-      "contentBasis": "title",
+      "contentBasis": "article",
       "summaryVersion": "short-v2.1-3-4",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "sourceHash": "1cfded9d529771a7561a35f773a69b1c8c58ee44c22f9babc32df1d885fe8660",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Kay Nielsen dán művészt és illusztrátort, aki az 1940-es Fantázia című filmhez és az 1989-es A kis hableány című film koncepciórajzaihoz készített hátborzongató illusztrációkat, négy év munka után elbocsátotta a Walt Disney filmstúdió. A Disney-nél történt menesztését a háború utáni anyagi nehézségek, a lassú tempó, a gyártási határidők be nem tartása és a perfekcionizmus okozta, ami miatt a részletes rajzai nem voltak költséghatékonyak. A sikertelen és nehéz későbbi évek után Nielsen 1957-ben nincstelenként hunyt el, művei iránt pedig csak az 1970-es években kezdtek újra érdeklődni. A filmek látványvilágához kapcsolódó ikonikus vázlatai ellenére a művész halála után a cég megtartotta A kis hableány storyboardját, és vizuális fejlesztőként tüntette fel a stáblistán."
+        },
+        "tolkien": {
+          "title": "A sötét mágus árnyéka a mesék birodalmán",
+          "body": "A Disney birodalmának kapuin belül Kay Nielsen dán művész keze nyomán éledtek újjá a Fantázia hátborzongató látomásai és A kis hableány örökérvényű koncepciórajzai, ám a mesék ködös útjain járó alkotót végül négy év szolgálat után elűzték. A háború viharai után megtörő stúdió rideg mércéje és a mester kompromisszumot nem ismerő, lassan kibontakozó perfekcionizmusa titokzatos szakadékot vájt a felek közé, mert a részletek csiszolása nem fért bele a gazdasági viharok korlátaiba. A magányra ítélt művész élete végén a feledés homályába merült, és nincstelen vándorként hunyt el 1957-ben, mielőtt az 1970-es évek viharaiban újra felragyogott volna munkáinak elfeledett kincse. A filmek képi világát formáló örökség azonban túlélte a bukást, hiszen A kis hableány storyboardja és a vizuális fejlesztői név megőrizte a dán mester keze nyomát."
+        },
+        "reito": {
+          "title": "Négy év a stúdióban, aztán csirkék és falfestmények",
+          "body": "Kay Nielsen dán művész, akinek a nevéhez a Fantázia hátborzongató illusztrációi és A kis hableány későbbi koncepciórajzai fűződnek, pontosan négy évig bírta a Walt Disney stúdiónál, mielőtt menesztették. A stúdió a háború utáni pénzügyi gödörben nem értékelte a művész makacs lassúságát és a határidők nagyvonalú figyelmen kívül hagyását, így a részletekig csiszolt perfekcionizmus ezúttal a pénztárcák bánatára vált. A Disney-nél leköszönt illusztrátor ezután falfestményekkel és csirkék tenyésztésével próbálta túlélni a nehéz éveket, mielőtt 1957-ben nincstelenként távozott az élők sorából. A filmek világára mégis kitörölhetetlen bélyeget hagyott, hiszen a cég megtartotta A kis hableány storyboardját, és a stáblistán vizuális fejlesztőként örökítette meg a nevét."
+        }
+      }
     },
     {
       "source": "HVG",
