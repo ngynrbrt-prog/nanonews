@@ -9571,8 +9571,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/p7fGVKZo7YUjhoPzdu9iHwi0Yogt8j2_pKAiyj8FUR4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNC9hOTM0MWJmODVjNzE1YTMwM2E0MGI2ZTg0MjQxNjRjYWVjNGZmNGZhZjk2MzdjOTE3OTE4ZjVjYjYyZjc0ZmU5.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "e4f8d2759bdd8d704bf0ec2fd51cebbdb03ecb453d994a38f6c6858dc381b73a",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -10444,7 +10444,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Magyar Államkincstár hivatalos naptára szerint a decemberre járó családi pótlék, valamint a GYES és a GYET várhatóan 2027. január 5-én, kedden érkezik meg a bankszámlákra, míg a postai kézbesítés további két-négy munkanapot vesz igénybe. A gyakorlati következmény az, hogy egyelőre nem tudni, megismétlődik-e a korábbi évek gyakorlata, amikor az Orbán-kormány még karácsony előtt folyósította ezt az összeget az ünnepi kiadások megkönnyítésére. A belföldi családokat érintő helyzetet tovább bonyolítja, hogy a novemberben elfogadott, 2027."
+        },
+        "tolkien": {
+          "title": "Az ünnep küszöbén várakozó ezüst árnyai",
+          "body": "A Magyar Államkincstár hivatalos kifizetési naptára határozta meg a gyermekeket nevelő családok számára a decemberre járó családi pótlék, a GYES és a GYET sorsát, amely a számlákra éles fény helyett csak 2027. január 5-én, kedden érkezhet meg, a postai utakon pedig további két-négy munkanap várakozás terheli a népet. E fagyos naptári rend miatt a hazai otthonokban homály borul arra, vajon megismétlődik-e a korábbi évek kegye, amikor az Orbán-kormány még az ünnep napjai előtt kinyújtotta a segítő kezet. A novemberi törvényhozás szövete ráadásul újabb rejtélyt szőtt: a januári kifizetés összege megduplázódik, így ha korai utalás szüretelné le a támogatást, tisztázatlan maradna, hogy a jogosultak a megemelt kincset kapnák-e kézhez."
+        },
+        "reito": {
+          "title": "Családi pótlék a jövőből: karácsonyi meglepetés helyett 2027-es randevú",
+          "body": "A Magyar Államkincstár hivatalos kifizetési naptára hozta tető alá a belföldi családok számára a hírt, miszerint a decemberre járó családi pótlék, a GYES és a GYET bankszámlákra érkezése 2027. január 5-ére, keddre van kitűzve, a postai kézbesítést választóknak pedig még további két-négy munkanapot kell rászánniuk az életükből. A gyakorlatban ez azt jelenti, hogy a belföldi háztartások jelenleg a tavalyi év december 22-i tempójához képest vakon tapogatóznak, mert az Orbán-kormány korábbi szokása – miszerint karácsony előtt odatették az ünnepi bevásárlást segítő összeget – idén még nem hivatalos. A helyzetet pikánsan fűszerezi, hogy egy novemberben elfogadott törvény szerint a januári utalás összege megduplázódik, így ha mégis előrehoznák a pénzt, hirtelen azt is ki kéne találni, vajon a megemelt összeg jár-e a fa alá."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -10609,9 +10622,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/t/a/r/tardos-gergely-akk-861462.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "d8696a3f5bf104017f62560689b5dd5a068371df680dd3d8745b89767c7dffdb",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Pénzügyminisztérium és az Államadósság Kezelő Központ (ÁKK) bemutatta a 2027-es magyar finanszírozási terveket, amelyek szerint a kincstári egységes számláról (kesz) 1332 milliárd forintot használnak fel, a lakossági portfólióban pedig megszűnik a fizikai MÁP+ és a lakossági tulajdonra vonatkozó 20-25%-os benchmark. A jelentős likviditás és a 2027 elején várható devizakötvény-kibocsátás révén a devizaadósság részaránya a 30 plusz-mínusz 3%-os benchmarkban marad, miközben az intézményi forintkötvény-kibocsátás 3720 milliárd forintra csökken. Ez a fegyelmezett költségvetési politika és a 3% körüli hiánycél hozzájárul az államadósság csökkenéséhez, valamint az euróbevezetési feltételek teljesítéséhez. A hazai gazdasági környezet javulása miatt a hitelminősítői kilátások is pozitívvá válhatnak, támogatva az ország pénzügyi stabilitását."
+        },
+        "tolkien": {
+          "title": "Az Aranyfolyók Krónikája és a Kincstár Várának Tervei",
+          "body": "A magyar birodalom kincstárnokai és az ÁKK ura, Tardos Gergely, valamint Barabás Gyula államtitkár feltárták a jövő évi adósság és a készpénz titkait, melyek 2027-ben őrzik majd a hazai földet. A kincstári egységes számla mélyéről 1332 milliárd forint aranyat emelnek ki a finanszírozás vizeire, miközben a régi MÁP+ fizikai kövei örökre porrá zúzódnak, és új, igazságosabb PMÁP-sorozatok születnek. A devizaadósság hajói az eddigi korlátok között, a harmincszázalékos tengeren hajóznak tovább, mert az euró küszöbét még nem lépték át. E roppant kincstári rend és a fegyelmezett költségvetés fegyverei által az ország adósságának sárkánya féken tartható, és a hitelminősítők is kegyesebb arcot mutatnak majd."
+        },
+        "reito": {
+          "title": "A milliárdok rejtélyes útja: így tömi be a lyukakat a kincstár",
+          "body": "Barabás Gyula és Tardos Gergely terítette a kártyákat a Pénzügyminisztériumban, kibukott, hogy 2027-ben 1332 milliárd forintot rántanak elő a kincstári egységes számláról a költségvetés megmentésére. A lakossági piacon is seprűzik a port: a fizikai MÁP+ lehúzza a rolót, és jön az új inflációkövető PMÁP, miközben a lakossági benchmarkot egyszerűen elkaszálják, hogy ne növeljék tovább a súlyt. Az intézményi forintkötvény-kibocsátás eközben 3720 milliárdra apad, de devizából azért érkezik majd friss áru euróban és talán más pénznemekben is. A zsebekben maradó apró pedig elég lehet arra, hogy a hitelminősítők is elégedetten bólintsanak a stabil kilátásokra."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -10624,9 +10650,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/b/a/n/bank-of-america-getty-stock-359592.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "c6a4b3391d5ea0bbec919bfe5e1bbb736976da9d9d5657871decac832c2f206f",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Bank of America kapcsán az a helyzet alakult ki, hogy Brian Moynihan vezérigazgató stratégiáját és jövedelmezőségi céljait egyre több elemző kérdőjelezi meg, miközben a külföldi tőzsdén jegyzett pénzintézet részvényei közel tizenhét százalékot veszítettek értékükből az idén. A Bank of America emellett lemaradt a globális befektetési banki díjak terén a versenytársaihoz képest, és az amerikai pénzügyminisztérium októberben 1,2 milliárd dolláros bírsággal is sújtotta a belső rendszerek hiányosságai miatt. Brian Moynihan ugyanakkor megvédte a stratégiáját, és jelezte, hogy a nettó kamatbevételi várakozásaikat nyolc százalékra emelték, valamint a lemaradás ledolgozására több mint ötven befektetési bankárt vettek fel az idén."
+        },
+        "tolkien": {
+          "title": "A Folyami Kincstár Árnyai és a Vezér Trónusa",
+          "body": "A Bank of America hatalmas csarnokaiban megrendült a bizalom, miközben a külföldi tőzsdék viharos mezőin a pénzintézet részvényei közel tizenhét százalékot veszítettek értékükből az idén. Brian Moynihan vezérigazgató koronáját és bölcsnek hitt terveit kétségbeesett suttogások övezik, mert a nyers tőkepiaci harcokban más nemzetségek aratták le a legfényesebb győzelmeket. Az amerikai pénzügyminisztérium sötét bélyegként 1,2 milliárd dolláros bírságot mért a birodalomra az őrhelyek hiányosságai miatt, mégis új harcosokat hívtak zászló alá a belső rend védelmére. A mélyből feltörő kamatok ígérete és a vezér makacs hűtsége azonban arra int, hogy a trónus birtokosa legalább a tizenkettedik évszázad végéig, 2030-ig őrizni kívánja helyét."
+        },
+        "reito": {
+          "title": "A milliárdosok büféje, ahol a bankár is a számlát bámulja",
+          "body": "A Bank of America hajóján most nem a koktélokat, hanem a vezérigazgató terveit rázza meg a vihar, miután a külföldi tőzsdén forgó részvények idén leolvadtak csaknem tizenhét százalékkal. Brian Moynihan kapitány hősiesen védi a mundért, és azzal vigasztalja a népet, hogy a kamatbevétel nyolc százalékkal nő, még akkor is, ha az amerikai pénzügyminisztérium októberben egy csinos, 1,2 milliárd dolláros számlát nyújtott be a hiányos szűrőrendszerekért. Míg a konkurencia a mesterséges intelligencia hullámain lovagol, a bank ötven új bankárral próbálja megváltani a világot, a vezér pedig makacsul ül a székében, jelezve, hogy 2030-ig esze ágában sincs nyugdíjba vonulni."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -10639,8 +10678,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/n/e/t/netflix-streaming-televizio-film-sorozat-szorakozas-szabadido-otthon-pihenes-eletmod-877592.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c437d74ccc65231bf233d0161cdd4d0a75e317774ca513ca4fab128945b028f6",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -10661,7 +10700,20 @@
           },
           "archiveDate": "2026. 12. 12."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Google Trends adatai és az amerikai toplisták alapján az ünnepek közeledtével a Reszkessetek, betörők! című film bizonyult a legnépszerűbb karácsonyi mozinak Magyarországon és az Egyesült Államokban is. A keresési érdeklődés a hazai netezőknél november közepétől emelkedett, december 24-én pedig hagyományosan a csúcsra hágott, míg a Yettel Magyarország felhasználói december 24. és január 1."
+        },
+        "tolkien": {
+          "title": "A Téli Csend Szent Őrzői és a Mozik Végtelen Krónikája",
+          "body": "A mindenség ünnepi óráiban a Reszkessetek, betörők! ezüstös filmkockái ragyogták be a magyar otthonok tűzhelyeit, mint a régmúlt csillagai, miközben a Yettel népének vándorló adatárama a valaha mért leghatalmasabb, harmincmillió gigabájtos tengerként áradt szét december 24. és január 1. napjai között."
+        },
+        "reito": {
+          "title": "Hóban úszó gigabájtok és a halhatatlan csapdák örök bosszúja",
+          "body": "A magyar nép megint fejest ugrott az ünnepi tévézésbe, miután a Reszkessetek, betörők! betonbiztos trónján ülve intézte el a mezőnyt, míg a Yettel hálózata december 24. és január 1. között valaha mért legnagyobb, közel 30 millió gigabájtos adatlavinával fejelte meg a belföldi karácsonyt."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -10688,8 +10740,21 @@
           ],
           "image": "https://cdn.origo.hu/2026/12/TQjKOm7bY-cuHIx3Skn-N-nb4yeJz6hQRF4Tur98qzQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNC8zYjA1NTYxZTJiNmEwZDdkY2JlZmM1Nzk4YWMzMGE5MWM1ODQyZDkyNzFhNzcyMjZjZjQ2YzdiNGFlNjhmMzQw.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "899ca55d95b966ccb895d66d5966aa91b55dbd49b64b09e18cf69da95ff00628",
+          "variants": {
+            "original": {
+              "body": "Az Országgyűlés hétfői ülésén a képviselők megemlékeztek a közelmúltban elhunyt Marx Gyula (MDF) és Gyürk András (Fidesz) volt országgyűlési képviselőkről, ami közvetlenül a belföldi parlament munkájához kapcsolódik. A Fidesz a tragikus hirtelenséggel 54 éves korában elhunyt Gyürk András gyászkeretes fotóját elhelyezte a parlamenti patkóban. Az ülésen szintén megemlékeztek a 96 éves korában elhunyt Marx Gyula volt országgyűlési képviselőről is, aki 1991 és 1994 között volt tagja az első szabadon választott parlamentnek. Ezzel a megemlékezéssel a törvényhozás hivatalos keretei között tisztelegtek a belföldi politikai élet egykori szereplői előtt."
+            },
+            "tolkien": {
+              "title": "A bronzpatkó árnyéka – Emlékezés a törvényhozó csarnokában",
+              "body": "Az Országgyűlés hétfői ülésén a képviselők megemlékeztek a közelmúltban elhunyt Marx Gyula (MDF) és Gyürk András (Fidesz) volt országgyűlési képviselőkről, amint a belföldi parlament falai között elhangzott a végső tisztelgés. A Fidesz a tragikus hirtelenséggel 54 éves korában elhunyt Gyürk András gyászkeretes fotóját elhelyezte a parlamenti patkóban, hogy az arcuk elé idézze a hajdanvolt harcost. Az idő sodrásában megemlékeztek a 96 esztendőset megért Marx Gyuláról is, aki az 1956-os viharokból és a rendszerváltás hajnaláról lépett át az első szabadon választott parlament soraiba. E főhajtással a törvényhozás nemes csarnokában lezárult egy fejezet, megörökítve a belföldi politikai krónika régmúlt alakjainak emlékét."
+            },
+            "reito": {
+              "title": "Fénykép a patkóban: így búcsúzott a parlament a régiektől",
+              "body": "Az Országgyűlés hétfői ülésén a képviselők megemlékeztek a közelmúltban elhunyt Marx Gyula (MDF) és Gyürk András (Fidesz) volt országgyűlési képviselőkről, ezzel is frissen tartva a belföldi parlament emlékezetét. A Fidesz a tragikus hirtelenséggel 54 éves korában elhunyt Gyürk András gyászkeretes fotóját elhelyezte a parlamenti patkóban, hogy ott vigyázza a törvényhozás menetét. A sorból nem maradhatott ki a 96 éves korában elhunyt Marx Gyula sem, aki 1956-os munkástanácsi múltja után az első szabadon választott parlament listás helyén kötött ki 1991-ben. Ezzel a hivatalos főhajtással a belföldi politikai élet két emblematikus figurája végleg átkerült a törvényhozás aktív jelenéből a történelem aktáiba."
+            }
+          }
         },
         {
           "source": "Telex",
@@ -11083,8 +11148,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/561e9580-8404-4ad9-b144-03ad96069c03.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "901577a9398f708c9bd96e99b1bfb6e808afca54c409df40a0d1fb63a3157d3a",
+          "variants": {
+            "original": {
+              "body": "Az új izraeli kormány első ülésén egyhangúlag jóváhagyta az állami vizsgálóbizottság felállítását a 2023. október 7-i terrortámadás és tömeggyilkosság ügyében, amely Gadi Eisenkot miniszterelnök bejelentése szerint a leggyorsabb módja a felelősségvállalásnak és egy újabb katasztrófa megelőzésének. A külföld rovat híre a nemzetközi delegitimáció erősödéséhez, a külföldi szereplők beavatkozásának félelméhez, valamint a katari pénzátutalások politikájához és a volt kormányfő munkatársait érintő botrányhoz is kapcsolódik. A legfelsőbb bíróság elnöke által kinevezett, öt tagból álló testület működésére évente 35 millió sékelt (nagyjából 3 milliárd forintot) és 25 álláshelyet biztosítanak 2030-ig, és működése első évének végén időközi jelentést kell benyújtania."
+            },
+            "tolkien": {
+              "title": "A fájdalom bélyege és a Sötét Kapuk titkai",
+              "body": "Az új izraeli kormány első tanácsülésén egyhangú akaratmal pecsételték meg az állami vizsgálóbizottság sorsát a 2023. október 7-i fekete nap vérzivataros emléke és a terrortámadás áldozatai felett. E külhoni krónika lapjain a nemzetek viharai, a határokon átnyúló aranyáramlások és a birodalmi tanácsosokat érintő árnyékok vetnek sötét árnyékot a törvények csarnokára. A legfelsőbb bírák főhatalmasai által megnevezett öt fős testület munkáját évi harmincöt millió sékel – közel hárommilliárd aranyforint – és huszonöt álláshely fegyverzi fel 2030 esztendejéig, hogy az első év végén megrendítő jelentéssel lépjenek a napfényre."
+            },
+            "reito": {
+              "title": "Egymilliárd sékel, Katar és a túszok: Így indul a csetepaté a Közel-Keleten",
+              "body": "Az új izraeli kabinet az első szeánszán azonnal rábólintott a nagy vizsgálóbizottság felállítására a 2023. október 7-i terrortámadás és tömeggyilkosság sötét ügyében. Mivel a külföld rovat nem arról híres, hogy csendben ülne a sarokban, ez a történet remekül összefonódik a határokon átnyúló katari pénzcsapokkal, a nemzetközi diplomáciai pofonokkal és a volt kormányfő embereinek pénzügyi kalandjaival. A legfelsőbb bíróság főnöke által kijelölt, ötfős különítmény a 2014-es Erős Szikla hadművelettől egészen a 2026 januárjára ígért utolsó túszaférőhely-hazaszállításig túrja fel az iratokat, miközben évi 35 millió sékel – azaz kb. 3 milliárd forint – és 25 darab vadonatúj álláshely támogatja a nyomozást 2030-ig."
+            }
+          }
         },
         {
           "source": "Telex",
@@ -11096,8 +11174,21 @@
           ],
           "image": "https://assets.telex.hu/images/20261214/1797240580-temp-gjmg652aluj0bnmmelp_cimlap-normal.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "74faa33cd8c6622d42c3baa17ac72eef3c6f2af228965a717de4fe43fbce2c12",
+          "variants": {
+            "original": {
+              "body": "Gadi Ejzenkot izraeli miniszterelnök vizsgálóbizottságot állít fel az október 7-i terrortámadást megelőző biztonsági mulasztások kivizsgálására. A hétfőn tartandó döntés következtében a testületnek hozzá kell járulnia egy hasonló támadás megelőzéséhez, a közbizalom helyreállításához, valamint Izrael nemzetközi megítélésének javításához. Az új izraeli kormánykoalíciónak december 10-én szavazott bizalmat a 120 fős Kneszet, amelyen 58 képviselő támogatta, 50 ellenezte az újat, 12 pedig tartózkodott. Emellett a miniszterelnök megerősítette azt a korábbi ígéretét is, hogy 18 hónap alatt felszámolják a Hamaszt."
+            },
+            "tolkien": {
+              "title": "Az Igazság Kelyhe és a Múlt Árnyai Izrael Földjén",
+              "body": "Gadi Ejzenkot izraeli miniszterelnök vizsgálóbizottságot állít fel az október 7-i terrortámadást megelőző sötét biztonsági mulasztások feltárására, miután Benjámin Netanjahu eddig ellenezte a vizsgálat lefolytatását. A hétfői ülésen meghozott döntés nyomán a testületnek felelősséget kell vállalnia a múltért a jövő javítása érdekében, hogy elejét vegyék egy újabb pusztító viharnak és helyreállítsák a közbizalmat. Az új kormánykoalíciónak a 120 fős Kneszet szavazott bizalmat december 10-én, ahol 58 voks döntött a megalakulás mellett, míg a miniszterelnök megerősítette szent ígéretét a Hamasz tizennyolc holdtölte alatt történő teljes felszámolásáról."
+            },
+            "reito": {
+              "title": "Vizsgálat indul a homokban, és a Hamasz sem alhat nyugodtan",
+              "body": "Gadi Ejzenkot izraeli miniszterelnök vizsgálóbizottságot állít fel az október 7-i terrortámadást megelőző biztonsági mulasztások kivizsgálására, miután Benjámin Netanjahu eddig minden erejével blokkolta a lépést. A hétfői kormányülésen megszülető döntés a tervek szerint rendet tesz a fejekben, javítja az ország nemzetközi megítélését, és visszaállítja a közbizalmat. A december 10-i, bekiabálásokkal fűszerezett szavazáson a 120 fős Kneszet 58 igennel, 50 nemmel és 12 tartózkodással zöld utat adott az új koalíciónak. Ráadásul a miniszterelnök frissítheti a naptárját is, mert megismételte: tizennyolc hónap alatt ígéretük szerint teljesen felszámolják a Hamaszt."
+            }
+          }
         },
         {
           "source": "Telex",
@@ -12882,8 +12973,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/m/o/s/moszkva-voros-ter-oroszorszag-kraml-bazilika-608552.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "9c5ec8a5d3d082cbb52adff995bb1174b93c681291cf73904c6493a0a810fcfc",
       "relatedStories": [
         {
           "source": "Telex",
@@ -13003,7 +13094,20 @@
           "sourceHash": "0003997314283a65681745563651b743e6fd7817fc4ff3db0d9c824545c12701",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A harmadik negyedévben az orosz gazdaság éves szintű növekedése 1 százalékra mérséklődött a második negyedévben jegyzett 1,3 százalékról, miközben az első negyedévben 0,2 százalékos csökkenést mértek az országban. Ez a belföldi mutató felülmúlta a gazdaságfejlesztési minisztérium 0,6 százalékos várható értékét, ugyanakkor pontosan megegyezett az orosz statisztikai hivatal előzetes becslésével és az orosz központi bank 1 százalékos előrejelzésével. Az orosz statisztikai hivatal további adatai alapján az év első kilenc hónapjában az orosz gazdaság 0,8 százalékkal bővült a 2025. év azonos időszakához képest, amellyel teljesítette a gazdaságfejlesztési minisztérium számításait."
+        },
+        "tolkien": {
+          "title": "Az északi birodalom lankadó léptei a háború árnyékában",
+          "body": "Az orosz gazdaság éves szintű növekedése a háború viharos napjaiban 1 százalékra apadt a második negyedév 1,3 százalékos lendülete után, miután az év nyitányaként még 0,2 százalékos zsugorodás sötét árnyéka borult a vidékre. E belföldi változás viharos mederben haladva túlszárnyalta a gazdaságfejlesztési minisztérium által várt 0,6 százalékos törékeny reményt, ugyanakkor pontosan egybevágott az orosz statisztikai hivatal előzetes becslésével és az orosz központi bank 1 százalékra szóló jóslatával. Az orosz statisztikai hivatal írnoki tekercsei szerint az ország gazdasága az év első kilenc holdtöltéje alatt 0,8 százalékkal gyarapodott a 2025. év azonos időszakához képest, hűen követve a gazdaságfejlesztési minisztérium számításainak ösvényét."
+        },
+        "reito": {
+          "title": "Háborús lassulás: az orosz gazdaság nem veszi túl szaporára a figurát",
+          "body": "Az orosz gazdaság éves szintű növekedése a háború kellős közepén 1 százalékra lassult a második negyedéves 1,3 százalékos tempó után, miután az év elején még egy 0,2 százalékos mínuszt is sikerült összehozni a belföldi pályán. Ez a visszafogottabb ütem meglepő módon túlteljesítette a gazdaságfejlesztési minisztérium által várt 0,6 százalékot, viszont óramű pontossággal hozta az orosz statisztikai hivatal előzetes becslését és az orosz központi bank 1 százalékos előrejelzését. A hűséges orosz statisztikai hivatal adatsora szerint az év első kilenc hónapjában így is összejött egy 0,8 százalékos bővülés a 2025. év azonos időszakához képest, ami pont passzol a gazdaságfejlesztési minisztérium számításaihoz."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -13015,8 +13119,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/mwwMnd6j6AaHqtg37iLoOmlk6BI_9DZNHQklupDnq6Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNC9jYzI0NDViYTU4Y2I2ZjgyYzAwNmUzOWZjNGM1NzAxMjJjMWNlZTI3NDFlZDlkM2Q2Yzk0MGYwYmQ1NjhjM2M1.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "503ab001cd0333932e0b368d56bb58c5f73565b303d361891a6bb6da8a249e34",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -14241,7 +14345,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Szociális és Családügyi Minisztériumban május közepe és november közepe között 190 új foglalkoztatási jogviszonyt létesítettek a Kátai-Németh Vilmos vezette tárcánál, ami érinti a hazai belföldi közpénz- és büdzsépolitikát. A létszámbővítés következtében a 174 új kormánytisztviselő bruttó havi átlagilletménye eléri az 1 283 659 forintot, míg a 190 új munkatárs havi bruttó illetményköltsége megközelíti a 245 millió forintot. A közigazgatás átalakításáról szóló korábbi bejelentésekkel ellentétben ez az összeg éves szinten közel 2,94 milliárd forintos kiadást jelenthet a munkáltatói közterhek és járulékok nélkül. Az új kormánytisztviselők átlagosan több mint 360 ezer forinttal, azaz közel 39 százalékkal keresnek többet havonta, mint a jogutódlással átvett 788 korábbi kollégájuk."
+        },
+        "tolkien": {
+          "title": "A paloták belső termeiben felemelkedő arany áradata",
+          "body": "A Szociális és Családügyi Minisztérium márványcsarnokaiban, Kátai-Németh Vilmos uralkodása alatt a május közepe és november közepe közötti holdtölték alatt közel kétszáz új vándor nyert polgárjogot a kincstár terhére, mély sebeket ejtve a hazai belföldi tartományok gazdagságán. Százhetvennégy új kormánytisztviselő lépett be a kapukon havi bruttó 1 283 659 ezüstpénzzel felérő jutalommal, míg a teljes újonnan felvett sereg havi bérterhe a kétszáznegyvenötmillió tallért is nyaldossa. E rejtett osztozkodás gyümölcseként az újoncok közel harminckilenc százalékkal gazdagabban távoznak havonta, mint a korábban örökölt, hétszáznyolcvannyolc lelket számláló régi őrség. Miközben a birodalom trónusáról a takarékosság fagyos szeleit hirdették a népnek, ezen új szolgák éves fenntartása kétezerkilencszáznegyvenmillió ezüstbe kerül a birodalmi kincstárnak, mielőtt még a terhek nehéz zsákjait rácstennék a vállakra."
+        },
+        "reito": {
+          "title": "A minisztériumi pénzeső esete a spórolási ígéretekkel",
+          "body": "A Szociális és Családügyi Minisztérium küszöbén, Kátai-Németh Vilmos irányítása alatt május közepe és november közepe között pontosan 190 új munkatárs talált magának otthonra a hazai belföldi költségvetés legnagyobb örömére. A frissen érkezett 174 kormánytisztviselő rögtön havi bruttó 1 283 659 forintos átlagfizetéssel indít, ami aligha emlékeztet a megszorítások idejére. A 190 új arc havi bruttó illetményköltsége együtt már a 245 millió forintos magasságot súrolja, ami éves szinten nagyjából 2,94 milliárd forintos kiadást jelent a terhek nélkül. Így eshet meg, hogy az újoncok átlagosan 360 ezer forinttal – vagyis csaknem 39 százalékkal – többet visznek haza havonta, mint a jogutódlással átvett 788 régebbi kollégájuk."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -18215,9 +18332,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/3N7EeZmXcuNDAFZk4MouL56ZBpVPU213CmdAZaqnMyg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTQvMDNkZWNlNDJmMzNjZjk4YTdjYTc1NzcyODI0ZDAzNTdlZjBiYzBjZWI2ZDk0Mzc3ZjZiOTk2NDBkY2I5NmNjNg.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "de10700e7eb5a0a6eff7fbd7caf2a31e38196e0f924bdf02faedacb8cb8e0451",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Beaver Creek-ben rendezett szuperóriás-műlesikló világkupa-futamon vasárnap sípcsonttörést szenvedett és mentőhelikopterrel kórházba szállított olimpiai ezüstérmes francia síző, a 32 éves Romed Miradoli az idényben már nem versenyezhet. A legfontosabb gyakorlati következmény, hogy a sportolónak – akinek jobb lábára rögzítősínt helyeztek, és akinek korábban, 2020-ban a bal térde, 2023 márciusában pedig az elülső keresztszalagja is megsérült – ki kell hagynia a téli szezon hátralévő részét. Az alpesisí-világkupán történt baleset miatt a versenyt húsz percre félbeszakították, miközben a férfiak mezőnyében a szintén a téli sportokhoz tartozó Val d’Isere-i óriás-műlesikló versenyen az osztrák Patrick Feurstein és a norvég Timon Haugan is elülső keresztszalag-szakadást szenvedett a hétvégén."
+        },
+        "tolkien": {
+          "title": "A fehér csúcsok árnyéka: Miradoli bukása a fagy birodalmában",
+          "body": "A Beaver Creek jeges lejtőin megvívott szuperóriás-műlesikló világkupa-futamon súlyos sípcsonttörést szenvedett a fagyos csúcsok olimpiai ezüstérmes harcosa, a 32 éves francia síző, Romed Miradoli, kit mentőhelikopter szárnyain ragadtak el a harcmezőről, és az idényben már nem állhat léc Fegyverrel a lábán. E végzetes csapás következtében a bajnoknak – akinek jobb végtagjára rögzítősínt kovácsoltak, s ki korábban, 2020-ban bal térdének zúzódását, majd 2023 márciusában az elülső keresztszalag szakadását is megszenvedte – immár hátra kell hagynia a téli sportok küzdelmeit a megmaradt időre. A viadal kereken húsz percre megmerevedett a fagyban, miközben a férfiak mezőnyének más viadalain, Val d’Isere fehér mezőin az osztrák Patrick Feurstein és a norvég Timon Haugan is elülső keresztszalag-szakadással hódolt be a sorsnak."
+        },
+        "reito": {
+          "title": "Mentőhelikopter és rögzítősín: így lett vége Miradoli téli szezonjának",
+          "body": "A Beaver Creek-i szuperóriás-műlesikló világkupa-futamon vasárnap sípcsontját törte az olimpiai ezüstérmes francia síző, a 32 éves Romed Miradoli, akit mentőhelikopterrel szállítottak kórházba, és jobb lábára rögzítősínt erősítettek. A gyakorlati következmény az, hogy a sportoló az idényben már nem versenyezhet, így kénytelen kihagyni a téli sportok további állomásait, miközben a baleset miatt a viadalt húsz percre felfüggesztették. Miradolinak nem ez az első komoly balszerancse, hiszen 2020-ban a bal térde sérült meg súlyosan, 2023 márciusában pedig egy edzésen az elülső keresztszalagja szakadt el. A balszerencsés hétvége ráadásul nem kímélte a férfiak mezőnyének többi szereplőjét sem, ugyanis a Val d’Isere-i óriás-műlesikló versenyen az osztrák Patrick Feurstein és a norvég Timon Haugan is elülső keresztszalag-szakadást szenvedett."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -18230,8 +18360,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/ArPiX0oBwgKvb7o5rRboNGtRgQ8aBNhxdZGzGbZllL0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNC80ZWYwMTBjNzU5OGM5YzYxZTMyMmJiOGY5NTUwNTk3NjdjNjBmMDJlZTkzZTFlYmZjNmU4MjRkZmY0ZTRhMmYw.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "1a45955c86fbf498f7d10c51f827998e0fbf4d1a8f8a740a1a359ed37cbe7952",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -18272,7 +18402,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Országgyűlés ülésén elfogadták a 137 igen és 48 nem szavazattal jóváhagyott jövő évi költségvetésről szóló törvényjavaslatot, amely a parlamenti frakciók vitái közepette érintette a mentőszolgálatok fejlesztéseit, az egészségügyi krízisként emlegetett kórházi melegvíz-hiányt, valamint a kampányhazugságokkal és lehallgatásokkal kapcsolatos vádakat. A törvény értelmében a kiadási főösszeg 47 695 milliárd forint, a bevételi pedig 42 592 milliárd forint lett, miközben 3 százalékos inflációval, 4,9 százalékos GDP-arányos hiánnyal, megduplázódó családi pótlékkal, 120 ezer forintos nyugdíjminimummal, valamint az egészségügyi, szociális és rendvédelmi dolgozók 15 százalékos bruttó béremelésével számolnak. Ez a belföldi parlament által hozott döntés a belföldi közélet szereplőinek éles vitái mellett határozza meg a következő év adóváltozásait, így a vagyonadó és a reklámadó bevezetését, a nagyvállalatok társasági adójának emelését, valamint az egymillió forintos felső korlátú szja-mentességet az anyák számára. Az ülésen napirendre kerültek a 2027-es központi költségvetés megalapozó törvénycsomagjai is, amelyek a fővárosi parkolás átalakításáról, a bányajáradék szigorításáról, valamint a CETA kereskedelmi megállapodás kihirdetéséről is rendelkeznek."
+        },
+        "tolkien": {
+          "title": "A költségvetés roppant törvénye és a Törvényhozás Csarnokának viharai",
+          "body": "Az Országgyűlés magas csarnokában a nép képviselői 137 igen és 48 nem szavazattal pecsételték meg a jövő évi költségvetés sorsát, míg a frakciók padsorai között a mentők szeker وفيjainak sorsa, a kórházak fagyos vize és a múlt árnyai, a lehallgatások sötét hálói kavarogtak. A birodalom kincstárának mérlege nehezedett meg: a kiadások roppant összege 47 695 milliárd aranyat, a bevételek száma pedig 42 592 milliárdot számlált, míg a jövő év viharai ellen 3 százalékos drágulási rátával és 4,9 százalékos hiánnyal védekeznek. E szent határozat által megduplázódik a csecsemők és anyák segélye, a vénség minimuma 120 ezer ezüstre hág, az egészség, a rend és a szociális őrök bérét pedig tizenöt részes emeléssel áldják meg. Ez a belföldi parlament által megpecsételt végzés a belföldi hazák földjén új adók igáját – vagyon és reklám terhét – veti a nagyszerű vállalatok nyakára, és az anyák kedvezményét egymillióra korlátozza, míg a mélyből a 2027-es esztendő alapkövei, a parkok és a bányák szigorúbb törvényei emelkednek ki."
+        },
+        "reito": {
+          "title": "Negyvenhétezer milliárdos fejtörő a T. Ház büféje körül, avagy hogyan mentjük meg a világot mentőautóval",
+          "body": "Az Országgyűlésben aztán elszabadult a pokol, de azért 137 igen és 48 nem szavazattal gyorsan át is nyomták a jövő évi költségvetést, miközben a képviselők a meleg víz hiányán, a mentők korán és a kampányban elhulljtott vadabbnál vadabb hazugságokon marakodtak. A kasszánál mindenesetre csengetnek: a kiadási főösszeg 47 695 milliárd forint lett, a bevételi pedig 42 592 milliárd, amihez 3 százalékos inflációt és 4,9 százalékos hiányt csomagoltak örömcsomagként. Cserébe a belföldi parlament határozata nyomán a belföldi lakosság megkapja a megduplázott családi pótlékot, a 120 ezer forintos nyugdíjminimumot, meg a rendvédelmi, egészségügyi és szociális dolgozók 15 százalékos béremelését, ha ugyan marad még pénz a kincstárban. Persze a mókához adómentőöv is jár: jön a vagyonadó, a reklámadó, a nagyvállalati társasági adó emelése, az anyák szja-mentességének egymilliós plafonja, sőt, a 2027-es megalapozó törvénycsomagból még a fővárosi parkolás és a bányajáradék szigorítása sem maradt ki."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -18284,9 +18427,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1140169145-aldi-diszkontlanc-kiskereskedelmi-lanc-elelmiszerbolt-diszkont-aruhaz-ki-868456.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "568ad2d1b8c89006ea779e0b207492d30006ef868fda22ffb388a0221a7c9677",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Magyarországon több mint 5100 embert foglalkoztató Aldi üzletlánc legnagyobb munkavállalói csoportját alkotó áruházi dolgozók bérük 5 százalékos növekedését érintik, miközben a hazai belföldi kereskedelem ezen meghatározó szereplője automatikus bérfejlesztést, ingyenes egészségügyi szűrővizsgálatokat és napi friss zöldség- és gyümölcsellátást biztosít. A napi nyolcórás munkaidő esetén az egyes pozíciókban elérhető fizetés a cégnél eltöltött évek számával párhuzamosan emelkedik, a magasabb bérkategóriába sorolás pedig egyéni bértárgyalás nélkül történik. Ez a gyakorlatban azt jelenti, hogy a munkavállalók kiszámíthatóbb módon, automatikusan jutnak előre a bérsávokban, míg a juttatások közvetlenül csökkentik az egészségügyi kockázatokat. A belföldi kiskereskedelmi piacon operáló vállalat ezzel a lépéssel stabilizálja a hazai munkaerőpiaci jelenlétét."
+        },
+        "tolkien": {
+          "title": "Az Aldi bérkamráinak emelkedése és a hazai kereskedelem ércbe vésett törvényei",
+          "body": "A Magyarországon több mint 5100 hűséges szolgát számláló Aldi birodalmában, a hazai belföldi áruházak hálózatában az őt tartó áruházi dolgozók serege 5 százalékos bérnövekedésben részesül. A napi nyolcórás munkaidő láncait viselők bére az eltöltött évek áramlásával tör utat magának, és a magasabb kategóriák kapui egyéni alkuk viharai nélkül, maguktól tárulnak fel e belföldi falak között. E fenséges rend terhét enyhítendő, a vállalat ingyenes egészségügyi szűrővizsgálatok pajzsával és naponta friss termőföldi gyümölcsök ajándékával táplálja népét. E dicső juttatások gyümölcseként a munkások keze erősebbé válik, s a belföldi gazdaság csarnokaiban béke és kiszámíthatóság őrzi a holnap napját."
+        },
+        "reito": {
+          "title": "Ötvenegy száz, de inkább öt: így gurulnak az Aldi bérszekerei a magyar rögökön",
+          "body": "A Magyarországon több mint 5100 embert számláló Aldi-univerzumban az áruházi dolgozók bérét pontosan 5 százalékkal lövik feljebb, ami alaposan felrázza a hazai belföldi boltok állóvizét. A napi nyolcórás mókuskerékben hajcsárok nélkül is működik a rendszer: az évek múlásával a fizetés automatikusan ugrik magasabb fokozatba, mintha valami láthatatlan lift húzná felfelé a kasszásokat. Ráadásul a belföldi üzletlánc nemcsak papíron kedves, hanem ingyenes szűrővizsgálatokkal és naponta szállított friss zöldséggel-gyümölccsel is tömi a cég oszlopos tagjait. Ennek a ravasz logisztikának köszönhetően a melósok nemcsak C-vitaminhoz jutnak, hanem a pénztárcájuk is vastagszik anélkül, hogy főnökük asztalát kellene vagyonokért verniük."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -18299,8 +18455,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/3f38e366-ec34-4fde-ac51-4069a5141fb3.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "a0cf8030aa237b64aa7a66fb9147b863a7f00a55b87f372cbcee1c62d4787729",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -19363,7 +19519,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A globális memóriaválság miatt 150 ezer forintos listaáron kapható, de szolgáltatói kedvezményekkel 100 ezer forint alatti áron is beszerezhető okostelefonokat vizsgált a belföldi parlament és a hazai belföldi piac helyzetével összefüggésben Magyar Péter a parlamenti ülésről szóló élő közvetítésében. Az olcsó, de megbízható készülékek kiválasztása mellett a cikk emellett rögzíti, hogy az ünnepi időszakban évente 35 millió darab mikulásvirágot adnak el, amely a gyarmatosítás és a fogyasztói társadalom összefonódásának is a terméke. A felsorolt tények pontos ismerete segít eligazodni a globális piaci folyamatokban és a belföldi parlamenti aktualitásokban."
+        },
+        "tolkien": {
+          "title": "A Memóriaválság Krónikája és a Vörös Virágok Ünnepe",
+          "body": "A globális memóriaválság sötét árnyai alatt a belföldi parlament ülésterméből élőben közvetítő Magyar Péter szembesült azzal, hogy alig létezik igazán olcsó okostelefon, miközben a listán szereplő 150 ezer forintos portékák szolgáltatói kedvezményekkel száz ezer ezüstpénz – azaz forint – alatt is a vándorok birtokába kerülhetnek. E gyűjtésből érdemes számításba venni a megbízható darabokat, amelyek híven szolgálják a belföldi népeket a mindennapok viharaiban. Ezzel egy időben, mint a karácsony örök zöld ága, a mikulásvirág is meghódította a hazai vidéket, hiszen évente harmincötmillió darabot adnak el belőle az ünnepi évszakban. Ez a növény azonban nem csupán az ünnep szimbóluma, hanem a távoli gyarmatosítás és a fogyasztói társadalom vaskos láncainak összefonódásából született gyümölcs."
+        },
+        "reito": {
+          "title": "Okostelefon-vadászat a parlamenti padsorok árnyékában és a mikulásvirág birodalmi felemelkedése",
+          "body": "A belföldi parlament falai között élőben közvetítő Magyar Péter épp a globális memóriaválság közepette szembesült azzal, hogy az olcsó okostelefon olyan ritka, mint a fehér holló, pedig 150 ezer forintos listaár helyett szolgáltatói kedvezményekkel bőven százezer alatt is behúzhatók a megbízható modellek. A belföldi viszonylatban is számításba vehető készülékek listája mellett a kereskedelem másik csodája, hogy a karácsonyi szezonban évi harmincötmillió mikulásvirág talál gazdára. Ez a növény nemcsak a tojáslikőr mellett csempész ünnepi hangulatot a lakásokba, hanem a gyarmatosítás és a fogyasztói társadalom kéz a kézben járó büszke terméke is. Így fest a modern kor gazdasági rejtvénye, ahol a technológiai hiány és a cserepes növények birodalmi múltja kéz a kézben jár."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -19375,8 +19544,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/b/e/r/berlin-elszaladnak-a-lovak-a-szocikkal-megindul-a-koltekezes-megreformalodik-brusszel-477858.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "7a6d59817162f9a60fb0d315eefb2bc303ecba4fcf4f4aa8fb5059fc04b91202",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -19592,7 +19761,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A külföld rovatban szereplő német gazdaság helyzetéről közzétett téli előrejelzés szerint Németország bruttó hazai terméke (GDP) az idén 1,2 százalékkal, 2027-ben 1,1 százalékkal, 2028-ban pedig 0,7 százalékkal növekedhet. Az Ifo intézet az idei növekedési várakozását 0,2 százalékponttal, a következő két évre vonatkozó előrejelzését pedig egyaránt 0,1 százalékponttal csökkentette az őszi prognózisához képest. Ennek a visszafogott bővülésnek a legfontosabb gyakorlati következménye, hogy a gyenge lakossági fogyasztás és a magánberuházások miatt a foglalkoztatottak száma az idén 210 ezerrel, 2027-ben pedig további 90 ezerrel csökkenhet, miközben a munkanélküliségi ráta 2027 végéig 6,4 százalékon marad."
+        },
+        "tolkien": {
+          "title": "Az Ifo Krónikái: A szürke esztendők árnyéka Németország kapuinál",
+          "body": "A külföld rovat bércein visszhangzó hír szerint Németország bruttó hazai terméke az idén csupán 1,2 százalékkal, 2027-ben 1,1 százalékkal, a távoli 2028-ban pedig 0,7 százalékkal gyarapszik, miután az Ifo mesterei az őszi jövendölésükhöz képest az idei várakozásukat 0,2 százalékponttal, a következő két évit pedig egyaránt 0,1 százalékponttal apasztották. Ezen hervasztó ítélet nyomán a nép körében a munkáskezek száma az idén 210 ezerrel, 2027-ben pedig további 90 ezerrel fogyatkozik meg, miközben a munkanélküliség átka 2027 végéig szilárdan 6,4 százalékon ragad. A gazdaság rögös ösvényén a fellendülés parazsa továbbra is csak szűk lángon pislákol, míg a magas árak zord vihara dézsmálja a háztartások erszényét."
+        },
+        "reito": {
+          "title": "Ifo-jelentés: Amikor a német gigász hátrafelé poroszkál",
+          "body": "A külföld rovat hírei szerint Németország bruttó hazai terméke az idén szerény 1,2 százalékkal, 2027-ben 1,1 százalékkal, 2028-ban pedig 0,7 százalékkal cammog előre, miután az Ifo prófétái az őszi becslésükhöz képest az idei számot 0,2 százalékponttal, a következő két évit pedig 0,1-0,1 százalékponttal lejjebb csavarták. Ennek az lett a felemelő hatása, hogy amíg a gyárakat az energiaárak és a hajók alacsony vízállása nyomasztják, a foglalkoztatottak száma az idén 210 ezerrel, 2027-ben további 90 ezerrel zsugorodik, a munkanélküliségi ráta meg szentül ünnepel 6,4 százalékon 2027 végéig. Az infláció meg persze ugrásra kész, úgyhogy a lakossági fogyasztás legfeljebb a saját árnyékától remélhet némi vigasztot."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -19604,9 +19786,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d18a7b1e-48a8-4e52-a22d-253d55037515.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "695f7a02a23e570feac6fcd6dd0311b068a1e418e5e594237964cc6d09b682bd",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Magyarországon az ellenőrizetlen és adózatlan elektromos cigaretták illegális kereskedelme vált egyre nagyobb gonddá, amely egészségügyi és gazdasági károkat okoz a hazai belföldi helyzetben. november végén például nyolc kaposvári középiskolás diák került kórházba, miután kábítószert tartalmazható ízesített e-cigarettát szívtak, miközben a Baranya Vármegyei Főügyészség nyári tájékoztatása szerint egy bűnszervezet négy tagja ellen 3 milliárd forintos költségvetési kár miatt emeltek vádat. A feketepiac ellen fellépve a Nemzeti Nyomozó Iroda 150 millió forintnyi eszköztámogatást kapott a Philip Morris dohányipari vállalattal létrejött hosszú távú együttműködés keretében, a NAV pedig legutóbb egy 48 éves férfi autójában talált 60 darab ízesített e-cigarettát. A nagyrészt online zajló, nemzetközi bűnhálózatok által támogatott illegális kereskedelem fokozottan veszélyezteti a kiskorúak védelmét, mivel a termékek árusításakor figyelmen kívül hagyják az életkor-ellenőrzést."
+        },
+        "tolkien": {
+          "title": "A Füstbe Borult Birodalom Krónikája",
+          "body": "A magyar föld határein belül a füstös és ellenőrizetlen e-cigaretták sötét feketekereskedelme fenyegeti a nép egészségét és a kincstár gazdagságát. November fagyos napján nyolc kaposvári diák dőlt ki a sorból és került kórházba a tiltott szerek miatt, miközben a Baranya Vármegyei Főügyészség mélyéről hárommilliárd aranyat ébren felemésztő bűnbanda ügye merült elő. A Nemzeti Nyomozó Iroda és a Philip Morris hatalmas szövetséget kötött a homály urai ellen, és 150 millióra rúgó fegyveres támogatás áradt a nyomozók kezére. A NAV portyázói pedig egy 48 éves vándor szekerén hatvan hamis füstöt lehelő eszközt találtak, míg a kiskorúak ifjú pajzsát porrá töri a korhatárt nem ismerő, hálókból szőtt online kereskedelem."
+        },
+        "reito": {
+          "title": "Hárommilliárdos gőzfelhő a belföldi feketepiacon",
+          "body": "Magyarországon az adómentes, ízesített e-cigaretták illegális kereskedelme hozott össze egy olyan feketepiaci bűnoperettet, amely a belföldi gazdaságot és a tüdőt is alaposan megdolgozza. November végén nyolc kaposvári középiskolás landolt a kórházban egy gyanús füstölő miatt, a Baranya Vármegyei Főügyészség pedig nyáron egyenesen egy 3 milliárd forintos költségvetési lyukat ásó bűnszervezet négy tagját küldte vádlottnak. A NAV eközben egy 48 éves férfi kocsijának átvizsgálásakor kapott el 60 darab portékát, míg a Nemzeti Nyomozó Iroda 150 millió forintos eszköztámogatást húzott be a Philip Morrissszal kötött hosszú távú üzletből. Az online futó, nemzetközi szálakon mozgó üzletág ráadásul az életkor-ellenőrzést is elegánsan kihagyva hozza lázba a kiskorúakat."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -19697,9 +19892,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bf628c10-8c74-4d06-b90b-bf797b640f6d.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "4d3fbad9b043dabc2cfb2032fe864cbedc2624f25115284d0f4fae777d77b355",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Budapesten jelentősen, több mint tizenkétszeresére emelkedhet az elektromos taxik éves taxiállomás-használati díja a december 18-i Fővárosi Közgyűlés elé terjesztett javaslat alapján. Az elektromos taxik díja 4130 forintról 50 800 forintra, a hibrid és földgázüzeműeké 66 050 forintról 101 600 forintra, a benzines és dízelüzeműeké pedig 82 555 forintról 101 600 forintra változna. A fővárosi önkormányzat a 2016 óta felhalmozódott, mintegy 75 százalékos inflációval indokolja az emelést, míg a Taxisok Érdekvédelmi Szervezete nyílt levélben tiltakozik a tervezet ellen, hiányolva a gazdasági hatásvizsgálatot és a hatósági viteldíjak felülvizsgálatát. Az érintett hazai közlekedési piac szereplői számára a változás csökkentené az elektromos autók korábbi kedvezményét, miközben a fővárosban a díjfizető taxik száma 5064-ről 8840-re nőtt."
+        },
+        "tolkien": {
+          "title": "A vaspaszomány harca: drágulás árnyéka vetül a főváros szekereire",
+          "body": "A Fővárosi Közgyűlés december 18-i gyűlésére készült előterjesztés sötét árnyként vetül a budapesti taxik világára, mert a drosztdíjakat több mint tizenkétszeresére növelnék. A zölden villódzó, elektromos paripákon guruló hajtók számára a teher 4130 ezüstpénzről 50 800-ra szökik fel, míg a hibrid, földgázas, benzines és dízel szekerek sarát 66 050, illetve 82 555 forintról egységesen 101 600 forintra srófolják. A Taxisok Érdekvédelmi Szervezete nyílt levéllel dörömböl a kapukon, mert a 2016 óta felgyülemlett hetvenöt százalékos infláció vihara eléri a főváros aszfaltját, ahol a díjfizető járművek sora 5064-ről 8840-re duzzadt. Az ősi kiváltságok füstjében a sofőrök vére forr, és ha a méhrajként szaporodó elektromos kocsik kedvezménye megcsappan, a hatósági viteldíjak pajzsának megemelését követelik a hatalomtól."
+        },
+        "reito": {
+          "title": "Droszt-mustra Budapesten: amikor a zöld autóssal fizettetik meg a lila inflációt",
+          "body": "December 18-án kiderül, ki bírja szusszal a Fővárosi Közgyűlés drosztdíj-emelési tervét, amely a budapesti taxik éves állomás-használati díját rántja fel a magasba. Az elektromos gépsárkányok hajtói különösen megérzik a kanyart, mivel az ő éves saruk 4130 forintról ugrik 50 800-ra, míg a hibridek és gázosok 66 050-ről, a büdös benzinest meg dízelt hajtók pedig 82 555-ről zakatolnak fel egyöntetűen 101 600 forintra. A városvezetés a 2016 óta felgyülemlett 75 százalékos inflációra hivatkozik, ám a Taxisok Érdekvédelmi Szervezete nyílt levélben rántja meg a vészféket, mondván, hogy a fizetős taxisok tábora amúgy is 5064-ről 8840-re hízott, és hatósági viteldíj-felülvizsgálat nélkül ez tiszta rablás. Ha a főváros nem veszi le a napirendről a tervezetet, még a végén a taxiórák is füstölni kezdenek a folyamatos megfigyeléstől tartó sofőrök zsebében."
+        }
+      }
     },
     {
       "source": "A Hetedik Sor Közepe",
@@ -19711,9 +19919,22 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "8acd6a18d676396ff521266048f9ee5e2973ae234a509e733fbfe1d95964d123",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A kétszeres Oscar-, háromszoros Emmy-díjas és Golden Globe-díjas rendező, producer és színész, Ron Howard (72) szerepelt a Criterion gardróbjában közzétett videóban, ahol fontos és kedvelt filmeket ajánlott kedvenc alkotóitól. A videóban Sidney Lumet művei közül megemlítette a Tizenkét dühös ember, a Hálózat és A zálogos című alkotásokat, de Martin Ritt, Arthur Penn és Norman Jewison filmjeire, valamint a tévében született, majd vászonra került alkotásokra is felhívta a figyelmet. A gyakorlati következmény az, hogy a nézők a videóból megismerhetik Ron Howard kedvenc filmjeit és rendezőit, beleértve Paul Newman, Richard Burton és Gene Hackman alakításait is. A filmkedvelő közönség a részleteket a Criterion gardróbjának videójából ismerheti meg, amelyben a Tizenkét dühös ember is kiemelt szerepet kapott."
+        },
+        "tolkien": {
+          "title": "A Hetedik Mennyország Krónikája: Ron Howard és a celluloid szentélye",
+          "body": "Íme, a hetvenkettedik teljességét taposó, kétszeres Oscar- és háromszoros Emmy-koszorús, valamint Golden Globe-pajzsot is viselő Ron Howard, a rendezők és színészek fejedelme lépett a Criterion szent gardróbjának küszöbére, hogy megnevezze a filmtörténelem örök fényű csillagait. Sidney Lumet örökségét magasztalva felemelte a Tizenkét dühös ember, a Hálózat és A zálogos tekercseit, míg Martin Ritt, Arthur Penn és Norman Jewison munkái által a múlt elfeledett hősei, Paul Newman, Richard Burton és Gene Hackman alakjai éledtek újra. E szent cselekedet gyümölcseként a mozgóképek krónikája új fényt kap, mélyen bemutatva a rendező mérhetetlen filmbolond lelkét és a tévéből a vászonra szökkent művek csodáját. A vándor mostantól e filmek tiszta tükrében láthatja a mesterek örökségét, miközben a Tizenkét dühös ember kötelező testamentumaként zengi át a kortárs filmvilág csarnokait."
+        },
+        "reito": {
+          "title": "A gardrób titkos fegyvere: Ron Howard filmes arzenálja",
+          "body": "A kétszeres Oscar-, háromszoros Emmy-díjas és Golden Globe-nyertes Ron Howard (72) betoppant a Criterion gardróbjába, hogy egyetlen videóval felborzolja a filmrajongók kedélyeit, és kíméletlenül pakolni kezdje a fekete-fehér és színes mesterműveket. Sidney Lumet nevével villámgyorsan előhúzta a kalapból a Tizenkét dühös ember, a Hálózat és A zálogos című alapműveket, majd Martin Ritt, Arthur Penn és Norman Jewison rendezéseivel, köztük Paul Newman, Richard Burton és Gene Hackman emlékezetes alakításaival pakolta tele a listát. A gyakorlati fordulat annyi, hogy a nézők a kanapéról felállva kénytelenek szembesülni a tévéből a mozivászonra szökkenő filmek garmadájával, miközben maga a rendező is bebizonyítja, hogy teljesen megveszett a moziért. A Tizenkét dühös ember ezáltal újra kötelező darabként vigyorog a listán, amíg a látogatók át nem rágják magukat a sütik elfogadásán."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -19725,9 +19946,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/sooGezcMioNjxNVH45YbeA39-yKCKbuyy_mpzctrk1Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTQvZTJhZGE0MjAwMTAyMzRiZTBlYThlMGMwNDJhYjdhZTczMTI0MzI1YzhkZWMwZDk3NzhmMzE1OTJkNWE4ZGEwOQ.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "8a241a280b86a1bdadf7491babe42c1f063f8c4b1b1fb6fcee02e3b97234ff9b",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Nemzeti Sport által közölt belföldi vonatkozású hír szerint Henny Reistad, Nora Mörk, Laura Glauser, Danila So Delgado és Győri-Lukács Viktória is egy-egy találó karikatúrával lett gazdagabb az Európai Kézilabda-szövetség (EHF) hivatalos közösségi média platformjain megosztott bejegyzések alapján. A Serebe néven alkotó 39 éves román művésznő, civil nevén Alexandra rajzai a rajzfilmek, képregények, utcai művészet és humor keverékéből állnak, és az arányokkal, színekkel játszva építenek kis univerzumokat a karakterek köré. A Győri-Lukács Viktóriáról készült illusztráció koncepciója a magyar válogatott játékos két legfontosabb szerepét, a versenysportolóét és az anyáét örökítette meg, ami mind a művészt, mind a játékost mélyen megérintette. A rajzok az EHF megbízásából jöttek létre, a hazai sportéletet és a nemzetközi mezőnyt is összekötő projekt keretében."
+        },
+        "tolkien": {
+          "title": "A toll mágiája: Amikor a rajzlapok mezején megidéződnek a nemzet csarnokainak bajnokai",
+          "body": "Az EHF hivatalos csatornáinak krónikái és a magyar hazai tájak hírnökei adatul hírül adják, hogy Henny Reistad, Nora Mörk, Laura Glauser, Danila So Delgado és a magyar nemzet tisztes jobbszélsője, Győri-Lukács Viktória arcát és lelkét a Serebe néven alkotó 39 éves román művésznő, Alexandra örökítette meg egy-egy találó karikatúrával. A rajzok, amelyek a rajzfilmek, a képregények és az utcai művészet titkos ötvözetéből születtek, kis univerzumokat építenek ezen harcosok köré, hogy ne a puszta fizikai hasonlóságot, hanem belső szenvedélyeiket és sajátosságaikat mutassák meg. A Győri-Lukács Viktóriáról szóló alkotás a sportolói erőt és az anyai gyengédséget ötvözi, szuperhőshöz méltó méltósággal ruházva fel a magyar válogatott kiválóságát. Ezen művészi fegyverek pedig mély érzelmi hullámokat és könnyeket csaltak a magyar sportoló szemébe, igazolva, hogy a kézilabdapályák viharain túl is létezik varázslat."
+        },
+        "reito": {
+          "title": "Karikatúra-cunami a belföldi pályákon: Serebe megrajzolta a kézilabda szuperhőseit",
+          "body": "A Nemzeti Sport belföldi hírei szerint Henny Reistad, Nora Mörk, Laura Glauser, Danila So Delgado és a magyar válogatott kiválósága, Győri-Lukács Viktória is megkapta a maga fekete-fehér vagy színes alteregóját az EHF hivatalos közösségi média felületein. A Serebe néven alkotó, polgári nevén Alexandra nevű 39 éves román művésznő képregényes, utcai művészetet idéző rajzaival pontosan ott találta el az alanyokat, ahol a legjobban fáj vagy éppen mosolygásra ad okot: a személyiségük legjavánál. A Győri-Lukács Viktóriáról készült műalkotás a sportolói és az anyai szerepet gyúrta össze egyetlen képbe, mire a magyar játékos annyira meghatódott, hogy a művész szerint még a célon is átesett kicsit az érzelmi vonalon. Az EHF megbízásából futó projekt ezzel bebizonyította, hogy a csapatszellem nemcsak a negyvenszer húszméteres pályán, hanem a rajzlapokon is remekül működik."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -19739,8 +19973,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/183f3d1a-9f34-498c-889c-df1e25b03838.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "49cd1e9db0c923c387147e7f8f059c63932c269fc983cf2de253042b6496c022",
       "relatedStories": [
         {
           "source": "Telex",
@@ -19929,7 +20163,20 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Havasi Bertalan, Orbán Viktor titkárságának vezetője válaszában elmeorvosi vizsgálatot javasolt Velkey György László külügyminisztériumi államtitkárnak, miután az államtitkár kifogásolta, hogy Orbán Gáspár hivatalos köze nélkül kapott belépőt a külügyminisztériumba. A gyakorlati következmény az, hogy a miniszterelnöki titkárság vezetőjének reagálásával tovább éleződött a vita Orbán Gáspár külügyminisztériumi belépője és a csádi misszió ügye körül. A csütörtöki zárt ülésen az Országgyűlés nemzetbiztonsági bizottsága tárgyalta a csádi missziót feltáró jelentést, majd az ügyészség egy nappal később nyomozást indított az ügyben, amelyben a Fidesz közlése szerint Orbán Gáspár századosi rangban katonaként parancsot teljesített, míg a kiszivárgott információk alapján a program tényleges vezetője volt. A hazai közéletet érintő belföldi események sora ezzel hivatalos nyomozással és a kormánzati szereplők éles üzenetváltásával folytatódik."
+        },
+        "tolkien": {
+          "title": "A minisztériumi kapuk őrei és a csádi küldetés árnyai",
+          "body": "Havasi Bertalan, Orbán Viktor titkárságának ura elmeorvosi vizsgálatot javasolt Velkey György László külügyminisztériumi államtitkárnak, miután az államtitkár szóvá tette Orbán Gáspár belépését a minisztérium falai közé. E szavak nyomán mélyebb sebek szakadtak fel a hivatalok belső csarnokaiban, miközben a hatalom bástyái összecsaptak a vitatott lépések miatt. Az Országgyűlés nemzetbiztonsági bizottsága zárt ajtók mögött mérlegelte a csádi misszió titkait, s másnap az igazságszolgulatlan kardja, az ügyészség is nyomozást indított a századosi rangban parancsot teljesítő, a feljegyzések szerint a programot irányító Orbán Gáspár ügyében. A belföldi hatalom palotájában zajló belső viharok így érik el a hazai tájak legrejtettebb szegleteit is."
+        },
+        "reito": {
+          "title": "Belépő a minisztériumba: Szigorúan csak elmeorvosi igazolással",
+          "body": "Havasi Bertalan, Orbán Viktor titkárságának vezetője tüstént elmeorvosi vizsgálatot javasolt Velkey György László külügyminisztériumi államtitkárnak, amiért az fel mert szólalni Orbán Gáspár minisztériumi belépője miatt. Az ügy azonnali gyakorlati fordulata, hogy a hivatalos papírok nélküli belépésből harsány felelősségre vonás és minisztériumi adok-kapok lett. Miközben a parlament nemzetbiztonsági bizottsága csütörtökön zárt ajtók mögött tárgyalt a csádi misszióról, pénteken az ügyészség is beköszönt egy friss nyomozással. A Fidesz szerint csupán századosi rangban parancsot teljesítő Orbán Gáspár így a belföldi közélet legforróbb állomásává avanzsált, miközben a kormánzati védekezés és a hivatalos vizsgálatok kereszttüzében zajlanak az események."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -20098,9 +20345,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/LZHHr4hltpQH7lpa-DKfdxmEgwaVB2UTWmOtMEt2NQ0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNC8wMmNhMzk3NjlhOWRhNmJkYjNhZWZiZmUxMGIxZjQ1NmY0MjRhYTlhZGExYjFmMGY3N2UxMDU3YzFhN2U1NTRi.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "a3727a8fcb588a91abadcde8e7dca55a5ac206f860141901aec60e5bcd168ca8",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A belföldi hírek közé tartozó fóti gyermekbántalmazási ügyben a megismert rendőrségi határozat szerint szeptember végén megszüntették a nyomozást Páger Pál Attila ellen, mivel nem állapítható meg bűncselekmény. A vizsgálat során kiderült, hogy az egyik állítólagos sértett kitalálta a bántalmazást, a másik ellentmondásos vallomást tett, az adott napon pedig a Fóti Gyermekotthon igazgatója nem is tartózkodott az intézményben. A sértettek, tanúk, gyámok, nevelők, orvosok vallomása és a kamerafelvételek alapján Páger Pál Attilát nem találták bűnösnek. Az ügy előzményeként Págert 2024 szeptemberében felfüggesztették, novemberben visszahelyezték, 2026 februárjában pedig ismét felfüggesztették, majd márciusban egy évre eltiltották a gyermekvédelemtől, áprilisban azonnal elbocsátották, és szeptemberben a csepeli iskolai megbízatása után is felmentették."
+        },
+        "tolkien": {
+          "title": "A fóti vár árnyai és a hamis vádak vihara",
+          "body": "A belföldi krónikák feljegyzései szerint a fóti gyermekbántalmazási ügyben a rendőrség szeptember végén lezárta és megszüntette a nyomozást Páger Pál Attila ellen, mert a vizsgálat megállapította a vádak alaptalanságát. A sötét idők vádjai szertefoszlottak, miután kiderült, hogy az egyik vádló maga ismerte be a hazugságot, a másik vallomása megbomlott, és az említett napon az igazgató ott sem volt. A tanúk szava, az orvosok jelei és a titkos kamerafelvételek mind tisztára rásütötték a Fóti Gyermekotthon egykori vezetőjét, akit korábban felfüggesztések, tiltások és elbocsátások sújtottak. Így dőlt romba az igazság ösvényén a hamis árnyék, míg az érintett most csendes munkával éli napjait."
+        },
+        "reito": {
+          "title": "Hogyan tűnt el a bántalmazás, avagy a fóti igazgató esete a papírokkal",
+          "body": "A belföldi botrányok porondján, a fóti gyermekbántalmazási ügyben a rendőrség szeptember végén hivatalosan is lefújta a nyomozást Páger Pál Attila ellen, miután kiderült, hogy az egész vád csupán egy jól sikerült kitaláció volt. Az egyik sértett nyíltan beismerte a blöfföt, a másik összevissza beszélt, a bűnösnek kikiáltott igazgató pedig az ominózus napon a környéken sem járt. A kamerafelvételek és a tanúk hada mind azt bizonyították, hogy Páger tiszta, ami mondjuk nem vigasztalta túlságosan a karrierjét, hiszen a felfüggesztések, a márciusi egyéves eltiltás és az áprilisi kirúgás után már csepeli állását is elveszítette. Mostantól mindenesetre nem a gyermekvédelemben, hanem egy cégnél takarítja az udvart, miközben a vihar máshol csillapodik."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -20112,8 +20372,8 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/EN8R2G7tLjwiMec8BsYGvwGVvaKOyZY4Fs6fh7Ue1_k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTQvNzFhZjA5YzNiOWU4OTFiMjlmZjY2Y2ViMWMxNzE2OWYwMTA0NWI2ZjFkYWY2NjJmY2MyODc5MzMzODE2N2E0ZA.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "06ec5c634210c16e279e9a641a9794b5050affd1b913da5c81d73a3e20709076",
       "relatedStories": [
         {
           "source": "Nemzeti Sport",
@@ -20135,7 +20395,20 @@
           },
           "archiveDate": "2026. 12. 08."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Nemzeti Sport által szemlézett olasz sajtóhír szerint a kerékpáros Paul Seixas aláírt az UAE csapatához, így a 2027-es idény után, 2028-tól Tadej Pogacar és Isaac Del Toro csapattársa lesz az országúti mezőnyben. Ezzel az átigazolással eldőlni látszik, hogy eredménytelen maradt Emmanuel Macron tavaszi felhívása, amelyben a franciák köztársasági elnöke a Decathlon CMA-CGM csapatát arra kérte, hogy minden áron tartsák meg a 20 éves kerékpárost. A felek a szerződéskötést hivatalosan még nem erősítették meg. A hírhez kapcsolódóan a BBC hétfői bejelentése szerint a 28 éves, ötszörös Tour de France-győztes Tadej Pogacart választották a 2026-os Év nemzetközi sportcsillaga díj győztesének, ami országúti kerékpárosnak 1963 óta először sikerült."
+        },
+        "tolkien": {
+          "title": "A sas és a korona árnyéka a kerékpár országútján",
+          "body": "A sors könyvébe íratott, hogy az országúti kerékpározás ifjú francia csillaga, a húszéves Paul Seixas aláírta a pecsétes pergamont, így a 2027-es szezon után az UAE seregéhez csatlakozik, és 2028-tól Tadej Pogacar meg Isaac Del Toro fegyver- és kerékpártársa lesz. Hiába zendült meg a birodalom urának, Emmanuel Macronnak a szava tavaszon, kérve a Decathlon CMA-CGM lovagjait, hogy mentsék meg hazájuk legfőbb ifjú tehetségét, a papírok már megköttettek, bár a felek száját még hivatalos békepecsét nemhagyta el. Eközben az országút koronázatlan királya, a huszonnyolc esztendős Tadej Pogacar maga is dicsőséget aratott a kerékpározás viadalában: a BBC hírnökei hétfőn hirdették ki, hogy őt illeti a 2026-os Év nemzetközi sportcsillaga díj, mely babér utoljára Jacques Anquetil homlokát ékítette fel messzefekvő 1963-ban."
+        },
+        "reito": {
+          "title": "Két keréken, elnöki füstjelek és egy friss pecsét árnyékában",
+          "body": "Az országúti kerékpározás átigazolási sakktábláján a húszéves francia titán, Paul Seixas megkötötte a maga üzletét: az olasz sajtó híradása szerint már alá is írta a kontraktust, így a 2027-es idény után, 2028-ban átnyargal az UAE istállójába, hogy Tadej Pogacar és Isaac Del Toro kerékpáros csapattársa legyen. Emmanuel Macron francia köztársasági elnök tavaszi, maradj otthon szóló kérése a Decathlon CMA-CGM csapatához úgy tűnik, süket fülekre talált, bár az érintettek egyelőre hivatalosan mélyen hallgatnak az üzletről. Hogy teljes legyen a pedálosok öröme, a huszonnyolc éves Tadej Pogacar a nyári uborkaszezonban behúzta a BBC Év nemzetközi sportcsillaga díját 2026-ra, amilyen bravúrra országúti kerékpáros legutóbb 1963-ban, Jacques Anquetil idejében volt képes."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
