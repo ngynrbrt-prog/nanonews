@@ -474,7 +474,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "ad3d89dc52bdbfc6"
+      }
     },
     {
       "source": "HVG",
@@ -1672,7 +1677,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Orbán, Rogán és Gulyás is gyertyagyújtással búcsúzik Gyürk Andrástól",
+        "url": "https://444.hu/2026/12/13/orban-rogan-es-gulyas-is-gyertyagyujtassal-bucsuzik-gyurk-andrastol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Sun, 13 Dec 2026 19:02:21 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "e7973e34c57176ab20b54b23635c219626d285475d898fde6238e9a978450e37",
+        "variants": {
+          "original": {
+            "body": "Gyertyagyújtással emlékeztek meg kora este a belföldi politikai élet szereplői a Pasaréti téri templomnál az 54 éves korában, tragikus hirtelenséggel elhunyt Gyürk András Fidesz-európai parlamenti képviselőről és korábbi kampányfőnökről. Az eseményen részt vett Orbán Viktor volt miniszterelnök, valamint Rogán Antal, Kubatov Gábor, Deutsch Tamás, Bayer Zsolt, Radics Béla parlamenti képviselő és Ókovács Szilveszter. A testvér, Gyürk Dorottya szombati tájékoztatása szerint a politikus évek óta viselt, nagy fájdalommal járó krónikus betegséggel és ennek nyomán kialakult, egyre elhatalmasodó depresszióval küzdött, aminek a családban több tragikus előzménye is volt. A pénteken elhunyt Gyürk András halálát Orbán Viktor jelentette be a Facebook-oldalán, akinek a Fideszben betöltött korábbi, 2010 és 2022 közötti kampányfőnöki szerepét az idei választáson már Orbán Balázs vette át."
+          },
+          "tolkien": {
+            "title": "A Pasaréti templom csendje és a lángoló emlékek sötét órája",
+            "body": "Kora este a Pasaréti téri szent hely kapui előtt gyertyák lángja lobbant fel a belföldi közélet ösvényein vándorló, 54 éves korában tragikus hirtelenséggel elhunyt Gyürk András Fidesz-európai parlamenti képviselő és egykori hadvezér emlékére. A gyászos gyűlésen ott állt Orbán Viktor, valamint Rogán Antal, Kubatov Gábor, Deutsch Tamás, Bayer Zsolt, Radics Béla és Ókovács Szilveszter, hogy fejet hajtsanak a távozó előtt. Gyürk Dorottya testvér szavai szerint a férfit évek óta emésztő, nagy fájdalommal járó krónikus kór és az abból fakadó sötét depresszió gyötörte, akinek nemzetségében e tragikus sors már korábban is szedett áldozatokat. A fegyvereit végleg letett, huszon esztendőn át a Fidesz zászlaja alatt viadalokat nyerő politikustól így búcsúzott a hazai hatalom apraja-nagyja, miközben a trónus árnyékában új idők küldöttei veszik át a jövő évi ütközetek irányítását."
+          },
+          "reito": {
+            "title": "Gyertyák a Pasaréti téren: így búcsúzott a belföldi elit a Fidesz örökös kampányfőnökétől",
+            "body": "Kora este gyertyákkal a kezükben gyűltek össze a belföldi közélet ismert arcai a Pasaréti téri templomnál, hogy búcsút vegyenek az 54 évesen elhunyt Gyürk András Fidesz-EP-képviselőtől. A megemlékezésen feltűnt Orbán Viktor mellett Rogán Antal, Kubatov Gábor, Deutsch Tamás, Bayer Zsolt, Radics Béla és Ókovács Szilveszter is. A gyászos pillanatokat Gyürk Dorottya nyilatkozata árnyalta, amely szerint a politikust évek óta súlyos krónikus betegség és elhatalmasodó depresszió gyötörte, megismételve a család múltbeli tragédiáit. A Fidesz egykori kampányfőnöke, aki 2010 és 2022 között négy győztes választást vezényelt le, huszonéves pályafutás után végleg leköszönt, miután a legutóbbi kampányban már Orbán Balázs vette át a stafétát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2095,7 +2128,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2176,7 +2214,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2188,11 +2231,78 @@
         "environment"
       ],
       "image": "https://pcdn.hu/articles/images-xl/b/u/d/budapest-idojaras-budapest-vihar-budapest-eso-budapest-zivatar-616429.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Végre jó hír érkezett a hazai ivóvízellátásról: látványos változás indult el a legnagyobb folyónkon",
+        "url": "https://www.portfolio.hu/gazdasag/20261213/vegre-jo-hir-erkezett-a-hazai-ivovizellatasrol-latvanyos-valtozas-indult-el-a-legnagyobb-folyonkon-883358",
+        "published": "Sun, 13 Dec 2026 20:18:00 +0100",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/b/u/d/budapest-idojaras-budapest-vihar-budapest-eso-budapest-zivatar-616429.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.facebook.com/fovarosivizmuvek/posts/pfbid07rkrpxp3wHY9kN3Uw3S7jYJxXzP1FSUg1wPyDVmXe5BtuVYDmmLoYhnC2hVodWFql",
+          "https://www.portfolio.hu/rendezvenyek/konferencia-penzugy/biztositas-2027/2188/attekintes",
+          "https://www.portfolio.hu/gazdasag/20261213/dontott-a-kozel-keleti-olajorias-marad-a-nemzetkozi-csoport-tagja-883376",
+          "https://www.portfolio.hu/gazdasag/20261213/tisza-kormany-magyar-peter-a-korhazak-utan-a-mentoszolgalatnal-is-fontos-bejelentest-tett-883280",
+          "https://www.portfolio.hu/gazdasag/20261213/megvan-a-szeleromu-palyazat-eredmenye-negy-helyszinen-tarolt-egy-cegcsoport-az-mvm-ures-kezzel-tavozott-883356",
+          "https://www.portfolio.hu/podcast/20261210/fekete-ev-lett-2026-a-magyar-mezogazdasagban-nincs-ido-ujabb-rossz-dontest-hozni-882854",
+          "https://www.portfolio.hu/gazdasag/20261213/lomborg-kevesebb-erdotuz-volt-iden-vilagszerte-de-ezt-nem-verik-nagydobra-882782",
+          "https://www.portfolio.hu/gazdasag/20261213/szazezer-magyar-ivovizet-feltik-a-szakemberek-883336",
+          "https://www.portfolio.hu/gazdasag/20261213/kettos-front-eri-el-magyarorszagot-mutatjuk-hol-lehet-havazas-es-mikor-jon-az-enyhules-883344",
+          "https://www.portfolio.hu/gazdasag/20261213/megbolondul-az-idojaras-magyarorszagon-883328",
+          "https://www.portfolio.hu/cimke/budapest",
+          "https://www.portfolio.hu/cimke/zöld világ",
+          "https://www.portfolio.hu/cimke/időjárás",
+          "https://www.portfolio.hu/cimke/vízszint",
+          "https://www.portfolio.hu/cimke/duna vízállás",
+          "https://www.portfolio.hu/cimke/áradás",
+          "https://www.portfolio.hu/cimke/Duna",
+          "https://www.portfolio.hu/cimke/ivóvíz",
+          "https://www.portfolio.hu/cimke/vízellátás",
+          "https://www.portfolio.hu/cimke/árhullám",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261213/uj-fejezet-kezdodhet-a-feszult-viszonyban-eisenkot-es-trump-rendkivuli-talalkozora-keszul-883374",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261213/nem-vart-lepesre-keszul-a-brit-miniszterelnok-az-egyesult-allamokban-szembesiteni-fogja-oroszorszagot-a-haborus-vesztesegekkel-883368",
+          "https://www.portfolio.hu/global/20261213/kiderult-kiket-kuld-a-frontvonalba-oroszorszag-megszolalt-az-ukran-kulugyminiszter-883366",
+          "https://www.portfolio.hu/global/20261213/ket-ujabb-olajszallito-tartalyhajo-gyulladt-ki-a-hormuzi-szorosnal-883370",
+          "https://www.portfolio.hu/befektetes/20261213/kongatja-a-veszharangot-a-microsoft-katasztrofa-johet-ha-nem-korlatozzak-gyorsan-a-mesterseges-intelligenciat-883364",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/gazdasag/20261213/agyankent-napi-200-ezer-forintot-eget-fel-a-rendszer-nagy-fordulat-jon-a-magyar-korhazakban-883362",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261213/putyin-bejelentette-oroszorszag-uj-szuperraketajat-zelenszkijt-kihagytak-a-vilag-vezetoinek-talalkozojarol-hireink-az-ukrajnai-haborurol-vasarnap-883282",
+          "https://www.portfolio.hu/uzlet/20261209/mergezo-kavet-hiv-vissza-a-nebih-882582",
+          "https://www.portfolio.hu/gazdasag/20261210/reagalt-orban-viktor-huzasara-a-nemzeti-vagyonvisszaszerzesi-es-vagyonvedelmi-hivatal-882892",
+          "https://www.portfolio.hu/global/20261212/az-izraeli-kulugyminiszter-mar-uzent-orban-anitanak-883198",
+          "https://www.portfolio.hu/uzlet/20261211/magyarorszagon-bovit-a-roman-oriasceg-letarolna-az-egesz-orszagot-882988",
+          "https://www.portfolio.hu/uzlet/20261209/megmozdult-a-sarkvideki-levego-akar-egy-meter-ho-is-hullhat-a-kozelunkben-magyarorszagot-is-eleri-a-havazas-882444",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261211/bod-peter-akos-a-magyar-gazdasagnak-nem-megszoritasra-van-szuksege-883128",
+          "https://www.portfolio.hu/podcast/20261211/birtokolni-vagy-hasznalni-a-cegauto-beszerzes-evolucioja-avagy-igy-keruld-el-a-buktatokat-882484",
+          "https://www.portfolio.hu/podcast/20261210/jon-a-new-deal-nagymartonosodik-a-gazdasagpolitika-882764"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "94237b21f953902789ad24819ae2aebfb96425c5ba4f036048a9547347476ff8",
+        "variants": {
+          "original": {
+            "body": "Szeptember eleje és december 10. között tartós kisvízi időszak volt a Dunán, amikor a vízállás ritkán haladta meg az egyméteres határt, októberben pedig negatív történelmi csúcsot, mínusz 2 centimétert mértek Budapesten, de az elmúlt napokban a pénteki 50 centiméterről a hétvégére közel 180 centiméterre emelkedett a vízszint. A jövő hét második felében a vízszint a két métert is átlépheti a kisebb hullámokban érkező vízutánpótlás miatt, ami kedvezően érinti Budapest parti szűrésű kutakon alapuló ivóvízellátását, mivel az áradás újabb mederfelületeket kapcsol be a természetes tisztításba és csökkenti a szivattyúzás energiaigényét. A környezetvédelem területén a Duna medrében zajló természetes tisztulási folyamat és a vízutánpótlás közvetlenül javítja a víztermelés feltételeit, miközben a hirtelen árhullám átmenetileg elsodorja az ősszel a száraz mederben felgyülemlett faleveleket és hordalékot."
+          },
+          "tolkien": {
+            "title": "A Nagy Folyó Ébredése: Duna Vize Magasodik",
+            "body": "A sötét hónapokban, szeptember elejétől december tizedikéig szinte szüntelenül sorvadt a Duna vize, és októberben mélyponton, mínusz két centiméteren ragadt a főváros kőmedrében. Ám az elmúlt napok hajnalán hirtelen erőre kapott a folyó, és az ötszázalékos sekélységből a hétvégére csaknem száznyolcvan centiméteres magasságba szökött, hogy a jövő hét második felére már a két méteres határidőt is átlépje. Ez a feltámadó vízáradat hozza meg a megváltást Budapest szomjazó, parti szűrésű kútjainak, miközben a kavicsrétegek és a köveken élő láthatatlan őrök újra teljes erővel tisztítják a szerves szennyet. A környezetvédelem szent szövetségében a meder újjászülető ereje és a mélyből feltörő tisztaság gyógyítja a tájat, jóllehet a hirtelen rontó ár most elsodorja a partra szórt avart és hordalékot."
+          },
+          "reito": {
+            "title": "Hajrá, Duna: mínusz kettőből áradó siker!",
+            "body": "Szeptember elejétől december 10-ig szinte folyamatosan a béka segge alatt tanyázott a Duna vízállása, sőt októberben egy történelmi mínusz 2 centivel is büszkélkedhetett a fővárosi szakasz. Aztán a pénteki 50 centiről a hétvégére hirtelen közel 180 centire ugrott a mutató, és a jövő hét második felében már a két métert is átlépi ez a lelkes vízutánpótlás. Ez a hirtelen pálfordulás menti meg a főváros ivóvízellátását biztosító parti szűrésű kutakat, amelyek eddig a vékonyodó réteg miatt csak nyögvenyelősen tudtak dolgozni. A környezetvédelem frontján ez azt jelenti, hogy az új mederfelületek bekapcsolódásával a kavicsrétegek és a mikroorganizmusok ismét teljes gőzzel tisztítanak, a szivattyúzás pedig kevesebb áramot zabál, bár az ár a szárazon maradt faleveleket és hordalékot is kíméletlenül elsodorja. A mutatvány tartóssága persze a téli égbolttól és az alpesi hómezőktől függ, úgyhogy a folyó még várat a végleges elszámolással."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2287,7 +2397,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2471,7 +2586,42 @@
         "man-united",
         "champions-league"
       ],
-      "image": "https://cdn.origo.hu/2026/12/8nerJE-uN45FvaIW-m-MEzTLjZF28zrdEsar_iJdvf0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMy80ODRkMDViMzYzYWUwOGM3ODhjZmJlYTU0ODlkMjUyYzU1NTgwNGJjZjNiMzI4YWRiMWE4NzEyZTMwYzdmMGEz.jpg"
+      "image": "https://cdn.origo.hu/2026/12/8nerJE-uN45FvaIW-m-MEzTLjZF28zrdEsar_iJdvf0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMy80ODRkMDViMzYzYWUwOGM3ODhjZmJlYTU0ODlkMjUyYzU1NTgwNGJjZjNiMzI4YWRiMWE4NzEyZTMwYzdmMGEz.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Totális csőd: a Manchester Unitedet a sereghajtó is elverte a kiesési rangadón",
+        "url": "https://www.origo.hu/sport/sport-futball/2026/12/manchester-united-crystal-meccs-palace-premier-league",
+        "published": "Sun, 13 Dec 2026 20:53:29 +0000",
+        "categories": [
+          "man-united",
+          "champions-league"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/8nerJE-uN45FvaIW-m-MEzTLjZF28zrdEsar_iJdvf0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMy80ODRkMDViMzYzYWUwOGM3ODhjZmJlYTU0ODlkMjUyYzU1NTgwNGJjZjNiMzI4YWRiMWE4NzEyZTMwYzdmMGEz.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/sport/szerzo/szabo-tamas",
+          "https://www.origo.hu/sport/sport-futball/2026/12/manchester-united-crystal-meccs-palace-premier-league/kommentek",
+          "https://www.origo.hu/sport/cimke/manchester-united-4",
+          "https://www.origo.hu/sport/cimke/premier-league-2",
+          "https://www.origo.hu/sport/cimke/crystal-palace-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a5f16cb3eb5647ff552d6869008d7310eee35f8527c8989cb6241716ba1b159b",
+        "variants": {
+          "original": {
+            "body": "Vasárnap este a Konferencia-ligában címvédő Crystal Palace 2-1-re legyőzte a háromszoros BEK/Bajnokok Ligája győztes Manchester Unitedet a Premier League kiesési rangadóján. A vereséggel a Manchester United nem tudott elmozdulni az utolsó előtti, 19. helyről, míg a sereghajtó Crystal Palace pontszámban utolérte őt. A hazaiak góljait Mateta szerezte a 35."
+          },
+          "tolkien": {
+            "title": "A Vörös Ördögök bukása a sötét mélység kapujában",
+            "body": "Vasárnap éjjel a Konferencia-ligában trónoló Crystal Palace otthonában feszült egymásnak a háromszoros BEK/Bajnokok Ligája győztes Manchester United és a sereghajtó háza népe a Premier League sorsfordító csatájában. A harc mezőjén a vendégek sorsa sötőbbre fordult, mikor Mateta az 35. és az 59. forduló homályában két csapást mérve a kapuba juttatta a labdát, míg a manchesteri védelem tehetetlenül nézte a dicsőség vesztét."
+          },
+          "reito": {
+            "title": "Ahol a sereghajtó is büntet: Ünnepelt sztárok felemás menete",
+            "body": "Vasárnap este a Konferencia-ligában címvédő Crystal Palace vendégeként lépett pályára a Premier League utolsó előtti helyén tanyázó, háromszoros BEK/Bajnokok Ligája győztes Manchester United, hogy egy győzelemmel elkerülje a kieső zónát. A terv csődöt mondott, amikor Mateta először a 35. percben, majd az 59. percben egy bámulatosan komótos manchesteri labdaátvételt kihasználva köszönt be tíz méterről, 2-0-ra alakítva az állást."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -3055,7 +3205,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261211/1797006489-temp-qvi2o59nkdqt5ihfeki_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261211/1797006489-temp-qvi2o59nkdqt5ihfeki_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Menekülni próbált, de csak a peronig jutott – egyre nagyobb hullámokat vet a New York-i metróban halálra vert kínai séf ügye",
+        "url": "https://telex.hu/kulfold/2026/12/13/liang-jie-cai-kinai-bevandorlo-sef-fiatal-tamadok-halal-new-york-metro-azsiai-kozosseg-rendorseg-vademeles",
+        "published": "Sun, 13 Dec 2026 22:17:44 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261211/1797006489-temp-qvi2o59nkdqt5ihfeki_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/szanto-nagy-balint",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ea2983d57c2532e8624a1e181afed716192cf22f466f8eb736003eb0194f3cc9",
+        "variants": {
+          "original": {
+            "body": "November végén New York-i tinédzserek a brooklyni metróban és a peronon halálra verték Liang Csie-caj kínai származású séfet, aki december 4-én a kórházban belehalt a tompa fejsérüléseibe. A tragédia nyomán az ázsiai-amerikai közösség retteg és tüntetéseket szervez, miközben az ügy nemzetközi feszültséget is keltett az Egyesült Államok és Kína között. A hatóságok elfogták és letartóztatták a három fiatalkorú gyanúsítottat, akik közül a 17 éves fiút gyilkossággal, a támadás napján 12 éves társát gyilkossággal és testi sértéssel, a 15 éves lányt pedig testi sértéssel vádolják. A legsúlyosabb következmény, hogy míg az idősebb gyanúsított életfogytiglani börtönre is számíthat, a fiatalabb tárra a korábbi kora miatt legfeljebb 18 hónapos intézeti elzárás szabható ki, ami széles körű felháborodást váltott ki."
+          },
+          "tolkien": {
+            "title": "A kőfalak közt szakadt éj: Liang Csie-caj utolsó útja a vasút mélyén",
+            "body": "A sötét alagutak mélyén, New York acélfonatú útjain ifjú rablók rontottak rá Liang Csie-cajra, a Kínából érkezett, szorgalmas séfre, kinek élete egyetlen kegyetlen pillanat alatt szakadt szét. A megvadult árnyak a metró kocsijából a peron kövére üldözték a férfit, hol halálos ütésekkel terítették le, s a sebek mélysége miatt a gyógyító kezek sem menthették meg őt a haláltól. A nemzetek csarnokáig hatoló gyász és a tengerentúli birodalmak fejedelmeinek szava sem hozhatja vissza a harcost, ki többé nem ölelheti fiát és feleségét. A törvény hálójába hullott ifjú gyilkosok sorsa pecsételődik meg, ám a legsúlyosabb vádlottra akár életre szóló börtön is vár, míg ifjabb társa korára tekintettel enyhébb ítélet árán kerülné el a pusztító haragot."
+          },
+          "reito": {
+            "title": "A peron, ahol az amerikai álom zátonyra futott",
+            "body": "Egy hétköznapi hazafelé tartó kínai séfre, Liang Csie-cajra három tinédzser rontott bejelentkezés nélkül a New York-i metróban, és a kocsiból a peronra üldözve addig ütötte, amíg a férfi december elején a kórházban életét nem vesztette. A hatóságok gyorsan kapcsoltak, és a három fiatalkorút letartóztatták, ám a jogi gépezet sajátos logikája szerint a 17 éves támadóra életfogytiglan várhat, míg a 12 évesen gyilkoló társa a törvényi kiskapuk miatt legfeljebb 18 hónapos intézeti pihenőre számíthat. Az esetből nemzetközi csúcsdiplomáciai ügy lett, miután Donald Trump és Hszi Csin-ping is egyeztetett a temetésre érkező rokonok vízumáról, míg az adománygyűjtésen már 12 millió dollár gyűlt össze a családnak. A dühös tömeg azóta is az utcákat járja, mert New Yorkban a jelek szerint még a metró sem az a hely, ahol nyugodtan meg lehetne enni egy adag sült rizst."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -3096,11 +3277,39 @@
         "foreign"
       ],
       "image": "https://assets.telex.hu/images/20261211/1796988936-temp-7r9estn0j3vt4lkbbol_cimlap-normal.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Telex",
+        "title": "Hasonló szinten esett az együttműködésünk az európai partnerekkel, mint a brexit után a brit egyetemeknek",
+        "url": "https://telex.hu/kulfold/2026/12/13/eu-europai-parlament-lakos-eszter-interju-horizont-neppart-alelnok",
+        "published": "Sun, 13 Dec 2026 21:04:42 +0100",
+        "categories": [
+          "parliament",
+          "belfold",
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261211/1796988936-temp-7r9estn0j3vt4lkbbol_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/marton-balazs",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "03643bb28e073e7dcda1dd53bbe498d7299d0c15b912ef4014993dba44308c23",
+        "variants": {
+          "original": {
+            "body": "Lakos Eszter, a Tisza Párt delegációvezetője novemberben egyedüli új emberként kapott alelnöki helyet az Európai Néppárt frakciójában az Európai Parlamentben. A stratégiai kommunikációval és a dezinformáció elleni küzdelemmel foglalkozó politikus emellett a Horizont Európa uniós kutatási és innovációs program jövőjéről szóló jogszabály árnyék-jelentéstevője is lett. A Horizont Európa program esetében a modellváltó egyetemek a feltételességi eljárás uniós forrásfagyasztása miatt kockázatosnak számítottak, és az együttműködés az európai partnerekkel a brexit utáni brit egyetemek szintjére esett. A hétéves uniós költségvetés vitájában az Európai Bizottság 154 milliárd, az állam- és kormányfők tervezete 140 milliárd, míg az EP 2025-ös árakon 177 milliárd eurót javasol a programra a jelenlegi 89 milliárd helyett."
+          },
+          "tolkien": {
+            "title": "Az Új Hajnal Hírnöke és a Tudás Aranyának Fogyatkozó Forrásai",
+            "body": "Lakos Eszter, a Tisza Párt küldöttségének vezére a napok viharában tizenkét várományos közül egyedüli új arcítéletként nyerte el a tíz európai néppárti alelnöki szék egyikét az Európai Parlament legmagasabb tanácsában. A stratégiai védelem és a hazugságok fegyverei ellen küzdő tisztségviselő ezentúl a Horizont Európa szent ligájának, a tudomány és kutatás hatalmas folyamának árnyék-kormányzója is lett. A múlt sötét ködében a modellváltó egyetemeket elért uniós béklyók miatt az európai társakkal szőtt szövetség annyira megfakult, mint a brexit viharai által sújtott brit mágusok csarnokai. A hétéves birodalmi kincstár csarnokában az uralkodók 140 vagy 154 milliárd aranyat szánnak a programra a régi 89 helyett, míg a parlament hűséges népe 2025-ös árakon 177 milliárdot követel a tudás megőrzésére."
+          },
+          "reito": {
+            "title": "Brüsszeli pókerjátszma és a megcsappant eurómilliók",
+            "body": "Lakos Eszter, a Tisza Párt delegációvezetője novemberben meglepetésszerűen behúzta az Európai Néppárt frakciójának egyik alelnöki székét az Európai Parlamentben a tizenkét indulóból. A stratégiai kommunikációért és dezinformációért felelős politikus emellett a Horizont Európa kutatási program árnyék-jelentéstevői posztját is megkapta. A modellváltó egyetemek eddigi uniós forrásfagyasztása olyan helyzetet teremtett, hogy az európai partnerekkel való együttműködés a brexit utáni brit egyetemek szintjére esett vissza. A hétéves uniós költségvetési tortán most is megy a marakodás: az Európai Bizottság 154 milliárd, az állam- és kormányfők 140 milliárd, míg az EP 2025-ös árakon 177 milliárd eurót szán a programra a jelenlegi 89 milliárd helyett."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -3111,7 +3320,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261213/1797192053-temp-8cqnj2gch1jpanfkmae_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261213/1797192053-temp-8cqnj2gch1jpanfkmae_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Floridai birtokán találkozna az új izraeli miniszterelnökkel Trump",
+        "url": "https://telex.hu/kulfold/2026/12/13/donald-trump-mar-a-lago-gadi-ejzenkot-talalkozo",
+        "published": "Sun, 13 Dec 2026 21:02:23 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261213/1797192053-temp-8cqnj2gch1jpanfkmae_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/mizsur-andras",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ef5fb0bbc0a6fe9ea35d6c63367e526e39481932f6ce6293f6d458ac82126ff7",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök floridai birtokán, Mar-a-Lagóban találkozik Gadi Ejzenkottal, az október 27-én megválasztott új izraeli miniszterelnökkel, a megbeszélés pedig akár már a jövő héten is összejöhet a CNN értesülései szerint. A találkozó következtében a felek egyeztethetnek a nemzetközi kapcsolatokról, miután Trump korábban bírálta a volt kormányfőt, az új miniszterelnökről pedig azt mondta, hogy jobban kijön majd a külvilággal. A 66 éves, Marokkóból származó nyugalmazott tábornok Izrael első közel-keleti és észak-afrikai országokból származó zsidó miniszterelnöke lett, aki tavaly alapított pártjával vált a Likud fő riválisává, és akinek beiktatása érinti a nemzetközi külpolitikát. Yair Lapid új külügyminiszter bejelentése szerint az ország elkötelezett az Egyesült Államok által szorgalmazott gázai tűzszüneti terv mellett, és együttműködnek a Trump által vezetett Béketanáccsal."
+          },
+          "tolkien": {
+            "title": "A déli palota hívása: találkozó készülődik a napfény birodalmában",
+            "body": "A távoli tengeren túli birodalom ura, Donald Trump amerikai elnök hívására Mar-a-Lago napsütötte bástyáin gyűlhet össze az új izraeli miniszterelnök, Gadi Ejzenkot, hogy a CNN híradása szerint akár már a jövő héten megkössék a felek a tanácskozás szövetségét. E találkozás nyomán új szél fújhat a nemzetek viharos tengerén, miután a korábbi vezetőt nyers szavakkal illető amerikai hatalmasság most reményét fejezte ki az új kormányfő külvilággal kötendő békéjéről. A homokos északi-afrikai vidékekről származó, hatvanhat éves volt hadvezér, Ejzenkot – ki Izrael első mizrahi uralkodójaként emelkedett fel a trónra – saját pártjával törte útját a hatalom csúcsára, megváltoztatva a Közel-Kelet sorsát. Yair Lapid külügyminiszter szavai szerint a nép elkötelezte magát az Egyesült Államok által szorgalmazott gázai tűzszünet mellett, és készen áll együttműködni a Trump vezette Béketanáccsal."
+          },
+          "reito": {
+            "title": "A floridai randevú: amikor a tábornok a tengerentúli elnök udvarába látogat",
+            "body": "Donald Trump amerikai elnök és Gadi Ejzenkot frissen megválasztott izraeli miniszterelnök a CNN forrásai szerint akár már a jövő héten összehozhat egy csúcstalálkozót a floridai Mar-a-Lagóban. A paktum nyomán a felek személyesen egyeztethetnek, miután Trump korábban még a volt kormányfőt osztotta a külpolitikai balhéi miatt, az új utódról viszont azt nyilatkozta az Axiosnak, hogy sokkal jobban kijön majd a külvilággal. A 66 éves, marokkói gyökerekkel rendelkező nyugalmazott tábornok Izrael első mizrahi miniszterelnökeként, tavaly alapított pártjával tornázta fel magát a csúcsra a Likud legnagyobb riválisaként. Yair Lapid új külügyminiszter közlése alapján a kabinet kész együttműködni a Trump által vezetett Béketanáccsal, és támogatják az amerikaiak által szorgalmazott gázai tűzszüneti tervet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -3167,7 +3407,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261213/1797183372-temp-tbgj4jut9qmh5ffmnim_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261213/1797183372-temp-tbgj4jut9qmh5ffmnim_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Orbán Viktoron kívül Rogán Antal és Gulyás Gergely is ott volt a Gyürk András emlékére szervezett gyertyagyújtáson",
+        "url": "https://telex.hu/belfold/2026/12/13/gyurk-andras-fidesz-megemlekezes",
+        "published": "Sun, 13 Dec 2026 18:12:19 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261213/1797183372-temp-tbgj4jut9qmh5ffmnim_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/mizsur-andras",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b9d92ab04592c70e522e05ea6f1c1ce75f201fa971718fcf97ef99d14012077a",
+        "variants": {
+          "original": {
+            "body": "Vasárnap kora este a Pasaréti téri templomnál gyertyagyújtással emlékeztek meg a tragikus hirtelenséggel, 54 évesen elhunyt Gyürk András Fidesz európai parlamenti képviselőről és korábbi kampányfőnökről, akinek halálhírét Orbán Viktor jelentette be pénteken. A megemlékezésen a volt miniszterelnök mellett jelen volt Rogán Antal, Gulyás Gergely, Kubatov Gábor, Deutsch Tamás, Kaminski Fanny, Radics Béla, Hidvéghi Balázs, Menczer Tamás, Bayer Zsolt, Rákay Philip és az Operaház nemrég menesztett főigazgatója, Ókovács Szilveszter is. A fővárosi belföldi eseményen részt vevő politikusok és közszereplők közösségi oldalaikon is tisztelegtek az elhunyt előtt, aki az 1972-ben Budapesten született, a Fidelitas alapító elnökeként és évtizedes kampányfőnökként is dolgozó politikus volt. A halál körülményeiről a bejelentésben nem közöltek részleteket."
+          },
+          "tolkien": {
+            "title": "A Pasaréti Udvar Csendje és a Lobogó Fáklyák Gyásza",
+            "body": "Vasárnap kora este a Pasaréti téri templom árnyékában gyűltek össze a hűségesek, hogy mély gyásszal és csendes emlékezéssel búcsúzzanak az ötvennégy esztendős korában, tragikus hirtelenséggel elhunyt Gyürk András európai parlamenti képviselőtől és egykori kampányfőnöktől. A belföldi politikai élet e komor budapesti gyülekezetében Orbán Viktor mellett ott állt Rogán Antal, Gulyás Gergely, Kubatov Gábor és Deutsch Tamás is, hogy fejet hajtsanak a régi harcostárs emléke előtt. Az elhunyt, aki egykor a Fidelitas alapítójaként és a választási küzdelmek vezéreként szolgált, most véglegesen távozott a politika viharos mezejéről. Az emlékezés lángjai mellett a csend és a fájdalom köpenye borult a megjelentekre, miközben a budapesti templomnál a belföldi közélet meghatározó alakjai rótták le kegyeletüket."
+          },
+          "reito": {
+            "title": "Gyertyák a Pasaréti téren: amikor a kampányfőnök átlépi a végső határt",
+            "body": "Vasárnap kora este a budapesti Pasaréti téri templomnál gyűlt össze a belföldi politika krémje, hogy gyertyagyújtással búcsúzzon a tragikus hirtelenséggel, 54 évesen elhunyt Gyürk András európai parlamenti képviselőtől és korábbi kampányfőnöktől. A megemlékezésen ott toporgott Orbán Viktor mellett Rogán Antal, Gulyás Gergely, Kubatov Gábor, Deutsch Tamás, valamint a fővárosi közélet számos ismert figurája, mint Bayer Zsolt és Ókovács Szilveszter is. A gyászos budapesti eseményen a volt miniszterelnök által meghirdetett csendes főhajtás zárta le a Fidelitas egykori alapító elnökének és a Fidesz kilencszeres kampányfőnökének utolsó fejezetét. A halál pontos okairól nem esett szó, de a belföldi politikai elit apraja-nagyja ott volt, hogy utolsó útjára kísérje a kormánypárti kulcsembert."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -3188,11 +3459,36 @@
         "foreign"
       ],
       "image": "https://assets.telex.hu/images/20261212/1797108668-temp-vkvcqkjo10hleeikcao_cimlap-normal.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Telex",
+        "title": "Ha nem kedvezne az állam a céges luxusautóknak, a 25 százalékos fizetésemelés is elérhető lenne a szociális szférában",
+        "url": "https://telex.hu/g7/penz/2026/12/13/cegautok-ado-luxusautok-adokieses-koltsegvetes-szocialis-szfera",
+        "published": "Sun, 13 Dec 2026 17:41:10 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261212/1797108668-temp-vkvcqkjo10hleeikcao_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/toth-csaba"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "077645a268daa12e0f347ded267db22df18d8ef6cdb37c2080fad0141a019060",
+        "variants": {
+          "original": {
+            "body": "A Levegő Munkacsoport elemzése szerint a céges luxusautók kedvező adózása és áfa-visszatérítési rendszere jelentős, éves szinten legalább 45 milliárd forintos adóbevétel-kiesést okoz a magyar költségvetésnek. Ebből az összegből fedezni lehetne a mintegy 100 ezer szociális szférában dolgozó számára az eredetileg ígért, teljes ágazatot érintő 25 százalékos béremelést. A KSH 2025-ös adatai alapján Magyarországon többek között 91 Aston Martin, 198 Maserati, 184 Ferrari, 134 Bentley, 45 Rolls-Royce és 58 Lamborghini fut cég tulajdonában vagy üzemben tartásában. Németországgal, Szlovákiával és Csehországgal ellentétben – ahol a magáncélra használt céges autó után az újkori érték 1 százalékának megfelelő havi jövedelem alapján adóznak – Magyarországon az alacsony cégautóadó és az áfa-visszaigénlés miatt a cégtulajdonosok milliós nagyságrendű adóelkerüléshez jutnak."
+          },
+          "tolkien": {
+            "title": "A gazdagság paripái és a szegények elnémult vágya",
+            "body": "A birodalom kincstárából évről évre elfolyó patakok, a 45 milliárd aranyat is meghaladó adóveszteségek táplálják a kiváltságosok tüzes szekereit, míg a szociális szféra népe éhezik. A földeken túl, a KSH krónikái szerint 91 Aston Martin, 198 Maserati, 184 Ferrari, 134 Bentley, 45 Rolls-Royce és 58 Lamborghini vágtat a cégek pajzsai alatt, védelmet élvezve a királyi adók elől. Ha e büszke méneket a nyugati birodalmak szigorú törvényei szerint fegyelmeznék, a kincstár megtelne, és a mintegy 100 ezer magányos munkás – a szociális ágazat szolgái – megkaphatná a régóta ígért, 25 százalékos bérnövekedést. Míg az urak palotáikból tízmilliókat mentenek át a homályba, a gyermekvédelem őrszemei üres kézzel nézik a megvalósulatlan jövőt."
+          },
+          "reito": {
+            "title": "Aston Martinok a cég terhére, szociális bérek a semmiből",
+            "body": "A magyar cégautók csodás világában egy legalább 110 milliós Aston Martin fenntartása idén csupán havi 51 ezer forintos adót jelent, miközben a tulajdonosok milliós tételeket húznak ki az államkasszából. A KSH lajstroma szerint 2025-ben nem kevesebb mint 91 Aston Martin, 198 Maserati, 184 Ferrari, 134 Bentley, 45 Rolls-Royce és 58 Lamborghini gurult céges színekben, évi legalább 2 milliárd forintos adóterhet hagyva a büdzsén. Míg Németországban, Csehországban vagy Szlovákiában keményebben adóztatják a magáncélú céges autókat, nálunk a luxusverdák évi 45 milliárdos lyukat ütnek a költségvetésen. Ebből a szép kis összegből pont ki is jönne a szociális szféra 100 ezer dolgozójának beígért 25 százalékos fizetésemelése, ha az állam nem támogatná ilyen buzgón a drága flottaüzemeltetést."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
