@@ -9,7 +9,38 @@
       "categories": [
         "environment"
       ],
-      "image": "https://assets.telex.hu/images/20261214/1797222944-temp-4fp5a2pt7ri5ckopbna_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261214/1797222944-temp-4fp5a2pt7ri5ckopbna_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Földrengés rázta meg Kínát, többtucatnyian meghaltak",
+        "url": "https://telex.hu/kulfold/2026/12/14/foldrenges-razta-meg-eszaknyugat-kinat-tobb-tucatnyian-meghaltak",
+        "published": "Mon, 14 Dec 2026 05:44:18 +0100",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://assets.telex.hu/images/20261214/1797222944-temp-4fp5a2pt7ri5ckopbna_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/bakro-nagy-ferenc",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "07c8b22a1e5dbb0d90645868c573b710cca349828b4051586e2135c422fa9d5f",
+        "variants": {
+          "original": {
+            "body": "Legkevesebb 39 ember meghalt és 88 megsérült egy 5,8-as erősségű földrengésben, amely hétfő hajnalban, helyi idő szerint reggel 5 óra 13 perckor rázta meg az északnyugat-kínai Kanszu tartományt, pontosabban Pajjin város Hujning járását mintegy 10 kilométeres mélységben. A környező településeken, Lancsouban és a szomszédos Ninghszia-Huj Autonóm Területen lévő Hszicsi járásban is érezhető volt a katasztrófa, amelynek következtében a BBC adatai szerint 6380 épület rongálódott meg vagy dőlt össze, és 44 ember rekedt a romok alatt. A tűzoltó- és mentőszolgálat 900 embere nagy erőkkel dolgozik a helyszínen a katasztrófaelhárításon, és a havazás, valamint a nehéz időjárási körülmények ellenére sikerült több embert kimenteniük. Hszi Csin-ping kínai elnök átfogó intézkedéseket sürgetett az áldozatok számának csökkentése, a szeizmikus aktivitás és az időjárási viszonyok követése, valamint a másodlagos katasztrófák megelőzése érdekében, közvetlen kapcsolatot teremtve a természeti környezet védelmével és a katasztrófavédelemmel."
+          },
+          "tolkien": {
+            "title": "A föld gyomrának dörgése Kanszu bércein",
+            "body": "Az északnyugat-kínai Kanszu tartomány rögös földjén, Pajjin város Hujning járásának mélyén hétfő hajnalban, helyi idő szerint reggel 5 óra 13 perckor egy 5,8-as erősségű földrengés rázta meg a tájat, legkevesebb 39 ember halálát és 88 lakos sérülését okozva. A rengés ereje a környező településeket, Lancsout és a szomszédos Ninghszia-Huj Autonóm Terület Hszicsi járását is elérte, ahol a BBC nyilvántartása szerint 6380 épület dőlt romba vagy sérült meg, míg 44 ember rekedt a leomló falak fogságában. A viharos elemek és a hulló hó fagyos leple alatt a tűzoltó- és mentőszolgálat 900 fős serege indult útnak, hogy a természet pusztító csapása ellenére embereket mentsen ki a romok alól. Hszi Csin-ping elnök a katasztrófa elhárítását és a természeti erők áradatának megfékezését követelte, szigorú őrjáratot és intézkedéseket szorgalmazva a másodlagos csapások megelőzésére és az emberéletek védelmére."
+          },
+          "reito": {
+            "title": "Földindulás reggel ötkor: amikor Kanszu 5,8-as gyomrost kapott",
+            "body": "Hétfő hajnalban, egész pontosan helyi idő szerint reggel 5 óra 13 perckor egy 5,8-as erősségű földrengés rendezte át az északnyugat-kínai Kanszu tartományt Pajjin város Hujning járásában, tíz kilométeres mélységből indítva a támadást. A csata mérlege a BBC jelentése szerint nem volt túl kegyes: 39 halott, 88 sérült, 44 romok alatt rekedt lélek, és kereken 6380 olyan épület, amely hirtelen alapos felújításra szorult Lancsouban és a szomszédos Ninghszia-Huj Autonóm Területen lévő Hszicsi járásban is. A helyszínre vezényelt 900 fős tűzoltó- és mentőcsapatnak a hulló hó és a zord időjárás ellenére sikerült több embert kimentenie a fagyos csapdából. A kínai elnök, Hszi Csin-ping eközben azonnali, átfogó mentési akciókat és a másodlagos katasztrófák megelőzését sürgette, hogy a természetvédelem és a hatóságok mielőbb útját állják a további pusztításnak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -125,7 +156,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "7a666a6d3cf949c5"
+      }
     },
     {
       "source": "HVG",
@@ -390,7 +426,67 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7c2228b1-4789-484d-9d23-08aa3fe4cfd2.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7c2228b1-4789-484d-9d23-08aa3fe4cfd2.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Elfogadhatja a 2027-es központi költségvetést hétfőn az Országgyűlés",
+        "url": "https://hvg.hu/itthon/20261214_elfogadhatja-a-2027-es-kozponti-koltsegvetest-hetfon-az-orszaggyules",
+        "published": "Mon, 14 Dec 2026 05:16:24 Z",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7c2228b1-4789-484d-9d23-08aa3fe4cfd2.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/gazdasag/20261031_koltsegvetes-2027-penzugyminiszterium-torveny-parlament",
+          "https://hvg.hu/itthon/20261203_allami-vagyon-vedelme-torveny-alaptorveny-ellenesseg-alkotmanybirosag-koztarsasagi-elnok-orszaggyules",
+          "https://hvg.hu/gazdasag/20261120_trafikos-szovetseg-dohanyboltok-orszagos-dohanyboltellato-monopolium-megszuntetese",
+          "https://hvg.hu/tudomany/20261212_asus-expertbook-a7-oled-kepernyos-laptop-teszt-velemeny",
+          "https://pulzus.hvg.hu/egeszseg/20261212_unnepi-menu-amelybe-nem-kell-belefaradni",
+          "https://hvg.hu/tudomany/20261211_fenykepezogep-vasarlas-tanacsok",
+          "https://hvg.hu/360/20261214_egeszsegugyi-strategia-az-irany-jo-de-az-nem-latszik-hogyan-lesz-tobb-apolo-es-orvos-a-rendszerben",
+          "https://hvg.hu/360/20261213_infantilizalt-vilag-reklam-popkultura-politika-keith-hayward-interju",
+          "https://hvg.hu/itthon/20261213_roller-kresz-szabaly-bukosisak-baleset-vitezy-david",
+          "https://hvg.hu/gazdasag/20261213_kapitany-istvan-szeleromutender-palyazat-eredmeny",
+          "https://hvg.hu/itthon/20261214_elfogadhatja-a-2027-es-kozponti-koltsegvetest-hetfon-az-orszaggyules",
+          "https://hvg.hu/itthon/20261213_fuggetlen-kozmedia-testulet-mediatanacs-koltay-andras-doktori-ertekezes-sajtoszabadsag",
+          "https://hvg.hu/elet/20261213_a-tv2-eltavolitotta-a-szoboszlai-dominik-felesegerol-szolo-riportot",
+          "https://pulzus.hvg.hu/egeszseg/20261213_marcz-fruzsina-interju-masztektomia-brca-genmutacio-mellrak-emlorak-megelozes-petefeszek-mutet-rak-hajlam-angelina-jolie",
+          "https://hvg.hu/gazdasag/20261213_byd-vederdo-csemetek-kiszaradas-aszaly-sivatag",
+          "https://hvg.hu/kultura/20261213_vamos-miklos-nagy-ervin-harommilliardos-tamogatas",
+          "https://hvg.hu/itthon/20261214_nav-szamos-olyan-eset-volt-amikor-a-szulok-a-megengedettnel-tobb-csaladi-kedvezmenyt-vettek-igenybe",
+          "https://hvg.hu/vilag/20261214_tizennegyre-nott-a-szerbiai-robbanas-halalos-aldozatok-szama-osszehivtak-az-orszagos-valsagstabot",
+          "https://hvg.hu/vilag/20261214_foldrenges-razta-meg-eszaknyugat-kinat-tobben-meghaltak-a-romok-alatt-rekedtek-mentese-nehez-korulmenyek-kozott-zajlik",
+          "https://hvg.hu/vilag/20261214_brit-vezerkari-fonok-oroszorszag-jovore-fokozza-ukrajnai-tamadasainak-intenzitasat-de-nem-akar-haborut-a-nato-val",
+          "https://hvg.hu/vilag/20261213_orosz-ukran-haboru-trump-zelenszkij-putyin",
+          "https://hvg.hu/elet/20261213_marco-confortola-himalaja-hegymaszas-bizonyitek-eredmeny-ervenytelenites",
+          "https://pulzus.hvg.hu/cimke/egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261214_hvg-lenyelheto-es-felszivodo-akkumulator-gyomor-bel-vizsgalata",
+          "https://hvg.hu/cimke/ugynokaktak",
+          "https://hvg.hu/360/20261213_beszervezesek-kozgazdasz-korok-mnb-mint-celpont-ugynokaktak-hvg",
+          "https://hvg.hu/360/20261209_tokoli-beruhazas-gyanus-koltesek-felulvizsgalat-javitos-kiadas",
+          "https://hvg.hu/360/20261210_hvg-koranyi-eszter-valasztas-viharban-sotetben-izrael-zsidok-palesztinok-netanjahu-eisenkot-magyarorszag",
+          "https://hvg.hu/360/20261210_hvg-bayer-judit-fuggetlen-kozmedia-testulet-elnoke-mediatorveny",
+          "https://hvg.hu/360/20261210_hvg-nagy-gabor-csaladi-kotelek-fulszoveg-lapajanlo"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "cc936474457f7131f722dc6b3de0670b377ac6dc39155250ccd4c46cc5e21b6d",
+        "variants": {
+          "original": {
+            "body": "Az Országgyűlés hétfőn 13 órakor kezdődő ülésén zárószavazást tart Magyarország 2027-es központi költségvetéséről és annak megalapozásáról. A döntés következtében a kabinet tervei szerint 2027-ben 5 százalék alá csökken a hiány, miközben négyszeresére emelkedik az öregségi nyugdíjminimum és kétszeresére a családi pótlék. A hír a Belföldi parlament rovatához kapcsolódik, mivel az esemény a törvényhozás döntéseit és az ország pénzügyi alaptervét érinti."
+          },
+          "tolkien": {
+            "title": "A Büdzsé Krónikája: Döntés születik az Országgyűlés csarnokában",
+            "body": "A parlament méltóságteljes oszlopai között, hétfő délután egy órakor nyitja meg kapuit a tanácskozás, ahol az Országgyűlés hivatala elé tárul Magyarország 2027-es központi költségvetésének sorsa. E szigorú mérlegen megmérettetik a jövő évi büdzsé, míg a kincstár tervei szerint a hiány öt százalék alá süllyed, a nép pedig négyszeres nyugdíjminimumot és kétszeres családi pótlékot vehet kézbe. E fenséges határozatok a Belföldi parlament birodalmának falait rengetik meg, pecsétet adva a birodalom gazdasági rendjére."
+          },
+          "reito": {
+            "title": "Költségvetési gyorsvonat: Hétfőn dől el a 2027-es büdzsé sorsa a parlamentben",
+            "body": "Az Országgyűlés hétfőn délután egy órakor indítja el a gépezetet, hogy levezényelje a 2027-es központi költségvetés és a megalapozó törvénycsomag zárószavazását. A bravúros manőver végén a kormány számításai szerint öt százalék alá zsugorodik a hiány, miközben a nyugdíjminimum négyszeresére, a családi pótlék pedig kétszeresére hízik. Ez a lendületes törvényhozási cirkusz csont nélkül a Belföldi parlament asztalára pakolja a legfőbb állami tényeket."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -401,7 +497,35 @@
       "categories": [
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/l9Eyrh8nVl3m82HTTX7JwzCRixpiHMB0wwyPnDEQ3is/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTMvMjljYzViNDg1MDg1OGUyMGNiZGJkNTI4MTc4MGJkNTdjYTI5ZDdiMTczMmFjZTc2Mzc0ZjU0ODQwNmFlYjVlZQ.webp"
+      "image": "https://cdn.nemzetisport.hu/2026/12/l9Eyrh8nVl3m82HTTX7JwzCRixpiHMB0wwyPnDEQ3is/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTMvMjljYzViNDg1MDg1OGUyMGNiZGJkNTI4MTc4MGJkNTdjYTI5ZDdiMTczMmFjZTc2Mzc0ZjU0ODQwNmFlYjVlZQ.webp",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Heti program: végjáték a női kézilabda Eb-n, folytatódik a darts-vb, Újpest–Fradi derbi",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2026/12/heti-program-vegjatek-a-noi-kezilabda-eb-n-folytatodik-a-darts-vb-ujpest-fradi-derbi",
+        "published": "Mon, 14 Dec 2026 06:01:52 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/l9Eyrh8nVl3m82HTTX7JwzCRixpiHMB0wwyPnDEQ3is/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTMvMjljYzViNDg1MDg1OGUyMGNiZGJkNTI4MTc4MGJkNTdjYTI5ZDdiMTczMmFjZTc2Mzc0ZjU0ODQwNmFlYjVlZQ.webp",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "e304c70684e5eca242f9659e26b806d6e384138582e5bae9d5a62e5ba826b30e",
+        "variants": {
+          "original": {
+            "body": "A londoni PDC-világbajnokság 1. fordulójában – amelynek mérkőzéseit a Sport1 közvetíti – többek között Kim Huybrechts, Rob Cross, Ross Smith és Michael Smith is táblához lép a darts-vb nyitó napjain. Az esemény programjában az első körös találkozók sora zajlik le a dárda sportág kedvelőinek legnagyobb örömére. A közvetítések sorozatában a rajongók élőben követhetik a liverpooli, londoni és egyéb helyszíneken zajló összecsapásokat."
+          },
+          "tolkien": {
+            "title": "A mutatók és a céltáblák árnyékos birodalma",
+            "body": "A londoni PDC-világbajnokság szent földjén, a Sport1 tekintetétől kísérve megkezdődött a darts-vb 1. fordulójának hatalmas csatája, hol Kim Huybrechts, Rob Cross, Ross Smith és Michael Smith is feszítő húrismerettel emelik fegyverüket. A hálókon túl feszülő acélhegyek ezerfelé ágazó sorsa dől el e nemes napon, míg a nép a képernyők előtt issza a bajnokok minden rezdülését. Nincs megállás e rohanásban, mert a sors vetése könyörtelenül méretik meg a tábla fekete-fehér körein."
+          },
+          "reito": {
+            "title": "Három nyíl, egy tábla és a londoni huzat",
+            "body": "A londoni PDC-világbajnokság 1. fordulójában, a Sport1 kameráinak lencsevégre kapott díszletei között Kim Huybrechts, Rob Cross, Ross Smith és Michael Smith próbálja megdönteni a gravitációt a darts-vb arénájában. A nézők kényelmesen hátradőlhetnek a karosszékben, miközben a nyilak fegyelmezetten vagy éppen célt tévesztve süvítenek a levegőben. Nem kell attól tartani, hogy unalomba fullad az este, mert a táblák előtt tüsténkedő felek pontosan tudják, hová kell küldeni a pontokat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -430,7 +554,101 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Őrült Bills-fordítás, megjavult Chargers, 52 Panthers-pont, újabb nagy JSN-nap",
+        "url": "https://fuzovelkifele.com/2026/12/orult-bills-forditas-megjavult-chargers-52-panthers-pont-ujabb-nagy-jsn-nap/?utm_source=rss&utm_medium=rss&utm_campaign=orult-bills-forditas-megjavult-chargers-52-panthers-pont-ujabb-nagy-jsn-nap",
+        "published": "Mon, 14 Dec 2026 06:02:11 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/NFLPlus",
+          "https://t.co/1q50XrKlNF",
+          "https://x.com/NFL/status/2132286383050182910",
+          "https://t.co/J2YsQMPBdy",
+          "https://x.com/NFL/status/2132304965532336332",
+          "https://t.co/S9F1meBm5b",
+          "https://x.com/NFL/status/2132306267280744878",
+          "https://t.co/Tc7ngDnLeA",
+          "https://x.com/NFL/status/2132321846041387416",
+          "https://t.co/PkqZAitKhu",
+          "https://x.com/NFL/status/2132325799147835670",
+          "https://t.co/xj4Fne8qGE",
+          "https://x.com/NFL/status/2132328006710693888",
+          "https://t.co/rxorJHTGAz",
+          "https://x.com/NFL/status/2132222966876573934",
+          "https://t.co/kF6TRxvbfz",
+          "https://x.com/NFL/status/2132226959661007178",
+          "https://t.co/BRgRrlz9Ln",
+          "https://x.com/BillyM_91/status/2132241265441780189",
+          "https://t.co/VZJq35aZBZ",
+          "https://x.com/chargers/status/2132265541943669007",
+          "https://t.co/LVA9ZtATnd",
+          "https://x.com/NFL/status/2132227123427594268",
+          "https://t.co/mWwK5ePyXI",
+          "https://x.com/NFL/status/2132228727555928105",
+          "https://t.co/zJ9JDYSZkj",
+          "https://x.com/NFL/status/2132232672814788896",
+          "https://t.co/6FkktyMXQ9",
+          "https://x.com/NFL/status/2132245215453049182",
+          "https://t.co/DFUt6lZDkp",
+          "https://x.com/NFL/status/2132252630135267424",
+          "https://t.co/Z5uLweVfs4",
+          "https://x.com/NFLonFOX/status/2132264602410856619",
+          "https://t.co/K2kAxoFtjp",
+          "https://x.com/NFL/status/2132267472388854084",
+          "https://t.co/IQFqjSjX3z",
+          "https://x.com/NFL/status/2132176817595514926",
+          "https://t.co/jeRXozUAEj",
+          "https://x.com/NFL/status/2132177950850294015",
+          "https://t.co/57VIeRCfgK",
+          "https://x.com/NFL/status/2132191933619741007",
+          "https://t.co/HmudBlZB1b",
+          "https://x.com/BillyM_91/status/2132197884917375266",
+          "https://t.co/ZnBm1S4Ti9",
+          "https://x.com/NFL/status/2132203349189726309",
+          "https://t.co/HN7nxlSdy2",
+          "https://x.com/NFL/status/2132208800774115616",
+          "https://t.co/MqkKc0MKUI",
+          "https://x.com/NFL/status/2132219555795882167",
+          "https://fuzovelkifele.com/tag/buffalo-bills/",
+          "https://fuzovelkifele.com/tag/carolina-panthers/",
+          "https://fuzovelkifele.com/tag/green-bay-packers/",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://fuzovelkifele.com/tag/las-vegas-raiders/",
+          "https://fuzovelkifele.com/tag/los-angeles-chargers/",
+          "https://fuzovelkifele.com/tag/new-orleans-saints/",
+          "https://fuzovelkifele.com/tag/new-york-giants/",
+          "https://fuzovelkifele.com/tag/seattle-seahawks/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "6e257f5ca4de9d80796b7ec0896ad2b7f3bc0126a5faa8e3f0330b362fda6eb5",
+        "variants": {
+          "original": {
+            "body": "A vasárnap esti NFL-rangadón a Buffalo Bills 40-37-re legyőzte a Green Bay Packerst, miután az utolsó öt támadásukból öt touchdownt szereztek, Josh Allen pedig 256 passzolt és 49 futott yard mellett 5 total TD-t termelt. A győzelemmel a Bills támadósora hibátlanul zárta a hajrában a meccsmenedzselést, míg a vereség miatt a Packers gyakorlatilag lemondhat a playoffról a 24%-os esélyével. A Los Angeles Chargers Mike McDaniel kirúgása után magára talált, és első három támadásából touchdownt szerzve magabiztosan, bár az 1/3-as pickre esve győzött, míg a Seattle Seahawks Jaxon Smith-Njigba 171 yardos és 3 TD-s napjával – beleértve egy karriercsúcsot jelentő 89 yardos elkapást – felülmúlta a Giantset. A Carolina Panthers pedig 52 pontot és 499 yardot termelve győzte le a Saintset Bryce Young 4 TD-jének és Chuba Hubbard 3 touchdownjának köszönhetően."
+          },
+          "tolkien": {
+            "title": "A Buffalo és a Fekete Párduc vihara a Zöld Bay és a Sötétség Völgyei felett",
+            "body": "A vasárnap éji csaták mezőjén a Buffalo serege kerekedett felül a Green Bay erős vára felett egy megsemmisítő, 40-37-es ütközetben, ahol Josh Allen vezetésével öt egymást követő rohamuk végén égi tűz – öt touchdown – sújtotta az ellenfelet. E diadalsor végleg homályba borította a Packers rájátszásba vezető ösvényét, míg a Chargers tábora a száműzött vezér árnyékából kilépve, első három rohamával porba sújtotta a Raiders hadát. A Seattle csarnokaiban Jaxon Smith-Njigba villámló léptei égették be a nevet a krónikákba, miközben 171 yardot és három dicső pontot termelt, koronaként egy 89 yardos, végtelenbe nyúló futással. Délen pedig a Panthers indított félelmetes, 52 pontos áradatot a Saintsek birodalmára, Bryce Young és Chuba Hubbard megállíthatatlan keze és lángoló futása által."
+          },
+          "reito": {
+            "title": "Öt touchdownos tüzijáték Buffalóban és 52 pontos mészárlás Carolinában",
+            "body": "A vasárnapi NFL-cirkuszban a Bills 40-37-re intézte el a Packerst azzal a kis aprósággal, hogy az utolsó öt támadásukból zsinórban öt touchdownt hoztak össze, teljesen összetörve a green bay-iek utolsó playoff-reményeit is. Miközben a Chargers Mike McDaniel menesztése után hirtelen észbe kapott és az első három labdabirtoklásából három touchdownt gurított a Raidersnek, a Seahawksnál Jaxon Smith-Njigba kapta el a fonalat egy 171 yardos, három touchdownos show-val, amivel egy 89 yardos vágtát is bevetett a Giants gyötrésére. A nap koronaékszereként pedig a Panthers úgy pakolt fel 52 pontot és 499 yardot a Saintsre, hogy Bryce Young négy, Chuba Hubbard pedig három darab ajándék touchdownnal szórta meg a védelmet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -459,7 +677,35 @@
       "categories": [
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "A britek szerint Oroszország jövőre fokozza a támadásait, de nem akar háborút a NATO-val",
+        "url": "https://444.hu/2026/12/14/a-britek-szerint-oroszorszag-jovore-fokozza-a-tamadasait-de-nem-akar-haborut-a-nato-val?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 14 Dec 2026 06:46:51 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "0dbc267cf9bc92b7dd155f2587d822cd610cf95cb3415e9696841c9f36c75b8e",
+        "variants": {
+          "original": {
+            "body": "A brit fegyveres erők vezérkari főnöke, Sir Richard Knighton a Royal United Services Institute (RUSI) londoni központjában ismertetett előzetes hírszerzési adatok szerint Oroszország 2027-ben még intenzívebb ukrajnai támadásokat hajt végre, és fokozza a NATO-tagállamok elleni hibrid műveleteit, miközben elkerüli a közvetlen fegyveres konfrontációt. Ez a külföldi biztonsági helyzetértékelés azt jelenti, hogy Nagy-Britannia és a NATO számára szabotázsakciók, gyújtogatások, valamint Vlagyimir Putyin megosztási kísérletei jönnek, de nyílt háborútól nem kell tartani a szövetség ereje miatt. A jelentés rögzíti, hogy az ukrajnai célpontok ellen Oroszország idén már 42 százalékkal több rövid hatótávolságú ballisztikus rakétát vetett be, mint tavaly, és 120 Cirkon típusú hiperszonikus manőverező robotrepülőgépet is indított a tavalyi alacsonyabb számokhoz képest. Mark Rutte NATO-főtitkár szintén megerősítette a BBC-nek, hogy a szövetség elrettentő ereje miatt nem várható közvetlen orosz támadás a következő években."
+          },
+          "tolkien": {
+            "title": "A sötét évad árnyai és a szövetség határai",
+            "body": "Sir Richard Knighton, a brit fegyveres erők vezérkari főnöke a londoni ormok között állva, az Egyesített Hírszerzési Bizottság tekercseiből feltárta, hogy Oroszország 2027-ben vadabb és kiterjedtebb ostromot indít Ukrajna földjén. A külföldi birodalmak sorsát boncolgató krónika szerint a keleti birodalom harcosai hibrid portyákkal – gyújtogatásokkal és rejtett csapásokkal – szaggatnák a NATO-tagállamok pajzsát, ám a fegyverek nyílt összecsapását gondosan kerülik Vlagyimir Putyin király céljai szerint. A mélyből feltörő veszedelem tüze már most is perzsel: idén negyvenkét százalékkal szaporodtak a rövid hatótávolságú ballisztikus nyílvesszők, és egészen százhúsz darabra szökött a Cirkon nevű sebes hiperszonikus madarak száma az ukrán célpontok felett. Ám a britek és Mark Rutte NATO-főtitkár látnoki szavai szerint a szövetség bástyái oly magasak és rendíthetetlenek, hogy a sötét seregek uralkodója nem merészel rájuk rontani a nyílt csatatéren."
+          },
+          "reito": {
+            "title": "Rakéták ébresztője és a meg nem vívott háború krónikája",
+            "body": "Sir Richard Knighton brit vezérkari főnök a londoni Royal United Services Institute pulpitusáról osztotta meg a hidegvuhogós hírszerzési tényeket, amelyek szerint Oroszország 2027-ben még alaposabban megdolgozza Ukrajnát, miközben nagy ívben elkerüli a NATO-val való nyílt bunyót. A külföldi terepszemle gyakorlati haszna annyi, hogy Vlagyimir Putyin a NATO szétzilálása érdekében inkább hibrid üzemmódra – szabotázsra és gyújtogatásra – kapcsol a szövetség területén, ahelyett hogy világháborút indítana. A statisztikák szerint az oroszok már idén 42 százalékkal több rövid hatótávolságú ballisztikus rakétát dobtak le, mint tavaly, és a tavalyi alig tucatnyi helyett már 120 Cirkon hiperszonikus robotrepülőgéppel is célba találtak. Mark Rutte NATO-főtitkár a BBC-nek ezt úgy összegezte, hogy a szövetség olyan masszív, amibe beletörik a foga annak, aki mégis kötekedni próbálna vele."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -479,7 +725,35 @@
       "categories": [
         "environment"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Földrengés Kínában – legalább 61 ember meghalt",
+        "url": "https://444.hu/2026/12/14/foldrenges-kinaban-legalabb-61-ember-meghalt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 14 Dec 2026 06:15:44 +0100",
+        "categories": [
+          "environment"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "cf88f0ec7b90e8d29471de3f688d4fd505bf7d14e8fb5c774b0839018496efee",
+        "variants": {
+          "original": {
+            "body": "Az 5,8-as erősségű földrengés a Kína északnyugati részén fekvő Kanszu tartományt és a szomszédos Ninghszia-Huj Autonóm Terület Hszicsi járását érintette, ahol a helyi idő szerint hajnal 5 után, 10 km mélységben történt természeti katasztrófa következtében legalább 63 ember életét vesztette, sokan megsérültek, és több ezer épület összeomlott. A környező településeken is érezhető földmozgás gyakorlati következményeként a lakott területeket romba döntő pusztítás miatt az épületek alá rekedt túlélők felkutatására nagy erőkkel indult meg a mentés. A környezetvédelem területét közvetlenül érintő természeti csapás helyszínén a tűzoltó- és mentőszolgálat 900 embere küzd az elemekkel, miután a hétfői napon a tetőket és az utakat hó borította, és a mentőegységeknek a havazás, valamint a fagypont alatti hőmérséklet ellenére sikerült több embert kimenteniük."
+          },
+          "tolkien": {
+            "title": "A föld gyomrának rezdülése Kanszu fagyos vidékén",
+            "body": "Öt egész nyolcas erejű, a mélyből feltörő borzalom rázta meg Kína északnyugati tartományát, Kanszut, valamint a szomszédos Ninghszia-Huj Autonóm Terület Hszicsi járását, mikor a hajnali órák homályában, tíz kilométer mélységből a felszínre tört a kataklizma, legalább hatvanhárom halálos áldozatot követelve és ezer meg ezer kővárat döntve romba. A környező földeket is megremegtető csapás nyomán a holt romok alatt rekedt lelkek mentésére bucsuztak el a tűz és a fagy birodalmában az élettől. A természet eme pusztító haragja közepette, melyet a tájat fehér lepelbe vonó hó és a fagy fegyverei kísértek, a környezetvédelem viharos mezsgyéjén kilencszáz bátor mentő vette fel a harcot a fagyos elemekkel, hogy a hóval borított utak és tetők fogságából kimentsék a túlélőket."
+          },
+          "reito": {
+            "title": "Hajnali ébresztő hóban, jégben, Kanszu romjai között",
+            "body": "Helyi idő szerint nem sokkal hajnal öt után egy 5,8-as erősségű földrengés rázta meg Kína északnyugati részén Kanszu tartományt és a szomszédos Ninghszia-Huj Autonóm Terület Hszicsi járását, ahol a tíz kilométer mélyről érkező lökések legalább hatvanhárom ember halálát okozták, és több ezer épületet tettek egy csapásra a földdel egyenlővé. A váratlan természeti csapás azonnali gyakorlati következményeként az emberek a romok alá szorultak, miközben a környező települések lakói is érezték a földmozgást. A környezetvédelem frontvonalán a tűzoltóság és a mentőszolgálat kilencszáz embert vezényelt a helyszínre, így a hétfői fagypont alatti hőmérsékletben és a havas tájon átverekedve a mentőknek sikerült több embert is élve kiszedniük a hófödte tetők és utak alól."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -508,7 +782,88 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/k/r/a/kramatorszk-ukrajnai-haboru-877398.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/k/r/a/kramatorszk-ukrajnai-haboru-877398.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "A G20-csúcsra készül Putyin és Trump, Voronyezsben csaptak le az ukrán drónok – Háborús híreink hétfőn",
+        "url": "https://www.portfolio.hu/global/20261214/a-g20-csucsra-keszul-putyin-es-trump-voronyezsben-csaptak-le-az-ukran-dronok-haborus-hireink-hetfon-883378",
+        "published": "Mon, 14 Dec 2026 06:47:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/k/r/a/kramatorszk-ukrajnai-haboru-877398.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.portfolio.hu/percrol-percre/883378/dronroncsot-talaltak-a-gorog-tengerparton-1071116",
+          "https://www.pravda.com.ua/eng/news/2026/12/13/8067564/",
+          "https://www.portfolio.hu/percrol-percre/883378/egy-uzemet-talaltak-el-az-ukran-dronok-a-tambovi-teruleten-1071114",
+          "https://tass.ru/proisshestviya/28413821",
+          "https://www.portfolio.hu/percrol-percre/883378/negy-teherhajo-ellen-intezett-tamadast-oroszorszag-a-fekete-tengeren-1071112",
+          "https://tass.ru/armiya-i-opk/28413751",
+          "https://www.portfolio.hu/percrol-percre/883378/voronyezsben-csaptak-le-az-ukran-dronok-1071110",
+          "https://www.ukrinform.net/rubric-ato/4194893-chemical-plant-catches-fire-in-russias-voronezh-after-drone-attack-media.html",
+          "https://www.portfolio.hu/percrol-percre/883378/megerkezett-maimiba-lavrov-1071108",
+          "https://kyivindependent.com/russias-lavrov-arrives-in-miami-ahead-of-g20-summit/",
+          "https://tass.ru/mezhdunarodnaya-panorama/28413631",
+          "https://www.portfolio.hu/percrol-percre/883378/a-g20-csucsra-keszul-putyin-es-trump-voronyezsben-csaptak-le-az-ukran-dronok-haborus-hireink-hetfon-1071106",
+          "https://www.portfolio.hu/global/20261213/putyin-bejelentette-oroszorszag-uj-szuperraketajat-zelenszkijt-kihagytak-a-vilag-vezetoinek-talalkozojarol-hireink-az-ukrajnai-haborurol-vasarnap-883282",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/vlagyimir putyin",
+          "https://www.portfolio.hu/cimke/csúcstalálkozó",
+          "https://www.portfolio.hu/cimke/volodimir zelenszkij",
+          "https://www.portfolio.hu/cimke/szergej lavrov",
+          "https://www.portfolio.hu/cimke/g20",
+          "https://www.portfolio.hu/cimke/dróntámadás",
+          "https://www.portfolio.hu/cimke/orosz-ukrán háború",
+          "https://www.portfolio.hu/cimke/Mar-a-Lago",
+          "https://www.portfolio.hu/cimke/Voronyezs",
+          "https://www.portfolio.hu/gazdasag/20261214/uj-utra-kell-terelni-magyarorszagot-a-neheze-meg-csak-most-jon-883058",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/gazdasag/20261213/dontott-a-kozel-keleti-olajorias-marad-a-nemzetkozi-csoport-tagja-883376",
+          "https://www.portfolio.hu/global/20261213/uj-fejezet-kezdodhet-a-feszult-viszonyban-eisenkot-es-trump-rendkivuli-talalkozora-keszul-883374",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261213/nem-vart-lepesre-keszul-a-brit-miniszterelnok-az-egyesult-allamokban-szembesiteni-fogja-oroszorszagot-a-haborus-vesztesegekkel-883368",
+          "https://www.portfolio.hu/global/20261213/kiderult-kiket-kuld-a-frontvonalba-oroszorszag-megszolalt-az-ukran-kulugyminiszter-883366",
+          "https://www.portfolio.hu/global/20261213/ket-ujabb-olajszallito-tartalyhajo-gyulladt-ki-a-hormuzi-szorosnal-883370",
+          "https://www.portfolio.hu/befektetes/20261213/kongatja-a-veszharangot-a-microsoft-katasztrofa-johet-ha-nem-korlatozzak-gyorsan-a-mesterseges-intelligenciat-883364",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/gazdasag/20261213/megvan-a-szeleromu-palyazat-eredmenye-negy-helyszinen-tarolt-egy-cegcsoport-az-mvm-ures-kezzel-tavozott-883356",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261214/lakast-venne-ezeket-is-nezze-meg-ne-csak-az-alaprajzot-880534",
+          "https://www.portfolio.hu/global/20261214/osszehivtak-az-orszagos-valsagstabot-szerbiaban-a-halalos-robbanassorozat-utan-883380",
+          "https://www.portfolio.hu/global/20261214/a-g20-csucsra-keszul-putyin-es-trump-voronyezsben-csaptak-le-az-ukran-dronok-haborus-hireink-hetfon-883378",
+          "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+          "https://www.portfolio.hu/gazdasag/20261214/jegybanki-szuperhet-jon-mikozben-egyre-bizonytalanabb-a-helyzet-a-tozsdeken-883372",
+          "https://www.portfolio.hu/uzlet/20261209/mergezo-kavet-hiv-vissza-a-nebih-882582",
+          "https://www.portfolio.hu/gazdasag/20261210/reagalt-orban-viktor-huzasara-a-nemzeti-vagyonvisszaszerzesi-es-vagyonvedelmi-hivatal-882892",
+          "https://www.portfolio.hu/global/20261212/az-izraeli-kulugyminiszter-mar-uzent-orban-anitanak-883198",
+          "https://www.portfolio.hu/uzlet/20261211/magyarorszagon-bovit-a-roman-oriasceg-letarolna-az-egesz-orszagot-882988",
+          "https://www.portfolio.hu/uzlet/20261209/megmozdult-a-sarkvideki-levego-akar-egy-meter-ho-is-hullhat-a-kozelunkben-magyarorszagot-is-eleri-a-havazas-882444",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261211/bod-peter-akos-a-magyar-gazdasagnak-nem-megszoritasra-van-szuksege-883128",
+          "https://www.portfolio.hu/podcast/20261211/birtokolni-vagy-hasznalni-a-cegauto-beszerzes-evolucioja-avagy-igy-keruld-el-a-buktatokat-882484",
+          "https://www.portfolio.hu/podcast/20261210/jon-a-new-deal-nagymartonosodik-a-gazdasagpolitika-882764",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "acae3c361d008499a932bc29e78bccc455ace1dcf68b538568ec75593ca6dd29",
+        "variants": {
+          "original": {
+            "body": "Voronyezsben ukrán drónok csaptak le a Voronyezsszintezkaucsuk vegyi üzemre, tűz ütött ki az évente több mint 385 000 tonna terméket előállító gyárban, amely katonai repülőgép-, nehéz kerekes és páncélos járművek gumiabroncsait, hajóépítési gumitermékeket, valamint rakétagyártáshoz szükséges szintetikus gumit gyárt. A lángok megfékezésének és a károk elhárításának gyakorlati következménye, hogy átmenetileg akadozhat a katonai járművekhez és fegyverzethez nélkülözhetetlen gumitermékek előállítása. Ezzel párhuzamosan Floridában, a Miamiban található Mar-a-Lagó-i birtokon megkezdődött a hétfőn és kedden tartandó G20-csúcstalálkozó, amelyen Oroszországot Szergej Lavrov külügyminiszter képviseli, Vlagyimir Putyin elnök pedig videókapcsolaton csatlakozik be. Donald Trump amerikai elnök a csúcs folyamán várhatóan felveszi a kapcsolatot Putyinnal, míg a rendezvényre Volodimir Zelenszkij ukrán elnök nem kapott meghívást."
+          },
+          "tolkien": {
+            "title": "A Fekete Hullám és a Déli Trónok Tanácsa",
+            "body": "Íme, Voronyezs bástyáinál, a Voronyezsszintezkaucsuk vegyi üzem roppant falai között ukrán égretörő sasmadarak – drónok – csaptak le, tűzbe borítva a gyártestet, mely évi több mint 385 000 tonna fekete anyagot szül a harci szekerek, vashordák, páncélos vadak és égi hajók számára. E pusztulás következtében a háború gépezete akaratlanul is megroggyan, miségségében megtépázva a hadak gumipáncélzatát és rakétáit. Távol a fagyos észak viharaitól, Florida napfényes mezején, a Miamiban fekvő Mar-a-Lago csarnokaiban megnyílt a G20-ak nagy gyűlése, hol Szergej Lavrov vezeti az orosz seregek követségét, miközben Vlagyimir Putyin fejedelmi arca csupán távoli lángoszlopként, videókapcsolaton át tekint be. Donald Trump ura a hétfői és keddi nap óráiban szövetséget keres a távoli Putyinnal, míg Volodimir Zelenszkij király e lakomára meghívást nem nyert."
+          },
+          "reito": {
+            "title": "Dróntánc Voronyezsben és koktélok a G20-as birtokon",
+            "body": "Ukrán drónok látogatták meg hétfőn a voronyezsi Voronyezsszintezkaucsuk vegyi üzemet, ahol rögtön tüzet gyújtottak az évi több mint 385 000 tonnás termelés közepén, amely csemegeként szolgál a katonai repülőgépek, nehéz kerekes járművek, páncélosok és rakéták gumialkatrész-ellátásához. A lángoló gyárudvar gyakorlati eredménye, hogy a nehézgépek most egy darabig füstölögve kereshetik a pótalkatrészeket. Közben a floridai Miamiban, Donald Trump Mar-a-Lagó-i birtokán kezdetét vette a hétfői és keddi G20-csúcs, ahol Oroszországot Szergej Lavrov külügyminiszter képviseli személyesen, Vlagyimir Putyin pedig a monitor hátulról integetve csatlakozik be. Donald Trump ígérete szerint kapcsolatba lép Putyinnal a találkozó alatt, míg Volodimir Zelenszkij ukrán elnöknek idén be kell érnie a nézőtér hiányával, ugyanis nem hívták meg a buliba."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -519,7 +874,85 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/p/a/r/parlament-galamb-budapest-orszaghaz-648061.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/p/a/r/parlament-galamb-budapest-orszaghaz-648061.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Idén utoljára még összeülnek az MNB-ben – Marad az óvatosság vagy többségbe kerülnek a galambok?",
+        "url": "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+        "published": "Mon, 14 Dec 2026 06:30:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/p/a/r/parlament-galamb-budapest-orszaghaz-648061.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/beke-karoly",
+          "https://www.portfolio.hu/gazdasag/osszefoglalo/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+          "https://www.portfolio.hu/deviza/20261209/kamatot-emelt-az-amerikai-jegybank-882616",
+          "https://www.portfolio.hu/arfolyam/EURUSD/EUR/USD",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/miert-velunk",
+          "https://www.portfolio.hu/gazdasag/20261208/itt-a-friss-adat-iden-meg-nem-lattunk-ekkora-aremelkedest-de-igy-sincs-drama-882052",
+          "https://www.portfolio.hu/gazdasag/20261214/jegybanki-szuperhet-jon-mikozben-egyre-bizonytalanabb-a-helyzet-a-tozsdeken-883372",
+          "https://www.portfolio.hu/gazdasag/20261214/uj-utra-kell-terelni-magyarorszagot-a-neheze-meg-csak-most-jon-883058",
+          "https://www.portfolio.hu/gazdasag/20261213/dontott-a-kozel-keleti-olajorias-marad-a-nemzetkozi-csoport-tagja-883376",
+          "https://www.portfolio.hu/arfolyam/EURHUF/EUR/HUF",
+          "https://www.portfolio.hu/gazdasag/20261117/valaki-mar-kamatot-vagott-volna-ma-az-mnb-ben-megszolalt-varga-mihaly-a-huszezresek-cserejerol-is-877062",
+          "https://www.portfolio.hu/gazdasag/20261202/kiderult-kik-akartak-kamatcsokkentest-az-mnb-ben-880820",
+          "https://www.portfolio.hu/deviza/20261124/kurali-zoltan-az-mnb-szeptemberben-lezarta-a-kamatcsokkentesi-ciklust-878644",
+          "https://www.portfolio.hu/cimke/MNB",
+          "https://www.portfolio.hu/cimke/Magyar Nemzeti Bank",
+          "https://www.portfolio.hu/cimke/Monetáris Tanács",
+          "https://www.portfolio.hu/cimke/Varga Mihály",
+          "https://www.portfolio.hu/cimke/infláció",
+          "https://www.portfolio.hu/cimke/Fed",
+          "https://www.portfolio.hu/cimke/monetáris politika",
+          "https://www.portfolio.hu/cimke/alapkamat",
+          "https://www.portfolio.hu/cimke/kamatcsökkentés",
+          "https://www.portfolio.hu/cimke/forint",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261213/uj-fejezet-kezdodhet-a-feszult-viszonyban-eisenkot-es-trump-rendkivuli-talalkozora-keszul-883374",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261213/nem-vart-lepesre-keszul-a-brit-miniszterelnok-az-egyesult-allamokban-szembesiteni-fogja-oroszorszagot-a-haborus-vesztesegekkel-883368",
+          "https://www.portfolio.hu/global/20261213/kiderult-kiket-kuld-a-frontvonalba-oroszorszag-megszolalt-az-ukran-kulugyminiszter-883366",
+          "https://www.portfolio.hu/global/20261213/ket-ujabb-olajszallito-tartalyhajo-gyulladt-ki-a-hormuzi-szorosnal-883370",
+          "https://www.portfolio.hu/befektetes/20261213/kongatja-a-veszharangot-a-microsoft-katasztrofa-johet-ha-nem-korlatozzak-gyorsan-a-mesterseges-intelligenciat-883364",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/gazdasag/20261213/megvan-a-szeleromu-palyazat-eredmenye-negy-helyszinen-tarolt-egy-cegcsoport-az-mvm-ures-kezzel-tavozott-883356",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261214/lakast-venne-ezeket-is-nezze-meg-ne-csak-az-alaprajzot-880534",
+          "https://www.portfolio.hu/global/20261214/osszehivtak-az-orszagos-valsagstabot-szerbiaban-a-halalos-robbanassorozat-utan-883380",
+          "https://www.portfolio.hu/global/20261214/a-g20-csucsra-keszul-putyin-es-trump-voronyezsben-csaptak-le-az-ukran-dronok-haborus-hireink-hetfon-883378",
+          "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+          "https://www.portfolio.hu/global/20261213/putyin-bejelentette-oroszorszag-uj-szuperraketajat-zelenszkijt-kihagytak-a-vilag-vezetoinek-talalkozojarol-hireink-az-ukrajnai-haborurol-vasarnap-883282",
+          "https://www.portfolio.hu/uzlet/20261209/mergezo-kavet-hiv-vissza-a-nebih-882582",
+          "https://www.portfolio.hu/gazdasag/20261210/reagalt-orban-viktor-huzasara-a-nemzeti-vagyonvisszaszerzesi-es-vagyonvedelmi-hivatal-882892",
+          "https://www.portfolio.hu/global/20261212/az-izraeli-kulugyminiszter-mar-uzent-orban-anitanak-883198",
+          "https://www.portfolio.hu/uzlet/20261211/magyarorszagon-bovit-a-roman-oriasceg-letarolna-az-egesz-orszagot-882988",
+          "https://www.portfolio.hu/uzlet/20261209/megmozdult-a-sarkvideki-levego-akar-egy-meter-ho-is-hullhat-a-kozelunkben-magyarorszagot-is-eleri-a-havazas-882444",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261211/bod-peter-akos-a-magyar-gazdasagnak-nem-megszoritasra-van-szuksege-883128",
+          "https://www.portfolio.hu/podcast/20261211/birtokolni-vagy-hasznalni-a-cegauto-beszerzes-evolucioja-avagy-igy-keruld-el-a-buktatokat-882484",
+          "https://www.portfolio.hu/podcast/20261210/jon-a-new-deal-nagymartonosodik-a-gazdasagpolitika-882764"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f7c2229b2ba3afb1be3691b1458a95a5ad53ef67d07bdd13576cb1a4c73673af",
+        "variants": {
+          "original": {
+            "body": "A Magyar Nemzeti Bank (MNB) Monetáris Tanácsa idén utoljára ülésezik, ahol a szakértők döntő többsége az 5,5%-os alapkamat változatlan hagyására számít a bizonytalan nemzetközi környezet és a globális inflációs kockázatok miatt. A novemberi ülésen háromtagú kisebbség – Dancsó József, Gottfried Péter és Kovács Zoltán – már 25 bázispontos kamatcsökkentést szorgalmazott, de a testület végül 7:3 arányban a tartás mellett döntött. A belföldi gazdasági folyamatokat és a jegybanki döntéseket érintő hír jól illeszkedik a belföldi rovat témáihoz, hiszen az MNB kamatpolitikája közvetlenül befolyásolja a magyar gazdaság helyzetét. A hír végén az is kiderült, hogy 2027-től a tizenkettő helyett nyolc kamatdöntő ülést tart a jegybank."
+          },
+          "tolkien": {
+            "title": "A Monetáris Tanács Végtelen Csarnokainak Őrzői és az Alapkamat Törékeny Pajzsa",
+            "body": "Íme, a Magyar Nemzeti Bank (MNB) tanácstermének mélyén, idén utolsó alkalommal gyűlnek össze a jegybank bölcsei, hogy megvizsgálják a hazai gazdaság viharvert falait. A bizonytalan külső erők és a magas energiaárak sötét fellegei közepette a krónikák szerint a legtöbben az 5,5%-os alapkamat sziklaszilárd tartását követelik, míg a novemberi napon hárman – Dancsó József, Gottfried Péter és Kovács Zoltán – már a kamatvágás kardját emelték a magasba. E belső viharok hűen mutatják a belföldi pénzügyek rögös ösvényeit, ahol a Monetáris Tanács 7:3 arányú pajzsa még felsejlik a külső viharok ellen. A jövő homályában pedig új törvény születik: 2027-től a tizenkettő helyett csupán nyolc alkalommal gyűlnek majd össze a döntéshozók a magányos toronyban."
+          },
+          "reito": {
+            "title": "Hét a három ellen: az MNB karácsonyi pókerjátszmája a kamatokkal",
+            "body": "A Magyar Nemzeti Bank (MNB) Monetáris Tanácsa összeült idén utoljára, hogy eldöntse, az 5,5%-os alapkamat továbbra is a biztonságot jelenti-e a viharos nemzetközi vizeken. Bár a novemberi ülésen Dancsó József, Gottfried Péter és Kovács Zoltán hirtelen felindulásból 25 bázispontos vágást követelt, a heves viták végén a 7:3 arányú többség mégis a változatlanság mellett tette le a voksát. Ez a belső kötelék, amely a hazai pénzügyek fedélzetén zajlik, tökéletesen illik a belföldi rovat viharos hírei közé, mint egy váratlan pofon a tőzsdén. Aki pedig azt hitte, hogy eddig gyakran üléseztek, az kapaszkodjon meg: 2027-től évi tizenkettő helyett csupán nyolc alkalommal fognak fejtörést okozni a piaci szereplőknek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -530,7 +963,41 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-534056489-chicago-felhokarcolo-amerikai-egyesult-allamok-usa-varos-irodahaz-epul-854372.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-534056489-chicago-felhokarcolo-amerikai-egyesult-allamok-usa-varos-irodahaz-epul-854372.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Jegybanki szuperhét jön, miközben egyre bizonytalanabb a helyzet a tőzsdéken",
+        "url": "https://www.portfolio.hu/gazdasag/20261214/jegybanki-szuperhet-jon-mikozben-egyre-bizonytalanabb-a-helyzet-a-tozsdeken-883372",
+        "published": "Mon, 14 Dec 2026 06:30:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-534056489-chicago-felhokarcolo-amerikai-egyesult-allamok-usa-varos-irodahaz-epul-854372.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/arfolyam/BUS500/baha us 500",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/tanacsado-kozpont",
+          "https://www.portfolio.hu/arfolyam/EURUSD/EUR/USD",
+          "https://indexadhu.hit.gemius.pl/hitredir/id=zNubivCRgCD825KpTYbyZpdSLZpsgVunkIwEl09yr2..e7/stparam=xegqninljh/fastid=jdgwykhkpxmhsxamaorvjgsjyynf/nc=0/url=https://trader.portfolio.hu/miert-velunk",
+          "https://profil.portfolio.hu/portfolio-signature/csomagok"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "238492626f746f6635f832e20997354bcb1f75f7d08067468d05690931e47cd4",
+        "variants": {
+          "original": {
+            "body": "A múlt héten az amerikai jegybank, a Fed a várakozásoknak megfelelően kamatot emelt, miközben a tengerentúli tőzsdéken eladási hullám söpért végig, az Nvidia-közeli adatközpont-üzemeltető finanszírozási gondjai miatt leállított építkezése, valamint az amerikai és ázsiai tőzsdék jelentős vesztesége, az olajár meredek zuhanása és a japán kamatemelési várakozások által támogatott jen helyzete is érintette a globális piacokat. A kamatemelési kilátások, az amerikai inflációs adatok és a drágább hitelek miatt estek a tőzsdék, nagyot erősödött a dollár a vezető devizákkal szemben, az euró gyengült, a jen pedig történelmi mélypontja közeléből mozdult el. A Portfolio Signature PRO szolgáltatás havi díja 2 990 forint, az egyéves hozzáférés díja pedig 29 845 forint, amellyel az olvasók 10 havi díjért cserébe 12 havi szolgáltatást kapnak. A külföldi gazdasági eseményeket és nemzetközi tőzsdei folyamatokat tárgyaló hír forrása a Portfolio.hu."
+          },
+          "tolkien": {
+            "title": "A kamatok vihara és a tőzsdék árnyéka",
+            "body": "A messzi földön uralkodó amerikai jegybank, a Fed az elvárásoknak rendeltetve kamatot emelt, míg a tengerentúli tőzsdéken sötét eladási hullám söpért végig az Nvidia-közeli adatközpont-üzemeltető finanszírozási bajai miatt leállított építkezése, valamint az amerikai és ázsiai tőzsdék súlyos vesztesége, az olajár zuhanása és a japán kamatemelési várakozások által élesztett jen sorsa nyomán. A pénz súlyának drágulása és a hitelből emelt beruházások harca tüzes nyomokat hagyott, így mindhárom nagy amerikai index mély vesztességbe zuhant, a dollár pedig hatalmas pajzsként erősödött a vezető devizákkal, köztük a gyengülő euróval és a történelmi mélypontról feltámadó jennel szemben. E külföldi birodalmak gazdasági csatározásait és globális piaci rezdüléseit a Portfolio.hu krónikája őrzi, ahol a Portfolio Signature PRO havi díja 2 990 forint, míg az egyéves hozzáférés 29 845 forint, tíz havi árért kínálva tizenkét havi tudást."
+          },
+          "reito": {
+            "title": "Zöldhasú száguldás a tőzsdei viharban",
+            "body": "Az amerikai jegybank, a Fed a nagykönyv szerint kamatot emelt, miközben a tengerentúli tőzsdéken eladási hullám tarolt az Nvidia-közeli adatközpont-üzemeltető pénzhiány miatt leállított építkezése, az amerikai és ázsiai piacok mélyrepülése, az olajár zuhanása és a japán kamatvárakozások által megtámogatott jen miatt. A dráguló hitelek és a hitelalapú MI-beruházások párosa nem kímélte a befektetőket, a dollár pedig megállíthatatlanul robogott előre, maga mögött hagyva a gyengülő eurót és a történelmi mélypontról elrugaszkodó jent. A nemzetközi pénzvilág és a külföldi tőzsdék kalandos fordulatait a Portfolio.hu hozza el, ahol a Portfolio Signature PRO havi díja 2 990 forint, az éves csomag pedig 29 845 forintba kerül, amivel tíz havi árért cserébe tizenkét hónapnyi tartalom jár."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -541,7 +1008,80 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/a/z/gaz-aram-rezsicsokkentes-544699.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/a/z/gaz-aram-rezsicsokkentes-544699.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Új útra kell terelni Magyarországot - A neheze még csak most jön",
+        "url": "https://www.portfolio.hu/gazdasag/20261214/uj-utra-kell-terelni-magyarorszagot-a-neheze-meg-csak-most-jon-883058",
+        "published": "Mon, 14 Dec 2026 06:02:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/a/z/gaz-aram-rezsicsokkentes-544699.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/tertak-elemer",
+          "https://www.portfolio.hu/gazdasag/osszefoglalo/uj-utra-kell-terelni-magyarorszagot-a-neheze-meg-csak-most-jon-883058",
+          "https://www.portfolio.hu/on-the-other-hand",
+          "https://www.portfolio.hu/gazdasag/20261209/bod-peter-akos-egyszerre-nem-fer-bele-a-tisza-program-az-orbani-vivmanyok-es-az-euro-atvetele-881800",
+          "https://www.es.hu/cikk/2026-12-04/bokros-lajos/se-fejlodes-se-igazsagossag.html",
+          "https://www.portfolio.hu/gazdasag/20261214/iden-utoljara-meg-osszeulnek-az-mnb-ben-marad-az-ovatossag-vagy-tobbsegbe-kerulnek-a-galambok-883138",
+          "https://www.portfolio.hu/gazdasag/20261214/jegybanki-szuperhet-jon-mikozben-egyre-bizonytalanabb-a-helyzet-a-tozsdeken-883372",
+          "https://www.portfolio.hu/gazdasag/20261213/dontott-a-kozel-keleti-olajorias-marad-a-nemzetkozi-csoport-tagja-883376",
+          "https://www.portfolio.hu/cimke/gazdaságpolitika",
+          "https://www.portfolio.hu/cimke/költségvetés",
+          "https://www.portfolio.hu/cimke/gazdasági növekedés",
+          "https://www.portfolio.hu/cimke/rezsicsökkentés",
+          "https://www.portfolio.hu/cimke/államháztartási hiány",
+          "https://www.portfolio.hu/cimke/euróbevezetés",
+          "https://www.portfolio.hu/cimke/bod péter ákos",
+          "https://www.portfolio.hu/cimke/magyar gazdaság",
+          "https://www.portfolio.hu/cimke/költségvetés 2027",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/gazdasag/20261214/uj-utra-kell-terelni-magyarorszagot-a-neheze-meg-csak-most-jon-883058",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261213/uj-fejezet-kezdodhet-a-feszult-viszonyban-eisenkot-es-trump-rendkivuli-talalkozora-keszul-883374",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261213/nem-vart-lepesre-keszul-a-brit-miniszterelnok-az-egyesult-allamokban-szembesiteni-fogja-oroszorszagot-a-haborus-vesztesegekkel-883368",
+          "https://www.portfolio.hu/global/20261213/kiderult-kiket-kuld-a-frontvonalba-oroszorszag-megszolalt-az-ukran-kulugyminiszter-883366",
+          "https://www.portfolio.hu/global/20261213/ket-ujabb-olajszallito-tartalyhajo-gyulladt-ki-a-hormuzi-szorosnal-883370",
+          "https://www.portfolio.hu/befektetes/20261213/kongatja-a-veszharangot-a-microsoft-katasztrofa-johet-ha-nem-korlatozzak-gyorsan-a-mesterseges-intelligenciat-883364",
+          "https://www.portfolio.hu/befektetes",
+          "https://www.portfolio.hu/gazdasag/20261213/megvan-a-szeleromu-palyazat-eredmenye-negy-helyszinen-tarolt-egy-cegcsoport-az-mvm-ures-kezzel-tavozott-883356",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261214/lakast-venne-ezeket-is-nezze-meg-ne-csak-az-alaprajzot-880534",
+          "https://www.portfolio.hu/global/20261214/osszehivtak-az-orszagos-valsagstabot-szerbiaban-a-halalos-robbanassorozat-utan-883380",
+          "https://www.portfolio.hu/global/20261214/a-g20-csucsra-keszul-putyin-es-trump-voronyezsben-csaptak-le-az-ukran-dronok-haborus-hireink-hetfon-883378",
+          "https://www.portfolio.hu/global/20261213/putyin-bejelentette-oroszorszag-uj-szuperraketajat-zelenszkijt-kihagytak-a-vilag-vezetoinek-talalkozojarol-hireink-az-ukrajnai-haborurol-vasarnap-883282",
+          "https://www.portfolio.hu/uzlet/20261209/mergezo-kavet-hiv-vissza-a-nebih-882582",
+          "https://www.portfolio.hu/gazdasag/20261210/reagalt-orban-viktor-huzasara-a-nemzeti-vagyonvisszaszerzesi-es-vagyonvedelmi-hivatal-882892",
+          "https://www.portfolio.hu/global/20261212/az-izraeli-kulugyminiszter-mar-uzent-orban-anitanak-883198",
+          "https://www.portfolio.hu/uzlet/20261211/magyarorszagon-bovit-a-roman-oriasceg-letarolna-az-egesz-orszagot-882988",
+          "https://www.portfolio.hu/uzlet/20261209/megmozdult-a-sarkvideki-levego-akar-egy-meter-ho-is-hullhat-a-kozelunkben-magyarorszagot-is-eleri-a-havazas-882444",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/podcast/20261211/bod-peter-akos-a-magyar-gazdasagnak-nem-megszoritasra-van-szuksege-883128",
+          "https://www.portfolio.hu/podcast/20261211/birtokolni-vagy-hasznalni-a-cegauto-beszerzes-evolucioja-avagy-igy-keruld-el-a-buktatokat-882484",
+          "https://www.portfolio.hu/podcast/20261210/jon-a-new-deal-nagymartonosodik-a-gazdasagpolitika-882764"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "25d4da85b79998f328d2bf29f71045681e549655c1b26a2ccc89f0a64993e542",
+        "variants": {
+          "original": {
+            "body": "A 2027. évi költségvetési törvényjavaslat és a hazai gazdaságpolitika irányvonalai érintik Magyarországot, miközben a szakértők szerint a büdzsé egyszerre próbálja megvalósítani a Tisza Párt választási ígéreteit, megőrizni az Orbán-kormány jóléti intézkedéseit és megteremteni az euró bevezetésének feltételeit. A három cél együttes teljesítése trilemmát okoz, amelyben legfeljebb kettő valósítható meg maradéktalanul, különös tekintettel az államháztartást nagymértékben terhelő rezsicsökkentés fenntartására és a 1160 milliárd forintos rezsivédelmi keretre. Az átmeneti költségvetés a GDP-arányos deficitet 2027 végére 4,9%-ra mérsékelné, és az új kormány célzott gazdaságfejlesztésre, valamint innovációra ezermilliárd forintos nagyságrendű forrást szán."
+          },
+          "tolkien": {
+            "title": "A Kincstár Súlyos Igája és a Jövő Ködbe Vésző Útjai",
+            "body": "Magyarország földjén a 2027-es esztendő költségvetése lép színre, mint három cél ostromló serege, melyek közül csak kettő vívhat ki diadalmas győzelmet. A régmúlt urainak öröksége, a rezsicsökkentés nehéz pajzsa és az ezer milliárdot emésztő rezsivédelmi kút emlékeztet arra, hogy az államháza bástyái még roskadoznak a terhek alatt. Miközben a krónikák az euró felé vezető ösvényt kutatják, a hiány árnyéka 4,9 százalékra zsugorodik a harcok végére. Az új nemzedék bátor kezdeményezései és a kútból merített fejlesztések aranya hivatottak megtörni a termelékenység dermedt fagyát."
+          },
+          "reito": {
+            "title": "A Költségvetési Hármasugrás: Ha Három Célból Kettő a Tiéd",
+            "body": "A 2027-es költségvetés büszkén robog Magyarország felé, magával hozva a Tisza Párt terveit, az Orbán-kormány örökölt jóléti trófeáit és az euró-bevezetés édes, de távoli délibábját. Ez a klasszikus trilemma azt üzeni, hogy a három kívánságból a kincstár szűkös büdzséje legfeljebb kettőt állja, miközben a rezsicsökkentés szent tehene önmagában 1160 milliárd forintot fal fel a rezsivédelmi büféből. Ha mindez nem lenne elég, a hiányt 4,9 százalékra kell leküzdeni, miközben az ezermilliárdos innovációs csomag megpróbál életet lehelni a gazdaság alvó oroszlánjaiba."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -561,7 +1101,37 @@
       "categories": [
         "environment"
       ],
-      "image": "https://cdn.origo.hu/2026/11/YUr1UzM3_3E08IlkgLXQkxW6zTBlsjYKhf5QlHCjj4E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yMS8zNTNhYTU5MmI3NDg2NWU2NGY5ZmJjNTNkNTEwMDFhODIzNTg1NmVhYjgzNTZmODRlMzQwMGY4Nzc4M2I2Yzk5.jpg"
+      "image": "https://cdn.origo.hu/2026/11/YUr1UzM3_3E08IlkgLXQkxW6zTBlsjYKhf5QlHCjj4E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yMS8zNTNhYTU5MmI3NDg2NWU2NGY5ZmJjNTNkNTEwMDFhODIzNTg1NmVhYjgzNTZmODRlMzQwMGY4Nzc4M2I2Yzk5.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Földrengés rázta meg Kínát, legalább 39 halálos áldozat van - Videó",
+        "url": "https://www.origo.hu/kek-hirek/2026/12/foldrenges-kina-legalabb-39-halalos-aldozat",
+        "published": "Mon, 14 Dec 2026 05:45:00 +0000",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://cdn.origo.hu/2026/11/YUr1UzM3_3E08IlkgLXQkxW6zTBlsjYKhf5QlHCjj4E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yMS8zNTNhYTU5MmI3NDg2NWU2NGY5ZmJjNTNkNTEwMDFhODIzNTg1NmVhYjgzNTZmODRlMzQwMGY4Nzc4M2I2Yzk5.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/foldrenges"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "dff4205cf3d13341c1061a45c5e1c6e736a778ab7b0131fc4b007ef25971121d",
+        "variants": {
+          "original": {
+            "body": "A környezetvédelem területét érintő, Kína északnyugati részén fekvő Kanszu tartományt, valamint a szomszédos Ninghszia régiót hétfőn, helyi idő szerint hajnali 5 óra 13 perckor 10 kilométeres mélységben elérő, a Kínai Földrengésügyi Hálózati Központ szerint 5,8-as, az USGS szerint 5,4-es erősségű földrengés következtében legalább 39 ember vesztette életét, 88-an megsérültek, 41-en pedig az összedőlt épületek romjai alatt rekedtek. A természeti katasztrófa nyomán Kanszuban több mint 6300 lakóépület sérült meg vagy semmisült meg, ami miatt több mint 900 mentőegység indult a térségbe 202 járművel és 26 mentőkutyával. A mentési munkálatokat azonnali gyakorlati következményként a folyamatos havazás, a friss hótakaró, a törmelék és a földcsuszamlások által eltorlaszolt vidéki utak, valamint a fagypont alatti, éjszaka mínusz 15 és mínusz 7 Celsius-fok közötti hőmérséklet nehezíti meg."
+          },
+          "tolkien": {
+            "title": "A föld gyomrának haragja a hegyek és völgyek hátán",
+            "body": "A földvédelem határvidékét és a természeti erők rendjét megrendítve, Kína északnyugati részén fekvő Kanszu tartományt és a szomszédos Ninghszia régiót hétfőn, hajnali 5 óra 13 perckor rázta meg a tíz kilométer mélyről feltörő, a Kínai Földrengésügyi Hálózati Központ által 5,8-as, az USGS által 5,4-es magnitúdójúnak mért földrengés, mely harminckilenc halálos áldozatot követelt, nyolcvannyolc sérültet hagyott hátra, és negyvenegy embert zárt az összeomlott kőhalmok fogságába. E pusztító csapás nyomán Kanszuban több mint hatezer-háromszáz lakóépület dőlt romba vagy sérült meg, a sötét mélységekből előtörő veszedelem ellen pedig kilencszázötvennél több mentőegység indult útnak kétszázkét járművel és huszonhat éber ebbel. A fagyos ormok között a mentés szent munkáját fehér lepelként nehezíti a hulló hó, az elzárt utak és a mínusz tizenöt fokig süllyedő éji fagy."
+          },
+          "reito": {
+            "title": "Ahol a földmozgás és a mínusz tizenöt fok barátkozik",
+            "body": "A környezetvédelemnek nehezen nevezhető, ám annál földközelibb katasztrófa során Kína északnyugati csücskében, Kanszu tartományban és a szomszédos Ninghszia régióban hétfőn hajnali 5 óra 13 perckor egy 10 kilométer mélyen tomboló, a kínaiak szerint 5,8-as, az amerikaiak szerint 5,4-es erősségű földrengés intézett el legalább 39 embert, 88 sérültet hagyva maga után, míg 41 szerencsétlen még mindig a romok alatt várja a csodát. A természeti erő demonstrációjaként Kanszuban több mint 6300 lakóépület adta meg magát, mire a helyszínre vezényeltek több mint 900 mentőegységet, 202 járművet és 26 mentőkutyát. A gyakorlatban ez azt jelenti, hogy a hősök a friss hótakaróban, az eltorlaszolt utakon és a hangulatos, mínusz 15 fokos éjszakai fagyban kénytelenek megoldani a fejtörést."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -581,7 +1151,37 @@
       "categories": [
         "environment"
       ],
-      "image": "https://cdn.origo.hu/2026/11/yxSFEanXHg85B1DSvjBJi7PY1ql3G4Ut3hTWeJelVKQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNy85ZjMxMDkzNjAxY2EwOWFkOTZmYTZkN2E1MjNiZWZiMTQxNmYxZDkxYTc2OGFmNDY0NDhiYjFmMjBlODNhYzIx.jpg"
+      "image": "https://cdn.origo.hu/2026/11/yxSFEanXHg85B1DSvjBJi7PY1ql3G4Ut3hTWeJelVKQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNy85ZjMxMDkzNjAxY2EwOWFkOTZmYTZkN2E1MjNiZWZiMTQxNmYxZDkxYTc2OGFmNDY0NDhiYjFmMjBlODNhYzIx.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Sokan csinálják havazáskor, pedig komoly baj lehet belőle – ezért ne egyél a hóból",
+        "url": "https://www.origo.hu/eletmod/2026/12/hoeves-veszelyei-friss-ho-fogyasztasa",
+        "published": "Mon, 14 Dec 2026 05:15:00 +0000",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://cdn.origo.hu/2026/11/yxSFEanXHg85B1DSvjBJi7PY1ql3G4Ut3hTWeJelVKQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8yNy85ZjMxMDkzNjAxY2EwOWFkOTZmYTZkN2E1MjNiZWZiMTQxNmYxZDkxYTc2OGFmNDY0NDhiYjFmMjBlODNhYzIx.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/ho"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b93ce2a18b1af4e193d99d7027c2d8b462e82e819644f13c1d74a34a91aaf289",
+        "variants": {
+          "original": {
+            "body": "A környezetvédelem területéhez kapcsolódóan a hóevés veszélyeiről adott ki figyelmeztetést a hír, amely a légkörön áthaladó hópelyhek fogyasztását érinti. A hópelyhek a légkörön át és a földfelszínre hullva port, kormot, közlekedésből származó részecskéket, mikroműanyagokat, útszóró sót, állati ürüléket, vegyszereket és mikroorganizmusokat gyűjthetnek össze, ezért különösen az utak, járdák és parkolók közelében található hó fogyasztása kerülendő. A nagyobb mennyiségű hó elfogyasztása károsíthatja az egészséget, mivel a hó nem tekinthető ellenőrzött tisztaságú élelmiszernek vagy ivóvíznek, és túlélési helyzetben sem ideális, ráadásul a szervezet energiáját elvonva extrém hidegben hozzájárulhat a test lehűléséhez is. A tiszta környezetben frissen lehullott hó kis mennyiségű, alkalmi elfogyasztása egészséges embereknél általában nem okoz problémát, és a havazás egyéb örömeiről – mint a hóemberépítés, a szánkózás vagy a hógolyózás – sem kell lemondani."
+          },
+          "tolkien": {
+            "title": "A fellegek hulló áldása, mely méreg leplét rejti",
+            "body": "A fellegek birodalmából alászálló, égi kincsként csillogó hópelyhek fogyasztása fenyegeti a vándorok egészségét a környezetvédelem óvó határain belül. Miközben a fagyos csapadék áthalad a légkörön és eléri a földfelszínt, porral, kormmal, a közlekedés sötét részecskéivel, sőt a távoli vidékeket is elérő mikroműanyagokkal szennyeződik be. A földre érkezve pedig útszóró só, állati ürülék, vegyszerek és ártó mikroorganizmusok rétege borul rá, így az utak és parkok közelében összegyűlt hó megkóstolása veszedelmes lakomává válik. E fagyos kristályok nem adnak tiszta frissességet, és a túlélés óráiban sem nyújtanak menedéket, sőt, a testbe jutva csupán elvonják annak melegét, miközben a hóemberépítés és a szánkózás örömei továbbra is tiszták maradnak."
+          },
+          "reito": {
+            "title": "Ahol a hóember épül, de a gyomor nem kér a ködből",
+            "body": "A környezetvédelem oltárán feláldozott téli csemegeként a hóevés veszélyeire figyelmeztet a hír, amely a hópelyhek gyanútlan falatozóit célozza meg. A magasan szálló csapadék útközben összegereblyézi a légkör porát, a koromrészecskéket, a mikroműanyagokat, a talajra érve pedig kiegészül az útszóró sóval, az állati ürülékkel és a különféle vegyszerekkel. Emiatt az utak és parkolók környékén gyűjtött fehér lepel inkább nevezhető vegyi koktélnak, mint ellenőrzött tisztaságú élelmiszernek vagy ivóvíznek. Túlélési helyzetben ráadásul semmi értelme sincs a sónak és sárnak odakapni, hiszen a szervezet a megolvasztásával csak a saját drága energiáját pazarolja el a fagyban, miközben a hógolyózás és a szánkózás továbbra is teljesen veszélytelen maradt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
