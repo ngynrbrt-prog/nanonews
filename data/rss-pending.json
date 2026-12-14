@@ -40,7 +40,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "2b6bdeaa92b5b51b"
+      }
     },
     {
       "source": "Telex",
@@ -84,7 +89,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "6731b5c77467a3f2"
+      }
     },
     {
       "source": "HVG",
@@ -286,7 +296,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -316,11 +331,36 @@
         "environment"
       ],
       "image": "https://cdn.origo.hu/2026/12/TlkLqWoRotGEBsuL3Klifh0jIT5FEg3X3K8ttvppF9I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMS8yZDQ3NzQ1ODczZmU4NTBkZjA0OWVkYmM5Mzc0NDNjZjVmMzQ3MzM2OTcxNmM5OWY1YTJmNTUwMzMyNmQ0ZjQw.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Megéri ma az égre nézni: tetőzik a Geminidák meteorraj, csodálatos égi jelenség várható",
+        "url": "https://www.origo.hu/eletmod/2026/12/geminidak-meteorraj-csillaghullas-egi-jelenseg",
+        "published": "Mon, 14 Dec 2026 04:30:00 +0000",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/TlkLqWoRotGEBsuL3Klifh0jIT5FEg3X3K8ttvppF9I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMS8yZDQ3NzQ1ODczZmU4NTBkZjA0OWVkYmM5Mzc0NDNjZjVmMzQ3MzM2OTcxNmM5OWY1YTJmNTUwMzMyNmQ0ZjQw.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/egi-jelenseg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f1dfc974df3fdb85a7587a9aa56c3b52c4cefd33eb4660e13e0f40a421b6e38e",
+        "variants": {
+          "original": {
+            "body": "A Geminidák meteorraj érkezése és december 14-én hétfőn, magyar idő szerint körülbelül 15 órakor bekövetkező maximuma érinti a környezetvédelem szempontjából is kiemelt, fényszennyezés-mentes, sötét megfigyelési helyszíneket keresőket. Megfelelő látási körülmények, tiszta időjárás és városi fényektől távoli hely választása esetén óránként körülbelül 50 meteor is feltűnhet szabad szemmel. A holdsarló este 9 órától elhalványul, így a fénye nem nyomja el a halványabb meteoritokat a decemberi decemberi apró porszemcsékből és törmelékdarabokból álló raj megfigyelésekor. A 3200 Phaethon nevű kisbolygó törmelékfelhőjéből származó, a Föld légkörébe érve felizzó jelenség megtekintéséhez kedden hajnali 1 óra 40 perckor a legkedvezőbbek az időjárási körülmények."
+          },
+          "tolkien": {
+            "title": "A csillagok ezüstös tava és az égi vándorok tüzes útja",
+            "body": "A Geminidák meteorraj érkezése és december 14-én hétfőn, magyar idő szerint körülbelül 15 órakor bekövetkező maximuma ébreszti fel a környezetvédelem szent ligeteit, miközben a fényszennyezés-mentes, nyílt égboltú földeket pásztázó vándorok a sötétség leple alatt kémlelik a magasságot. A tiszta firmamentumon átsuhanó, apró porszemcsékből és törmelékdarabokból szőtt fényes csíkok óránként mintegy ötven hullócsillag gyönyörű zuhatagával ajándékozzák meg a türelmes szemlélőt. Este kilenc órától a holdsarló ezüstös pajzsa elhalványul, hogy ne homályosítsa el a halványabb égi testek lángját, míg kedden hajnali egy óra negyven perckor érik el a legsűrűbb ragyogás óráját a magasan járó Ikrek csillagkép tüzes ösvényén. A 3200 Phaethon nevű ősi kisbolygó titokzatos törmelékfelhője így ölt testet a Föld légkörében, felejthetetlen látványt nyújtva mindazoknak, akik melegen öltözve a természet lágy ölén várják a csodát."
+          },
+          "reito": {
+            "title": "Hullócsillag-vadászat éjszakai műszakban, távcső nélkül",
+            "body": "A Geminidák meteorraj érkezése és december 14-én hétfőn, magyar idő szerint körülbelül 15 órakor bekövetkező maximuma rángatja ki a meleg ágyukból a fényszennyezés-mentes, sötét mezőket és háztetőket kedvelő környezetvédelem-párti amatőr csillagászokat. Ha az időjárás is kegyes lesz, óránként nagyjából ötven hullócsillag zúdul le a fejünkre, ráadásul távcsőre sem lesz szükség ahhoz, hogy szabad szemmel bámuljuk a decemberi égi tüzeket. Este kilenc után a holdsarló kegyesen elhalványul, hogy ne rondítson bele a kilátásba, kedden hajnali egy óra negyven perckor pedig a legkedvezőbb időjárási körülmények között csíphetjük el a legszebb tűzgolyókat. A 3200 Phaethon nevű kisbolygó szemetelő törmelékfelhője és a Föld légköre ezúttal is remek kis show-t rendez, feltéve, hogy nem takarja el a kilátást egy makacs felhő."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
