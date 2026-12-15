@@ -1238,8 +1238,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261215/1797338995-temp-ca9mp41g56714mbbfej_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "f784b07b98b096fb9ffda09b9c9c291c3a6ce32f419d4788854887f7f40a9dc7",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -1252,8 +1252,21 @@
           ],
           "image": "https://cdn.origo.hu/2026/12/QPSH7-GTBnbl-FTHvbb6FviWFuZ5qjYlHhh8FpPPIpk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNS9kMDI2MTM1MDYzYTU3Y2Q5ZDYwNDM4NzRjZTVlMjVjMWVkYTU2NWNmNTg1YjE3ZGM1NWY1YmRjMjQ4MmY4ZWM5.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "93f701f80758f6205088aad9280ec32872108488d42a974b0e21e7967804fe26",
+          "variants": {
+            "original": {
+              "body": "Az Európai Parlament megszavazott egy állásfoglalást, amelyben felszólítja az Európai Tanácsot a Magyarország ellen 2018 óta indított 7. cikk szerinti eljárás megszüntetésére, miközben az uniós kormány- és államfők dönthetnek a tényleges lezárásról. A gyakorlati következmény az, hogy az állásfoglalás elfogadása után a Tanács dönthet az eljárás végleges lezárásáról, míg Tineke Strik szerint még idő kell a Tisza-kormány számára az uniós követelések teljesítéséhez, Gál Kinga és a Patrióták Európáért elutasított indítványa pedig azonnali és feltétel nélküli lezárást, forrásfelszabadítást és bírságeltörlést követelt. A belföldi parlament szerepét és a hazai politikai reakciókat jól mutatja, hogy Gál Kinga a nyolc éve tartó eljárást politikai boszorkányüldözésnek nevezte, Bóka János pedig Manfred Weber nyilatkozata kapcsán arra hívta fel a figyelmet, hogy a jogállamisági eljárás valójában csak ürügy volt a politikai nyomásgyakorlásra."
+            },
+            "tolkien": {
+              "title": "A Hétpecsétes Út Végén: Ítélet született a Parlament csarnokában",
+              "body": "Az Európai Parlament tanácskozásának szentélyében megszületett az akarat: felszólítás harsant az Európai Tanács felé, hogy vessenek véget a Magyarország ellen 2018 óta kísértő, hetedik cikkely sötét fonalával szőtt eljárásnak. A döntés árnyékában az uniós állam- és kormányfők kezében adatik meg a végső pecsét elhelyezése, miközben Tineke Strik jelentéstevő szavai szerint még időnek kell eltelnie a Tisza-kormány maradéktalan munkájáig, Gál Kinga pedig nyolc esztendős politikai boszorkányüldözésként emlékezett a megpróbáltatásokra. A belföldi parlament határait átölelő viharban a Patrióták Európáért csoport azonnali és feltétel nélküli lezárást, a megfagyasztott kincsek felszabadítását és a határvédelem láncainak eltörlését követelő indítványa zátonyra futott a Házban. Helyette az Európai Néppárt pajzsmögött egy olyan gyámkodó tekercset fogadtak el, amely törvények átírását és a szuverenitás határainak megsértését követeli, ám Bóka János szavai szerint e küzdelemben Magyarország függetlensége soha nem lesz alku tárgya."
+            },
+            "reito": {
+              "title": "Heten, mint a gonoszok: Brüsszel meggondolta magát a hetes cikkely ügyében",
+              "body": "Az Európai Parlament nyolc év után megnyomta a féket, és megszavazott egy állásfoglalást, amelyben arra kéri az Európai Tanácsot, hogy tegyen pontot a Magyarország ellen 2018-ban indított 7. cikk szerinti eljárás végére. A gyakorlati fordulat az, hogy a papírok most az uniós állam- és kormányfők asztalára kerülnek a tényleges megszüntetésről szóló végső pecsétért, miközben Tineke Strik szerint a Tisza-kormánynak még idő kell a követelések teljesítésére, a Patrióták pedig hiába követelték a források felszabadítását és a bírságok eltörlését, mert a Ház az Európai Néppárt támogatásával inkább egy hosszas követeléslistát fogadott el. A belföldi parlament és a hazai politika színpadán Gál Kinga ezt nyolc éve tartó politikai boszorkányüldözésnek nevezte, Bóka János pedig rámutatott, hogy Manfred Weber nyilatkozata bedöntötte a jogállamisági eljárás álcáját, bebizonyítva, hogy az egész csak politikai ürügy volt."
+            }
+          }
         },
         {
           "source": "Telex",
@@ -1382,7 +1395,20 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Európai Parlament kedden Strasbourgban, 293 igen, 178 nem és 166 tartózkodás mellett megszavazta, hogy kérje a magyar „hetedik cikkes” eljárás megszüntetését. Az elfogadott állásfoglalásnak nincs közvetlen jogi következménye, de a belföldi parlamentben képviselt erők közül a volt kormánypártok nemet nyomtak, a DK és a Mi Hazánk képviselői tartózkodtak, a Fidesz pedig előre jelezte, hogy a javaslatban felsorolt feltételeket nem tudja elfogadni. A döntés előzményeként az Európai Néppárt – a Tisza Párt frakciója –, valamint két baloldali csoport (a liberálisok és a zöldek) közös tervezetét fogadták el. Az eljárást az EP kezdeményezte még 2018-ban az alkotmányos és a választási rendszer működése, az igazságszolgáltatás és az intézmények függetlenségének hiányosságai, valamint korrupciós és összeférhetetlenségi problémák miatt, amely azóta sem jutott el a továbbléptetésig vagy a megszüntetésig a tagállami miniszterek Tanácsában."
+        },
+        "tolkien": {
+          "title": "A Hetedik Pecsét Futása és a Strasbourg Földjén Hozott ítélet",
+          "body": "Az Európai Parlament tornyai között, Strasbourg szikrázó csarnokában kedden 293 igen, 178 nem és 166 tartózkodás pajzsa alatt határozat született a magyar „hetedik cikkes” eljárás lezárásának követeléséről. E szavazás nyomán a belföldi parlament falai között a régi rend őrei, a volt kormánypártok nemet kiáltottak, míg a Demokratikus Koalíció és a Mi Hazánk küldöttei némán tartózkodtak, megpecsételve a törvényhozás és az uniós hatalmak viharos osztozkodását. Az 2018 óta parázsló, az igazságszolgáltatás függetlenségét és a korrupció sötét árnyait vizsgáló vádak viharában az Európai Néppárt, a liberálisok és a zöldek szövetsége kovácsolta egybe a győzedelmes útvonalat. Bár az állásfoglalás ércből vert kard helyett csupán szavakkal bír, a Tanács asztalán és a nemzet országlásának színterén még hosszan visszhangzik majd e fegyvertelen, de mély nyomot hagyó ütközet."
+        },
+        "reito": {
+          "title": "Hét év vajúdás Strasbourgban: megszavazták a hetes cikk kimenekítését",
+          "body": "Az Európai Parlament keddi strasbourgi ülésén 293 igen, 178 nem és 166 tartózkodás arányában ünnepélyesen megszavazta, hogy kérje a magyar „hetedik cikkes” eljárás megszüntetését. A belföldi parlament soraiban ez azonnal éles kontrasztokat szült: a volt kormánypártok nemet nyomtak, a DK és a Mi Hazánk fegyelmezetten tartózkodott, a Fidesz pedig előre leszögezte, hogy a csomagban szereplő feltételekből egy szót sem hisz el. A bal- és jobboldal furcsa házasságaként az Európai Néppárt – azaz a Tisza Párt frakciója –, valamint a liberálisok és a zöldek közös indítványa söpörte le a pályáról a 2018 óta egy helyben toporgó, az igazságszolgáltatási és korrupciós ügyek miatt beragadt aktát. Mivel a papírforma szerint az állásfoglalásnak nincs közvetlen jogi következménye, a feleknek marad az évenkénti számonkérés, miközben a miniszterek Tanácsa még keresi a kulcsot a befejezéshez."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1422,8 +1448,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1347345879-arfolyam-befektetes-elemzes-gazdasag-grafikon-penzugy-piac-reszveny-t-711379.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "9803b6a6eee3d3d54ff2c71fa3657290b8ed3eb01e8e03ea3cb648cf51daceef",
       "relatedStories": [
         {
           "source": "HVG",
@@ -1545,7 +1571,20 @@
           },
           "archiveDate": "2026. 12. 06."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Opus Global rendkívüli közgyűlésén Takács Ágnest választották meg a felügyelőbizottság és az auditbizottság új tagjává a BÉT oldalán közzétett határozatok szerint. A megbízatás 2027. január 1-jétől május 3-ig szól, a díjazás pedig mindkét tisztség esetében havi 100 ezer forint. Ez a belföldi tőzsdei hír jól mutatja a hazai vállalatok irányító testületeiben zajló személyi változásokat, amelyek közvetlenül érintik a társaság működését."
+        },
+        "tolkien": {
+          "title": "Az Opus Tanácsának új őrzője",
+          "body": "Ítélet született a BÉT csarnokainak mélyén, mikor az Opus Global népe gyűlésre hívatott, és Takács Ágnest emelték fel a felügyelőbizottság meg az auditbizottság szent tisztségébe. E nemes esztendőben, 2027. január elsejétől május harmadik napjáig tart majd őrhelye, s havonta százezer ezüstpénz jár e szolgálatért a belföldi tőzsde lankáin. E belföldi tőzsde krónikájába vésett döntés pecsételi meg a birodalom gazdasági sorsát, míg a részvények hegyei tüzes izzéssel égnek a mélyben."
+        },
+        "reito": {
+          "title": "Százezres pecsét az Opus asztalán",
+          "body": "Az Opus Globalnál sem ülnek tétlenül a brókerek, hiszen a rendkívüli közgyűlésen Takács Ágnest ültették be a felügyelőbizottság és az auditbizottság foteljébe a BÉT jelentése szerint. Ha minden a terv szerint halad, ez a kis kaland 2027. január 1-jétől május 3-ig tart majd, miközben havonta fix százezer forint üti a markát mindkét posztért cserébe. Így dübörög a belföldi tőzsde gépezete, ahol egyetlen tollvonással dől el a belföldi tőzsdei békekötés sorsa."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -1557,9 +1596,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7c204203-65cc-439e-a46f-b44f5348ac84.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "8063724eae6ba920e266db277251de3dfcf48ea8947f1efbb85cf8943a6721e9",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Egységes eljárásrendet dolgoz ki a Belügyminisztérium és az Oktatási és Gyermekügyi Minisztérium az iskolákat érő fenyegetések esetére, miután csütörtökön országszerte 268 oktatási intézményben volt bombariadó. A hazai belföldi hírek közt szereplő intézkedés közvetlen apropója a kedd reggeli, alaptalannak bizonyult aszódi iskolai fenyegetés volt, amelyhez nagy erőkkel vonult ki a rendőrség és a TEK. A kidolgozás alatt álló eljárásrend egyértelmű útmutatást ad majd az intézményvezetőknek és a pedagógusoknak a gyermekek és az intézményben dolgozók biztonsága érdekében. A válaszcsomag szerint a korábbi sorozatos esetek – mint a 2025 januári közel 300 intézményt érintő levél vagy az októberi bombariadók – rendszerint megakasztják a tanítást, és kihívást jelentenek a diákok ideiglenes elhelyezésében."
+        },
+        "tolkien": {
+          "title": "A Félelem Hálójában: Az Iskolák Védelmének Krónikája",
+          "body": "A Belügyminisztérium és az Oktatási és Gyermekügyi Minisztérium szövetsége egységes eljárásrend kovácsolásába kezdett az iskolákat ostromló sötét fenyegetések ellen, miközben csütörtökön országszerte 268 belföldi oktatási intézmény sötétült el a bombariadók árnyékában. E birodalmi méretű intézkedés első szikrája a kedd reggeli aszódi veszedelem volt, ahová a rendőrség és a TEK seregei vonultak ki, hogy aztán alaptalannak találják a vészjelet. Az új szabályzat pajzsként szolgál majd az intézményvezetők és a pedagógusok kezében, világos ösvényt mutatva a gyermekek és a dolgozók védelmére a megannyi elmúlt hónapban viharként zúduló, tanítást megakasztó riadók közepette. E belföldi földrészen a januári közel 300 intézményt sújtó levélvihar és az októberi napok viharai után a rend elszánt őrei azon fáradoznak, hogy megfékezzék a hideg időben a diákok elhelyezésének nehézségeit is hozó vészhelyzeteket."
+        },
+        "reito": {
+          "title": "Bombariadó Expressz: Amikor a Belügy is beszáll a tanórák átrendezésébe",
+          "body": "Egységes eljárásrendet gyúr össze a Belügyminisztérium és az Oktatási és Gyermekügyi Minisztérium arra az esetre, ha az iskolák megint fenyegető leveleket kapnának, miközben csütörtökön szép kis csokorban, egészen pontosan 268 hazai oktatási intézményben robbant be a legfrissebb bombariadó. A bürokratikus mentőöv megálmodását közvetlenül a kedd reggeli aszódi riadó hozta össze, ahol a rendőrség és a TEK kommandósai nagy erőkkel vonultak ki, bár végül kiderült, hogy az egésznek semmi valóságalapja nem volt. Az új útmutató világos iránytű lesz az intézményvezetőknek és a pedagógusoknak, hogy ne a hideg utcán vagy a BKK melegedőbuszain kelljen találgatniuk, mitévők legyenek a tanítást megakasztó, sorozatos vészhelyzetekben. A hazai intézményeket az utóbbi időben rendszeresen letaroló hamis riadók hulláma – a januári közel 300 intézménytől egészen az októberi akciókig – végre kikényszerít egy egységes lépést."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -1571,8 +1623,8 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/E2lhgh6293Id1kOBC2a5pa-FxN3eyuifS8mH6zD4i1c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTQvMGE5ZDA5NWIyNDFjYTg3NTI1OTE1MmZlNWViN2I2ZTA4ZGExOTJkNzlkNjBjYmY0NWVlOWY0YTdjYzJjYzE2Zg.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "9f649a4d85d51e55bcc8b371c42f932d16bc39f2c0bc5d7908391cd424dc1783",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -1664,7 +1716,20 @@
           },
           "archiveDate": "2026. 12. 01."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A 2026–2027-es PDC-dartsvilágbajnokságon az északír Daryl Gurney 3:0-ra győzte le Borbély Andrást. A mérkőzés során a magyar játékos 82.90-es átlaggal és két nyert leggel búcsúzott a világbajnokságtól. Ezen a keddi játéknapon Justin Hood 3:1-re verte Daniel Larsson, Alan Soutar 3:0-ra múlta felül Alexander Merkxet, míg Ryan Searle 3:2-es győzelmet aratott Tom Sykes ellen a hirtelenhalál-legben."
+        },
+        "tolkien": {
+          "title": "A nyolcvanhatodik mezsgye harcai és a céltábla tüze",
+          "body": "A PDC dicső dartsvilágbajnokságának porondján Daryl Gurney, az északírek bajnoka 3:0 arányú diadalt aratott a magyarok küldötte, Borbely András felett. A nemes küzdelemben Borbély 82.90-es átlaggal és két elnyert ösvénnyel zárta megmérettetését, mielőtt árnyék borult volna útjára. Ugyanezen a napon Justin Hood 3:1-re kerekedett felül Daniel Larsson felett, Alan Soutar 3:0-ra törte meg Alexander Merkx ellenállását, Ryan Searle pedig 3:2-es győzelmet aratott Tom Sykes felett a hirtelenhalál sötét órájában."
+        },
+        "reito": {
+          "title": "Nyilak a levegőben, büntető duplák a táblán",
+          "body": "A PDC-dartsvilágbajnokság keddi körében Daryl Gurney 3:0-ra elintézte Borbély Andrást, aki 82.90-es átlaggal és két nyert leggel pakolt össze a hazautazáshoz. A céltáblák árnyékában Justin Hood 3:1-gyel intézte el Daniel Larssont, Alan Soutar 3:0-ra darálta le Alexander Merkxet, míg Ryan Searle 3:2-re hozta a meccset Tom Sykes ellen a végjáték hirtelenhalálos drámájában."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1676,8 +1741,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1347345879-arfolyam-befektetes-elemzes-gazdasag-grafikon-penzugy-piac-reszveny-t-711379.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "9803b6a6eee3d3d54ff2c71fa3657290b8ed3eb01e8e03ea3cb648cf51daceef",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -2028,7 +2093,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "December 15-én a Waberer's megállapodást kötött a Magyar Fejlesztési Bank Zrt.-vel a 2026 márciusában kibocsátott, Waberer's 2038/1 elnevezésű kötvény lejárat előtti, teljes összegű visszafizetéséről. A bejelentésre azonnal reagált Kapitány István gazdasági és energetikai miniszter, aki pár hónappal ezelőtt tett feljelentést a Waberer’s-nek nyújtott, 100 millió eurós kedvezményes hitel miatt. A hazai tőzsdei szereplő lépése és a miniszteri reakció alapvetően határozza meg a belföldi gazdasági hírek vonalát. Az ügylet nyomán lezárult a kötvényfinanszírozási fejezet a felek között."
+        },
+        "tolkien": {
+          "title": "Az ezüstpénzek alkonya és a Waberer's pecsétje",
+          "body": "Ítéletidőben és adósságok árnyékában a Waberer's neve zendült fel, midőn december napján szerződést kötöttek a Magyar Fejlesztési Bank Zrt. uraságaival a Waberer's 2038/1 jelű kötvények teljes, idő előtti megváltásáról. A belföldi birodalom rögvest megremegett e hírtől, s Kapitány István gazdasági és energetikai miniszter, ki ezelőtt hónapokkal feljelentéssel élt a százmillió eurós, kedvezményes aranytallérok miatt, azonnal porondra lépett. E nemes urak vihara pecsételi meg a belföldi terek sorsát, hol a hitel láncai végre elszakadnak."
+        },
+        "reito": {
+          "title": "Hitelgyilkosok a palotában: a Waberer's-ügy",
+          "body": "December 15-én a Waberer's úgy döntött, nem vár 2026 márciusáig, hanem idő előtt kifizeti a Magyar Fejlesztési Bank Zrt.-nek a Waberer's 2038/1 kötvény teljes összegét. A belföldi porondon ekkor még a vak is láthatta a füstöt, mert Kapitány István gazdasági és energetikai miniszter – aki pár hónapja ugyanezen Waberer’s 100 millió eurós kedvezményes hitele miatt rontott be a rendőrségre feljelentéssel – azonnal lecsapott a hírekre. A hazai gazdasági színpadon ekkor már pergött a dráma, miközben a hitelpapírok hirtelen kikerültek a rendszerből. Ezzel a huszárvágással a Waberer's és a bank közt elszámoltattak minden utolsó fillért is."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -2040,9 +2118,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/nERS-8g2Hl4bpZIk-7s7sbgmzjmhoVVpnER_FOwqctQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNS8zZDIxMGI3MjUxOTU4Mjg3ZTlhYTBhYmRjMWQ1YmY3YWE2ZTczMjE2Yjc2NGU2MWZkZTExOGNjYzFkOTUyYTIw.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "f1346de8a5cab850850b4f3fc05d693b953e4ca7cfd738e2370a4a360ff9ba02",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Európai hírszerzési források szerint Oroszország fokozott hibrid műveletekkel és szabotázsakciókkal próbálja destabilizálni Európát, ami a németországi lipcsei repülőteret, egy észtországi védelmi ipari vállalatot, valamint a brit energetikai szektort is érintette. A gyakorlati következmény az, hogy a NATO katonai fölényben van, és Moszkva a közvetlen háború elkerülése mellett a nyugati egység gyengítésére törekszik, miközben a helyzet legnagyobb veszélye a véletlen eszkaláció. A NATO és a kormányzati értékelések szerint Oroszország Ukrajnában elmaradt a céljaitól, így a közvetlen konfliktus valószínűtlen, de a fenyegetések miatt az európai hírszerző szolgálatok fokozott figyelemmel figyelmeztetnek a félelemkeltő kommunikáció elkerülésével. Oroszország tagadja az ellene felhozott vádakat, míg a külföldi hírekben szereplő nemzetközi szereplők szembesülnek ezekkel a hibrid kihívásokkal."
+        },
+        "tolkien": {
+          "title": "A Krónikák Árnyéka: Moszkva Rejtett Hadjárata Európa Határein",
+          "body": "Az európai hírszerzés kútfejéből fakadó hírek szerint Oroszország sötét hibrid műveletekkel és szabotázsakciók hálójával igyekszik káoszba taszítani a kontinenst, amely veszedelem már elért egy lipcsei repülőteret, egy észt védelmi bástyát és a brit energetika birodalmát is. E titkos viharok közepette a NATO büszke bástyái katonai fölényben állnak, és a Kreml – bár Ukrajna mezején nem érte el céljait – nyílt háború helyett csupán próbára teszi a szövetség pajzsait. A legfőbb veszedelem ezen árnyékharcban maga a vak sors vezérelte, véletlen eszkaláció, amely akaratlanul is lángra lobbanthatja a földet. Moszkva ezen cselekedeteivel hatalmasabbnak mutatkozik önmagánál, hogy megfélemlítse a népeket, ám az európai őrök éberen vigyáznak, miközben Oroszország konokan tagad minden ellene felhozott vádat."
+        },
+        "reito": {
+          "title": "A Hibrid Pókerjátszma: Moszkva Blöfföl, Európa meg Kártyát Számol",
+          "body": "Az európai hírszerzés éleslátása szerint Oroszország hibrid műveletekkel és szabotázsakciókkal próbálja felkavarni az európai állóvizet, ami olyan kecses kis incidensekben csúcsodott ki, mint a lipcsei repülőtér esete, az észt védelmi ipari vállalat elleni akció vagy a brit energetikai szektor megcibálása. A gyakorlati tanulság az, hogy a NATO katonai fölényben nevet a markába, és Moszkva a közvetlen háború helyett inkább a valóságosnál nagyobbnak akar látszani, miután Ukrajnában sem jött össze a nagyszabású terv. A legnagyobb veszélyt a véletlen eszkaláció jelenti, ami olyan, mint egy porcelánboltban ugráló elefánt; az európai titkosszolgálatok pedig most azon törik a fejüket, hogyan vigyázzanak a rendre anélkül, hogy bedőlnének a Kreml nagyotmondásának. Oroszország természetesen mindent tagad, és mossa kezeit, mint egy mintagyári angyal."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5498,8 +5589,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "1c19d1732cf856e4ca2e971e1d585370db95c3ce0e636bd305a264e206f7fc26",
       "relatedStories": [
         {
           "source": "BringaSport",
@@ -5573,7 +5664,20 @@
           },
           "archiveDate": "2026. 11. 28."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "December 20-án Miskolcon, a Fényi Gyula Jezsuita Gimnázium szomszédságában rendezik a DVTK East Cross Cyclo-Cross Magyar Kupát és a sorozat összetett díjátadóját, amely a kerékpáros versenysorozat záróállomása. A helyszínen 3 pályát alakítanak ki a szervezők, a program pedig 9:30-kor a legkisebbek (U7, U9) futamaival indul, míg az elit nők 12:20-kor, az elit férfiak 13:15-kor rajtolnak. A megméretés gyakorlati következménye, hogy a futamok lezárultával a helyszínen azonnal lebonyolítják a Cyclo-Cross Magyar Kupa teljes összetett díjátadóját. Az eseményen a kerékpársport hazai versenyzői korcsoportonként – az U7-es kategóriáktól a master és elit futamokig – pontosan meghatározott időrend szerint szállnak harcba a helyezésekért."
+        },
+        "tolkien": {
+          "title": "A sár és sebesség utolsó viadala Miskolc bércei alatt",
+          "body": "December huszadikának napján Miskolc földjén, a Fényi Gyula Jezsuita Gimnázium szomszédságában gyűlnek össze a kerékpározás bajnokai, hogy a DVTK East Cross Cyclo-Cross Magyar Kupa záró viadalán mérjék össze erejüket. Három kijelölt ösvény kígyózik a hideg tájban, ahol a kerekek forgása határozza meg a vitézek sorsát. Reggel fél tízkor a legifjabbak – az U7-es és U9-es korosztály hűséges apródjai – indítják a küzdelmet, míg az elit nők serege délben, tizenhét perccel tizenkettő után, az elit férfiak árnyéka pedig tizenhárom óra tizenöt perckor vetül a mezőre. A kerekek harcának végeztével a nap pecsétjeként a Cyclo-Cross Magyar Kupa összetett díjátadása is azonnal lezajlik a helyszínen, koronát téve a viadal győzteseire."
+        },
+        "reito": {
+          "title": "Sáros pedálok krónikája: Miskolcon zár a mezőny",
+          "body": "December 20-án Miskolcon, a Fényi Gyula Jezsuita Gimnázium szomszédságában csattan fel a rajtpisztoly a DVTK East Cross Cyclo-Cross Magyar Kupán, amely egyben a kerékpársorozat grandiózus fináléja is. A szervezők gondoskodtak a nehézségekről: mindössze 3 pályát izzadnak ki magukból a terepre, ahol a bringák sártengert szántó serege 9:30-kor a legkisebbek (U7, U9) futamával indítja a napot. A komolyabb tempó kedvelői sem maradnak szárazon, hiszen az elit nők 12:20-kor, az elit férfiak pedig 13:15-kor szakítják át a levegőt a pedálok rohamával. A nap igazi jutalomjátéka, hogy a fellelkesült bringások a befutók után egyből megkapják a Cyclo-Cross Magyar Kupa összetett díjait is a helyszínen."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5656,9 +5760,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/QonjQME7b04ei_d_WpM7Y94sOmyxLTXawfgKdRUXrFI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTQvMjZjMGY4NDljMWNhZDlmN2QyOTU2NjJiNjk1NDQyMjY4YTEwYWYzMTdiNDE0NWYxMDY4ODlhZjY0OTVjMTE3Nw.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "b8ff7e6b47cd5c9584ce2fce75512f2bb8114527098604ea0356cf0ea0c205f4",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Nemzeti Sport Képes Sport mellékletében megjelent Franco Baresi-sorozat második része részletesen bemutatja az AC Milan történetének egyik legsikeresebb korszakát, amelyben a csapatkapitány Baresi vezetésével számos hazai és nemzetközi trófeát hódított el. A teniszrovathoz kapcsolódó írás humorosan megjegyzi, hogy a rengeteg trófea emelgetése miatt Baresi csapatkapitányként teniszkönyököt kapott. Az Arrigo Sacchi, majd Fabio Capello irányításával elért sikerek során a Milan többek között bajnoki címeket, BEK- és BL-győzelmeket, valamint Szuperkupákat nyert. A korszak legfontosabb mérkőzései és rekordjai, mint például az 58 mérkőzéses veretlenségi sorozat vagy Sebastiano Rossi 929 perces kapott gól nélküli rekordja, mind alapjaiban formálták át a labdarúgást."
+        },
+        "tolkien": {
+          "title": "A Kerek Asztal Örökösei a Zöld Mezők Szentélyében",
+          "body": "Íme a krónika, mely az AC Milan dicső csapatairól szól, ahol a Tenisz szent ligeteinek bajnokaihoz méltó küzdelmek dúltak a zöld gyepen, és a kapitány, Franco Baresi karja is megsínylette a diadalok nehéz serlegeinek emelését. Arrigo Sacchi próféta látomásaitól vezérelve a csapat eltipratta ellenségeit, s a katalóniai falak alatt kilencvenezres sereg zúgása közepette aratott elsöprő győzelmet a Steaua ellen. Az idő sodrában Fabio Capello erős keze alatt a vörös-fekete hadak újabb aranykorba léptek, ötéves veretlenségi láncot kovácsolva, melynek során Rossi kapuja kilázasodott idegenek rohamaitól, és a trófeák viharában leigázták a világot. E dicsőséges idők mélyén azonban a kapitány lelkét két sötét árnyék – az Atalanta elleni vitatott tizenegyes és a Marseille elleni elmaradt folytatás – is terhelte, bélyeget hagyva a halhatatlanok könyvében."
+        },
+        "reito": {
+          "title": "A Teniszkönyökös Kapitány és a Serleghegyek",
+          "body": "Az AC Milan háza táján 1986-tól kezdve annyi trófea gyűlt össze, hogy a teniszpályák sztárjait megszégyenítő módon Franco Baresi csapatkapitánynak egyszerűen teniszkönyöke lett a sok emelgetéstől. Arrigo Sacchi futballforradalma és a holland csatárok valósággal letarolták Európát, mire Capello érkezésével a Milan besöpörte a Serie A rekordokat, köztük Sebastiano Rossi 929 perces kapott gól nélküli sorozatát. A 90 ezres barcelonai tömeg és a busz mellett bájait mutogató szurkoló sem tudta megállítani a gépezetet, amely a BEK-döntőben 4-0-ra intézte el a Steauát. Baresi ugyanakkor olyan balhékat is maga mögött hagyott, mint az Atalanta elleni elvett fair play tizenegyes vagy a marseille-i sötétbe borult reflektoros visszavonulás, amely utóbbi egyéves európai eltiltást hozott a klubnak."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -6185,8 +6302,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/3c58b91b-3fc3-41ee-a8f1-b75edaacc664.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "80196e31f1999bfa256d4775a091bdf892c90c102bfb87cfe533426e62d41bf9",
       "relatedStories": [
         {
           "source": "Telex",
@@ -6271,7 +6388,20 @@
           "sourceHash": "03c500409b66cd0f851d46341310ec4ee4264266b8c28b81d2f855b5dee46426",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Megjelent az első kedvcsináló előzetes a jövő decemberben a mozikba kerülő új Gyűrűk Ura-filmhez, amely A Vadászat Gollamra címet viseli. A filmben visszatérnek olyan ikonikus karakterek, mint Gandalf, Frodó és a Thranduil tündekirályt alakító Lee Pace, Aragorn szerepében pedig Jamie Dornant láthatjuk, míg a rendező Andy Serkis maga bújik Gollam bőrébe; továbbá Anya Taylor-Joy egy Seren nevű tündét, Kate Winslet Marigolt, Leo Woodall pedig Halvardot alakítja. A filmben a szereplők húsz évvel ezelőtti önmagukhoz képest történő megfiatalításához a készítők beszámolója szerint többek között mesterséges intelligenciát is segítségül hívtak, mivel komoly kihívást jelentett ez a feladat. A mozikba jövő decemberben érkező alkotás forgatása és a filmszínészek digitális fiatalítása így már most, az első előzetes megérkezésével a filmvilág figyelmébe ajánlja a produkciót."
+        },
+        "tolkien": {
+          "title": "A Hatalom Gyűrűinek árnyéka vetül a mozivászonra",
+          "body": "A jövő decemberben a mozikba eljutó új Gyűrűk Ura-film, A Vadászat Gollamra első kedvcsináló előzetese érkezett meg, amely a filmvilág sötét és csodás titkait tárja fel. A filmvásznon újraéledő legendák seregében visszatér Gandalf, Frodó és a tündekirályként ismét megjelenő Lee Pace, míg Aragorn arcát ezúttal Jamie Dornan ölti magára, a rendező, Andy Serkis pedig maga ölti fel Gollam sötét alakját; Anya Taylor-Joy Seren tündeként, Kate Winslet Marigolként, Leo Woodall pedig Halvardként lép a színre. A halandó idő fogságából szabadulva a szereplők húsz évvel ezelőtti önmagukhoz képest történő megfiatalítására a készítők vallomása szerint mesterséges intelligencia bűbáját hívták segítségül e nehéz próbatétel során. Ez a filmbeli varázslat és a várakozás teljessége hívja életre a jövő decemberi mozis utazást ezen a cellapon."
+        },
+        "reito": {
+          "title": "Gollam vadászaton, Jamie Dornan a trónon",
+          "body": "Megérkezett az első kedvcsináló előzetes a jövő decemberben a mozikba ütemezett új Gyűrűk Ura-filmhez, A Vadászat Gollamra című produkcióhoz, amelyben régi arcok és új csodák váltják egymást. A vásznon újra látható Gandalf, Frodó és a korábban is tündekirályt játszó Lee Pace, míg Aragorn szerepét Viggo Mortensen helyett Jamie Dornan kapta, a rendezést pedig az a mesterséges intelligenciát is bevető Andy Serkis vezényli, aki történetesen Gollam bőrébe is bújik; mellette Anya Taylor-Joy Seren tündeként, Kate Winslet Marigolként, Leo Woodall pedig Halvardként tűnik fel. A filmkészítők legnagyobb örömére (vagy fejfájására) a szereplők húsz évvel ezelőtti önmagukhoz képest történő megfiatalítása komoly kihívást jelentett, amit többek között éppen a mesterséges intelligencia segítségével oldottak meg. Ez a technikai bűvészmutatvány és a színészgárda kavalkádja alapozza meg a jövő decemberi filmbemutatót a mozikban."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -7712,9 +7842,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/a/n/d/andy-beshear-kentucky-kentuckyi-kormanyzo-demokrata-elnokjelolt-877860.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "5112aa77e43076a83f74ab3ca48258efcbc16ae0a4e83ffcfc7d1adf4602731e",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A külföldi rovatban szereplő amerikai elnökválasztási hírek szerint Andy Beshear 2019 óta hivatalban lévő kormányzó, a Demokrata Kormányzók Szövetségének (DGA) elnöke felkérte saját kommunikációs igazgatójának Sam Newtont, a szervezet kommunikációs vezetőjét. Ez a lépés – valamint az, hogy Beshear a DGA-ból várhatóan további embereket csábít át a formálódó kampányába – a legegyértelműbb jele annak, hogy a 49 éves korábbi állami főügyész indulni készül a demokrata elnökjelöltségért a 2028-as kampányban. A gyakorlati következmény az, hogy Beshear máris összetűzésbe keveredett egyik lehetséges demokrata riválisával, J. B."
+        },
+        "tolkien": {
+          "title": "A republikánus bástyák ura trónra tör: Új vihar készül a nyugati birodalom palotájában",
+          "body": "A külföldi rovat krónikája szerint a birodalom trónusáért indított harcmezőn Andy Beshear, a kormányzók gyülekezetének feje hatalmas lépésre szánta el magát, amikor magához édesgette Sam Newtont, a hírnökök vezérét. Ez a titkos szövetség és a hűségesek átcsábítása a formálódó hadjáratba az első nyers bizonyíték arra, hogy a 49 éves harcos a legfőbb korona felé tart a 2028-as napon. A sorsfordító következmény az, hogy a dicsőségért folyó vetélkedésben máris összecsapott fegyverével J. B."
+        },
+        "reito": {
+          "title": "Kampányhajó indul a republikánus tengeren: Kormányzók csörtéje a Fehér Ház kulcsáért",
+          "body": "A külföldi rovat hírei arról mesélnek, hogy Andy Beshear kormányzó, a Demokrata Kormányzók Szövetségének főnöke egyszerűen átigazolta maga mellé Sam Newtont, a szervezet kommunikációs fővezérét, hogy egyenlegessé tegye a 2028-as elnökjelöltségi futam útját. Ezzel a 49 éves egykori főügyész egyértelműen jelezte: nem a kispadot koptatja tovább, hanem komplett személyzetet pakol át a saját udvarába. A mulatságos következmény az, hogy J. B."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
