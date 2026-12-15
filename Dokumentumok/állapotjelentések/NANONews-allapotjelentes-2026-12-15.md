@@ -1399,3 +1399,68 @@ A mérési időszakban az összes figyelt forrásból **19 egyedi cikk** lenne a
 Összes egyedi besorolt cikk **19**. Egy cikk minden érintett rovatban egyszer szerepel.
 
 A teljes, 16:00 óta gyűjtött **49 egyedi besorolt cikk** rovatonkénti megoszlása a következő. NBA 1, Darts 3, Környezetvédelem 2, Technológia / Fejlesztések 4, Belföldi parlament 6, Belföld 29, Külföld 13, Belföldi tőzsde 4, Külföldi tőzsde 2. A többi rovatban 0 cikk van.
+
+## 22:00
+
+Mérési időszak 2026-12-15 17:55:48–2026-12-15 22:00. Mentés indítása 2026-12-15 22:00:50. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/d4d227e3eba4f4fc821f0635ac23d2ef99325ab8) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/9b91844f32a96b884fbf4d8600d6a79b825cb387/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 14 | 4 | 0 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| HVG | 13 | 5 | 0 | 0 | 0 | 0 | 0 | 0,0% | 2 |
+| Nemzeti Sport | 13 | 3 | 0 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| NBAnews.hu | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| 444.hu | 8 | 2 | 0 | 0 | 0 | 0 | 0 | 0,0% | 0 |
+| Portfolio.hu | 12 | 9 | 0 | 0 | 0 | 0 | 0 | 0,0% | 2 |
+| Origo.hu | 24 | 3 | 0 | 0 | 0 | 0 | 0 | 0,0% | 1 |
+| Összesen | 84 | 26 | 0 | 0 | 0 | 0 | 0 | 0,0% | 5 |
+
+A főtábla a nyolc megadott forrást összesíti. A [délutáni szám](https://github.com/ngynrbrt-prog/nanonews/actions/runs/49595501981/job/152724688161) 17:55:48-kor jelent meg. A [határidőig közzétett állapotban](https://github.com/ngynrbrt-prog/nanonews/actions/runs/49635146612/job/152867067752) (21:06:09) a kapcsolódó cikkekkel együtt 148 egyedi cikkből 5 várt az Eredeti, Tolkien vagy Rejtő Jenő változat pótlására vagy frissítésére. Hiányzó észlelési idő 0 rekordnál, ismeretlen megjelenési idő 0 besorolható jelöltnél. 
+
+A kiadási kód 16:00-kor zárta le a délutáni számot. A zárás és a nyilvános megjelenés között 30 további, rovatba illő cikk jelent meg. A táblázatok a nyilvános megjelenés óta érkezett cikkeket mutatják. A 16:00-s zárást alkalmazva a kiadás összesen 56 cikkből készülhetne.
+
+**Az éles szám egyedi cikkei forrásonként** (zárójelben a stílusra várók száma)
+
+Telex 15 (0), HVG 28 (2), Nemzeti Sport 15 (0), NBAnews.hu 4 (0), Fűzővel kifelé! 6 (0), 444.hu 11 (0), Portfolio.hu 50 (2), Origo.hu 16 (1), A Hetedik Sor Közepe 2 (0), BringaSport 1 (0).
+
+### A következő kiadás adatállapota
+
+Tervezett kiadás **2026-12-16 05:00**. Az utolsó RSS-gyűjtés ideje 2026-12-15 21:02:58,567, a gyűjtés kora a méréskor 57 perc 1 másodperc. Az RSS-forráscommit ideje 2026-12-15 21:03:07.
+
+A mérési időszakban az összes figyelt forrásból **26 egyedi cikk** lenne alkalmas a kiadásra. Ebből 0 Eredeti, 0 Tolkien tollából és 0 Rejtő Jenő-változat készült el. Mindhárom változat 0 cikknél áll rendelkezésre. A mentésben nincs érvényes Commons-kép. A 16:00 óta gyűjtött teljes, 56 cikkes besorolt állományban is 0 az elkészült változatok száma mindhárom stílusban, az együttes készültség 0,0%. Ez előzetes adatállapot, a kiadásig frissebb mentés érkezhet.
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 0 |
+| Bayern München | 0 |
+| Manchester United | 0 |
+| Como | 0 |
+| Premier League | 0 |
+| Bajnokok ligája | 0 |
+| F1 | 0 |
+| NBA | 1 |
+| NFL | 0 |
+| Seattle Seahawks | 0 |
+| Kerékpár | 0 |
+| Darts | 1 |
+| Sportgazdaság | 0 |
+| Téli sportok | 1 |
+| Környezetvédelem | 1 |
+| Filmek | 0 |
+| Ingatlan | 0 |
+| Technológia / Fejlesztések | 2 |
+| Tenisz | 0 |
+| Belföldi parlament | 5 |
+| Belföld | 15 |
+| Külföld | 7 |
+| Belföldi tőzsde | 1 |
+| Külföldi tőzsde | 1 |
+| Tőzsde | 0 |
+
+Összes egyedi besorolt cikk **26**. Egy cikk minden érintett rovatban egyszer szerepel.
+
+A teljes, 16:00 óta gyűjtött **56 egyedi besorolt cikk** rovatonkénti megoszlása a következő. NBA 1, Darts 3, Téli sportok 1, Környezetvédelem 2, Technológia / Fejlesztések 4, Belföldi parlament 9, Belföld 34, Külföld 14, Belföldi tőzsde 4, Külföldi tőzsde 2. A többi rovatban 0 cikk van.
