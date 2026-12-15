@@ -40,7 +40,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Telex",
@@ -82,7 +87,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "HVG",
@@ -388,7 +398,70 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1fc3aa9c-178c-4623-aebb-eb64563629ac.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1fc3aa9c-178c-4623-aebb-eb64563629ac.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Felgyorsítja a nukleáris programját Észak-Korea, újabb atomfegyver-kísérlet várható",
+        "url": "https://hvg.hu/vilag/20261215_nuklearis-program-eszak-korea-atomfegyver-kiserlet",
+        "published": "Tue, 15 Dec 2026 05:58:46 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1fc3aa9c-178c-4623-aebb-eb64563629ac.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20261201_a-kuszobon-tul-kim-dzsong-un-hszi-csin-ping-kinai-ut",
+          "https://hvg.hu/vilag/20261209_japan-iranyaba-tesztelt-raketakat-eszak-korea",
+          "https://hvg.hu/vilag/20260922_eszak-korea-raketakiloves-kiserlet",
+          "https://hvg.hu/vilag/20260924_raketa-sorozatveto-teszt-eszak-korea",
+          "https://hvg.hu/vilag/20261022_eszak-korea-del-korea-fenyegetes-hangszoros-propaganda",
+          "https://hvg.hu/tudomany/20261214_olcso-okostelefonok-megfizetheto-mobil",
+          "https://hvg.hu/tudomany/20261212_asus-expertbook-a7-oled-kepernyos-laptop-teszt-velemeny",
+          "https://hvg.hu/elet/20261214_mikulasvirag-tortenete-apolasa-karacsony-jelkep",
+          "https://hvg.hu/360/20261213_a-kadban-uszkalo-vacsora-7-tipp-a-pontyrol-a-halaszlen-tul",
+          "https://pulzus.hvg.hu/egeszseg/20261212_unnepi-menu-amelybe-nem-kell-belefaradni",
+          "https://hvg.hu/360/20261215_2022-dronberepules-legvedelem-felelos-gyanusitott-vademeles",
+          "https://hvg.hu/itthon/20261215_egy-jelenlegi-magyar-nato-parancsnok-iii-iv-es-lehetett",
+          "https://hvg.hu/itthon/20261214_zavecz-30-ev-szint-visszaeses-fidesz-tamogatottsag",
+          "https://hvg.hu/gazdasag/20261215_vedett-erdok-favagas-fakitermeles-erdogazdalkodas-kufarok-a-templomban-szendofi-balazs",
+          "https://hvg.hu/gazdasag/20261214_zaroszavazas-koltsegvetes-parlament-2027-magyar-peter",
+          "https://hvg.hu/gazdasag/20261214_stofa-gyorgy-orosz-rendorseg-orizet-meghosszabbitas-mnb-ugy",
+          "https://hvg.hu/gazdasag/20261214_lengyelorszag-eljaras-indul-stofa-gyorgy-gtc",
+          "https://hvg.hu/vilag/20261214_izrael-valasztas-tuntetes-netanjahu-eisenkot",
+          "https://hvg.hu/itthon/20261215_havazas-onos-eso-kod-elorejelzes",
+          "https://hvg.hu/itthon/20261215_vasuti-gazolas-tapioszentmarton-szolnok-keses",
+          "https://hvg.hu/itthon/20261215_egeszsegugyi-bertabla-targyal-orszaggyules",
+          "https://hvg.hu/vilag/20261215_felnott-birosag-kinai-szakacs-gyilkossag-vad",
+          "https://hvg.hu/gazdasag/20261214_karacsonyi-bevasarlokosar-hvg",
+          "https://hvg.hu/sport/20261214_magyar-noi-kezilabda-valogatott-europa-bajnoksag-dania-kozepdonto",
+          "https://hvg.hu/sport/20261214_magyar-noi-kezilabda-valogatott-europa-bajnoksag-dania-gyozelem-nyilatkozatok",
+          "https://pulzus.hvg.hu/egeszseg/20261214_uj-szokasok-ujevi-fogadalmak-januar-eletmodvaltas",
+          "https://hvg.hu/itthon/20261214_forsthoffer-agnes-kitiltas-pocs-janos-hasonlo-eszkoztar-kepviselo",
+          "https://hvg.hu/gazdasag/20261214_2027-koltsegvetes-elfogadas-parlament",
+          "https://hvg.hu/itthon/20261214_varatlanul-es-indoklas-nelkul-akadalyoztak-meg-a-tisza-part-kepviseloi",
+          "https://hvg.hu/elet/20261214_rendori-tulkapas-egyesult-allamok-idos-no-paprika-spray-sokkolo-kozuti-ellenorzes-lemondas-oklahoma",
+          "https://hvg.hu/360/20261209_tokoli-beruhazas-gyanus-koltesek-felulvizsgalat-javitos-kiadas",
+          "https://hvg.hu/360/20261210_hvg-koranyi-eszter-valasztas-viharban-sotetben-izrael-zsidok-palesztinok-netanjahu-eisenkot-magyarorszag",
+          "https://hvg.hu/360/20261210_hvg-bayer-judit-fuggetlen-kozmedia-testulet-elnoke-mediatorveny",
+          "https://hvg.hu/360/20261210_hvg-nagy-gabor-csaladi-kotelek-fulszoveg-lapajanlo"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c3229dfacd91e6caf5020c43dc3101e9d2d7d8edbba8f2486eee440c6512991e",
+        "variants": {
+          "original": {
+            "body": "Nukleáris védelmi stratégiájának felülvizsgálatára és programjának felgyorsítására készül Észak-Korea a következő években az Egyesült Államokból, Dél-Koreából és Japánból érkező katonai fenyegetések miatt, ami miatt a Nemzetközi Atomenergia-ügynökség (NAÜ) főigazgatója szerint bármikor számítani lehet a hetedik atomfegyver-kísérletre is. Az ország nukleáris erejének megerősítésére egy év végi pártértekezleten fognak javaslatot tenni a külföldi események és a Hokkaidó szigetére telepített nagy hatótávolságú japán fegyverek miatt. A KCNA hírügynökség keddi jelentése szerint Kim Dzsongszik tisztségviselő közölte, hogy az Egyesült Államok és Dél-Korea nukleáris témájú egyeztetései is arra sarkallják Phenjant, hogy gyorsítsa atomprogramját, melynek bővítése a tisztségviselő szerint visszafordíthatatlan lesz. A külföldi események és a szorosabb orosz-kínai kapcsolatok révén Pekingbe érkezett Kim Dzsong Un mozgástere is megnőtt, miközben az észak-koreai hatóságok a múlt héten rövid hatótávolságú ballisztikus rakétákat is indítottak keleti irányba."
+          },
+          "tolkien": {
+            "title": "A Vörös Csillag Árnyéka és a Megtörhetetlen Magvak Krónikája",
+            "body": "Az észak-koreai birodalom bástyái között megindult a fémek és a tűz fohásza, miközben a következő évek viharaiban nukleáris védelmi stratégiájuk megújítására és fegyverzetük gyorsítására esküdtek fel az Egyesült Államok, Dél-Korea és Japán fenyegetései közepette. Az észak-koreai földről induló hírek szerint Kim Dzsongszik dörgedelmes szavakkal illette a Hokkaidó szigetére vetett japán fegyvereket és az ellenséges szövetségeket, az év végi gyűlések tüzében pedig maga a program kibontakozása emelkedik majd fel. Rafael Grossi, a NAÜ főnöke a távoli tornyokból úgy tekint az arzenálra, mint száz fegyver alvó seregére, melynek hetedik pusztító próbája bármely órában villámlhat az égre. A keleti vizeken útnak indított ballisztikus nyilak – melyek közül az egyik ötszázharminc, a másik nyolcszázhetven stadionnyit repült – mind azt hirdetik, hogy Phenjan birodalmának léptei megállíthatatlanok a külföld viharos mezőin."
+          },
+          "reito": {
+            "title": "Atomtöltetek és rakéták: Phenjan kedvenc téli sportja",
+            "body": "Észak-Korea a következő években cseppet sem finomkodik majd, ugyanis az Egyesült Államok, Dél-Korea és Japán katonai fenyegetéseire hivatkozva teljesen átírja nukleáris védelmi stratégiáját, és turbó fokozatba kapcsolja a fegyverprogramját. Kim Dzsongszik éppen a napokban osztotta ki Japánt a Hokkaidóra telepített 25-ös típusú HVGP rakéták miatt, és az év végi pártértekezleten már le is papírozzák a nukleáris erő felpumpálását. Rafael Grossi, a NAÜ főigazgatója szerint a mintegy száz fegyverből álló készletből bármelyik pillanatban kiscanzolhatják a hetedik atomfegyver-kísérletet is, miközben a múlt héten bemelegítésként két rövid hatótávolságú ballisztikus rakétát is kilőttek keleti irányba. A Pekingben túrázó Kim Dzsong Un megnövekedett mozgásterével és a szorosabb orosz-kínai kapcsolatokkal a háta mögött Phenjan pontosan tudja, hogyan tegye izgalmassá a külföldi diplomaták mindennapjait."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -417,7 +490,67 @@
       "categories": [
         "environment"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2e78c3d0-ee4d-453c-b9f6-c84d06eb1241.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2e78c3d0-ee4d-453c-b9f6-c84d06eb1241.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A hegyekben havazás jöhet, északkeleten ónos eső sem kizárt",
+        "url": "https://hvg.hu/itthon/20261215_havazas-onos-eso-kod-elorejelzes",
+        "published": "Tue, 15 Dec 2026 05:18:19 Z",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2e78c3d0-ee4d-453c-b9f6-c84d06eb1241.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.idokep.hu/elorejelzes/Budapest",
+          "https://met.hu/idojaras/veszelyjelzes/index.php",
+          "https://hvg.hu/tudomany/20261214_olcso-okostelefonok-megfizetheto-mobil",
+          "https://hvg.hu/tudomany/20261212_asus-expertbook-a7-oled-kepernyos-laptop-teszt-velemeny",
+          "https://hvg.hu/elet/20261214_mikulasvirag-tortenete-apolasa-karacsony-jelkep",
+          "https://hvg.hu/360/20261213_a-kadban-uszkalo-vacsora-7-tipp-a-pontyrol-a-halaszlen-tul",
+          "https://pulzus.hvg.hu/egeszseg/20261212_unnepi-menu-amelybe-nem-kell-belefaradni",
+          "https://hvg.hu/360/20261215_2022-dronberepules-legvedelem-felelos-gyanusitott-vademeles",
+          "https://hvg.hu/itthon/20261215_egy-jelenlegi-magyar-nato-parancsnok-iii-iv-es-lehetett",
+          "https://hvg.hu/itthon/20261214_zavecz-30-ev-szint-visszaeses-fidesz-tamogatottsag",
+          "https://hvg.hu/gazdasag/20261215_vedett-erdok-favagas-fakitermeles-erdogazdalkodas-kufarok-a-templomban-szendofi-balazs",
+          "https://hvg.hu/gazdasag/20261214_zaroszavazas-koltsegvetes-parlament-2027-magyar-peter",
+          "https://hvg.hu/gazdasag/20261214_stofa-gyorgy-orosz-rendorseg-orizet-meghosszabbitas-mnb-ugy",
+          "https://hvg.hu/gazdasag/20261214_lengyelorszag-eljaras-indul-stofa-gyorgy-gtc",
+          "https://hvg.hu/vilag/20261214_izrael-valasztas-tuntetes-netanjahu-eisenkot",
+          "https://hvg.hu/itthon/20261215_havazas-onos-eso-kod-elorejelzes",
+          "https://hvg.hu/itthon/20261215_vasuti-gazolas-tapioszentmarton-szolnok-keses",
+          "https://hvg.hu/itthon/20261215_egeszsegugyi-bertabla-targyal-orszaggyules",
+          "https://hvg.hu/vilag/20261215_felnott-birosag-kinai-szakacs-gyilkossag-vad",
+          "https://hvg.hu/gazdasag/20261214_karacsonyi-bevasarlokosar-hvg",
+          "https://hvg.hu/sport/20261214_magyar-noi-kezilabda-valogatott-europa-bajnoksag-dania-kozepdonto",
+          "https://hvg.hu/sport/20261214_magyar-noi-kezilabda-valogatott-europa-bajnoksag-dania-gyozelem-nyilatkozatok",
+          "https://pulzus.hvg.hu/egeszseg/20261214_uj-szokasok-ujevi-fogadalmak-januar-eletmodvaltas",
+          "https://hvg.hu/itthon/20261214_forsthoffer-agnes-kitiltas-pocs-janos-hasonlo-eszkoztar-kepviselo",
+          "https://hvg.hu/gazdasag/20261214_2027-koltsegvetes-elfogadas-parlament",
+          "https://hvg.hu/itthon/20261214_varatlanul-es-indoklas-nelkul-akadalyoztak-meg-a-tisza-part-kepviseloi",
+          "https://hvg.hu/elet/20261214_rendori-tulkapas-egyesult-allamok-idos-no-paprika-spray-sokkolo-kozuti-ellenorzes-lemondas-oklahoma",
+          "https://hvg.hu/360/20261209_tokoli-beruhazas-gyanus-koltesek-felulvizsgalat-javitos-kiadas",
+          "https://hvg.hu/360/20261210_hvg-koranyi-eszter-valasztas-viharban-sotetben-izrael-zsidok-palesztinok-netanjahu-eisenkot-magyarorszag",
+          "https://hvg.hu/360/20261210_hvg-bayer-judit-fuggetlen-kozmedia-testulet-elnoke-mediatorveny",
+          "https://hvg.hu/360/20261210_hvg-nagy-gabor-csaladi-kotelek-fulszoveg-lapajanlo"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1585e1b5d31eb90d51fe298062e92069b1a940425c74bcf51757c19abcef6729",
+        "variants": {
+          "original": {
+            "body": "Kedden felhős ég várható, több helyen kisebb esővel, míg a hegyekben havas eső és kevés hó is hullhat, ami az Időkép előrejelzése szerint a délután folyamán a legtöbb helyen megszűnik. A HungaroMet előrejelzése alapján késő estétől északkeleten, főleg Heves és Borsod-Abaúj-Zemplén megyében ónos szitálás vagy kisebb ónos csapadék, Szabolcsban pedig hószállingózás és kisebb havazás alakulhat ki, amely hajnalra fagyott vagy ónos esőre válthat, miközben az estétől nyugaton, délnyugaton és északkeleten sűrű köd képződése is rontja a látási viszonyokat, a környezetvédelem szempontjából pedig a globális memóriaválság mellett évente 35 millió darabban eladott, a gyarmatosítás és a fogyasztói társadalom összefonódásának termékeként az ünnepi időszakban a karácsony népszerű kellékévé vált mikulásvirág is szerepel a hírekben. Emiatt a kedvezőtlen időjárási viszonyok, köztük a hegyeket érintő havazás, az északkeleti ónos eső és a sűrű köd miatt érdemes óvatosan közlekedni. A nap folyamán a szél gyenge vagy mérsékelt marad, a legmagasabb nappali hőmérséklet 0 és +7 fok között alakul, késő este pedig -4 és +4 fok közötti értékek valószínűek."
+          },
+          "tolkien": {
+            "title": "A fagy lehelete és az ünnepi virág árnyéka",
+            "body": "A felhők árnyékában a hegyek bércein havas eső és fagyos lepel borítja a tájat, míg északkeleten a fagy birodalmában ónos eső fenyegeti a vándorokat. A keddi napon a csapadék délutánra elül ugyan, ám estétől nyugaton, délnyugaton és északkeleten sűrű köd ereszkedik le, megnehezítve az utat, miközben a föld mélyének memóriaválsága és a karácsonyi ünnep 35 millió példányban eladott, gyarmatosításból sarjadó mikulásvirága kíséri a természet útját a környezetvédelem csendes tanújaként. A hideg leheletű órákban a hőmérséklet nappal 0 és +7 fok között mozog, késő este pedig -4 és +4 fok közé süllyed, miközben a szél gyenge vagy mérsékelt marad a fagyos éji mezők felett. Ezen fagyos és ködös órákban a legfőbb gyakorlati következmény, hogy a romló látási viszonyok és az északkeleti tájakat elérő ónos csapadék komoly óvatosságra inti az utazókat."
+          },
+          "reito": {
+            "title": "Ónos zuhanás és a mikulásvirág csendes birodalma",
+            "body": "Kedden a felhők alól eső, a hegyekben pedig némi hó és havas eső pottyan a fejünkre, mielőtt délután a legtöbb helyen elállna a dolog. A HungaroMet jóvoltából tudjuk, hogy késő estétől északkeleten – főleg Heves, Borsod-Abaúj-Zemplén és Szabolcs megyékben – az ónos szitálás, havazás és a hajnalra érkező fagyos csapadék mellett sűrű köd is gondoskodik a táj elrejtéséről, miközben a globális memóriaválság és a karácsonyra évente 35 millió példányban eladott, a gyarmatosítás tőrét viselő mikulásvirág is színesíti a környezetvédelem palettáját. A nappali 0 és +7 fok közötti, valamint a késő esti -4 és +4 fok közötti hőmérsékletben a gyenge szél fúj, a nap végén pedig az a legfőbb tanulság, hogy a csúszós utak és a sűrű köd miatt jobb vastagabb kabátot húzni és óvatosan lépkedni."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -448,7 +581,56 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "A Jaguars magabiztosan intézte el a Steelerst hétfő éjjel",
+        "url": "https://fuzovelkifele.com/2026/12/a-jaguars-magabiztosan-intezte-el-a-steelerst-hetfo-ejjel/?utm_source=rss&utm_medium=rss&utm_campaign=a-jaguars-magabiztosan-intezte-el-a-steelerst-hetfo-ejjel",
+        "published": "Tue, 15 Dec 2026 05:44:50 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/NFLPlus",
+          "https://t.co/ZOCcH0HewG",
+          "https://x.com/NFL/status/2132649063350997231",
+          "https://x.com/NFL/status/2132657517398495325",
+          "https://t.co/1IcFRHexzN",
+          "https://x.com/NFL/status/2132668239008440683",
+          "https://t.co/kH89ZMUsXJ",
+          "https://x.com/NFL/status/2132683205614715273",
+          "https://t.co/pm0mznKnYO",
+          "https://x.com/NFL/status/2132686709574058453",
+          "https://fuzovelkifele.com/tag/jacksonville-jaguars/",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://fuzovelkifele.com/tag/pittsburgh-steelers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5270f95367498e26d4ce0245aa6ab643675fc724b4df3e50b587075f09999596",
+        "variants": {
+          "original": {
+            "body": "A Jaguars hazai pályán az esőben 27-9-re magabiztosan győzte le a támadni képtelen Steelerst hétfő este az NFL-ben. A találkozón a Jaguars ezzel 9-4-es mérleggel jelenleg a 3. kiemelt az AFC-ben, míg a Steelers 7. kiemelt lett, mert bukják a tiebreakert a Brownsszal."
+          },
+          "tolkien": {
+            "title": "A Jaguárok viharos diadala a Steelers acélfala felett",
+            "body": "A Jaguars hazai mezőnységen, az ég áradó esőjében 27-9 arányú diadalmas győzelmet aratott a támadni képtelen Steelers felett ezen a hétfő éjszakai amerikai futball csatán. E küzdelem nyomán a Jaguárok serege kilenc győzelemmel és négy vereséggel a harmadik helyre hágott az AFC birodalmában, míg a Steelers a hetedik helyre süllyedt a holtverseny viharában. Az acélos vendégek serege mindössze kilenc új rohamlehetőséget harcolt ki az egész viadal alatt, ami tizenöt esztendő legsötétebb kudarca számukra. A harc mezején JK Dobbins, Bhayshul Tuten, Jakobi Meyers és Trevor Lawrence fegyverei és léptei vezették győzelemre a hazaiakat."
+          },
+          "reito": {
+            "title": "Esőben ázó Jaguárok és a Steelers mélyrepülése",
+            "body": "A Jaguars hazai pályán, szakadó esőben 27-9-es osztalékú, sima vereséget mért a támadni képtelen Steelersre hétfő este az NFL porondján. A diadal után a Jaguars 9-4-es mutatóval a harmadik kiemelt trónjára ült az AFC-ben, míg a Steelers a hetedik helyre csúszott, mi elveszítették a tiebreakert a Brownsszal. A vendégek támadósora egész este összesen kilenc first downig jutott, ami az utóbbi tizenöt évük legparádésabban gyenge produkciója. A hazai oldalon JK Dobbins, Bhayshul Tuten, Jakobi Meyers és Trevor Lawrence szorgosan gyűjtögették a yardokat és a pontokat a zuhogó vízben."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -459,7 +641,35 @@
       "categories": [
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Az Egyesült Államok ideiglenes kereskedelmi megállapodásokat kötött Vietnámmal és Indiával",
+        "url": "https://444.hu/2026/12/15/az-egyesult-allamok-ideiglenes-kereskedelmi-megallapodasokat-kotott-vietnammal-es-indiaval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Tue, 15 Dec 2026 06:39:30 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "a685287397f3b835aa041daee9d3c91256f03a9d0d1346ecb186e43d0f2766d5",
+        "variants": {
+          "original": {
+            "body": "Donald Trump bejelentése szerint az Egyesült Államok ideiglenes kereskedelmi megállapodásokat kötött Indiával és Vietnámmal a miamiban zajló G20-csúcstalálkozó margóján, külföldi gazdasági kapcsolatokat érintve. Az Indiával kötött, legalább 500 milliárd dollár értékűnek nevezett megállapodás indiai Boeing-vásárlásokat tartalmaz, miközben India megőrzi a hazai gazdákat védő korlátozásokat egyes termékekre, de szélesebb piacot nyit az amerikai tengeri élelmiszereknek, basmati rizsnek, teának, kávénak és olajos magvaknak. A Vietnámmal kötött egyezség megszünteti a vietnámi vámokat az amerikai exporttermékek többségére, előírja amerikai mezőgazdasági termékek és 20 Boeing repülőgép vásárlását, valamint együttműködést hoz az amerikai atomreaktor-technológia alkalmazásában, miközben a hanoi Trump Tower-projektet is vállalták a felek. A gyakorlati következmény az, hogy az új egyezmények átalakítják a két ázsiai ország és az Egyesült Államok kereskedelmi forgalmét, új piacokat nyitva és vámokat eltörölve."
+          },
+          "tolkien": {
+            "title": "A csendes óceánon túli alkuk krónikája",
+            "body": "Íme, a miamis G20 gyűlésének napján az Egyesült Államok uralkodója, Donald Trump ideiglenes kereskedelmi egyeztségeket kötött távoli birodalmakkal, Indiával és Vietnámmal, határokon átívelő szövetségeket kovácsolva. Az indiai szövetség értéke legalább ötszázmilliárd aranytallérnak, azaz dollárnak felel meg, magában foglalva hatalmas Boeing léghajók vásárlását, miközben a helyi gazdák védőbástyái fennmaradnak a hús és tejtermékek kapuinál, ám tárva-nyitva áll az amerikai piac a teák és fűszerek előtt. Ugyanígy a vietnámi tartományokban is megköttetett az alku, mely elsöpri a vámok nehéz igáját az amerikai portékák elől, és húsz újabb Boeing szárnyast, valamint atomreaktorok titkos tudását hozza el, nem feledve a hanoi Trump torony felépítésének szent esküjét sem. E paktumok nyomán új hajók indulnak útnak, és a távoli kereskedelmi utak hálózata örökre megváltozik a királyságok határán."
+          },
+          "reito": {
+            "title": "A miamis G20-csúcs meglepetései: Boeingek, rizsek és tornyok",
+            "body": "Donald Trump a miamis G20-csúcson két ideiglenes kereskedelmi megállapodást is kipréselt a nemzetközi porondon, Indiát és Vietnámmal érintve a globális sakktáblán. Az indiai csomag legalább 500 milliárd dolláros cédulát kapott, amelyből India Boeing-repülőket pakol a kosarába, óvja a tejet és a húst, de basmati rizst és kávét szabadít rá az amerikai piacra. Vietnám sem tétlenkedett, hiszen a vámok eltörléséért cserébe amerikai mezőgazdasági árukat, 20 Boeing gépet és atomreaktor-technológiát kap, sőt bónuszként egy 916 millió dolláros hanoi Trump Towert is bevállaltak a siker érdekében. Ennek kézzelfogható eredményeként a két ázsiai állam és az USA közötti kereskedelmi útvonalakon azonnal megindul a gigantikus áru- és gépmozgás."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
