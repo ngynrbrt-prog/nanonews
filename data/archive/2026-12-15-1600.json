@@ -446,8 +446,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2204596345-amerikai-arfolyam-befektetes-gazdasag-penz-penzugy-tozsde-valuta-772285.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "33be356794c1d0ec0bce98e6ac5c9d1ab8980154c85240ac9608d303861dab5b",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -615,7 +615,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Novemberben az amerikai termelői infláció havi alapon 0,1%-kal csökkent az energiaárak esésének köszönhetően, ami közvetlenül az Egyesült Államok gazdaságát érinti. Emiatt az éves növekedés 6,3%-ról 5,7%-ra mérséklődött, míg a várt 0,2% helyett a havi termelői maginfláció 0,4%-kal emelkedett. Az éves maginflációs ütem 5%-ról 4,9%-ra csökkent, az energiaárak esésének hatása pedig feltehetően a következő hónapban érezteti majd a hatását. A külföldi gazdasági hírek közé tartozó adatok összegzése szerint ezek nem a legjobb inflációs adatok, mivel a maginfláció egyelőre nem biztató."
+        },
+        "tolkien": {
+          "title": "A nyers árak apadó árja az Óceánon túl",
+          "body": "Novemberben az amerikai termelői infláció havi alapon 0,1%-kal csökkent az energiaárak esésének köszönhetően, s e változás az Egyesült Államok birodalmát érintette. Emiatt az éves növekedés súlyos mértéke 6,3%-ról 5,7%-ra mérséklődött, miközben a maginfláció havi alapon 0,4%-kal emelkedett a várt 0,2% helyett. Az éves maginfláció üteme 5%-ról 4,9%-ra apadt az amerikai gazdaság külső határain túl, ám az energiaárak hullámai csak a következő hónapban éreztetik majd igazán erejüket. Ez a külföldi földeken zajló vihar nem hozott teljes megnyugvást, mert a maginfláció mélyebb árnyai még nem mutatnak biztató jeleket a jövőre nézve."
+        },
+        "reito": {
+          "title": "Energiaárak a ringben: amikor a maginfláció üt vissza",
+          "body": "Novemberben az amerikai termelői infláció havi alapon 0,1%-kal csökkent az energiaárak zuhanásának köszönhetően, ami elég komolyan érintette az Egyesült Államok gazdaságát. Ennek jóvoltából az éves növekedés 6,3%-ról 5,7%-ra esett vissza, de a maginfláció havi alapon rögtön 0,4%-kal megugrott a várt 0,2% helyett. Az éves maginflációs ütem végül 5%-ról 4,9%-ra kúszott lefelé, az energiaárak áldásos hatása pedig a külföldi hírek szerint majd csak a következő hónapban hajlandó megérkezni. Az összkép alapján persze ezek nem a világ legjobb adatai, mert a maginfláció egyelőre köszöni szépen, de nem akar biztató lenni."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -670,8 +683,21 @@
           ],
           "image": "https://cdn.nemzetisport.hu/2026/12/bKzPUYUAZXkxNjdLRJ2B1qbDLyrcALBp7Q9rHhi4bmQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTUvMzNkNmQ5ODg3N2E0NzdlZWY2MGZkOTM3MTZhZjI0OGZjMzc5YzRhNGI2MGRmNTg1NmQ4M2NiOWFkNWM4ODY2MA.webp",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "8cb782903a45bfe5dbf707895426d5a4dad00ed4fe4e98cca06f8aed8978530f",
+          "variants": {
+            "original": {
+              "body": "A Belügyminisztérium keddi közleménye szerint a Nemzeti Sportügynökség Nonprofit Zrt. elnök-vezérigazgatói pályázatát Szabó József Bence nyerte el, aki a tisztséget 2027. január 1-jétől látja el. Az eljárás eredményeként a közgazdász végzettségű, korábbi nemzetközi vállalatvezető és a Magyar Jégkorong Szövetség eddigi főtitkára irányítja a jövőben a belföldi állami vállalatot."
+            },
+            "tolkien": {
+              "title": "Az Új Kormányzó Érkezése a Sportok Csarnokába",
+              "body": "A Belügyminisztérium kinyilatkoztatása szerint a Nemzeti Sportügynökség Nonprofit Zrt. élére Szabó József Bence lépett, kinek elnök-vezérigazgatói megbízatása 2027. első napján éri el beteljesülését. E nemes tisztségért negyvennél is több vándor indult harcba, de a rostán átjutva a kor közgazdásza és a Magyar Jégkorong Szövetség korábbi főtitkára vette át a belföldi állami vállalat gyeplőjét."
+            },
+            "reito": {
+              "title": "Hogyan lett a jégkorongból és a multik világából minisztériumi főnyeremény?",
+              "body": "A Belügyminisztérium keddi hírlevele kíméletlenül leleplezte, hogy a Nemzeti Sportügynökség Nonprofit Zrt. élére negyven jelentkező közül Szabó József Bence ugrik be elnök-vezérigazgatónak, méghozzá 2027. január 1-jétől. Az új főnök nem kezdő a pályán: a közgazdász a BP, a Morgan Stanley, a Grundfos, az AB InBev és a Kraft Foods világából hozza a tapasztalatot, hogy átvegye a belföldi állami vállalat irányítását."
+            }
+          }
         },
         {
           "source": "HVG",
@@ -684,8 +710,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/88e94722-4f42-4ec8-86a8-2921d7eef38c.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "d3fbc8dcdc8b327b274b32fd713d1b3d9491c75d6ccce6a793e7362cbcbded49",
+          "variants": {
+            "original": {
+              "body": "Január elsejétől Szabó József Bence lesz a hazai olimpiai központokat, stratégiai sportlétesítményeket, multifunkciós csarnokokat és az állami tanuszodákat fenntartó és működtető Nemzeti Sportügynökség (NSÜ) Nonprofit Zrt. vezérigazgatója, miután a Belügyminisztérium által szeptember végén kiírt, több mint negyven jelentkezőt számláló pályázat győzteseként átveszi a posztot. A gyakorlati következmény az, hogy az új vezető irányításával kell biztosítani a 15 ezer milliárd forintnyi állami sportinfrastruktúra magas színvonalú, gazdaságos és fenntartható üzemeltetését, miközben a téli sportok múltjával rendelkező sportvezető feladata a működési folyamatok korszerűsítése és a szélesebb tömegek számára történő megnyitás is. A Belügyminisztérium közleménye szerint az elvárások között szerepel a költségtudatosság érvényesítése, az objektív teljesítménymutatók szerinti értékelés, valamint az NSÜ korábbi tevékenységét érintő, öt feljelentést is maga után vonó átvilágítási folyamat utáni új szervezeti kultúra kialakítása."
+            },
+            "tolkien": {
+              "title": "A Nemzeti Sportügynökség Új Fejedelme és a Létesítmények Csarnoka",
+              "body": "Január elsejétől Szabó József Bence lép elő a hazai olimpiai központokat, stratégiai sportlétesítményeket, multifunkciós csarnokokat és az állami tanuszodákat fenntartó és működtető Nemzeti Sportügynökség (NSÜ) Nonprofit Zrt. vezérigazgatójává, miután a Belügyminisztérium szeptember végi hívására több mint negyven várományos közül választották ki. E változás nyomán a tizenötezer milliárd forintnyi állami sportinfrastruktúra birodalmában a gazdaságosság és a fenntarthatóság szigorú törvényei szerint kell megújulnia a működésnek, hogy a téli sportok harcedzett volt bajnoka új mederbe terelje a szervezetet. A korábbi viharok és öt súlyos feljelentés árnyékából lép elő az új vezér, akinek az átláthatóság és a mérhető teljesítmény pajzsával kell óvnia a környezetvédelem alapköveihez is illeszkedő, nagyszabású létesítményeket."
+            },
+            "reito": {
+              "title": "Negyven jelölt, egy szék és a tizenötezer milliárd forintos sportbirodalom",
+              "body": "Január elsejétől Szabó József Bence veszi át a hazai olimpiai központokat, stratégiai sportlétesítményeket, multifunkciós csarnokokat és az állami tanuszodákat fenntartó és működtető Nemzeti Sportügynökség (NSÜ) Nonprofit Zrt. vezérigazgatói székét, miután a Belügyminisztérium szeptemberi, negyven főt megmozgató válogatóján ő bírta legjobban a gyűrődést. Ennek kézzelfogható eredménye, hogy a volt jégkorongozó nyakába szakad a tizenötezer milliárd forintnyi állami sportinfrastruktúra gatyába rázása, a gazdaságosság és a fenntarthatóság szigorú betartásával. A minisztérium nem bíz semmit a véletlenre: az öt darab, korábbi ügyek miatt tett feljelentés után az új főnöknek kell átvilágítania és költségtudatosra faragnia a rendszert, miközben a környezetvédelmi szempontokat is figyelembe véve nyitja meg a terepet a tömegek előtt."
+            }
+          }
         }
       ],
       "variants": {
