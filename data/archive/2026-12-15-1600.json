@@ -5109,8 +5109,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/741c01da-49db-49c4-9782-1ad1fc8a5fbc.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "572c70409c704636eadc5273b7bf789adb0de64b89f3040cbf5b195326893697",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -5300,7 +5300,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Hivatali visszaélés gyanúja miatt indított nyomozást a Békés Megyei Rendőr-főkapitányság december 10-én a Gyopár-Projekt Kft. ügyében, miután Gurzó Mária tiszás országgyűlési képviselő hivatalos címéről egy levélben határozottan kérték a polgármestertől Lakatos László kinevezését az ügyvezetői posztra, valamint három további személy javaslatát a felügyelőbizottságba. A gyakorlati következmény az lett, hogy a képviselő-testület nem támogatta a képviselő ügyvezetőjelöltjét, hanem mást választottak a cég élére, a felügyelőbizottsági tagok pedig a botrány kirobbanása után lemondtak tisztségükről. Az ügy kapcsán az orosházi Fidesz-szervezet tett feljelentést a Központi Nyomozó Főügyészségnél, a parlamenti vitában pedig Magyar Péter miniszterelnök is felszólalt."
+        },
+        "tolkien": {
+          "title": "Az Orosházi Tekercsek és a Gyopári Árnyék Krónikája",
+          "body": "Íme, a Békés Megyei Rendőrség palotájában napvilágra jutott igazság, mikor is december tizedik napján hivatali visszaélés sötét gyanúja árnyékolta be a Gyopár-Projekt Kft. kapuit, mert Gurzó Mária országgyűlési követeinek udvarából egy levél tekercse szállt a polgármester elé, határozottan kérve Lakatos László urat a trónra és három társát a felügyelőkre. E fenséges sürgetés nyomán a vármegye tanácsa elvetette e jelöltet, és más lényt ültetett a cég élére, míg a felügyelőbajnokok önként lemondtak tisztségük pajzsáról a vihar kitörésekor. A belföldi parlament falai között maga Magyar Péter fejedelem is szót emelt az orosházi ügyben, miközben a helyi fideszes hadak az ügyészség kapujába vitték a panaszt, és a fellebbező Raffai János polgármester is hallatta hangját."
+        },
+        "reito": {
+          "title": "A gyopári cégvezető esete a nyomozókkal és a határozott levéllel",
+          "body": "A Békés Megyei Rendőr-főkapitányság december 10-én hivatalból rávetette magát a Gyopár-Projekt Kft. dolgaira, miután Gurzó Mária tiszás képviselő nevében egy roppant határozott levélben követelték Lakatos László ügyvezetővé avatását és három bizottsági tagnak a jelölését. A csetepaté vége az lett, hogy a képviselő-testület elegánsan kikerülte a képviselő jelöltjét, és másra bízta a cég vezetését, a felügyelőbizottsági arcok pedig az első bűzölgő botrányra azonnal leléptek a süllyedő hajóról. Az orosházi Fidesz-szervezet ehhez méltóan feljelentést tett a Központi Nyomozó Főügyészségnél, a belföldi parlament nagyérdemű porondján pedig Magyar Péter is megmondta a magáét a dologról, miközben Raffai János orosházi polgármester is tisztázta a saját szerepét."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -5404,9 +5417,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/k/e/s/keszte-robert-duihk-elnok-877070.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "ed09e0caa8ff564a213766ea7907aada759afd83bc080f9b300c021401086a27",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Német-Magyar Ipari és Kereskedelmi Kamara (DUIHK) elnöke, Keszte Róbert szerint a Tisza-kormány hat hónap alatt javított a gazdaságpolitikai kiszámíthatóságon, ám a részletszabályok és a konkrét ütemtervek hiánya továbbra is nehezíti a vállalati tervezést. A gazdaságpolitikai változások közül kiemelte az Európai Unióval való kapcsolatok normalizálását, valamint a Magyar Energetikai és Közmű-szabályozási Hivatal (MEKH) döntését a vállalati rendszerhasználati díjak 2027 januári csökkentéséről, miközben a vagyonadó bevezetése, a különadók fenntartása, a 2027-re megállapított 7,5 százalékos minimálbér-emelés és az erős forint komoly versenyképességi kihívások elé állítják az exportőr kkv-kat. Az üzleti tervezhetőség és a beruházások ösztönzése érdekében a Kamara a gazdasági szereplők terheinek csökkentését, a piacszerkezet torzításainak megszüntetését, valamint a harmadik országbeli munkavállalók alkalmazási eljárásának meggyorsítását várja."
+        },
+        "tolkien": {
+          "title": "A gazdaság mélyére ásó vaskor krónikája",
+          "body": "Íme a nap, mikor a Magyar Föld kereskedőinek serege, a Német-Magyar Ipari és Kereskedelmi Kamara népe számvetést készített az új vezetés fél évnyi uralkodásáról. Az Unióval kötött békekötés és a jövőre ébredő, 2027-es esztendőre hozott rendszerhasználati díj-csökkentés fényt hozott a bizonytalanság homályába, ám a vagyonadó és a bérterhek súlyos páncélként nehezednek a kis Céhek vállára. Az ezüstforint túlságosan erős sodrása és a bérharcok vihara felemészti a nyereséget, miközben a termelékenység rögös hegyeit nem lehet puszta akarattal áthágni. A kereskedők tanácsa tiszta ösvényeket, kiszámítható menetrendeket és a piac torz bálványainak ledöntését követeli, hogy a gazdaság bástyái megállják helyüket az idők próbáján."
+        },
+        "reito": {
+          "title": "Rendszerhiba a Paradicsomban: Amikor a cégek a jövőjüket keresik a navos ködben",
+          "body": "A Német-Magyar Ipari és Kereskedelmi Kamara kapitánya, Keszte Róbert épp most osztotta ki az érdemjegyeket a Tisza-kormány első fél évére, és mint kiderült, a gazdaság hajója ugyan halad valahová, de a kapitányi hídon még mindig térkép nélkül keresgélik a részletszabályokat. Az EU-s békekötés és a MEKH által 2027 januárjára beígért rendszerhasználati díj-csökkentés ugyan üdítően hatott, de a frissen beszedett vagyonadó, a ragaszkodó különadók és a forint tízszázalékos izomzata alaposan megizzasztja az exportáló kisvállalkozásokat. Ráadásul a kötelezően megemelt, 7,5 százalékos minimálbért is ki kell valakinek gazdálkodnia, hacsak a cégek nem kezdenek el kollektívan varázsolni a termelékenységgel. A gyári csarnokokban hiába várják a piacképes munkaerőt, ha a harmadik országbeli vendégmunkások papírjai kilenc hónap alatt vánszorognak át a bürokrácia malomkövén."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5418,9 +5444,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/t/o/l/toldi-balazs-876850.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "6c8cb02b43a3c52f076e79d3fa270edfa3d000cc5f05ee26b933c695c40f30fb",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Belföld rovatba tartozó Portfolio-interjúban az UniCredit Bank vezetője elmondta, hogy a GKI felmérése szerint a vállalkozói hangulat enyhén romlott, míg a gazdálkodási környezet kiszámíthatóságának megítélése valamelyest javult a magyar vállalatok körében. A nagyobb beruházási döntések lassabban születnek meg a korlátozott gazdasági kiszámíthatóság miatt, de az exportorientált cégeknél, a technológiai fejlesztéseknél és az energiahatékonysági beruházásoknál már mutatkoznak az élénkülés jelei. A bank 904 hazai mikro-, kis- és középvállalkozás bevonásával készült kutatása szerint a megkérdezett kkv-k 67 százaléka támogatja az euró bevezetését, és 36 százalékuk számít pozitív hatásokra az átállást követő első egy-két évben. A gyakorlati következmény az, hogy a cégek jelentős része már a következő fejlesztési ciklusát tervezi, miközben a banki oldalon a beruházási hitelek kereslete még visszafogott, és a vállalatvezetők elsősorban a versenyképesség megőrzésére fókuszálnak az új piaci környezetben."
+        },
+        "tolkien": {
+          "title": "A Holtak Aranya és a Várva Várt Új Évszak Céhe",
+          "body": "A Belföld rovat krónikája szerint a magyar vállalkozások palotájában a hangulat fellegei enyhén elnehezedtek, míg a gazdálkodás ösvényeinek járhatósága némi fényt kapott a GKI tükrében. A nagy uraságok a megfontoltság páncélját öltve magukra a jövő csarnokait tervezik, miközben az UniCredit Bank kútjából nyert adatok kútvize azt mutatja, hogy a kis céhek és mesterek hadának 67 százaléka az euró hajnalát áhítja. A gyakorlati következményként e lánglelkű kereskedők serege már a következő fejlesztések bástyáit rója, jóllehet a kincstári hitelek kapui még zárva maradtak, és a vezető harcosok a változó idők viharaiban a túlélés pajzsait kovácsolják."
+        },
+        "reito": {
+          "title": "Hitelek, eurók és a lassan őrlő magyar malmok",
+          "body": "A Belföld rovat adatai szerint az UniCredit Bank és a GKI jelentéséből kiderül, hogy a magyar vállalkozási kedv enyhén visszaesett, miközben a kiszámíthatóság valamelyest stabilabbá vált. A cégek vezetői milliárdos téteken merengenek egy csésze kávé mellett, az UniCredit friss, 904 kkv-t vizsgáló kutatása pedig alátámasztja, hogy a válaszadók 67 százaléka már simán bevezetné az eurót. A gyakorlati következmény az, hogy a beruházási hitelek iránti kereslet még a béka feneke alatt sínylődik, de a vállalkozók máris a következő fejlesztési körre gyúrnak, mintha a pénz nem számítana."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -5432,9 +5471,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/934geCuUoFAZNzjxgRHN3HSpHCl7NICnneuW9zjPRPA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTUvZTYzOWQ0YmRlODY5NzI2MzZjOTFkMmE2YTY4NTc1ZDAxODc2MDg3ZmI3ODQzOWY1NjBiZTQwMzQ2OGEwNDBjNA.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "553900b67e35018bf069ebd889c2c242c16f9d55790e611ce70bd804f7e88f76",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Wayne Rooney, a Manchester United történetének legeredményesebb futballistája a The United Stand szurkolói podcastban kijelentette, hogy Harry Maguire-nek, Luke Shaw-nak, Marcus Rashfordnak és Bruno Fernandesnek sincs keresnivalója a keretben. A klub legendája szerint a játékosok nem ütköznek, nem futnak, és a válságban lévő, az utolsó előtti helyen álló csapatnak Mbeumóval, Cunhával és Seskóval sincs esélye elérni a céljait. Az évek óta súlyos válságban lévő, a novemberben kinevezett Mauricio Pochettino által irányított Manchester United hét mérkőzéséből csupán egyet nyert meg, 32 kapott góllal áll, és csak jobb gólkülönbségével előzi meg a sereghajtó Crystal Palace-t. A totális szégyennek tartott manchesteri együttes vasárnap a címvédő és listavezető Arsenallal találkozik Londonban."
+        },
+        "tolkien": {
+          "title": "A vörös ördögök erődje és a múlt árnyai",
+          "body": "A sötét idők mélyén a Manchester United népe az utolsó előtti helyen sínylődik, s a novemberben trónra lépett Mauricio Pochettino vezetésével hét csatából csupán egyet nyertek, míg kapujukat harminckét alkalommal törték át az ellenséges erők. Wayne Rooney, a klub történetének leghatalmasabb gólszerzője a The United Stand nevű tanácskozáson úgy határozott, hogy Harry Maguire, Luke Shaw, Marcus Rashford és Bruno Fernandes immár méltatlanok a csapathoz, és sorsuk pecsétje beteljesedett. A harcos korábbi bajnok a totális szégyen birodalmának nevezte a sereghajtó Crystal Palace-t alig megelőző sereget, amelynek Mbeumo, Cunha és Sesko sem hozhatja meg a megváltást. E romló falak között a csapat tagjai tétlenül, gyermeki daccal tűrik, hogy szétfussák őket a csatatéren, miközben a dicső múlt utolsó szikrái is kihunynak."
+        },
+        "reito": {
+          "title": "A manchesteri potyautasok és a londoni pofon gyűjteménye",
+          "body": "Wayne Rooney, a Manchester United örökös gólkirálya a The United Stand mikrofonjai előtt lapátra tenné Harry Maguire-t, Luke Shaw-t, Marcus Rashfordot és Bruno Fernandest is a válságban tengődő csapatból. A novemberben kinevezett Mauricio Pochettino mindössze egyetlen győzelmet tudott kipréselni hét meccsből az utolsó előtti helyen tanyázó manchesteri gárdával, amely 32 kapott góllal csak a Crystal Palace-t előzi meg gólkülönbséggel. Rooney szerint a keret tagjai nagy gyerekként másra mutogatnak ahelyett, hogy futnának vagy ütköznének a pályán, ráadásul Mbeumótól, Cunhától és Seskótól sem várja a megváltást. A totális szégyennek minősített klub vasárnap éppen a listavezető Arsenal otthonába látogat Londonba, hogy tovább szaporítsa a gondjait."
+        }
+      }
     },
     {
       "source": "BringaSport",
