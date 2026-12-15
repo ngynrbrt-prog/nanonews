@@ -165,8 +165,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/d/s/z/dszzs20261214046-877772.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "609890c99ac6f58f7e6c0918853f41fa3a1d33058e0a3c3dba8fa244b654af04",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -335,7 +335,20 @@
           },
           "archiveDate": "2026. 11. 28."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Lezárult az MNB-törvény módosításának parlamenti vitája, amely az Országgyűlésben a jegybank tulajdonosi ellenőrzésének megerősítését és a felügyelőbizottság jogköreinek bővítését érinti. A javaslat elfogadásával a testület tagjainak tiszteletdíját megfelezik, miközben bővülnek a felügyeleti hatáskörök. A döntés a Magyar Nemzeti Bank működését és irányítási kereteit alakítja át."
+        },
+        "tolkien": {
+          "title": "A Jegybank Aranyláncai és a Tanács ítélete",
+          "body": "Ime, a nap, mikor az Országgyűlés csarnokában lezárult az MNB törvénykönyvének szigorú vitája, és a Magyar Nemzeti Bank tulajdonosi ellenőrzésének vasmarka még szorosabbra zárult. A hatalmasok határozata nyomán a felügyelőbizottság jogkörei hatalmasra duzzadnak, míg a testület őrzőinek tiszteletdíja a felére apad az éles tekintetű törvényhozás árnyékában. E szent határozat pecsétje örökre megváltoztatja a kincstár belső rendjét és a pénz őreinek hatalmát."
+        },
+        "reito": {
+          "title": "Központi banki fejtörő: olcsóbb őrzők, drágább ellenőrzés",
+          "body": "Az Országgyűlésben végre pont került az MNB-törvény vitájának végére, így a Magyar Nemzeti Bank tulajdonosi ellenőrzése is új gúnyát ölthet. A friss szigor nemcsak a felügyelőbizottság jogköreit pumpálja fel alaposan, de a tiszteletdíjukat is megfelezi, ami bizonyára mélyen érinti a pénz őreinek pénztárcáját. Ettől a pillanattól kezdve a banki felügyelet annyira feszes lesz, hogy azon még egy lila akác sem tud átbújni."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -347,9 +360,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-md/t/u/d/tudomany-szolo-bor-boraszat-kihalas-regeszet-aszteroida-dinoszauruszok-688095.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "cd13862769f3f49271445e57a4870277c3274e2a10b201aade61e14cd50e6a03",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Nagy Dánielt, a Nébih Kiemelt Ügyek Igazgatóságának korábbi vezetőjét nevezte ki Gajdos László minisztériuma új államtitkárnak az erdővédelmi és faanyag-kereskedelmi feladatok ellátására. A Miniszterelnökség által már jóváhagyott személyi döntés nyomán a tárca azonnali hatállyal megkezdi az állami, ezen belül a nemzeti parkok védett erdeiben folyó gazdálkodás gyökeres átalakítását. A környezetvédelmi intézkedések részeként a védett erdőkből kitermelt fa mennyiségét idén 300 ezer, 2027-re pedig egymillió köbméterrel csökkentik, miközben az új vezetőnek a 2026-os aszály okozta erdőtűz-megelőzési és monitoringfeladatokkal is szembe kell néznie."
+        },
+        "tolkien": {
+          "title": "A zöldellő birodalom új őrzője lép a ligetek védelmébe",
+          "body": "A Miniszterelnökség pecsétjével hitelesítve Nagy Dániel, a Nébih egykori erdővédelmi bajnoka lépett Gajdos László minisztériumának szolgálatába, hogy pajzsot emeljen a vadon fái fölé. E döntés által a rengetegek sorsát megújító akció indul, melynek tüzes próbája a 2026-os aszály perzselte, lombjukat vesztett, tűzveszélyes ligetek megmentése. A természet ősi törvényeit követve a tárca szigorú korlátot szab: a védett bércek erdeiből kitermelt fa súlyát még ezen a nyárutón 300 ezer, míg 2027-re egymillió köbméterrel apasztják el. Az új erdőgazdálkodási modell így a faanyag-kereskedelmi láncok ismerőjének kezében óvja meg a hazai erdőket a klímaváltozás veszedelmeitől."
+        },
+        "reito": {
+          "title": "Erdőkerülő osztag élére áll a Nébih egykori láncfűrész-csendőre",
+          "body": "A Miniszterelnökség áldásával Nagy Dániel, a Nébih korábbi erdővédelmi főnöke igazolt át Gajdos László minisztériumába, hogy rendet vágjon a zöldterületek körüli viták sűrűjében. Az új államtitkár rögtön a sűrűjébe csap, hiszen a nyári fakivágási moratórium utórezgései és a 2026-os aszály miatt idő előtt lekopaszodott, tűzveszélyes erdők tüsténtes beavatkozást követelnek. A környezetvédelmi harcban a tárca komoly számokkal licitál: a védett erdőkből kitermelt fa mennyiségét még idén 300 ezer, 2027-re pedig kerek egymillió köbméterrel fogják vissza. A faanyag-kereskedelmi láncokból érkező szakember így a fák és a bürokrácia erdejében is azonnal megkezdheti a gyökeres átalakítást."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -361,8 +387,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/e/u/r/eurusd-589162.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "b6ca68787509e6161c4e6c4e4db666b8e8454423bbf604fc7bd00b90ed5fbe43",
       "relatedStories": [
         {
           "source": "Telex",
@@ -395,7 +421,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Magyar Nemzeti Bank Monetáris Tanácsa keddi döntése értelmében az év végéig 5,5 százalékon marad az alapkamat, amivel a hazai fizetőeszköz árfolyama napközben ingadozott az euróval és a dollárral szemben. A jegybanki döntés és a nemzetközi piaci folyamatok nyomán a forint árfolyama a napi mozgások során több ponton is gyengülést mutatott a főbb devizákhoz képest. A gazdasági folyamatok alakulását jól mutatja, hogy a Magyar Nemzeti Bank decemberi inflációs jelentése szerint a fogyasztói árak átlagos növekedési üteme idén 1,7 százalék lehet, jövőre pedig 3,6 százalékra gyorsulhat. A hazai makrogazdasági adatok közül a GDP növekedési üteme idén 1,6, jövőre pedig 2,5 százalék lehet, mindkét érték elmarad a szeptemberi becslésektől."
+        },
+        "tolkien": {
+          "title": "Az Alapkamat Őrzői és a Forint Változékony Hullámai",
+          "body": "A Magyar Nemzeti Bank Monetáris Tanácsa a keddi nap óráiban úgy határozott, hogy az év végéig sziklaszilárdan, 5,5 százalékon tartja az alapkamatot, miközben a hazai fizetőeszköz értéke a devizák viharos tengerén bukdácsolt. E méltóságteljes határozat nyomán a forint árfolyama az euróval és a dollárral szembeni küzdelemben újabb veszteségeket szenvedett el a napi kereskedés sodrásában. A jegybanki krónikák szerint a fogyasztói árak vészjósló növekedési üteme idén 1,7 százalékra rúghat, míg a következő esztendőben már 3,6 százalékra szökhet fel. A birodalom gazdaságának súlyát jelző GDP idén 1,6, jövőre pedig 2,5 százalékos növekedést mutathat, ám e számok elmaradnak a korábbi őszi jövendölésektől."
+        },
+        "reito": {
+          "title": "Ahol a Forint Megbotlik, de a Jegybank Nem Táncol",
+          "body": "A Magyar Nemzeti Bank Monetáris Tanácsa kedden olyannyira ragaszkodott a megszokotthoz, hogy az év végéig 5,5 százalékon betonozta be az alapkamatot, míg a forint örömében vagy bánatában szorgosan ugrált a főbb devizák árfolyamgörbéjén. A hivatalos pecsétes papírok szerint a hazai fizetőeszköz a nap folyamán hol gyengült, hol kapaszkodott az euróhoz és a dollárhoz kötődő ringlispílben. A jegybank decemberi jóslatai szerint a fogyasztói árak idén 1,7 százalékkal araszolnak felfelé, jövőre viszont már 3,6 százalékos tempóra kapcsolnak. A magyar gazdaság motorja idén 1,6, jövőre pedig 2,5 százalékos ütemben pöfög majd, miután mindkét szám csúnyán alulmúlta a szeptemberi optimista álmokat."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -588,9 +627,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261215/1797339759-temp-s91ecsv8qhqecopfacn_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "de17d61db41a65df448f53b48400dee86b531530e101b38cdee6b5a778868210",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Budapesti Közlekedési Központ (BKK) társadalmi egyeztetésre bocsátotta a fővárosi áruszállítás megújítását célzó, Budapesti citylogisztikai stratégia tervezetét, amelynek véleményezésére 2027. január 10-ig van lehetőség. A jelenleg kaotikus, szabálytalan megállásokkal és zöldfelületek terhelésével járó áruszállítás átalakítása a környezetszennyezés és a forgalmi torlódások csökkentését, valamint a főváros élhetőségének javítását szolgálja. A kétkötetes, több mint kétszáz oldalas dokumentum 21 konkrét intézkedési javaslatot tesz, többek között foglalható rakodóhelyekkel, belvárosi csomagelosztó pontokkal és mikroHUB-ok kialakításával."
+        },
+        "tolkien": {
+          "title": "A kőfalak árnyékából a zöldellő ligetek felé: a szekerek rendjének nagy krónikája",
+          "body": "A Budapesti Közlekedési Központ (BKK) örökérvényű törvényként tárta a nép elé a Budapesti citylogisztikai stratégia tervezetét, amely a főváros áruszállításának megújítását célozza, és amelyhez 2027. január 10-ig várják a véleményeket. E változás gyógyírként szolgál a zöldfelületeket és kerékpársávokat sebző, torlódásokat szülő kaotikus terhekre, hogy a város levegője megtisztuljon és könnyebben lélegezzen. A vaskos, kétszáz oldalas tekercs huszonegy hatalmas intézkedést rejt, foglalható rakodóhelyeket, belvárosi csomagelosztókat és rejtett mikroHUB-okat emelve pajzsként a túlzott zaj és sár terhe ellen."
+        },
+        "reito": {
+          "title": "Ahol a teherautó nem akadály, avagy hogyan menekül meg a főváros a járdák ostromától",
+          "body": "A Budapesti Közlekedési Központ (BKK) benyújtotta a Budapesti citylogisztikai stratégia tervezetét a fővárosi áruszállítás megújítására, amelyre 2027. január 10-ig lehet leadni a megjegyzéseket. Ez a huszonegy pontos mentőöv azért érkezik, hogy a zöldfelületeken és kerékpársávokon vadászatot rendező, torlódásokat és füstöt szító áruszállítás végre ne a dzsungel törvényei szerint működjön. A kétszáz oldalas olvasmány foglalható rakodóhelyeket, belvárosi csomagelosztókat és olyan mikroHUB-okat ígér, ahol a portékák átszállnak elektromos teherkerékpárok nyergébe."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -604,8 +656,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261215/1797340911-temp-v8kjr03jmvf24ggmell_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "d5525747f5659565ee9fe9399d1c5cef4bea987689cc5d9ac50c9ea9a89dd0a9",
       "relatedStories": [
         {
           "source": "Nemzeti Sport",
@@ -635,7 +687,20 @@
           "contentBasis": "title",
           "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Belügyminisztérium szeptember végén kiírt pályázata nyomán Szabó József Bence lett a Nemzeti Sportügynökség Nonprofit Zrt. új elnök-vezérigazgatója, aki 2027. január elsejétől látja el feladatait. A több mint negyven jelentkező közül kiválasztott, egykori jégkorongozó, korábbi élsportoló és a Magyar Jégkorong Szövetség volt főtitkára a Belügyminisztérium által felügyelt állami sportlétesítmények üzemeltetéséért, a gazdaságosságért, a fenntarthatóságért, valamint a belső ellenőrzési és kontrollingrendszerek megerősítéséért felel."
+        },
+        "tolkien": {
+          "title": "A Nemzeti Sportügynökség új urának eljövertéért",
+          "body": "A Belügyminisztérium által hirdetett viadal és a rosta sok próbáját kiállva Szabó József Bence lépett a Nemzeti Sportügynökség Nonprofit Zrt. trónjára elnök-vezérigazgatóként, hogy 2027. január elsejétől vegye kézbe a birodalom irányítását. Az egykori jégkorongozó, aki korábban a Magyar Jégkorong Szövetség főtitkáraként és jégmezők harcosaként is szolgálta a hazai sport világát, most a Belügyminisztérium által felügyelt állami sportlétesítmények és a gazdaságosság hálójának őrzését veszi át."
+        },
+        "reito": {
+          "title": "Negyven jelentkezőből egy befutó: így dőlt el a Nemzeti Sportügynökség sorsa",
+          "body": "A Belügyminisztérium szeptemberi pályázati futamának végén Szabó József Bence nyerte el a főnyereményt, így ő lett a Nemzeti Sportügynökség Nonprofit Zrt. új elnök-vezérigazgatója, aki 2027. január elsejétől veszi át a stafétát. A több mint negyven jelentkezőt számláló mezőnyből kibányászott, korábbi élsportoló és Magyar Jégkorong Szövetség-főtitkár mostantól a Belügyminisztérium által felügyelt állami sportlétesítmények gazdaságos üzemeltetéséért és a büdzsé megregulázásáért felel."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
