@@ -253,8 +253,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261215/1797370661-temp-musphorkp15o2allegg_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "118ce0e27cfa215273e13b1cd793a0afdbebdb14e673233d886716b32a3966e6",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -488,7 +488,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Egy május 14-i keltezésű dokumentum szerint Magyar Márton, Magyar Péter miniszterelnök öccse két és fél millió forint kölcsönt adott Bangó Sándornak, a Szőlő utcai ügy egyik érintettjének, amit a források szerint azért kért, hogy Máltára utazhasson az adománygyűjtésből származó, addig el nem érhető pénze helyett. A Gábor László-féle Ellenpólus által hétfőn nyilvánosságra hozott és fideszes portálok által átvett nyilatkozatot Litresits András, Bangó akkori ügyvédje is tanúként aláírta, aki megerősítette a máltai út miatti pénzkérést. A dokumentum azért kapott jelentőséget, mert fideszes politikusok és Fidesz-közeli szereplők azzal összefüggésben hangoztatják a fizetség gyanúját, hogy a belföldi közéletben a Kontroll.hu április 24-i interjúja, valamint a választási eredmények és a gyermekvédelmi intézettel kapcsolatos vádak körül viták alakultak ki. A helyzet súlyát jelzi, hogy az ügyben a parlamentben is felszólalt Apáti István és Rétvári Bence, míg Orbán Viktor a közösségi oldalán reagált a fejleményekre."
+        },
+        "tolkien": {
+          "title": "Az Ezüstpénz Árnyéka és a Máltai Út Krónikája",
+          "body": "Egy idők homályából előkerült, május tizennegyedikén pecsételt írás ad hírt arról, hogy Magyar Márton, a hatalom birtokosának testvére két és fél millió ezüsttel egyenértékű forintot nyújtott kölcsön Bangónak, ki a Szőlő utcai sötét csarnokokból vált ismertté. E papír tanúsága szerint a vándor azért koldult segélyt e rövid útra, mert az adományok ládái még zárva maradtak elõtte, s így indult volna távoli, máltai földekre. E dokumentumot – melyet hét napján a Gábor László által vezérelt Ellenpólus rántott a napvilágra, s tanúként Litresits András is kézjegyével hitelesített – most a fideszes rúnák olvasói lobogtatják a belföldi csarnokokban, hirdetve, hogy a választások viharos napjai óta e tettek árnyékolják be a fejedelemség tájait. Miközben a parlament magas tanácskozásain Apáti István és Rétvári Bence emelik szavukat e titkok ellen, s Orbán Viktor is a hazugság álarcáról értekezik, a múlt sebei és a vádak súlya rázza meg a hazai tartományokat."
+        },
+        "reito": {
+          "title": "A Máltai Kölcsön és a Hűtlen Kezek Balladája",
+          "body": "Bangó Sándor május tizennegyedikén aláírt egy papírt arról, hogy két és fél millió forintot kapott kölcsön Magyar Mártontól, mert a máltai útja előtt hirtelen kifogyott a zsebéből a költőpénz, a rajta lévő adományt, a több tízezer eurót meg még nem érte el. A dokumentumot hétfőn az Ellenpólus mutatta be a nagyközönségnek, és Litresits András ügyvéd is megerősítette, hogy a fiú tényleg kért pénzt az utazáshoz. A dologból odahaza olyan országos adok-kapok lett, hogy a fideszes portálok és politikusok azonnal rákontráztak a történetre, Orbán Viktor szerint pedig már mindenki tudhatja, mi is történt a választási kampányban. A belföldi belpolitikában eközben a parlamentben is előkerült a téma Apáti István és Rétvári Bence tolmácsolásában, miközben a felek továbbra is a Kontroll-interjú körülményeit és a milliókat rágják."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -2847,9 +2860,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261215/1797347445-temp-7rc6vs0pege4fggnbkd_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "c7c7d3bb1aaa7540f6c7bbcab85d409a5c41b5c787ef86794e8cd8b673c4e982",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Miamiban tartott G20-csúcstalálkozón a Donald Trump által vendégül látott Vlagyimir Putyin orosz elnök videókapcsolaton keresztül bejelentkezve tagadta az ukrajnai inváziót, majd azonnal ki is kapcsolt, így az európai vezetők nem hallgathatták meg. Ez a lépés megakadályozta, hogy a megtámadott országot támogató államok vezetői szembesítsék Putyint a kijelentéseivel, ami éles bírálatokat váltott ki a nyugati részvevőkből. A fórumon a globális gazdaság és a vámok mellett kiemelt témaként szerepelt a mesterséges intelligencia szabályozása is, miközben a résztvevő vezetőket az OpenAI, a Palantir, az Anthropic, az Apple és a Tesla vezetői, valamint Elon Musk is kísérték a záróvacsorán."
+        },
+        "tolkien": {
+          "title": "A dicső csarnokok árnyéka és a távolból szóló uralkodó",
+          "body": "A napfényes miami dűnék között emelkedő hatalmas tanácsteremben, a világ húsz legnagyobb birodalmának gyűlésén Vlagyimir Putyin egy láthatatlan éteren át hallatta hangját, tagadva a fegyveres dühét és a hódító hadjáratokat, majd nyomban el is sötétítette a képet, megfosztva a királyokat a felelet jogától. E sötét és magányos távolmaradás arra ítélte az európai fejedelmeket, hogy üres falakhoz beszéljenek, miközben a vasból és szilíciumból formált gépek árnyéka vetült a birodalmak jövőjére. A trónok termében a kereskedelem viharai és a mesterséges elméket igázó varázslatok terhe nehezedett a vezérekre, kiknek hatalma az idők sodrában immár törékenynek bizonyult."
+        },
+        "reito": {
+          "title": "Aki kapta, bekapcsolta, aztán le is lépett: a miami G20 cirkusza",
+          "body": "A miami golfklub napfényes gyepén feje tetejére állt a világ, amikor a távolból betelefonáló Vlagyimir Putyin letagadta az ukrajnai inváziót, majd egy elegántos kattintással sötétbe borította a Zoom-vonalat, fütyülve az európai hatalmasságok dühös kiabálására. Ez a gáláns távozás nemcsak a megdöbbent külügyminisztereket hagyta ott a gőzölgő kávéjukkal, hanem azt is bebizonyította, hogy a geopolitikai pókerben néha az a legbátrabb, aki egyszerűen leteszi a telefont. A homokos tengerparti csúcson aztán a vámháborúk és a mesterséges intelligencia titkos kódjai között tébláboló vezéreknek olyan díszvendégek jutottak, mint Elon Musk és Tim Cook, miközben a házigazda Trump a saját birodalmában próbált rendet vágni."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
