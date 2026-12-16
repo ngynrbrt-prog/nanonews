@@ -1669,8 +1669,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7003a007-8ec9-4b46-a671-22f867510ffd.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "c6fe40e919ae08d04c89523e8314cb59c7dac4eb9c3f8954d4605229bdaf202d",
+          "variants": {
+            "original": {
+              "body": "Az Európai Bizottság kötelezettségszegési eljárásokat, felszólító leveleket és indoklással ellátott véleményeket adott ki Magyarországgal szemben többek között a devizahitelesek szerződési feltételei, a nemzetközi védelmet kérők befogadási feltételeiről szóló EU 2024/1346 irányelv, a 2014/36/EU idénymunkás-irányelv, valamint a bérek átláthatóságáról szóló irányelv átültetésének elmaradása miatt. Az érintett ügyekben Magyarországnak, illetve a többi érintett tagállamnak két hónap áll a rendelkezésére a válaszadásra és a hiányosságok orvoslására. Ennek elmaradása esetén a Bizottság indokolással ellátott véleményt bocsáthat ki, vagy az Európai Unió Bírósága elé viheti az ügyeket. A belföldi vonatkozású intézkedések a magyar bíróságok devizahiteles szerződésekkel kapcsolatos eljárásait, a nemzetközi védelmet kérők befogadását, a harmadik országbeli idénymunkások foglalkoztatását, a bérek átláthatósági szabályait, valamint a megújuló energiaforrások telepítéséhez kapcsolódó határokon átnyúló szolgáltatásokat és az IMERA válságkezelési eszközt érintik."
+            },
+            "tolkien": {
+              "title": "A birodalmi törvények mérlegén: Brüsszel küldöttei Magyarország kapujához érkeztek",
+              "body": "Az Európai Bizottság szigorú tekintettel vizsgálja Magyarország jogait és bíróságait, megkérdőjelezve a devizahitelesek szerződéseit és a belföldi igazságszolgáltatás ösvényeit. A szigorú parancsok nyomán a hazai terekre is elértek a migrációt, az idénymunkások sorsát és a bérek rejtett titkait kutató végzések, amelyek nyomán az országnak szigorú határidők szabattak meg. Két holdtölte, azaz pontosan két hónap méretű idő is elegendő lehet arra, hogy a királyság felelősei válaszoljanak a brüsszeli felkiáltásokra. Ha ezen idő alatt nem születik kiengesztelés, a Sors könyve szerint az Európai Unió Bíróságának legmagasabb csarnokába sodródhatnak az ügyek hullámai."
+            },
+            "reito": {
+              "title": "Brüsszel szigorú üzenetei: két hónap mérlegelni, mielőtt az EU bírósága csattan az ajtón",
+              "body": "Az Európai Bizottság vörös tollal esett neki Magyarországnak, miután a devizahiteles perek, a migrációs irányelvek és a bérek átláthatóságának ügyei nem úgy haladnak Brüsszel szerint, ahogy kellene. A hivatalos papírok szerint Magyarországnak kereken két hónapja van arra, hogy észbe kapjon, rendezze a hiányosságokat, és válaszoljon a felszólító levelekre meg az indokolt véleményekre. Ha ez a szűk határidő lejár eredmény nélkül, a brüsszeli bürokrácia kedvenc fegyvere, az Európai Unió Bírósága lép színre az ügyek érdemi tisztázására. Mindez nemcsak a devizahiteleseket és az idénymunkásokat érinti húsbavágóan, hanem a zöldenergia-szolgáltatásokat és az IMERA nevű válságkezelési eszköz hazai sorsát is."
+            }
+          }
         },
         {
           "source": "Telex",
@@ -2666,8 +2679,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2197411674-878186.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "32186a6253332e28a860124501d2f6c827cc26f1a6bc597538991b4089500e1a",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -2854,7 +2867,20 @@
           },
           "archiveDate": "2026. 12. 14."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Külföld rovat hírei szerint Volodimir Zelenszkij ukrán elnök és Vlagyimir Putyin orosz elnök nyilatkozott a háború lezárásáról, miközben a Bundeswehr Litvániába telepített 45. páncélosdandárjának fegyverzetét több ezer HX-2 típusú kamikaze drónnal erősítik meg. Ez a fejlesztés közvetlenül növeli a balti térségben állomásozó katonai egység harctéri készletét, miközben a nemzetközi diplomáciai és katonai események folyamatosan formálják a konfliktus menetét. A közvetlen következmény az, hogy a katonai és védelmi intézkedések tovább élesednek, míg a felek közötti helyzet a bejelentések mentén alakul."
+        },
+        "tolkien": {
+          "title": "A Vasas Vár kapui és a Végtelen Háború Krónikája",
+          "body": "A Külföld rovat krónikája szerint a messze északon, Litvánia bércein a Bundeswehr 45. hadosztálya ezer meg ezer HX-2 nevezetű, tűzfúvó égi madárral acélozza meg bástzáit, miközben a keleti birodalom ura és az ostromlott föld vezére a béke és a fegyverek sorsáról szól. E fegyverek érkezése áthatolhatatlan pikkelypáncéllal vonja be a távoli őrhelyeket, hogy dacoljanak a sötétségből előtörő veszedelemmel. Az ércből és füstből szőtt összecsapások árnyéka mélyen borul a földre, míg a harc küszöbén újabb seregek gyülekeznek."
+        },
+        "reito": {
+          "title": "Drónok a pácban, avagy hogyan rendezzük be a litván raktárat harcra kész acéllal",
+          "body": "A Külföld rovat kedvenc logisztikai rémálma, hogy a Bundeswehr Litvániába telepített 45. páncélosdandárja hirtelen több ezer HX-2 típusú kamikaze drón gazdája lett, mintha csak valami nagybani vásárból pakolnának. Ez a kis csomagocska pont arra jó, hogy a helyi laktanyában hirtelen nagyon zsúfolttá váljon a raktár, miközben a vezetők a békéről vagy épp a következő menetről csevegnek. A gyakorlati haszon annyi, hogy a katonáknak mostantól nem kell hiányolniuk a tűzijátékot, ha esetleg meglátogatják őket."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2866,8 +2892,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1309761593-autrtkests-autgyrt-autipar-autkereskeds-autopiac-gpj-730965.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "417968c82fd00e1a3ca57f9f8670b925097fe2420629965f4f0abff6d1f081ab",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -3152,7 +3178,20 @@
           "sourceHash": "bad63bf5cca5ad86570180aa3d461f7116858de79c227845d7db4ec01d324f78",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Volkswagen felügyelőbizottsága jóváhagyta az Audi 4 milliárd dolláros amerikai beruházását, amely során felépítik az első amerikai üzemet a Georgia állambeli Maconban. A helyi termelés révén a vállalat csökkentheti az amerikai importvámokból eredő terheit, emellett évi 200 ezer SUV gyártását tervezik, ami 4500 új munkahelyet teremt. A külföldi terjeszkedés keretében megállapodás született arról is, hogy a neckarsulmi üzemben egy nagy sorozatban gyártható elektromos modell termelése indulhat el a gyártási és munkaerőköltségek csökkentésének feltételével. Magyar szempontból a Volkswagen szeptemberi megerősítése jelenti a külföldi vonatkozású fejleményt, amely szerint az átszervezések nem érintik az Audi Hungariát, így a győri üzem működésében és kapacitáskihasználásában sem várható változás."
+        },
+        "tolkien": {
+          "title": "Az Audi új birodalma és a győri bástya békéje",
+          "body": "A Volkswagen tanácsa egyhangú akaratával jóváhagyta az Audi 4 milliárd dolláros amerikai beruházását, amelynek tüzében felépül az első tengerentúli várkastély a Georgia állambeli Maconban. E hatalmas műhelyben évente 200 ezer vasparipát, azaz SUV-t fognak kovácsolni, és 4500 új otthonra lelő munkás léphet be a kapukon, míg a vállalat a helyi termeléssel elkerüli az óceánon túli vámok súlyos terheit. A birodalom átszervezéseinek viharában a neckarsulmi csarnokok sorsa is megpecsételődött egy új, nagy sorozatú villamos modell ígéretével, feltéve, hogy a költségek terhe apadni fog. Külső tájak hírhedt változásai közepette a magyar határok Mestereinek, a győri üzemnek a kapui zárva maradtak a vész előtt, mert a Volkswagen szeptemberi szava szerint a győri bástya működésében és kapacitásában semmiféle változás nem esik."
+        },
+        "reito": {
+          "title": "Négydolláros gyárrombolás helyett: Amerika kap egy SUV-gyárat, Győr meg a békét",
+          "body": "A Volkswagen felügyelőbizottsága szerdán egyhangúlag rábólintott az Audi 4 milliárd dolláros amerikai kalandjára, így a Georgia állambeli Maconban épül fel az autógyártó első tengerentúli üzeme. Az új bázison évente 200 ezer SUV készül majd 4500 új munkás keze alatt, amivel a vállalat elegánsan kibújik az amerikai importvámok szorításából. Cserébe a korábban bezárással fenyegetett neckarsulmi üzem is kap egy utolsó esélyt egy elektromos modell formájában, ha a munkások gyorsan lefaragják a költségeket. A nemzetközi sakktáblán a Volkswagen 100 ezres leépítési hulláma sem feledteti a magyarokat: szeptember óta hivatalos, hogy a győri Audi Hungaria békésen átvészeli a vihart, így ott sem a működés, sem a kapacitás nem mozdul el a helyéről."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -3179,8 +3218,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/62b30763-e3f7-47fa-844c-25dc57306c6f.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "9b5e0acba1b8cdf89edb05af76f23350bb7bfc53916a74d536259314b3c067a7",
+          "variants": {
+            "original": {
+              "body": "A Magyar Bírósági Végrehajtói Kar korrupcióval vádolt volt elnöke, Schadl György és a vele kollaboráló Völner Pál egykori igazságügyi államtitkár szerdán meghallgatáson vett részt a parlament végrehajtási visszaéléseket vizsgáló bizottságában, amelynek ülésén Schadl György kijelentette, hogy politikai kérések jelentek meg a végrehajtók kinevezésénél. A Mi hazánkos Toroczkai László vezette testület korábban Fürcht Pál volt főügyészt, valamint Varga Judit, Navracsics Tibor, Trócsányi László és Tuzson Bence volt igazságügyi minisztereket is meghallgatta az elmúlt hetekben. A parlamenti vizsgálóbizottság munkája során így a bírósági végrehajtók kinevezési folyamatait érintő politikai kérések kerültek napirendre. A szövegben említést tesznek még fenyővásárlási tanácsokról és egy 82 éves Kossuth-díjas művész elhunytáról is."
+            },
+            "tolkien": {
+              "title": "Az Igazság Csarnokának Árnyai és a Végrehajtók Fejedelmének Szózata",
+              "body": "A parlament végrehajtási visszaéléseket vizsgáló bizottsága elé járult szerdán Schadl György, a Magyar Bírósági Végrehajtói Kar korrupcióval vádolt volt elnöke és a vele kollaboráló Völner Pál egykori igazságügyi államtitkár, ahol a kinevezések sötét ösvényeiről és politikai kérésekről hullott le a lepel. A Mi hazánkos Toroczkai László által vezetett testület előtt az elmúlt hetekben Fürcht Pál korábbi főügyész, valamint Varga Judit, Navracsics Tibor, Trócsányi László és Tuzson Bence volt igazságügyi miniszterek is megfordultak tanúként. E fekete krónika lapjain a hatalom csarnokaiban megfogalmazott kérések árnyai vetülnek a törvényhozás asztalára, miközben a téli fák titkai és egy 82 éves Kossuth-díjas művész távozása is felfejlődik a sorok között."
+            },
+            "reito": {
+              "title": "Politikai kérések a pecsétes papírok mögött – Élőben a bizottsági porondról",
+              "body": "A parlament végrehajtási visszaéléseket vizsgáló bizottsága szerdán Schadl György korrupcióval vádolt volt MBVK-elnök és a hű társ, Völner Pál volt igazságügyi államtitkár meghallgatásával folytatta munkáját, ahol Schadl bemondta, hogy a végrehajtók kinevezésénél bizony politikai kérések is felbukkantak. A Mi hazánkos Toroczkai László parancsnoklatával működő testület az elmúlt hetekben már letesztelte Fürcht Pál korábbi főügyészt, valamint Varga Juditot, Navracsics Tibort, Trócsányi Lászlót és Tuzson Bencét is. A kihallgatások füstös mezején így már nemcsak a hivatali pecsétek, hanem a karácsonyi fenyővásárlás rejtélyei és egy 82 éves Kossuth-díjas művész emléke is megfér egymás mellett ebben a sajátosan magyar hírkeverőben."
+            }
+          }
         },
         {
           "source": "Portfolio.hu",
@@ -3396,9 +3448,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/37gFFk7t2iASjP130t40Aw_wYsVGX3Gn3u12NCZNSdE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTYvMjUwNTViMWE4NzZlN2VhNTY4NjM0NzkwZmM4YTFhYjllNjVjMDU5YzAxNTdlMTA1YjM5YTRiYmYxZDZiMmRkMw.webp",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "87118309242b5c49bc6842f449adf30558371f1d5e6ab9e4e62e45f17204d91d",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Csíkszentimrén évtizedek óta önkéntes munkával fenntartott, szabadtéri falusi jégkorongpálya két éve parlagon hever, mert a kilenc évig ígért műjégpályát végül Csíkszentsimonban építették meg, a természetes fagyok pedig elmaradtak. A helyzet súlyos lelki terhet rótt az úszó-, illetve hokiélet motorjára, Jakab Károlyra, miközben a székelyföldi kistelepülések hagyományos szabadtéri jégpályái Gyergyósárhegyen is hasonlítóan elhagyatottá váltak. A Téli sportok rovatba tartozó riport bemutatja, hogy a csíki és gyergyói falvakban – például Gyergyóújfaluban és Gyergyócsomafalván – a korábbi tömeges hokiélet megkopott, ugyanakkor a Jég-Vi-Har mozgalom továbbra is küzd az utánpótlásért. A térségben a fejlődés és a modern beruházások ellenére a hagyományos falusi hokiközösségek komoly veszélyekkel néznek szembe."
+        },
+        "tolkien": {
+          "title": "A Jégbe Vést Harcok Alkonya – Csíkszentimre Elárult Szentélye",
+          "body": "A fagyott föld mélyén őrzött krónikák szerint a Hargita erdejének ölén, Csíkszentimre falujában a dicső hokicsaták színhelye, a Sasok egykori otthona immár két éve hallgat, s a palánkok között náderdő hajladozik. Jakab Károly, e jégbe vést szentély hűséges őrzője hiába fáradozott két évtizeden át napról napra, a remélt ezüstös műjég palotája végül más vidéken, Csíkszentsimon földjén épült fel. A Téli sportok rovat krónikája hírt ad arról is, amint a gyergyósárhegyi Lázár-kastély tövében lévő jégmezőn ma már csak gyeptépő juhok legelésznek, míg Gyergyócsomafalva ódon fatribünjei a letűnt idők dicsőségét siratják. Ám a Jég-Vi-Har bajnokai és az ősi gyökerekből táplálkozó hokisereg még lángra lobbantaná a gyermekek szívét, mielőtt a tél utolsó lehelete is elvész a változó idők szelében."
+        },
+        "reito": {
+          "title": "Nádas a palánk alatt – Így olvad el a székely hoki romantikája",
+          "body": "Csíkszentimrén a helyiek két évtizedes izzadságos munkával felturbózott szabadtéri hokipályája ma már tökéletes dzsungelként funkcionál, ahol a jég helyett állig érő nád és derékig érő víz várja a korcsolyázni vágyókat. Jakab Károly helyi mindenes hiába álmodott műjégpályáról, a kilencéves ígérgetés végül arra futott ki, hogy a sátorfedésű jégpályát átpasszolták Csíkszentsimonba, a mestert meg három hét nyugtatózásra kényszerítve. A Téli sportok rovat ezen túrája megmutatja, hogy Gyergyósárhegyen a Lázár-kastély árnyékában birkák legelésznek a pályán, miközben Gyergyócsomafalván és Gyergyóújfaluban még próbálják életben tartani a falu büszkeségét. A Jég-Vi-Har mozgalom veteránjai és a Jégkorongszövetség régi palánkokat mentő akciói ellenére a gumicsizmás szurkolók vasárnapi ünnepei lassan átadják a helyüket a múló időnek."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -3410,8 +3475,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b16e72e3-45f1-4597-88d8-b3c6912eed86.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "f53761cb41b61281a2f23075e33f74b6cf6f22ace6aaaf294f6a9d48f2294c8f",
       "relatedStories": [
         {
           "source": "Telex",
@@ -3444,7 +3509,20 @@
           },
           "archiveDate": "2026. 12. 08."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Budapest Airport Zrt. egy évvel meghosszabbította a ferihegyi repülőtér takarítására szóló szerződését a B+N Magyarország Kft.-vel, miután a következő periódusra kiírt, összesen 7 milliárd forintos keretösszegű közbeszerzés érvénytelen lett. A döntés következtében a december 31-én lejáró kontraktus meghosszabbításával biztosítják a szolgáltatás zavartalan működését és az új, tisztességes piaci versenyt ígérő eljárás lefolytatásához szükséges időt. A belföldi helyszínt érintő tenderen a túl magas árak és kartellgyanú miatt nem hirdettek eredményt, miközben a B+N más állami és vasúti szerződéseit is elveszítheti."
+        },
+        "tolkien": {
+          "title": "A Ferihegy Kapuinál Megállt az Ítélet: Sötét Árnyék Vetül a Portákra",
+          "body": "A Budapest Airport Zrt. birodalmában a ferihegyi repülőtér takarítására szóló szerződés egy esztendőre meghosszabbíttatott a B+N Magyarország Kft. vitézeivel, miután a következő korok gyűlésére emelt, hétezermilliárdos súlyt idéző hétmilliárdos közbeszerzés zátonyra futott és érvénytelenné vált. Ez a megállapodás őrzi meg a december harmincegyedikén elhalványuló régi egyezség helyét, hogy a belföldi kapuk szentélyeiben a tisztaság lángja zavartalanul pislákoljon az új, igaz mércével mért viadal eljöveteléig."
+        },
+        "reito": {
+          "title": "A Hétmilliárdos Seprű Tánca: Amikor a Repülőtér Sokallja a Számlát",
+          "body": "A Budapest Airport Zrt. elegánsan egy évvel meghosszabbította a ferihegyi repülőtér takarítási szerződését a B+N Magyarország Kft.-vel, miután a méregdrága közbeszerzési tender csúfos kudarcba fulladt. Ezzel a belföldi manőverrel a december 31-én lejáró papírokat addig nyújtják, amíg ki nem eszelnek egy tisztességesebb versenyt, hogy a Terminálok se a porban ússzanak. A résztvevők olyan bátor árakat szabtak a 7 milliárd forintos bulira, hogy a reptér kartellgyanúval leintette a mezőnyt, így a B+N, a Bank Biztonság Bizalom (BBB) Zrt."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -3456,8 +3534,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9a79a276-5cfb-44b7-974e-b5016039f3a3.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "985b50b409c19c714300071ce51f15dafdd3e2070af282b4b6a07677e5179b5e",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -3757,7 +3835,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Stanislav Ryzhov, a Siskin ingatlanfejlesztő új vezérigazgatója a vállalat fennállásának 30. évfordulóján bejelentette, hogy a Wekerle Plusz lakásprogram átgondoltabb az Otthon Startnál, míg cége a XI. kerületi Budai Walzer lakópark harmadik ütemét 500 lakással 2027 negyedik negyedévében, a negyediket pedig ugyancsak 500 lakással 2028 második negyedévében adja át, miközben a lakások egy része a Wekerle program keretében is elérhető lesz. A lakásvásárlók és az ingatlanpiaci szereplők számára a gyakorlati következmény az, hogy a Siskin tudatosan kerüli a túl gyors növekedést és a tőzsdére lépést, budapesti portfólióját egyszerre legfeljebb 3-4 futó projekttel építi, és a XI. kerületi Budai Walzer lakópark jövőbeli ütemei is ennek a stratégiának a mentén valósulnak meg."
+        },
+        "tolkien": {
+          "title": "A Kőművesek Céhének Új Hajnala és a Budai Walzer Kőfalai",
+          "body": "A harmincadik évforduló küszöbén álló Siskin ingatlanfejlesztő új vezérigazgatója, Stanislav Ryzhov kikiáltotta, hogy a Wekerle Plusz lakásprogram mélyebb mederben folyik, mint a sebtében szőtt Otthon Start, miközben a cég birodalmában a XI. kerületi Budai Walzer lakópark harmadik ütemének ötszáz hajléka 2027 utolsó negyedévében, a negyedik ütem ötszáz otthona pedig 2028 második negyedévében ölt testet, e lakások egy része pedig a Wekerle program áldásait is hordozza. A birodalom építői számára az idők szava abban rejlik, hogy a cég elveti a szélvészgyors növekedést és a tőzsdék viharos tengerét, inkább a családi tűzhely melegét választva, Budapest földjén egyszerre legfeljebb három-négy várat emelve tartja kézben a jövőjét. A vezér szavai szerint a kezdő vándorok száztengelyes portékája csupán 150-180 ezer ezüstöt ér a lakhatás mezején, holott a főváros bérei kétszázötvenezerre rúgnak, így a királyi bérlakás-programnak kell felemelnie e százezres szakadékot."
+        },
+        "reito": {
+          "title": "A Wekerle-expressz és a Budai Walzer óraműre igazított ütemei",
+          "body": "Stanislav Ryzhov, a Siskin ingatlanfejlesztő frissiben kinevezett vezérigazgatója a cég harmincadik szülinapján lehinyezte az Otthon Startot, kijelentve, hogy a Wekerle Plusz lakásprogram legalább átgondoltabb, miközben a cég a XI. kerületben a Budai Walzer lakópark harmadik ütemét 500 lakással 2027 végén, a negyediket pedig ugyancsak 500 lakással 2028 közepén rántja elő a kalapból, és ezek egy része a Wekerle programban is landol. Az ingatlanpiaci túlélők számára a legfőbb poén az, hogy a cég nem akar tőzsdére menni és kapkodni sem, hanem szerényen, egyszerre legfeljebb 3-4 projekttel zsonglőrködik Budapesten. A főnöki számológép szerint a pályakezdők 150-180 ezer forintot szánhatnak lakhatásra a 250 ezres budapesti albérletpiacon, úgyhogy a kormánynak hamar ki kell találnia valamit a százezres luk betömésére."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -3769,9 +3860,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/21e2d3a5-9a67-461d-a637-6126ad899860.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "99a9ed95daec5d45e166ab746d46c049be81d0c0abf158e346869cc7927a30d0",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Új-Zéland legfelsőbb bírósága 2026 elején jogerősen elítélte B. Ferencet és F. Edinát, miután a belföldi adóhivatal egykori korrupt munkatársa és barátnője éveken át álnéven és hamis papírokkal bujkált a szigetországban a magyarországi börtönbüntetése elől. A férfira két év hét hónap börtönt, míg a párjára 9 hónap házi őrizetet szabtak ki, miután 2019-ben az állampolgársági kérelmük miatt lebuktak."
+        },
+        "tolkien": {
+          "title": "A déli szigetek homályába veszett adóhivatalnok krónikája",
+          "body": "A belföldi adóhivatal egykori szolgája, a magyar földről vesztegetés szennyével terhelten menekülő, ma már ötvenkét esztendős B. Ferenc és hűséges párja, F. Edina az új-zélandi legfelsőbb bíróság ítéletét kapták osztályrészül 2026 elején. A férfira két év hét holdtöltével felmérhető börtön, míg asszonyára kilenc hónapos házi fogság nehezedik, miután idegen földre vetődve, mások útleveleit bitorolva és hamis levelekkel próbálták megcsalni a szigetország éber hivatalait."
+        },
+        "reito": {
+          "title": "Hamis útlevelek, villanytűrés és a távoli börtönkaland",
+          "body": "A belföldi adóhivatal egykori ügynöke, a vesztegetési ügyekért Magyarországon elítélt, jelenleg 52 éves B. Ferenc és barátnője, F. Edina 2026 elején kapta meg a magáét az új-zélandi legfelsőbb bíróságtól, amikor a férfira két év hét hónap börtönt, a nőre pedig 9 hónap házi őrizetet mértek. A páros ismerősök útlevelével lépett le a szigetországba még 2011-ben, ahol B."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -4632,9 +4736,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/156d1612-c0af-474f-b682-59a7332f3bfb.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "e6f7dd2c51a78995a47e0ed07ca8c48c277f30cfbdc6eae24cd6fee311956c3d",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A 4iG Űr- és Védelmi Technológiák Zrt. 2026. november 11-ei bejelentése alapján az eddigi 45 helyett hamarosan százszázalékos tulajdonosa lesz a műholdak összeszerelésével és fejlesztésével foglalkozó Remred Zrt.-nek, ami teljesen kiszorította a cégből az egykor a Magyar Tudományos Akadémiához tartozó Energiatudományi Kutatóközpontot. Ez a tulajdonosi változás azt eredményezi, hogy a kutatóközpont elveszítette a lehetőséget a Remred százmilliárdos nagyságrendű biznisz osztalékjövedelmére, miközben a technológiai fejlesztésekkel és európai űrügynökségi pályázati háttérrel rendelkező vállalat éppen arra a profilra épít, amely a 4iG csoport és a Honvédelmi Minisztérium tavasszal kötött mintegy 1300 milliárd forintos keretszerződéséhez is kapcsolódik."
+        },
+        "tolkien": {
+          "title": "A csillagok kovácsai nélkül maradt palota",
+          "body": "A 4iG Űr- és Védelmi Technológiák Zrt. 2026. november 11-én kihirdetett végzése értelmében az eddigi negyvenöt százalékról a teljesség trónjára, százszázalékos birtokosává emelkedik a műholdak égbe röpítésével és összeszerelésével foglalkozó Remred Zrt.-nek, míg az egykor a Magyar Tudományos Akadémiához tartozó Energiatudományi Kutatóközpont bölcsei végleg kiszorultak a műhelyből. Ez a vészterhes tőkeemelés elzárta a tudósok elől a százmilliárdos nagyságrendű kincsek folyőjét, így a bekövetkezett változás útján a Remred által hordozott mérnöki tudás és európai űrügynökségi örökség immár egyetlen hatalom birtokába került."
+        },
+        "reito": {
+          "title": "Műholdgyártás felsőfokon: tőkeemelés tálcán, tudósok nélkül",
+          "body": "A 4iG Űr- és Védelmi Technológiák Zrt. 2026. november 11-ei bejelentése alapján az eddigi 45 százalékról kecsesen százszázalékosra tornázza fel tulajdonát a műholdas iparban mozgó Remred Zrt.-ben, míg a tudományos kutatóknak csak a hűvös maradt, mivel egy határozott mozdulattal kipöckölték őket a cégből. A tulajdonosi manőver azonnali gyakorlati következménye, hogy az egykor az MTA-hoz tartozó Energiatudományi Kutatóközpont búcsút inthet a százmilliárdos nagyságrendű osztalékjövedelmeknek, miközben a Remredbe betolt tudás és az európai űrügynökségi pályázati háttér máris tökéletesen simul ahhoz a mintegy 1300 milliárd forintos honvédelmi minisztériumi keretszerződéshez, amelyet a 4iG csoport kötött tavasszal."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -4646,8 +4763,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "209bbd92285ea71b655c1a088a6405235e2a5f1b237d197820d62e80695a7a5f",
       "relatedStories": [
         {
           "source": "HVG",
@@ -4664,7 +4781,20 @@
           "sourceHash": "570f15b3c0f5a68f118a68e3e5f67a631c1177ba1617647e426e849d450e1f6b",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Médiatanács a bíróság által elrendelt új eljárásokban jogsértést állapított meg a TV2 Tények tavalyi, Magyar Péterről szóló, kiegyensúlyozatlan anyagai miatt, valamint a közmédiában a Kárpátia frontembere, Petrás János által elhangzottak ügyében, ahol a műsorvezető sem határolódott el a Tisza Pártra és más szavazókra tett sértő kijelentésektől. A hatóság emellett egyenként 850 ezer forintra bírságolta a HÍR TV-t és a Hír FM-et a Paláver című műsor augusztus 30-i adásában elhangzott, emberi mértéket sértő betelefonálói és műsorvezetői megnyilvánulások miatt, amelyeknél a csatornák ezt harmadszor követték el, így beszámolniuk kell a döntésről. YouTube-tartalmakkal kapcsolatban is vizsgálatot indítottak a Háttér Társaság bejelentése nyomja az Ultrahang csatornán futó, „Alkotmányos szintre emelik Szodomát?” című videó, valamint egy 6 milliós nézettségű, trágár dalszövegeket tartalmazó magyar szám miatt. A testület megállapította, hogy mindkét YouTube-csatorna lekérhető médiaszolgáltatásnak minősül, így a médiatörvény rájuk is vonatkozik."
+        },
+        "tolkien": {
+          "title": "A Médiatanács ítélete a közbeszéd bérceiről és a lángoló szavak viharáról",
+          "body": "A Médiatanács ítélőszéke súlyos jogsértéseket tárt fel a belföldi nyilvánosság mezsgyéjén, miközben a TV2 Tények kiegyensúlyozatlan, Magyar Pétert sújtó krónikáit és a közmédia hullámain zengő, Kárpátia-frontember Petrás János által szított gyűlölködő szózatokat vizsgálta újra. A HÍR TV és a Hír FM Paláver című műsorának augusztus 30-i adása szintén elbukott a mérlegen, miután a hallgatói bekiabálások és a meg nem fékezett műsorvezetői szavak harmadik alkalommal is porba tiporták az emberi méltóságot, amiért egyenként 850 ezer ezüstpénzre, azaz forintra bírságolták a vétkes csatornákat. A tiltott vizeken hajózó YouTube-tartalmak trónusán is vihar készülődik, hiszen az Ultrahang csatorna egyik videója és egy hatmillió lélek által hallott, vészjósló dal miatt is vizsgálatot indított a hatóság a lekérhető médiaszolgáltatások törvénye szerint. E sötét krónika lapjain a belföldi médiumok bűnei nyomán mindenkinek számot kell adnia a tetteiről, míg az új közmédiának a régi idők vétkeiről szóló ítéletet is hirdetnie kell."
+        },
+        "reito": {
+          "title": "Salakanyag a fedélzeten: amikor a Médiatanács beint a TV2-nek és a HÍR TV-nek",
+          "body": "A Médiatanács hat korábbi kiegyensúlyozatlansági ügyet élesztett újjá a bíróság parancsára, így hivatalosan is jogsértőnek találták a TV2 Tények Magyar Péterről szóló anyagait, valamint a közmédia azon műsorát, ahol Petrás János, a Kárpátia frontembere a Mi Hazánk szavazóit buzdítva „salakanyagnak” nevezte a tiszásokat, a műsorvezető legnagyobb örömére. A HÍR TV és a Hír FM sem úszta meg a büntetést, mivel a Paláver című műsor augusztus 30-i adásában a betelefonálók „genetikai selejtnek” és „elmebeteg képződményeknek” titulálták a közszereplőket, amiért a csatornák harmadik alkalommal elkövetett gyűlölködésként egyenként 850 ezer forintos csekket és kötelező beszámolót kaptak a nyakukba. A hatóság ráadásul a YouTube háborgó tengerére is evezett, hiszen vizsgálatot indított az Ultrahang csatornán futó, homoszexuálisokat kritizáló videó, valamint egy hatmillió megtekintéses, trágár magyar dal ügyében is. A büntetések és az eljárások alátámasztják, hogy a lekérhető médiaszolgáltatások sem bújhatnak ki a médiatörvény hálója alól, ha a közszereplők éppen osztják a pofonokat."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -4692,9 +4822,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261215/1797364108-temp-c7073oo3oqb18edcina_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "71dd040187edb2577b409ab2cd672bba8a7482e7ee51d46b156b4b749c6e9e30",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Országgyűlés szerdán 140 igen, 46 nem szavazattal és 6 tartózkodással elfogadta a tudományos kutatóhálózat átalakításáról szóló törvényjavaslatot, amellyel jelenlegi formájában megszűnik a HUN-REN Magyar Kutatási Hálózat, és Magyar Tudományos Akadémia Kutatóhálózat (MTA KH) néven működik tovább. A jogszabály értelmében a kutatóintézetek nem kerülnek vissza a korábbi módon az MTA alá, de az új név mellett az Akadémia részben megkapja az alapítói jogokat, az ELTE-hez korábban elcsatolt intézeteket újra integrálják, valamint a 2027-es költségvetésben a KFI kiadásokra szánt források huszonöt éves keretmegállapodással és hároméves közfeladat-finanszírozási szerződésekkel biztosítottak. A belföldi parlament által elfogadott átalakítás az Országgyűlés szerdai szavazásával érintette a belföldi tudományos kutatóhálózatot, az MTA-t, a HUN-REN-t és az ELTE-t, új Vezetőtestületet, Tudományos Tanácsadó Testületet, valamint háromfős felügyelőbizottságot hozva létre. A folyamatban Stipsicz András ideiglenes elnök és Bereczky Áron vezérigazgató, továbbá Tanács Zoltán tudományos és technológiai miniszter vesz részt, a költségvetési források pedig az MTA fejezetében külön előirányzatként jelennek meg."
+        },
+        "tolkien": {
+          "title": "A Tudomány Sarokköveinek Változása és a Kutatás Útvesztői",
+          "body": "Az Országgyűlés szerdán száznegyven igen, negyvenhat nem szavazattal és hat tartózkodással megpecsételte a HUN-REN Magyar Kutatási Hálózat sorsát, hogy aztán a szervezet Magyar Tudományos Akadémia Kutatóhálózat (MTA KH) néven szülessen újjá a belföldi parlament falai között. E dicső vagy viharos törvénymódosítás nyomán az intézetek nem térnek vissza teljesen az ősi Akadėmia ölébe, ám a vezetésükre tizenegy szavazatjoggal bíró Vezetőtestület, valamint tanácskozók és felügyelők sereglete lép. A belföldi tudomány birodalmában huszonöt esztendős keretmegállapodás és hároméves kötelezettségek fonják körbe a pénzek áramlását, miközben Stipsicz András ideiglenes vezetésével és Tanács Zoltán miniszter úr szavaival a KFI kiadások tengerében új horizontok nyílnak. Az ELTE-től visszavett intézetek és a megszilárdult érdekképviselet révén az MTA KH hajója új vizekre evez, hátrahagyva a korábbi évek viharait és a régi nevet."
+        },
+        "reito": {
+          "title": "Hajrá, HUN-REN, azaz mi marad a törvényhozás asztalán?",
+          "body": "Az Országgyűlés szerdán egy határozott 140 igenes, 46 nemes és 6 tartózkodásos mozdulattal úgy döntött a belföldi parlamentben, hogy a HUN-REN Magyar Kutatási Hálózat jelenlegi formája beszünteti pályafutását, és Magyar Tudományos Akadémia Kutatóhálózat (MTA KH) néven folytatja. A belföldi kutatóintézetek szerencsére nem költöznek vissza a kályhától számított eredeti helyükre, de cserébe kapnak egy 11 fős szavazóképes Vezetőtestületet, egy háromfős felügyelőbizottságot, meg egy csomó papírmunkát. Stipsicz András ideiglenes elnök és Bereczky Áron vezérigazgató árgus szemekkel figyelhetik, amint a 2027-es költségvetésből Tanács Zoltán miniszter felügyeletével, 25 éves keretmegállapodásokkal és 3 éves szerződésekkel megérkezik a pénz a tudományra. Az ELTE-hez egyszer már elsodort intézetek most visszatérnek a nagy családba, miközben az MTA részben visszakapja az alapítói jogait."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -4706,8 +4849,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "994852c1687933ab2b94880f68dab3f617e11dbe8ab449f581127ae569884017",
       "relatedStories": [
         {
           "source": "Telex",
@@ -4731,7 +4874,20 @@
           },
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Kétmillió euróval növelték meg az Európai Ügyészség költségvetését Magyarország csatlakozása miatt a hazai belföldi közéletben is élénken követett fejlemények keretében. Ez a forrásbővítés fedezi Magyarország csatlakozásának pluszköltségeit a 2027-es költségvetés megtervezésekor figyelembe vett tervek szerint, miközben a magyar parlamentben napirendre kerül az Ügyészséghez való csatlakozás. Raquel García Hermida-Van Der Walle EP-képviselő, a szabályozás revíziójáról szóló törvénytervezet szakbizottsági előadója az Európai Parlamentben tartott sajtótájékoztatóján nyilatkozott a részletekről. Az Európai Parlament szerdán vitatja meg és csütörtökön bocsátja szavazásra az Ügyészségről szóló törvényjavaslatot, amelynek nyomán az Igazságügyi Minisztérium korábbi közlése szerint már nyár előtt felállhat az Ügyészség magyarországi irodája."
+        },
+        "tolkien": {
+          "title": "A kincstár aranya és az igazság pallója",
+          "body": "Kétmillió eurónyi arannyal gyarapodott az Európai Ügyészség kincstárának vára Magyarország jövendőbeli csatlakozása miatt, miközben e hazai föld sorsáról hangos a belföldi palota. E nemes adomány hivatott fedezni a belépés terheit a 2027-es esztendőre font tervezések tanúsága szerint. Raquel García Hermida-Van Der Walle bölcs követe, a törvények fonója az Európai Parlament csarnokában hirdette ki e változást, melyet a testület szerdán vitat meg és csütörtökön pecsétel meg szavazatával. Az Igazságügyi Minisztérium jóslata szerint e rögös út végén, még a nyár heve előtt felállhat az Ügyészség magyarországi irodája e hon határain belül."
+        },
+        "reito": {
+          "title": "Kétmillió eurós mentőöv a belföldi igazságosztás tengerén",
+          "body": "Pontosan kétmillió euróval tömték ki az Európai Ügyészség költségvetését a magyarországi csatlakozás tiszteletére, ami a hazai belföldi színtéren is alaposan felkavarta az állóvizet. Ebből a pénzből kell majd kigazdálkodni a csatlakozás minden egyes filléres pluszköltségét a 2027-es büdzsé terhére, miközben a magyar parlament is éppen ma tűzi napirendre a nagy ügysorozatot. Raquel García Hermida-Van Der Walle EP-képviselő az Európai Parlamentben osztotta meg a kulisszatitkokat, ahol a testület szerdán vitázik, csütörtökön pedig szavaz a törvényjavaslatról. Az Igazságügyi Minisztérium korábbi tempója szerint pedig már a nyár előtti napsütésben megnyílhat az Ügyészség magyarországi irodája."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -4744,8 +4900,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/d/_/p/d-prg20261215007-878194.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "9daa523e0a27b95ba4849fb5730d6aca5a038060c8b89f0daa947afcc753eca8",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -5325,7 +5481,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Rendkívüli parlamenti ülés összehívását kezdeményezte a Tisza-kormány jövő hét hétfőre és keddre, melyen a Tizenhárom előterjesztést tárgyalna meg az Országgyűlés. A kétnapos rendkívüli plenáris ülés révén a Ház sürgősen lefolytathatja a megjelölt törvényjavaslatok tárgyalását és elfogadását még az év vége előtt. A belföldi parlament munkáját érintő rendkívüli esemény határozott ütemet szab meg a törvényhozásnak az ünnepek előtt. Az Országgyűlés decemberi ülésén így gyorsított tempóban dőlhetnek el a kormány által benyújtott ügyek."
+        },
+        "tolkien": {
+          "title": "A Tanácskozás Viharos Napjai: A Tisza Hatalmának Rendkívüli Gyűlése",
+          "body": "A Tisza-kormány hívására jövő hét hétfőn és kedden rendkívüli parlamenti ülésre sereglenek össze a törvényhozás atyjai, hogy tizenhárom súlyos előterjesztést mérlegeljenek a Ház falai között. E felemelt hangulatú napokon az Országgyűlés teremtményei gyors ütemben hozzák meg döntéseiket, mintha sötét fellegek tornyosulnának a palota tornyai fölött. A belföldi parlament bástyáin belül ekkor dől el a nemzet sorsa a közelgő ünnepek fagyos csendje előtt. A törvényhozók szigorú ítéletei pecsételik meg a jövőt ezen a rendkívüli, sietős zsinaton."
+        },
+        "reito": {
+          "title": "A Tisza-kormány karácsonyi gyorstalpalója: Rendkívüli parlament a porondon",
+          "body": "A Tisza-kormány jóvoltából jövő hét hétfőn és kedden rendkívüli parlamenti ülésre pattan a belföldi parlament, ahol a képviselők tizenhárom előterjesztést gyűrnek le egyszerre. A kétnapos parádén az Országgyűlés tagjai annyi papírt fognak átforgatni, hogy a végén még a Mikulás is megszeppen a gyorsaságtól. Ezzel a hirtelen jött év végi hajrával a törvényhozás gőzerővel, kávétól fűtve veszi majd az akadályokat. A képviselőknek így nem marad idejük ünnepi álmodozásra, mert a tornyosuló akták bizony nem várnak az új évre."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5338,8 +5507,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/p/a/r/parlament-budapest-duna-tel-ho-getty-stock-500994.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "2953cf4f6508a506f1f4de7acf1dc142b949cb7b98bf13dd419450f25a9833bc",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -5524,7 +5693,20 @@
           "sourceHash": "12b427987d3054edbc55eebfe684bcccd1320c4a02a4dcd6c369637f0be28a2d",
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A kormány kezdeményezésére rendkívüli parlamenti ülést hívtak össze jövő hét hétfőre és keddre, amelyen az Országgyűlés 13 előterjesztést tárgyal. A belföldi parlament üléssorozatán egyebek mellett a hitelezővédelem erősítéséről, az oktatási és felsőoktatási szabályozás megújításáról, a Nemzeti Kulturális Alap működésének átláthatóbbá tételéről, az egészségügyi és állami vagyongazdálkodási szabályok korszerűsítéséről, a közgyűjtemények önállóságának helyreállításáról, valamint a könyvpiaci árkötöttség megszüntetéséről döntenek. A képviselők napirendre tűzik továbbá a Nemzeti Média- és Hírközlési Hatóság 2027. évi egységes költségvetését, a belügyminiszter hatáskörébe tartozó rendészeti és sport tárgyú törvényeket, valamint a házszabályi rendelkezéseket is."
+        },
+        "tolkien": {
+          "title": "A Törvényhozás Csarnokainak Hívása",
+          "body": "A kormány végzése nyomán a parlament kapui a jövő hét hétfőjén és keddjén nyílnak meg a rendkívüli tanácskozás szent idejére. A hitelezők védelmének pajzsa, az oktatás és felsőoktatás szent ligeteinek megújítása, valamint a Nemzeti Kulturális Alap tisztaságának őrzése mind terítékre kerül a belföldi parlament falai között. Az egészség és az állami kincsek gazdálkodásának törvényei, a könyvpiac kötelékeinek oldása, a gyűjtemények függetlensége, sőt a Nemzeti Média- és Hírközlési Hatóság 2027. évi kincstári terve is a főemberek elé tárul."
+        },
+        "reito": {
+          "title": "Rohamtempóban a Házban: rendkívüli műszak jön",
+          "body": "A kormány egy laza mozdulattal jövő hét hétfőre és keddre berendelte a parlament apraját-nagyját egy rendkívüli menetre. A belföldi törvényhozás asztalára rákerül tizenhárom darab erős előterjesztés, mint egy jól megpakolt svédasztal: a hitelezővédelem izmosítása, a felsőoktatás újrafazonírozása és a Nemzeti Kulturális Alap kipucolása mind sorra kerül. Közben a könyvpiaci árkötöttséget is eltörlik, a Nemzeti Média- és Hírközlési Hatóság 2027-es költségvetését pedig átfuttatják a gépezeten. A sietős kupaktanács gyakorlati eredménye, hogy a képviselőknek a szokásos tempó helyett villámgyorsan kell lezavarniuk ezeket az egészségügyi, gazdasági és kulturális ügyeket."
+        }
+      }
     },
     {
       "source": "Telex",
