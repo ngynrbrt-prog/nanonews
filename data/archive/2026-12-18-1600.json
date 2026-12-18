@@ -13,9 +13,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/u/l/r/ulrich-siegmund-az-alternativa-nemetorszagnak-afd-part-szasz-anhalti-tartomanyi-miniszterel-878914.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "49f5ac24d7755df2379511c54f8797e5ecf2844b411f9e7ea64be367a83cd267",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Németországban a 16 szövetségi tartományt képviselő Bundesratban 12 tartomány támogatásával munkacsoport jön létre az AfD betiltásának vagy közfinanszírozása megvonásának jogi alapjairól. A független testületnek 2027 novemberéig kell jelentést készítenie arról, hogy a párt szándékosan aláássa-e a szabad és demokratikus rendet, ami alapja lehet az Alkotmánybíróságnál kezdeményezett eljárásnak. A külföldi hírek közé tartozó ügyben a vizsgálat enyhébb szankciókat, így állami támogatások megvonását vagy a párttagok fegyvertartásának megtiltását is eredményezheti. Friedrich Merz kancellár szerint először meg kell várni a bíróság márciusban kezdődő döntését arról, hogy az AfD hivatalosan is szélsőséges szervezetnek minősül-e."
+        },
+        "tolkien": {
+          "title": "A birodalom tanácsa és az AfD sötét árnyai",
+          "body": "A tizenhat tartomány fejedelmi csarnokában a küldöttek szigorú gyűlést tartottak, ahol tizen十二 pecsét pecsételte meg a vizsgálat útját az AfD ellen. Egy új munkacsoport emelkedett ki a mélyből, hogy igazságot tegyen, és 2027 novemberéig hűen feltárja, vajon ez a párt a szabad birodalom rendjének gyökerét rágja-e. E messzi idegen tartományokban zajló hatalmas per végén akár a jog villáma is sújthat, megvonva az aranyat és a fegyvereket a hatalom éhes népétől. A korona ura még várja a bíróság tavaszi szavát, mielőtt a végzetes bélyeg a pajzsra kerülne."
+        },
+        "reito": {
+          "title": "Papírháború a kancellár árnyékában: vizsgálat indul az AfD ellen",
+          "body": "A tizenhat német tartományból tizenkettő rábólintott egy friss munkacsoportra, amely mostantól nagyítóval keresi a jogi kiskapukat az AfD betiltására vagy pénzcsapjainak elzárására. A független szakértők 2027 novemberéig kaptak határidőt arra, hogy eldöntsék, veszélyt jelent-e a párt a demokráciára, vagy csak a szokásos politikai zajról van szó a külföldi porondon. A büntetéstől sem mentes buli akár állami támogatások apasztásához és fegyvertartási tilalomhoz is vezethet, hacsak Friedrich Merz márciusi bírósági meghallgatásai át nem írják a forgatókönyvet."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -28,8 +41,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/d/b/o/dbogi20261217016-1-878834.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "0951af8ba7894b391224ff2a167d3bd24ab5e4abd5787b1479a733cdfa98ac92",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -695,7 +708,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Nemzeti Nyomozó Iroda hűtlen kezelés gyanújával indított nyomozást Rogán Antal amerikai szankciós listáról való levételéhez kapcsolódó közpénzkifizetések ügyében, amit Velkey György, a Külügyminisztérium parlamenti államtitkára jelentett be pénteken. A vizsgálat közvetlenül érinti a szankciós listához köthető pénzügyi műveleteket és a kifizetések jogszerűségét. Az eljárás tisztázza a közpénzek felhasználásának körülményeit és az esetleges hűtlen kezelés tényét. Az ügy a belföldi parlament és a hazai közélet egyik kiemelt felelősségi kérdéseként került a hatóságok látóterébe."
+        },
+        "tolkien": {
+          "title": "A Hatóságok Vaskos Tekercsei és a Végzetes Szankciók Árnyéka",
+          "body": "A Nemzeti Nyomozó Iroda harcosai hűtlen kezelés gyanújának súlyos vádjával indítottak nyomozást, amely Rogán Antal amerikai szankciós listáról való levételéhez köthető közpénzkifizetések sötét ösvényeit kutatja. E titokzatos és cselszövésekkel teli ügyet Velkey György, a Külügyminisztérium parlamenti államtitkára tárta a nyilvánosság elé, mint viharban feltörő fellebbezést. A vizsgálat fényt derít a fejedelmi kincsek sorsára, és megrostálja a hatalom legmagasabb tornyaiban hozott döntéseket. E belföldi parlament falai között született viharos események nyomán a törvény pallója lecsap, hogy eldöntse a közpénzek igazságát."
+        },
+        "reito": {
+          "title": "A szankciós listás csekkek rejtélye, avagy ki fizeti a révészt?",
+          "body": "A Nemzeti Nyomozó Iroda hűtlen kezelés gyanújával csapott le, amikor nyomozást indított Rogán Antal amerikai szankciós listáról való levételéhez kapcsolódó közpénzkifizetések ügyében. A nem mindennapi hírrel Velkey György, a Külügyminisztérium parlamenti államtitkára rukkolt elő pénteken a Facebookon, miután maga tett feljelentést az ügyben. Az eljárás következményeként most aztán számolni kell minden egyes elköltött fillérrel, nehogy a végén valaki hűvösre kerüljön. Ez a belföldi parlamentet is lázban tartó kaland pontosan megmutatja, hogyan lesz a politikai manőverekből nyomozati anyag."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -707,8 +733,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/a/j/a/ajandekok-karacsonyi-meglepetes-497126.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c2aeef09455dc2e72138e4b05d81b672b1b5840fa50a6b8246bbd5816c2e2a81",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -720,8 +746,21 @@
           ],
           "image": "",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "5b5f7afb9bdc310f3c58b6911ece891539423b46c3205c8c2c8091fe8ea5645d",
+          "variants": {
+            "original": {
+              "body": "A Magyar Nemzeti Bank (MNB) ellenőrei november 26-án előzetes bejelentés nélkül, váratlanul nagy erőkkel vonultak ki a Mészáros Lőrinchez kötődő MBH Bank Váci utcai központjába belföldön. A helyszínen tartott, késő éjszakáig nyúló eljárás során a jegybank szakemberei vezetőket hallgattak meg, telefonokat foglaltak le és levelezéseket is átvizsgáltak. A Direkt36 által megszerzett jegyzőkönyv szerint az MNB bennfentes információk kezelésére vonatkozó szabályok megszegésének gyanúja miatt vizsgálódott, míg az MBH Bank határozottan visszautasította a cikk állításait, hangsúlyozva, hogy tőkepiaci közzétételi gyakorlatot vizsgáló célvizsgálatról és egy legalább háromévente esedékes átfogó vizsgálatról van szó, amelyek során teljeskörűen együttműködnek."
+            },
+            "tolkien": {
+              "title": "A Váci utcai torony ostroma és a pecsétes tekercsek titka",
+              "body": "A Magyar Nemzeti Bank küldöttei november sötétjén, hirtelen haragú viharként törtek be a Mészáros Lőrinc birodalmához tartozó MBH Bank Váci utcai bástmájába belföldön. Az éjszakáig feszülő, fenséges és zord órákban a felvigyázók maguk elé idézték a belső tanács urait, maguk alá gyűrték a villámló üzenetet hozó ezüst eszközöket, és az aljas titkok keresésére indultak a levelek hálójában. Míg a krónikák gyökerei bennfentes alku és tilos ösvények gyanúját vetítették elő, a bank tornyának őrei büszkén emelték pajzsukat, hirdetve, hogy csupán a tőkepiaci törvények tiszta mérlegét és a háromévente elkerülhetetlen, fenséges rend vizsgálatát rótták ki rájuk."
+            },
+            "reito": {
+              "title": "Váratlan vendégség a bankfiókban: tizenhárom ellenőr éjszakai műszakban",
+              "body": "A Magyar Nemzeti Bank tizenhárom bátor ellenőre november 26-án hirtelen felindulásból, előzetes bejelentés nélkül robbant be a Mészáros Lőrinchez tartozó MBH Bank Váci utcai központjába belföldön. Az éjszakába nyúló, veszekedéstől sem mentes szeánszon a bankvezérek telefonjai órákra megállapodtak az adatmásolás kényelmetlen mocsarában, míg a jegyzőkönyvek szerint bennfentes ügyek füstjét keresték a felek. A bank később papíron rázta le magáról a vádakat, mondván, szó sincs itt sötét ügyletekről, csupán egy szigorú tőkepiaci célvizsgálat meg a szokásos, háromévenkénti kötelező kör futása zajlik nagyban."
+            }
+          }
         },
         {
           "source": "Portfolio.hu",
@@ -1964,7 +2003,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Magyar Péter visszaküldte Mészáros Lőrinc és a 45%-os tulajdonában álló MBH Bank ajándékát, miután a hitelintézet 32 év után megszüntette egy száz, mélyszegénységben élő, kiválóan tanuló gyermeket támogató ösztöndíjprogram finanszírozását. Az eset a belföldi közéletet érinti, ahol a miniszterelnök korábban az MBH-nál történt pénzelvonásokról beszélt, míg Barna Zsolt elnök-vezérigazgató visszautasította a fúzió törvényességét érintő bírálatokat. A bank ügyeit tovább árnyalja, hogy a Moody's leminősítési felülvizsgálat alá vette az MBH Bankot és jelzálogbankját, az MNB pedig november 26-án szokatlanul nagy vizsgálódást indított az intézménynél. E döntések következtében a hitelintézet körüli feszültségek a nyilvánosságban is élesen kirajzolódnak, miközben a bank vezetése a stabil működés fenntartását hangsúlyozza."
+        },
+        "tolkien": {
+          "title": "A gazdag ajándék visszavettetése és a hitelintézetet övező sötét fellegek",
+          "body": "Magyar Péter visszaküldte Mészáros Lőrincnek és a negyvenöt százalékban az oligarcha kezén levő MBH Banknak küldeményét, miután a hitelintézet harminc év után elvágta a mélyszegénységben sínylődő, tudás szárnyain járó gyermekek ösztöndíjának aranyláncát. E belföldi viharban a miniszterelnök nyíltan hangoztatta, hogy a bankok csarnokaiban eltulajdonították a nép kincseit, míg Barna Zsolt, a hitelváros ura védelmére kelt a fúzió bástyáinak. A sors forgandóságát jelzi, hogy a Moody's sötét ítészei leminősítési vizsgálat súlyát vetették az MBH Bankra és jelzálogbankjára, és november huszonhatodikán a Magyar Nemzeti Bank is nagyszabású ostromot indított az intézmény kapuiál. E csapások nyomán a hatalom palotájában és a pénz hatalmas birodalmában mindinkább megrendülni látszik a békesség."
+        },
+        "reito": {
+          "title": "Csomagküldés visszájára: amikor az MBH Bank ajándéka célt téveszt",
+          "body": "Magyar Péter elegánsan visszapostázta Mészáros Lőrinc és a 45%-os tulajdonú MBH Bank ajándékát, mivel a hitelintézet 32 év után egyszerűen kinyírta egy száz, mélyszegénységben tanuló nebulót segítő ösztöndíjprogram kasszáját. A belföldi pénzügyi csatatéren ezúttal sem maradt el a füst: a miniszterelnök december elején simán ellopott magyar pénzekről vizionált, mire Barna Zsolt vezérigazgató határozottan kijelentette, hogy a menedzsment nem a tulajdonosokkal, hanem a számokkal küzd. Persze a bank háza táján sem fenékig tejfel az élet, hiszen a Moody's hamarjában leminősítési felülvizsgálat alá vette az MBH Bankot és a jelzálogbankot is, november 26-án pedig az MNB is váratlanul beköszönt egy méretes vizsgálattal. A gyakorlati következmény az, hogy az ajándék visszakerült a feladóhoz, miközben a bank körül most rohamtempóban sűrűsödnek a fekete felhők."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2379,9 +2431,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261218/1797598810-temp-u6q5nanu5ooucdengcg_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "85ef1c2785c749aa79b2b555eb4e8331d386b5b9a33ccb904a7a7f654961ecf9",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Terézváros önkormányzata 5 százalékos áfakulcs bevezetését kéri a történelmi épületek felújításaira Soproni Tamás polgármester pénteki bejelentése szerint. A VI. kerület az elmúlt három évben 3 milliárd forinttal járult hozzá a száz évnél öregebb társasházak felújításához, amihez az államtól nem kapott támogatást, miközben a beruházások után összesen 660 millió forint áfát fizetett be. Emellett a műemléki védettségű Hunyadi téri vásárcsarnok felújításánál további 1 milliárd 400 millió forint áfa tétellel finanszírozta az államot."
+        },
+        "tolkien": {
+          "title": "A kőbe vésett múlt terhe: Terézváros segélykiáltása az örökségért",
+          "body": "Az idő vasfoga által meggyötört, száz esztendőt megért budapesti társasházak és a műemléki védettségű Hunyadi téri vásárcsarnok falai között Terézváros népe kéri a 5 százalékos áfakulcs fegyverét a felújítások terheinek enyhítésére. Soproni Tamás, a VI. kerület vezére hirdette meg a méltányosság harcát, miután három esztendő alatt 3 milliárd ezüsttel – azaz forinttal – támogatta a kincsek megóvását, miközben a központi kincstár büntető adókként 660 milliót, a vásárcsarnok által pedig 1 milliárd 400 milliót szippantott fel a helyi verejtékből. E drága kövek megőrzése nem csupán a kerület magányos terhe, hanem a birodalom közös öröksége is, melynek védelmében az állami segítség eddig nulla arannyal sem járult hozzá a falak megerősítéséhez."
+        },
+        "reito": {
+          "title": "Adóvisszaosztás békeidőben: Amikor a belváros fizet, az állam meg csak néz",
+          "body": "Terézváros önkormányzata egy cseppnyi méltányosságot és 5 százalékos áfakulcsot követel a történelmi épületek felújításaira, mert Soproni Tamás polgármester szerint eddig csak a pénztárcájukat nyitották ki a központi költségvetés felé. A VI. kerület az elmúlt három évben 3 milliárd forintot öntött a száz évnél öregebb társasházak renoválásába anélkül, hogy az államtól egy vasat is látott volna – cserébe viszont befizetett 660 millió forint áfát. Sőt, ha ez nem lenne elég, a műemléki védettségű Hunyadi téri vásárcsarnok felújítása rájuk vert még 1 milliárd 400 millió forint áfát, amivel összesen 2 milliárdra hízott az államnak átutalt összeg."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -2408,9 +2473,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ee4866a8-d22b-428a-b1af-b1151c08508c.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "a5dcd3d2239ed8e2d087f61a26fbcbf87d55da34372e4e32468f6f520f220c93",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A washingtoni Képviselőházban 205 republikánus törvényhozó lázadt fel az elnök ellen, a Szenátusban pedig a saját pártjából mindössze egyvalaki értett vele egyet abban, hogy nem szabad nyilvánosságra hozni Jeffrey Epstein ügyének újabb aktáit. Ez a külföldi politikai konfliktus vezetett az elnöki vétó bukásához és a Fehér Ház urának lejáratásához a Kongresszusban. A társasjátékok terén a Zugkocsma nevű, a századelő New Yorkjába kalauzoló, szigorúan haladóknak szánt, gyönyörűen kidolgozott alkotás jelenik meg karácsonyra. Január 1-jétől pedig hatályba lép az elektromos rollerek közúti használatára vonatkozó szabályozás, amely meghatározza a közlekedés feltételeit."
+        },
+        "tolkien": {
+          "title": "A trónus árnyéka és a birodalmi parancsok rögös útja",
+          "body": "A washingtoni Képviselőház magasztos falai között 205 republikánus törvényhozó fordult szembe a főparancsnokkal, míg a Szenátusban csupán egyetlen hű maradt abban a hitben, hogy lakat zárja Jeffrey Epstein ügyének újabb aktáit. E külföldi hatalmi harcok viharában az elnöki vétó pajzsa darabjaira hullott, megpecsételve a Fehér Házurának tekintélyét. Eközben a messzi műhelyekből előkerült a Zugkocsma nevű, a századelő New Yorkjának füstös utcáit idéző, haladóknak szánt mély és bonyolult társasjáték, mely ünnepi ajándékként várja a vakmerőket. Az év első napjától pedig új törvény szorítja keretek közé az elektromos rollerek vaspályáját, meghatározva a gépezetekkel való utazás szigorú szabályait."
+        },
+        "reito": {
+          "title": "Ahol a washingtoni lázadás véget ér, ott a rollerek és a társasjátékok világa kezdődik",
+          "body": "A washingtoni Képviselőházban mindössze 205 republikánus lázadónak és a Szenátusban magányosan ácsorgó egyetlen hívnek köszönhetően sült fel a külföldi elnöki vétó Jeffrey Epstein aktáinak ügyében, látványosan megborítva a Fehér Ház háztáji tekintélyét. Hacsak nem a századelő New Yorkjában játszódó, haladóknak szánt Zugkocsma nevű társasjátékkal ütik el az időt karácsonykor, a főparancsnok most komoly fejtörést okozhat a saját csapatainak. Január 1-jétől ráadásul hivatalos szabályok közé terelik az elektromos rollerek közúti használatát is, pontot téve a rollerrel való közlekedés kérdéseire."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -2708,8 +2786,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1177937723-szemelyauto-kozvilagitas-parkolo-sofor-feny-gepjarmu-parkolas-em-862174.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "b4f30f8c2255346335c835c58c29430c94dd2a3b573fa2744644eef4d76c9748",
       "relatedStories": [
         {
           "source": "HVG",
@@ -2721,8 +2799,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0d6ec0ae-cad9-44f5-9880-f1407134b915.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "86dbf32c1a75ad67ba91eb3426d94b50649d284f85cc3a6341c0158bb70b342e",
+          "variants": {
+            "original": {
+              "body": "Az Alteo újabb igénybejelentést tett a Global Refuse Holding Zrt.-nek az Éltex Kft. 18,9 milliárd forintért történt felvásárlásához kapcsolódóan, mert a veszélyes hulladékok kezelésével, köztük a Samsung gödi akkumulátorgyárának megbízásaival is foglalkozó, Alteo Circularre átnevezett cég a korábbi évek súlyos könyvelési hibái miatt veszteségessé vált és saját tőkéje döntő részét elveszítette. A gyakorlati következmény az, hogy a felek és a könyvvizsgáló, valamint tanácsadó cég jelenleg a vételár-korrekció lefolytatásáról egyeztetnek, miközben az Alteo a Könyvvizsgálói Közfelügyeleti Hatósághoz is beadvánnyal fordult a korábbi beszámolók ellenőrzésének kivizsgálására. A Környezetvédelem rovat szempontjából kulcsfontosságú, hogy a hulladékkezelési tevékenységet végző vállalkozás megvásárlása és az azt övező gazdasági, valamint könyvvizsgálati botrány közvetlenül érinti a veszélyes anyagokkal foglalkozó iparág hazai szereplőjét."
+            },
+            "tolkien": {
+              "title": "A hulladék mezsgyéjén fakadó alkuk és a megroggyant kincstár krónikája",
+              "body": "Az Alteo néven ismert hatalmasság újabb hivatalos panaszt emelt a Global Refuse Holding Zrt. eladói ellen az Éltex Kft. nevű, veszélyes hulladékok elnyelésével foglalkozó birtok tizennögy milliárdos, nehéz kövekkel fizetett megvásárlása ügyében. A környezeti tisztaságot és hulladékkezelést is érintő cég a korábbi ígéretekkel szemben veszteségbe süllyedt, és könyveinek sötét hibái miatt saját tőkéjének legnagyobb részét elhullajtotta."
+            },
+            "reito": {
+              "title": "Tizenkilencmilliárdos szemétkupac: mikor a papírokból kikerül a méreg",
+              "body": "Az Alteo nevű, pénzügyileg megizzadt cég újabb reklamációt nyújtott be a Global Refuse Holding Zrt.-nek az Éltex Kft. nevű, veszélyes hulladékokat kezelő vállalkozás 18,9 milliárd forintos felvásárlása miatt. A környezetvédelmi és hulladékfeldolgozó szférát érintő akcióban kiderült, hogy a csillogónak festett üzlet mögött súlyos könyvelési hibák és elveszett saját tőke lapulnak. Ennek kézzelfogható eredménye az, hogy a felek most a könyvvizsgálók gyűrűjében a vételár lefaragásán vitatkoznak, az Alteo pedig a Könyvvizsgálói Közfelügyeleti Hatósághoz rohant a mérlegeket rongáló hibák miatt."
+            }
+          }
         },
         {
           "source": "Origo.hu",
@@ -3116,7 +3207,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A december 15-i határozattal a Fővárosi Főügyészségre ruházták át a Tiborcz Istvánt is érintő, az Elios Innovatív Zrt. 2009 és 2014 közötti uniós finanszírozású közvilágítási pályázataival kapcsolatos nyomozás felügyeletét, az akták átadása pedig már megtörtént. Ez a belföldi fejlemény garantálja, hogy az ügy nem kerül vissza azokhoz a Pest Megyei Főügyészséghez tartozó ügyészekhez, akik a korábbi, 2018-ban bűncselekmény hiányában lezárt eljárásban csupán kartellgyanúként kezelték az OLAF által szervezett csalásként feltárt ügyet. A nyomozást Fejes Péter legfőbb ügyész és helyettese, Costopulos Orestis december 3-án indította újra, mivel a tényállást korábban nem derítették fel kellő alapossággal, ráadásul azt az új fejleményt is vizsgálni kell, hogy az akkori magyar kormány az eljárás megszüntetése után kivonta az Elios projektjeit a 2007–2013-as uniós költségvetési ciklus záróelszámolásából."
+        },
+        "tolkien": {
+          "title": "Az Elios árnyai és a fővárosi igazság krónikája",
+          "body": "A december tizenötödikén kelt szigorú határozat által a Fővárosi Főügyészség karjába helyeztetett át a Tiborcz Istvánt is övező nyomozás terhe, s a sötét akták vándorlása máris végbement e belföldi földön. E fenséges váltás örökre elzárja az utat ama sötétség őrzői elől, kik másfél évtizeden át gátolták a felelősségre vonást, és az OLAF által feltárt, uniós kincstárat megrabló tizenhárom milliárd forintos hálót csupán pitiáner céges játékként mutatták be. December harmadikán Fejes Péter fővezér és Costopulos Orestis helyettes trombitált riadót az elmaradt igazságért, mert a régmúlt idők vizsgálói homályban hagyták a tényeket, s a kormány még az elszámolásból is kimenekítette az Elios fénytelen lámpásait. Ha a most útjára indult és szigorúbb kezekbe adott hadjáratban beigazolódik a bűnszövetség sötét árnyéka, a főszereplőkre akár húsz esztendős láncra verés is várhat a börtönök mélyén."
+        },
+        "reito": {
+          "title": "A milliárdos lámpák esete a bürokraták Bermuda-háromszögével",
+          "body": "December 15-én egy hivatalos határozat soha nem látott sebességgel paszírozta át a Tiborcz Istvánhoz köthető Elios-ügy iratcsomóit a Pest megyei irodákból éppen a Fővárosi Főügyészség íróasztalára, ahol az akták átadása már meg is történt. Ez a belföldi körhintázás rögvest elejét veszi annak, hogy a papírok visszacsusszanjanak azokhoz az ügyészekhez, akik tizenöt éven keresztül óriási lelkesedéssel simították el a nyomozásokat, és az OLAF által leleplezett, uniós milliárdokat lenyúló hálózatot csupán egy baráti kartellgyanúnak álmodták. December 3-án Fejes Péter főügyész és Costopulos Orestis helyettes rántotta meg a vészféket, kijelentve, hogy a korábbi aktákat alaposság hiányában lapátolták félre, ráadásul a kormány még az Elios projekteket is elegánsan kiszedte a 2007–2013-as záróelszámolásból. Ha a Fővárosi Főügyészség új felügyelete alatt lefolytatott hajszában a bűnszervezeti keret is rábizonyul a népre, a főszereplők akár húsz évnyi lakat alatti pihenőre is számíthatnak a tizenhárommilliárdos számla mellé."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -3128,9 +3232,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0063ea3c-addb-4315-ba3d-955963178d8a.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "bf510298fc3e2a8d0540af081029ea99ce763a5d456dc85a3513ac490a8479cc",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Válasz Online 1600 milliárd forintnyi, a NER-hez köthető vagyont azonosított Matolcsy Ádám, Szíjj László, Vida József, Jellinek Dániel, Rogán Antal és Seszták Miklós, valamint más szereplők magántőke- és zárt körű ingatlanalapjaiban. A kutatást egy pénzügyminiszteri engedély és a Tisza-kormány adatszolgáltatási kötelezettsége tette lehetővé, amely eddig 200 alapot dolgozott fel. Az adatok szerint a vagyon akár a 1800–2000 milliárd forintot is elérheti, miközben több alapkezelő nem teszi közzé a nettó eszközértékét. A legnagyobb tételt Jellinek Dániel Indotek-csoportja képviseli 850 milliárd forinttal, míg Matolcsy Ádámhoz 170 milliárdot, Szíjj Lászlóhoz 132 milliárdot, Gubicza Ágostonhoz 75 milliárdot, a Carion-körhöz pedig 130 milliárd forintot kötöttek."
+        },
+        "tolkien": {
+          "title": "Az Árnyék Alapok Kincseskamrája",
+          "body": "A mélyből feltörő adatok árja elhozta a belföldi hatalmasságok rejtett kincseinek számbavételét, amint Matolcsy Ádám, Szíjj László, Vida József, Jellinek Dániel, Rogán Antal és Seszták Miklós birodalmai megmutatták ezerhatszáz milliárd forintra rúgó vagyonukat. A Tisza-kormány által kovácsolt, uniós parancsra született törvény fénylő kardként hatolt át a magántőke- és zárt körű ingatlanalapok titkain, miközben kétszáz kaput nyitottak meg a pénzügyminiszter pecsétjével. Az Indotek hatalmas bástkái önmagukban nyolcázötven milliárdot őriznek e labirintusban, bár a titkok ködje miatt a rejtőzködő halmok értéke akár a kétezer milliárdot is súrolhatja. Így tárultak fel a hatalom titkos kamrái a krónikusok előtt, ahol a számok vastag falai mögött a NER birodalmának mérhetetlen kincsei sorakoznak."
+        },
+        "reito": {
+          "title": "Ezerhatszáz milliárd a kalapból",
+          "body": "A Válasz Online belföldi kutakodása nyomán ezerhatszáz milliárd forintnyi NER-vagyont sikerült kihalászni a magántőke- és zárt körű ingatlanalapok zavaros vizéből, közvetlenül Matolcsy Ádám, Szíjj László, Vida József, Jellinek Dániel, Rogán Antal és Seszták Miklós környékéről. A Tisza-kormány adatszolgáltatási kényszere és egy ócska pénzügyminiszteri engedély pont elég volt ahhoz, hogy kétszáz alap leltárba kerüljön, bár a vagyon a torkosabb alapkezelők hallgatása miatt akár kétezer milliárdra is hízhat. A pénzparádé élén Jellinek Dániel Indotek-csoportja robog nyolcszázötven milliárddal, míg a többi érintett – Matolcsy Ádámtól a Carion-körig – vidáman osztozik a maradék százmilliárdokon. A titokzatosság persze teljes, hiszen a befektetők neveit még a fémzárak sem őrzik olyan makacsul, mint ezek az üresen kongónak tűnő, milliárdos alapok."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -3142,9 +3259,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f9c24490-9896-4333-abc9-5056f3247199.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "3045ba6617be7d6131a531886c89ef1cc865c5075c69a37e7afdd9f70e2e7ff3",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Magyar Posta és a repülőtérre érkező e-kereskedelmi küldemények vámügyintézését és továbbítását végző Ghibli logisztikai cég napi 6-800 darab harmadik országból, jellemzően Kínából érkező csomag vámkezelésével van lemaradva a november 1-jén életbe lépett új uniós előírás miatt. Az új szabályozás előírja, hogy a vámkezeléshez a csomagban lévő árutípus megjelölése mellett magát a konkrét terméket is azonosítani kell, hogy a NAV felismerje a veszélyesnek talált modellek más eladók általi forgalmazását. A fennakadás miatt a posta nem boldogul a külföldi csomagok vámkezelésével, és aki nem figyel, az a rendeléséhez sem juthat hozzá. Ezzel a belföldi logisztikai és vámkezelési folyamatokat, valamint a küldemények kiszállítását közvetlenül érintő problémával szembesülnek az ügyfelek."
+        },
+        "tolkien": {
+          "title": "A vámkapuk árnyéka és a messzi földről jött küldemények rejtélye",
+          "body": "A Magyar Posta és a Ghibli logisztikai cég kapuinál napi 6-800 darab harmadik országból, így Kínából érkező csomag rekedt meg a vámkezelés rögös útján, mivel a november 1-jén életbe lépett új uniós előírás sötét árnyat vetett az ügyintézésre. E szigorú parancs szerint immár nem elegendő csupán az áru fajtáját megnevezni, hanem magát a konkrét tárgyat is meg kell ismerni, hogy a NAV felismerje a veszélyesnek talált portékákat a más eladók sátraiban. E fennakadás miatt a posta hajósai és futárai képtelenek bírni a küldemények áradatával, és ki nem figyel, az örökre elveszítheti a hőn áhított rendelését. Ez a hazai földeket és várakat elérő akadály mélyen sújtja mindazokat, akik a távoli birodalmakból várják küldeményeiket."
+        },
+        "reito": {
+          "title": "Kína, vámhivatal, káosz: amikor a csomag csak nézi a posta zárt ajtaját",
+          "body": "A Magyar Posta és a repülőtéri küldeményekkel foglalkozó Ghibli logisztikai cég napi 6-800 harmadik országból, főleg Kínából befutó csomaggal van lemaradva, mert a november 1-jén életbe lépett új uniós előírás alaposan felkavarta az állóvizet. Az új szabály értelmében a vámkezeléshez már nem elég a csomag árutípusát megböki, hanem magát a konkrét terméket is azonosítani kell, hogy a NAV kiszűrje a veszélyes modelleket más piactereken is. Emiatt a posta egyszerűen nem bír a külföldi csomagok vámkezelésével, és aki nem figyel odahasítva, az soha nem kapja meg a rendelését. Ez a belföldi logisztikai fejtörő garantálja, hogy a vásárlók izgalmas pillanatokat éljenek át a postás ajtajáig vezető úton."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
