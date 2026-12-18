@@ -10,11 +10,36 @@
         "films"
       ],
       "image": "https://assets.telex.hu/images/20261218/1797608604-temp-6eddr00pbjum3pbjfbd_cimlap-normal.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "bc0eec5ecb37bc4b"
-      }
+      "prepared": {
+        "source": "Telex",
+        "title": "A SuperTV2-n mutatják be a 120 millió forint állami támogatásból is készült Curtis-dokumentumfilmet",
+        "url": "https://telex.hu/after/2026/12/18/curtis-dokumentumfilm-supertv2-bemutato-120-millio-allami-tamogatas",
+        "published": "Fri, 18 Dec 2026 16:48:05 +0100",
+        "categories": [
+          "films"
+        ],
+        "image": "https://assets.telex.hu/images/20261218/1797608604-temp-6eddr00pbjum3pbjfbd_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/szanto-nagy-balint"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9a0edb2a1f4e91f71f816702dfaf4e6ee0cad12788817f198c57844a961e09d2",
+        "variants": {
+          "original": {
+            "body": "A CURTIS – A legismertebb senki című, Széki Attiláról szóló dokumentumfilmet a SuperTV2 mutatja be december 30-i premierként, amelyre a nézőknek 23:15-ig kell várniuk. A mozgókép- és filmgyártási projektek rovatába tartozó alkotáshoz a Nemzeti Filmintézet (NFI) Televíziós Döntőbizottsága korábban 120 millió forint állami támogatást biztosított, amelyet a szerződés ütemezése szerint le tudtak hívni. Eszes-Istenes Viktor, a Curtis Story Production vezető producere novemberre lezártnak minősítette a forgatást és az utómunkákat, majd hozzátette, hogy a vezetőségváltás után is zökkenőmentes az együttműködés az NFI-vel, amely július végén átmeneti döntőbizottságot kapott."
+          },
+          "tolkien": {
+            "title": "A Legismertebb Senki krónikája: fény gyúl a késő éji órán",
+            "body": "A CURTIS – A legismertebb senki című, Széki Attiláról szóló filmalkotást a SuperTV2 tűzi műsorára december 30-án, és a nézőknek huszonhárom óra tizenlövegnyi percig kell várniuk e mozgóképes krónika eljövetelére. E rovat filmtörténeti lapjait gazdagítva a Nemzeti Filmintézet Televíziós Döntőbizottsága százhúsz millió ezüstforintnyi állami támogatással egyengette az utat, amelyet a szerződés parancsai szerint hívtak le a készítők. Eszes-Istenes Viktor vezető producer szavai szerint novemberre véget ért a forgatás és az utómunkák vihara, az NFI új vezetőinek kinevezése után pedig zökkenőmentes maradt az egyetértés e múlandó világban."
+          },
+          "reito": {
+            "title": "Curtis a képernyőn: éjféli műszak a tizenhat tucat millióért",
+            "body": "A CURTIS – A legismertebb senki című dokumentumfilmet a SuperTV2 mutatja be december 30-án, ahol a filmrajongók órái éjjel 23:15-ig ketyegnek a premierig. A mozgóképes raktárak mélyéről előkerülő alkotáshoz a Nemzeti Filmintézet Televíziós Döntőbizottsága kerek 120 millió forint állami támogatást gurított be, amit a szerződéses ütemezés szerint pontosan le is hívtak. Eszes-Istenes Viktor, a Curtis Story Production főnöke novemberre lezárta a forgatást és az utómunkákat, így a július végi vezetőváltás és az átmeneti döntőbizottság érkezése után is olajozottan gurult a szekér az NFI-vel."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -45,7 +70,63 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "version": 5,
         "queryKey": "a8a249b9f7ef731f"
-      }
+      },
+      "prepared": {
+        "source": "HVG",
+        "title": "Cannes polgármestere, a francia Trump már az Élysée-palotában látja magát",
+        "url": "https://hvg.hu/360/20261218_david-lisnard-cannes-polgarmester-elnokvalasztas-franciaorszag",
+        "published": "Fri, 18 Dec 2026 15:59:00 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c79c7532-8dac-462c-859c-2225b0c88c34.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/elet/20261218_zugkocsma-tarsasjatek-kritika-speakesy-vital-lacerda-jatek-ajanlo-new-york-manhattan-szesztilalom-ebx",
+          "https://hvg.hu/itthon/20261218_bkk-karacsonyi-szilveszteri-menetrend-budapest",
+          "https://hvg.hu/tudomany/20261218_elektromos-roller-karacsonyra-xiaomi-nami-navee-segway",
+          "https://hvg.hu/kultura/20261218_hvg-karacsonyi-konyvajanlo-ajandek-utolso-resz",
+          "https://hvg.hu/sport/20261218_noi-kezilabda-europa-bajnoksag-elodonto-magyarorszag-nemetorszag",
+          "https://hvg.hu/360/20261218_david-lisnard-cannes-polgarmester-elnokvalasztas-franciaorszag",
+          "https://hvg.hu/kultura/20261218_meszaros-marta-kossuth-dijas-filmrendezo-meghalt",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/itthon/20261218_alantas-kerdesek-mondta-balog-a-vizsgalobizottsagi-meghallgatasa-utan",
+          "https://hvg.hu/itthon/20261218_budapest-fovarosi-kozgyules-ingyesen-parkolas-zold-rendszam-vizsglat-kedvezmeny-lakossagi-kezdemenyezes",
+          "https://hvg.hu/360/20261218_katalin-walesi-hercegne-heal-dokumentumfilm-rak-gyogyulas-kiralyi-csalad",
+          "https://hvg.hu/itthon/20261218_matolcsy-adam-elmenekulhetett-oroszorszagbol",
+          "https://hvg.hu/itthon/20261218_schadl-gyorgy-kozmedia-interju-vegrehajtoi-kar-korrupcio-hazi-orizet-meghallgatas",
+          "https://hvg.hu/gazdasag/20261218_magyar-peter-vitezy-david-mkif-autopalya-koncesszio-megszuntetes-szerzodes",
+          "https://hvg.hu/vilag/20261218_ukrajna-unios-csatlakozasi-targyalasok-lezarasa",
+          "https://hvg.hu/kultura/20261218_hobo-uj-dallal-bucsuzik-deak-bill-gyulatol",
+          "https://hvg.hu/itthon/20261218_republikon-fidesz-kdnp-tisza-part-mi-hazank-kozvelemeny-kutatas",
+          "https://hvg.hu/vilag/20261218_drontamadas-hajo-fekete-tenger-romania",
+          "https://hvg.hu/vilag/20261218_friss-fotok-krimi-hid-ukrajna-tamadas",
+          "https://pulzus.hvg.hu/tarsadalom/20261218_mesterseges-intelligencia-tanulas-ai-mi-horvath-laszlo-interju",
+          "https://hvg.hu/elet/20261218_2026-os-hvg-cimlapok-galeria-szavazas",
+          "https://hvg.hu/360/20261218_tuz-folott-sutni-egy-kulon-szakma-adorjanyi-mariusszal-a-nyarspolgar-bbq",
+          "https://hvg.hu/gazdasag/20261218_paks-fenekkuszob-jutalom-magyar-kozlony-kormany-hatarozat",
+          "https://hvg.hu/itthon/20261218_ejszakaba-nyulo-razzia-meszaros-lorinc-bank-telefon-lefoglalas",
+          "https://hvg.hu/360/20261218_gabor-zsazsa-100-eve-halt-meg",
+          "https://hvg.hu/360/20261216_median-decemberben-is-kitart-a-derulatas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1e8f980e20b1ddafd512636ad3156ec4e000af33e58603eb29e6362dcc61aab6",
+        "variants": {
+          "original": {
+            "body": "A francia Riviérán fekvő Cannes polgármestere, a határozottan jobboldali David Lisnard a 2014 óta épített, országossá bővült Nouvelle Énergie nevű szervezetével a jövő évi francia elnökválasztás meglepetésjelöltjévé lépett elő. A közvélemény-kutatások szerint a Donald Trumpéhoz és Javier Mileihez hasonlított politikus mintegy 19 százalékos támogatottsággal szorosan követi a 20 százalék körül álló Jean-Luc Mélenchont, míg Marine Le Pen 30 százalék körül vezet. Az elnökválasztás küszöbén álló jelölt a két favorit alternatívájaként politikai váltást hirdet, miután 2014 óta Cannes élén, 2021 óta pedig a francia polgármesterek szövetségének elnökeként is irányít, és korábban 2016-ban a burkini betiltásáról is döntött a településen."
+          },
+          "tolkien": {
+            "title": "A Riviéra viharos partjairól az Élysée-palota trónusáig",
+            "body": "Cannes fényes városa, mely a filmfesztiválok csillogásáról híres, most ura, David Lisnard révén a francia elnökválasztás csatamezejének középpontjába lépett. A sötét és határozott jobboldali ösvényt járó vezér, akinek politikája a messzi földek viharos uraihoz hasonlít, a Nouvelle Énergie nevű, kétszázezer követőt számláló sereggel tör előre a hatalom kapui felé. A nép akaratát mérő kőtáblák szerint tizenkilenc százalékos táborával már ott lohol a radikálisok vezérének nyomában, miközben a harcmező legnagyobb ura, Marine Le Pen még harminc százalékos erőt mutat. A burkini egykori tiltásának viharait megjárt, Cannes-t kétezer-tizennegyed óta védelmező polgármester a két nagy rivális hatalmát megtörve hirdet új hajnalt az Élysée-palota felé vezető úton."
+          },
+          "reito": {
+            "title": "A francia Trump naptárában már csak az Élysée-palota hiányzik",
+            "body": "Cannes első embere, a láncfűrészes elnököket és amerikai elveket idéző David Lisnard úgy döntött, hogy a Riviéra napsütése után beveszi az Élysée-palotát is a Nouvelle Énergie nevű magánhadseregével. A közvélemény-kutatók legfrissebb számtana szerint a 19 százalékos támogatottságú polgármester már liheg a 20 százalékos Jean-Luc Mélenchon nyakában, bár a 30 százalékos Marine Le Pentől még messze lemarad. A 2014 óta várost, 2021 óta pedig a francia polgármesterek szövetségét is vezető fenegyerek most a két favorit valódi alternatívájaként tünteti fel magát. Az egykori burkini-tiltás veteránja ezzel a csomaggal célozza meg a jövő évi francia elnökválasztás célszalagját."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
