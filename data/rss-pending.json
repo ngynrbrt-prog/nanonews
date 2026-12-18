@@ -1005,7 +1005,7 @@
     },
     {
       "source": "Portfolio.hu",
-      "published": "Fri, 18 Dec 2026 18:49:00 +0100",
+      "published": "Fri, 18 Dec 2026 20:40:00 +0100",
       "observed": "2026-12-18T19:07:09.691930+01:00",
       "title": "Különös mozgás a forint árfolyamában",
       "link": "https://www.portfolio.hu/deviza/20261218/kulonos-mozgas-a-forint-arfolyamaban-884450",
@@ -1317,7 +1317,7 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.portfolio.hu/articles/images-lg/j/o/_/jo-uton-jar-az-omv-ahhoz-hogy-a-nagyok-koze-keruljon-299389.jpg"
+      "image": "https://pcdn.hu/articles/images-lg/j/o/_/jo-uton-jar-az-omv-ahhoz-hogy-a-nagyok-koze-keruljon-299389.jpg"
     },
     {
       "source": "Portfolio.hu",
@@ -1466,8 +1466,366 @@
       "link": "https://www.origo.hu/itthon/2026/12/fekvorendor-felszedtek-keszthelyen",
       "categories": [],
       "image": "https://cdn.origo.hu/2026/12/6PaQlUf2mpjIKxuSwmnGNo0vCnXlKto7bkMqjNjh-NU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNi9lZDIyZmIwMDBiYzgwYTRiODAzNTk5NzUwOThmYjNiNDZiYTI2NTBkNDE0ZTllNWJiZDQyYzQwYmI0YTkyNTli.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 18 Dec 2026 20:30:22 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Tiltott vágyak, kiszolgáltatott gyerekek",
+      "link": "https://telex.hu/karakter/konyvespolc/2026/12/18/karin-smirnoff-cukorkigyo-kritika",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261215/1797345586-temp-ufoctstc9tjqcgiaaee_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 18 Dec 2026 20:24:28 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Meghalt Mészáros Márta filmrendező",
+      "link": "https://telex.hu/karakter/kultura/2026/12/18/meghalt-meszaros-marta-filmrendezo",
+      "categories": [
+        "films"
+      ],
+      "image": "https://assets.telex.hu/images/20261218/1797621497-temp-0kis554hsjet9ifmpoc_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 18 Dec 2026 19:59:22 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Trump házhoz ment a pofonért, ami nagyot csattant",
+      "link": "https://telex.hu/kulfold/2026/12/18/jeffrey-epstein-donald-trump-kongresszus-torveny-veto",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://assets.telex.hu/images/20261218/1797609990-temp-607ju2oifhfi0nfdomc_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 18 Dec 2026 19:27:37 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Dróncsapás érhetett egy hajót a román partoknál, nincs nyoma a török kapitánynak",
+      "link": "https://telex.hu/kulfold/2026/12/18/fekete-tenger-romania-sulina-hajo-dron-talalat",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261218/1797618080-temp-joumh91l7nq92alfpli_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Fri, 18 Dec 2026 19:18:00 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "A németek tempója sok volt, nem jutott Eb-döntőbe a magyar női kéziválogatott",
+      "link": "https://telex.hu/sport/2026/12/18/noi-kezi-eb-elodonto-magyar-nemet",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261218/1797615721-temp-3n0a6ou52eiveknifli_cimlap-normal.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 18 Dec 2026 19:39:53 Z",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Meghalt Mészáros Márta filmrendező",
+      "link": "https://hvg.hu/kultura/20261218_meszaros-marta-kossuth-dijas-filmrendezo-meghalt",
+      "categories": [
+        "films"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/02b350ce-b0dc-47fc-baf0-4cf34ec1e0be.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 18 Dec 2026 19:37:00 Z",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Paksi védekezés: 256 milliós jutalomról döntött a kormány",
+      "link": "https://hvg.hu/gazdasag/20261218_paks-fenekkuszob-jutalom-magyar-kozlony-kormany-hatarozat",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/09988ddd-6b76-459c-a9e3-1ea7592a20ab.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 18 Dec 2026 19:30:00 Z",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Az elfojtott érzések szörnyeket teremtenek? – a HVG karácsonyi könyvajánlója, utolsó rész",
+      "link": "https://hvg.hu/kultura/20261218_hvg-karacsonyi-konyvajanlo-ajandek-utolso-resz",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/70dde6f1-9d77-4f25-97b3-6340df6c3c52.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 18 Dec 2026 19:21:25 Z",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Hobo új dallal búcsúzik barátjától, Deák Bill Gyulától",
+      "link": "https://hvg.hu/kultura/20261218_hobo-uj-dallal-bucsuzik-deak-bill-gyulatol",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1745f27e-ea9d-405f-80e1-c3c175758fa2.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 18 Dec 2026 19:20:00 Z",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Ezeket a legendás Mercedeseket és BMW-ket köszönhetjük a napokban elhunyt Paul Bracqnak",
+      "link": "https://hvg.hu/cegauto/20261218_meghalt-tobb-legendas-mercedes-es-bmw-formatervezoje",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/cb79e91d-ff20-47af-a421-028d16a9d68c.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Fri, 18 Dec 2026 19:03:00 Z",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Kómába esett és meghalt egy férfi, miután fogyókúrás gyógyszerrel kezelte magát",
+      "link": "https://hvg.hu/tudomany/20261218_fogyokuras-gyogyszer-glp-1-b1-vitamin-hiany",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/83eb2a9d-be72-432c-b1cf-36c7bd3a5b04.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 18 Dec 2026 19:41:43 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Erste Liga: remek hajrával nyert a címvédő",
+      "link": "https://nemzetisport.hu/jegkorong/2026/12/erste-liga-remek-hajraval-nyert-a-cimvedo",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/raM2W9nRpQ0t8lIlbKpL-CgkRFMrd33lJQq1Zyu0Tkc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTgvOWNkMmNhNmYyMDk5YTg2MTg5Y2QyYjEzZDQ1YzMyZWRiOGFhZTQ3YTdhODlhYmRlY2I5NjFlMGUzMDBlNzQ0NA.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 18 Dec 2026 19:34:18 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "„Mi adtuk a németek kezébe a győzelmet” – Klujber Katrin szerint a kapitányt kell megkérdezni, miért játszott kevesebbet",
+      "link": "https://nemzetisport.hu/kezilabda/2026/12/klujber-katrin-csalodott-vagyok-mert-mi-adtuk-a-nemetek-kezebe-a-gyozelmet",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/RoJ7R2bhJIE5h3UP1mY8QTTQ9HIr2FzKngGtC6-rblI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTgvMjE4NjI1MjNiNzdjYmQzNWE1YzRjYjQyYjFjYjJhY2JjNTZlYWU2YjI5NjllN2Y2M2YwY2RhMTc5Zjc0NGU5Yw.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 18 Dec 2026 19:27:53 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Serie A: ismét győzött a Lazio, hat gólig meg sem állt",
+      "link": "https://nemzetisport.hu/olasz-labdarugas/2026/12/serie-a-ismet-gyozott-a-lazio-hat-golig-meg-sem-allt",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/jbs3gu5eXo6ea1IPDfkvv95O30qXHkPnjKFMPufeh5Q/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTgvNWM0MzAwZDk1Y2I2YjM3MzU5NjA1NzVjNzYyY2MwMzE4NDE1MGFkYmNkOTkwZTk5OTBhNDhlN2Q3NzQwMzE2YQ.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 18 Dec 2026 19:25:56 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Férfi kosárlabda NB I: hatpontos kaposvári siker",
+      "link": "https://nemzetisport.hu/kosarlabda/2026/12/ferfi-kosarlabda-nb-i-hatpontos-kaposvari-siker",
+      "categories": [
+        "nba"
+      ],
+      "image": "https://cdn.nemzetisport.hu/2026/12/Z4SQQjO4aA_y4N9gG58I9BL_ESH7eJZpflP6eIfc_DU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTgvNDRkNTczM2Y3ZGI1NDYwZWQ2ZjRhNzMwNjZmNmU5NGE2MzdlMDliMDlmZGVmNThjMGM1ZTM0YjZlZmU3MjQwMw.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 18 Dec 2026 19:15:57 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Szemerey Zsófi: Mindent meg fogunk tenni a bronz megszerzéséért",
+      "link": "https://nemzetisport.hu/kezilabda/2026/12/szemerey-zsofi-mindent-meg-fogunk-tenni-a-bronz-megszerzeseert",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/MPNci3elIUhNVM4f_UzryhptBU1rwKONK5iq7E6OxAY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTgvOGI1NGY5M2UzMWQwYjExZDJlMGI4ZWI4NzNkNTcyYWZiYzcyZjhjZjkzMzczMDYwMDE2YjI5Zjg4Y2YyNDg0Nw.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Fri, 18 Dec 2026 18:57:16 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Danyi Gábor: Becsüljük meg a négy közé jutást!",
+      "link": "https://nemzetisport.hu/kezilabda/2026/12/danyi-gabor-becsuljuk-meg-a-negy-koze-jutast",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/hyoUQwwZt7lMCgCwLKkubwU8Uj-XmlLJzc2Trwq_aEc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTgvMDFmMWE0NmFmYWQ1NDMzZjhiNGMyNDBjOGVhYTAzNmJiOTc0NDEwMzJhOTQ5YzZiMWEyNzcyNTdiZWY5MzAxYQ.jpg"
+    },
+    {
+      "source": "444.hu",
+      "published": "Fri, 18 Dec 2026 20:46:47 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Mint a pengős malacot, úgy cseszte le a Gucci dolgozóit tulajdonos legendásan paraszt vezérigazgatója",
+      "link": "https://444.hu/2026/12/18/mint-a-pengos-malacot-ugy-cseszte-le-a-gucci-dolgozoit-tulajdonos-legendasan-paraszt-vezerigazgatoja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [],
+      "image": ""
+    },
+    {
+      "source": "444.hu",
+      "published": "Fri, 18 Dec 2026 20:45:17 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Meghalt Mészáros Márta",
+      "link": "https://444.hu/2026/12/18/meghalt-meszaros-marta?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [
+        "films"
+      ],
+      "image": ""
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 18 Dec 2026 20:51:00 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Nagy bejelentés Vitézytől: aláírták az autópálya-koncesszió megszüntetését",
+      "link": "https://www.portfolio.hu/gazdasag/20261218/nagy-bejelentes-vitezytol-alairtak-az-autopalya-koncesszio-megszunteteset-884736",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/d/b/o/dbogi20261001060-879002.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 18 Dec 2026 20:51:00 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Hetvenezer rendőrt vezényelnek az utcákra, elszabadulhatnak az indulatok karácsony előtt Franciaországban",
+      "link": "https://www.portfolio.hu/gazdasag/20261218/hetvenezer-rendort-vezenyelnek-az-utcakra-elszabadulhatnak-az-indulatok-karacsony-elott-franciaorszagban-884738",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1277004823-franciaorszag-tuntetes-tiltakozas-sztrajk-zavargas-francia-konfliktus-p-871156.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 18 Dec 2026 20:47:00 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Már az atomfegyverek bevetéséről kérdezik az oroszokat",
+      "link": "https://www.portfolio.hu/global/20261218/mar-az-atomfegyverek-beveteserol-kerdezik-az-oroszokat-884734",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/a/t/o/atomfegyver-nuklearis-fegyver-felho-506265.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 18 Dec 2026 20:32:00 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Megtámadták a gazdag olajállamot: stratégiai finomítók és erőművek kerültek tűz alá",
+      "link": "https://www.portfolio.hu/global/20261218/megtamadtak-a-gazdag-olajallamot-strategiai-finomitok-es-eromuvek-kerultek-tuz-ala-884730",
+      "categories": [],
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2227025291-szaud-arabia-tuzijatek-felhokarcolo-varos-unnep-epulet-879000.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 18 Dec 2026 20:21:00 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Négy magyar nagyvállalat szállhat be Ukrajna újjáépítésébe",
+      "link": "https://www.portfolio.hu/gazdasag/20261218/negy-magyar-nagyvallalat-szallhat-be-ukrajna-ujjaepitesebe-884728",
+      "categories": [
+        "parliament",
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/u/k/r/ukrajna-zaszlo-szolidaritas-orosz-ukran-haboru-ukran-homlokzat-epulet-lakas-haboru-873618.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 18 Dec 2026 20:17:00 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Ezermilliárdos üzletet kötött a gyógyszeripari óriás, egy magyar gyár is gazdát cserélhet",
+      "link": "https://www.portfolio.hu/gazdasag/20261218/ezermilliardos-uzletet-kotott-a-gyogyszeripari-orias-egy-magyar-gyar-is-gazdat-cserelhet-884726",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/s/a/n/sanofi-koronavirus-gyogyszergyarto-novavax-vakcina-682145.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 18 Dec 2026 20:15:00 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Vége az ingyenes parkolásnak: januártól a zsebükbe kell nyúlniuk a budapesti elektromos autósoknak",
+      "link": "https://www.portfolio.hu/gazdasag/20261218/vege-az-ingyenes-parkolasnak-januartol-a-zsebukbe-kell-nyulniuk-a-budapesti-elektromos-autosoknak-884722",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/r/e/n/renault-renault-elektromos-aut-elektromos-tlt-tltlloms-elektromobilits-szemlyaut-835488.jpg"
+    },
+    {
+      "source": "Portfolio.hu",
+      "published": "Fri, 18 Dec 2026 20:08:00 +0100",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Nagy változás készül: megnyithatják a magyar piacot az ukrán kukorica előtt",
+      "link": "https://www.portfolio.hu/gazdasag/20261218/nagy-valtozas-keszul-megnyithatjak-a-magyar-piacot-az-ukran-kukorica-elott-884724",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://pcdn.hu/articles/images-xl/k/u/k/kukorica-608942.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 20:00:00 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Az óceán fölött jött világra egy kisfiú – ingyenes utazásokkal lepte meg a légitársaság",
+      "link": "https://www.origo.hu/nagyvilag/2026/12/repulogepen-szuletett-baba-ingyen-repules-ajandek",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/REYEp4Fsf3R-Q2m0RPEAN3nnl-ujQfvrsYyFDe58OOA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC9hMmJhOTY4MmE5NDRiOTIyMzRlNjI4YTY4ZTJkOWMxMTE5MmI1NGU5ZjlmMzFiNGU5ZTI0NjNjYzgxNTVhNGVj.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 19:58:20 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Klujber Katrin: Az edzőt kell megkérdezni, miért nem játszottam többet",
+      "link": "https://www.origo.hu/sport/sport-csapat/2026/12/klujber-katrin-magyarorszag-nemetorszag-reakcio",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/69b0z4H0CK2X_IoAhUuPA4_r3DoDkO6RtLB52TgwHFQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wNS9hYzY2YzcwZWEwNzlmYWUyOTU3NDY1MThhM2ExNTQzNDBmNmE5MzJmYmM1MzA0YTYxZTI0YzU2NWZiMGExOTNk.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 19:45:00 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Hét napot töltött kómában az idegsebész, azt állítja, hogy látta a túlvilágot",
+      "link": "https://www.origo.hu/nagyvilag/2026/12/tulvilag-idegsebesz",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/07/cPQFVSEdfDW8aSNy24XDsA3Ek-kl6Mp-rWVaGWe-DbA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wNy8wNS81ZmQwMWE1YjNhZDdiOTY0YmIyMTU3NDljOGUzZmMxYzQ0ZDQyZmViODk1MTlhYzI5YjJiYzQxNjJjODRmYmY4.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 19:31:28 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Golovin Vlagyimir felfedte, mi vezetett a németek elleni vereséghez",
+      "link": "https://www.origo.hu/sport/sport-csapat/2026/12/magyarorszag-nemetorszag-golovin-vlagyimir-ertekeles",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/Ya3IZs6QuXT8n0MLYNeVYjibgQy2qD_ow_SBtIYJ6C4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8wMy82MjU0ZDAyZmQxYzJhMmE0YWY3NGY3Yzc5NWI4NTA3ODZiZjRjYjc0NjZhY2EyMmNmMjhlYmEyOWFmZDBmYjc5.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 19:30:00 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "A Dunkin’ már a földönkívülieket is megcélozza, kávézót nyitnának a világűrben",
+      "link": "https://www.origo.hu/nagyvilag/2026/12/kavezot-nyitna-egyik-legnagyobb-lanc-foldonivulieknek-tudosok-aggodnak",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/4CvxJojxQy4z0S3FeOfa2OKSDtVQlTRiA_zBMuFhSsI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNi8xODQ4OWJmMzFlNTg3ZGNjYTcyYmY4MzUzOTFkZTg5YmVkNDdhNmZlNmRhOTk5NzM1MDA3ZmU2ODgyODllYmQ1.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 19:29:29 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Másfél éve nem jut be saját lakásába a 85 éves doktornő – továbbra sincs béke a Jókai utcai házomlás helyszínén",
+      "link": "https://www.origo.hu/itthon/2026/12/jokai-utcai-hazomlas-kemeny-lift-balhe",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/B4P0GmUuWvareDuOu2g3IocgJSAwCvN5ZbGxamJxk1U/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC9lODUzZTI2ODk2NDAzNjhkY2FlMjc0NDllYTIxYjU2MjM2MWIyMzkxZGExODJjMmFkYWUzNGFkYzIwOTAwNzIz.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 19:19:03 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Meghalt Mészáros Márta",
+      "link": "https://www.origo.hu/kultura/2026/12/meszaros-marta-meghalt",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/LjIncUvkkHHhKGQx5ONPJclYNd-ceV4E8OcUJuIbZNo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC82ODM3NTczZDFiNWY3ZGVlMDAwMjE4NDMxNDk1OWQ1NTY5Yjg5OGQzYTYwYzUyMzJmZTljOTAzNzU2OTJmZDgx.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 19:15:00 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Eurovízió: 150 millió ember figyelte a NOX-ot, Péter Szabó Szilvia alig kapott levegőt",
+      "link": "https://www.origo.hu/teve/2026/12/eurovizio-nox-ot-peter-szabo-szilvia",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/K09mzi_TRvI_ZGst4hLNHHpeipDL0peoaUpOeRfLHg4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNi9jN2M5OTc3ODg4ZGVhZTg0ZjMyMGEzMDdkYzk4ZWMyNjRmMmIyZGQ5MzRiNjY4YmQ4MWE3ZDZmYzIxNjI2MzE5.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 19:09:07 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Milliárdos terhek és veszélybe kerülő határvédelem – Deutsch Tamás a migrációs paktum következményeire figyelmeztet",
+      "link": "https://www.origo.hu/kulpol/2026/12/migracios-paktum-deutsch-tamas-hatarvedelem-tisza",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/09/VXPcWzwg1GYeMRIOcXtWLiZ87iZotxRZIEHLv77dyqo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wOS8yNi81NTVmMTc0NmQ1YWE1NzA0ODM3MmM1ODNkZjYzMjJkZGZiNWNkMDA1MjA1MDZjZTViMGE1MmVmZDRjNzU1MTVh.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Fri, 18 Dec 2026 19:02:00 +0000",
+      "observed": "2026-12-18T21:01:38.820739+01:00",
+      "title": "Fodor Zsóka a házasságairól mesélt a Viszony - Marsi Anikóval új részében: „Az első férjemet megtarthattam volna”",
+      "link": "https://www.origo.hu/teve/2026/12/fodor-zsoka-viszony-marsi-anikoval-podcast",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/l8pl-phLRTFajRg0fLTyPeAkpLp8C3IL_ODh4tQawo8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNi9iYTAxYThjNjkzNDVlOGQzNjk0NDljZGI3MmUxMjdlZDNlM2QyNzE2MWU2YTVjZDFhNGM4MGM5MGFmNmRmOTI2.jpg"
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
-  "lastRssCollection": "2026-12-18T20:01:19.980141+01:00"
+  "lastRssCollection": "2026-12-18T21:01:38.820739+01:00"
 }
