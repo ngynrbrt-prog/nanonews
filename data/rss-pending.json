@@ -154,7 +154,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Viktor_Orb%C3%A1n.png/960px-Viktor_Orb%C3%A1n.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Viktor_Orb%C3%A1n.png",
+        "author": "Romiro",
+        "credit": "Own work",
+        "title": "Viktor Orbán.png",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "3c45346b71215549"
+      }
     },
     {
       "source": "HVG",
@@ -259,7 +270,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "c61e2aec3e7d785a"
+      }
     },
     {
       "source": "HVG",
@@ -347,7 +363,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Viktor_Orb%C3%A1n_2016-02-17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Viktor_Orb%C3%A1n_2016-02-17.jpg",
+        "author": "Kremlin.ru",
+        "credit": "http://kremlin.ru/events/president/news/51348/photos",
+        "title": "Viktor Orbán 2016-02-17.jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "version": 5,
+        "queryKey": "3c45346b71215549"
+      }
     },
     {
       "source": "HVG",
@@ -7035,7 +7062,69 @@
         "belfold",
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/39bf0dda-1cf3-4a8b-a5be-2acbd881adae.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/39bf0dda-1cf3-4a8b-a5be-2acbd881adae.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "„Azelőtt mindennap beszéltünk, aztán hónapokig nem tudtam, hol tartják fogva őket”",
+        "url": "https://hvg.hu/vilag/20261218_szaharov-dij-europai-parlament-iran-kinzas-halalbuntetes-borton",
+        "published": "Fri, 18 Dec 2026 05:43:00 Z",
+        "categories": [
+          "parliament",
+          "belfold",
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/39bf0dda-1cf3-4a8b-a5be-2acbd881adae.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.bbc.com/news/articles/cm8x0ve4yd7wo",
+          "https://hvg.hu/vilag/20231019_Poszthumusz_Szaharovdijjal_tuntette_ki_az_EP_az_erkolcsrendeszet_altal_halalra_vert_irani_Mahsa_Aminit",
+          "https://hvg.hu/vilag/20261215_icc-europai-parlament-szaharov-dij",
+          "https://pulzus.hvg.hu/egeszseg/20261217_dio-szuperelelmiszer-hosszu-elet-longevity-egeszseges-bejgli-zserbo-hokifli-omega-3-rost",
+          "https://hvg.hu/tudomany/20261217_szepsegapolas-egeszseg-okosborotva-okosora-arcmaszk",
+          "https://hvg.hu/elet/20261217_karacsony-es-stresszkezeles",
+          "https://hvg.hu/gazdasag/20261217_karacsony-vasarlas-nyitvatartasi-ido-boltok-uzletek-patikak-vasarok-menetrend-karacsonyra-es-az-ev-vegere",
+          "https://hvg.hu/360/20261218_korhazi-takaritas-szerzodesbontas-kis-szolgyemi-ferenc-tombor-andras-fidesz",
+          "https://hvg.hu/itthon/20261218_uj-eljaras-itelotabla-windisch-laszlo-integritas-hatosag-elnoke-levaltas-biro-ferenc",
+          "https://hvg.hu/360/20261218_fehervar-radio-radio1-radettzky-andras-cser-palkovics-andras-mediatanacs",
+          "https://hvg.hu/cimke/interju",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/itthon/20261217_fidesz-frakcio-evvegi-rendezveny",
+          "https://hvg.hu/itthon/20261217_orban-viktor-interju-tisza-fidesz-evzaro",
+          "https://hvg.hu/itthon/20261217_rogan-antal-meghallgatas-vegrehajtasi-visszaeleseket-feltaro-vizsgalobizottsag",
+          "https://hvg.hu/vilag/20261218_szaharov-dij-europai-parlament-iran-kinzas-halalbuntetes-borton",
+          "https://hvg.hu/vilag/20261218_egyesult-allamok-epstein-ugy-donald-trump-veto-kongresszus-feluliras",
+          "https://hvg.hu/gazdasag/20261217_leminositesi-felulvizsgalat-ala-vonta-az-mbh-bankot-a-moody-s-ratings",
+          "https://hvg.hu/itthon/20261217_hegedus-zsolt-takacs-peter-magyar-mentoszolgalat-alapitvany-porsche-cayenne",
+          "https://hvg.hu/itthon/20261217_bajtarsak-digitalis-polgari-kor-relikviak-bardosi-sandor-ifjabb-schobert-norbert-szalay-bobrovniczky-nogradi-gyorgy-sasvari-sandor-szalai-vivien",
+          "https://hvg.hu/itthon/20261217_matolcsy-meghallgatas-utan-vizsgalobizottsag-borton-csoszi-tisza",
+          "https://hvg.hu/elet/20261218_marabu-feknyuz-bekesseges",
+          "https://pulzus.hvg.hu/egeszseg/20261218_lilly-glp1-tabletta-europai-engedely",
+          "https://pulzus.hvg.hu/pszichologia/20261217_szenvedes-univerzalis-reziliencia-orvos-toth-noemi",
+          "https://hvg.hu/itthon/20261218_idojaras-enyhules-kora-tavaszias-ido-napsutes",
+          "https://hvg.hu/gazdasag/20261217_forrong-kecskemet-egyetem-alapitvany-vagyonvesztes-asz-jelentes",
+          "https://hvg.hu/itthon/20261217_molnar-aron-per-orban-viktor-becsuletsertes",
+          "https://hvg.hu/gazdasag/20261217_biztonsagi-hiba-budapest-belgrad-vasut",
+          "https://hvg.hu/kultura/20261217_kritika-bosszuallok-doctor-doom-ebredese",
+          "https://hvg.hu/360/20261216_median-decemberben-is-kitart-a-derulatas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0dd1dc37af7c2c259d6275975e7cb2f222ee890eb98e667986825c9cc5c71012",
+        "variants": {
+          "original": {
+            "body": "Az Európai Parlament az idei Szaharov-díjjal a Nemzetközi Büntetőbíróság tisztségviselőit díjazta a gondolatszabadságért, miközben a Patrióták Európáért frakció jelöltjei a börtönben lévő iráni ikrek, Taraneh és Romina Rahimi voltak. A januárban letartóztatott testvérek közül Taraneh-t halálbüntetésre – „Isten elleni háború” vádjával –, Rominát pedig 25 év börtönre ítélték, ügyükben pedig unokatestvérük, az Egyesült Államokban élő Massoudd Nourmohammadi képviselte őket a díjátadón. A belföldi parlament és a nemzetközi intézmények fórumain zajló események keretében Nourmohammadi beszámolt a tüntetéseket követő brutális iráni rezsimmegtorlásokról, a börtönbeli kínzásokról és a halálra ítélt nők növekvő számáról is. A belföldi és külföldi hírek közé beékelődő, a cikk végén említett hazai kereskedelmi változás szerint idén már december 24-én is zárva lesz a legtöbb boltlánc üzlete, mivel szenteste munkaszüneti nap lett."
+          },
+          "tolkien": {
+            "title": "A sötétség börtönének árnyai és a Szaharov-díj fénylő csarnokai",
+            "body": "Az Európai Parlament magas palotáiban a Nemzetközi Büntetőbíróság tisztségviselői vehették át a gondolatszabadságért járó Szaharov-díjat, míg a Patrióták Európáért frakció által jelölt Taraneh és Romina Rahimi iráni ikerpár börtönévek és a halál árnyékában sínylődik. A január viharos napjain fegyveresek által elhurcolt testvérek közül Taraneh-re az iszlám törvények szerinti halálos ítéletet, Rominára pedig huszonöt esztendős rabságot mértek a kegyetlen uralkodók. Az óceánokon túlról érkező unokatestvér, Massoudd Nourmohammadi emelte fel szavát a mélyből fakadó szenvedésért a díjátadó ünnepségen, miközben a távoli hazában a tüntetések óta nyomorgatott nép jajgat. E sötét krónika árnyékában pedig a közelgő téli napfordulón, december huszonnegyedikén a birodalom kereskedőinek kapui is bezárulnak, mert szenteste napja munkaszüneti ünneppé vált."
+          },
+          "reito": {
+            "title": "A börtönrácsok árnyéka, a párizsi és brüsszeli irodák, valamint a decemberi boltzár",
+            "body": "Brüsszelben az Európai Parlament átadta a Szaharov-díjat a Nemzetközi Büntetőbíróság tisztségviselőinek, míg a Patrióták Európáért frakció által jelölt iráni Rahimi ikrek, Taraneh és Romina a rácsok mögül kénytelenek nézni a világ dolgait. A januári tüntetések után letartóztatott nővérek közül Taraneh-t halálra, Rominát pedig 25 év börtönre ítélték, a díjátadón pedig az Egyesült Államokból érkező unokatestvérük, Massoudd Nourmohammadi helyettesítette őket a beszédek és a diplomáciai egyeztetések közepette. Az iráni rezsim brutális börtönviszonyairól szóló beszámolók mellett a hazai fronton is komoly változás készülődik: idén december 24-én már a legtöbb bolt bezár, mert szenteste hivatalosan is munkaszüneti nap lett."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -7046,7 +7135,67 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/27a28de7-4101-43a9-a9a3-4091e7dd4b6c.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/27a28de7-4101-43a9-a9a3-4091e7dd4b6c.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Hazai árakat kapott a magyar tervezésű vadonatúj VW ID. Tiguan",
+        "url": "https://hvg.hu/cegauto/20261218_hazai-arakat-kapott-a-magyar-tervezesu-vadonatuj-vw-id-tiguan",
+        "published": "Fri, 18 Dec 2026 05:41:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/27a28de7-4101-43a9-a9a3-4091e7dd4b6c.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/cimke/volkswagen",
+          "https://hvg.hu/cegauto/20211207_testverharc_teszten_az_audi_a_skoda_es_a_vw_hasonszoru_villanyautoi",
+          "https://hvg.hu/cegauto/20261009_magyar-tervezesu-vadonatuj-retro-vw-id-tiguan-teszt-velemeny",
+          "https://pulzus.hvg.hu/egeszseg/20261217_dio-szuperelelmiszer-hosszu-elet-longevity-egeszseges-bejgli-zserbo-hokifli-omega-3-rost",
+          "https://hvg.hu/tudomany/20261217_szepsegapolas-egeszseg-okosborotva-okosora-arcmaszk",
+          "https://hvg.hu/elet/20261217_karacsony-es-stresszkezeles",
+          "https://hvg.hu/gazdasag/20261217_karacsony-vasarlas-nyitvatartasi-ido-boltok-uzletek-patikak-vasarok-menetrend-karacsonyra-es-az-ev-vegere",
+          "https://hvg.hu/360/20261218_korhazi-takaritas-szerzodesbontas-kis-szolgyemi-ferenc-tombor-andras-fidesz",
+          "https://hvg.hu/itthon/20261218_uj-eljaras-itelotabla-windisch-laszlo-integritas-hatosag-elnoke-levaltas-biro-ferenc",
+          "https://hvg.hu/360/20261218_fehervar-radio-radio1-radettzky-andras-cser-palkovics-andras-mediatanacs",
+          "https://hvg.hu/cimke/interju",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/itthon/20261217_fidesz-frakcio-evvegi-rendezveny",
+          "https://hvg.hu/itthon/20261217_orban-viktor-interju-tisza-fidesz-evzaro",
+          "https://hvg.hu/itthon/20261217_rogan-antal-meghallgatas-vegrehajtasi-visszaeleseket-feltaro-vizsgalobizottsag",
+          "https://hvg.hu/vilag/20261218_szaharov-dij-europai-parlament-iran-kinzas-halalbuntetes-borton",
+          "https://hvg.hu/vilag/20261218_egyesult-allamok-epstein-ugy-donald-trump-veto-kongresszus-feluliras",
+          "https://hvg.hu/gazdasag/20261217_leminositesi-felulvizsgalat-ala-vonta-az-mbh-bankot-a-moody-s-ratings",
+          "https://hvg.hu/itthon/20261217_hegedus-zsolt-takacs-peter-magyar-mentoszolgalat-alapitvany-porsche-cayenne",
+          "https://hvg.hu/itthon/20261217_bajtarsak-digitalis-polgari-kor-relikviak-bardosi-sandor-ifjabb-schobert-norbert-szalay-bobrovniczky-nogradi-gyorgy-sasvari-sandor-szalai-vivien",
+          "https://hvg.hu/itthon/20261217_matolcsy-meghallgatas-utan-vizsgalobizottsag-borton-csoszi-tisza",
+          "https://hvg.hu/elet/20261218_marabu-feknyuz-bekesseges",
+          "https://pulzus.hvg.hu/egeszseg/20261218_lilly-glp1-tabletta-europai-engedely",
+          "https://pulzus.hvg.hu/pszichologia/20261217_szenvedes-univerzalis-reziliencia-orvos-toth-noemi",
+          "https://hvg.hu/itthon/20261218_idojaras-enyhules-kora-tavaszias-ido-napsutes",
+          "https://hvg.hu/gazdasag/20261217_forrong-kecskemet-egyetem-alapitvany-vagyonvesztes-asz-jelentes",
+          "https://hvg.hu/itthon/20261217_molnar-aron-per-orban-viktor-becsuletsertes",
+          "https://hvg.hu/gazdasag/20261217_biztonsagi-hiba-budapest-belgrad-vasut",
+          "https://hvg.hu/kultura/20261217_kritika-bosszuallok-doctor-doom-ebredese",
+          "https://hvg.hu/360/20261216_median-decemberben-is-kitart-a-derulatas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f04ab80de01fbb1a14821a2256e490a98cf16d2e5967dc7d4b0d1a519308f825",
+        "variants": {
+          "original": {
+            "body": "A Juhász Tibor által tervezett, teljesen elektromos ID. Tiguan vadonatúj szabadidő-autó Magyarországon is elérhetővé vált, amely az ID. 4 utódjaként érkezett a hazai piacra. A vásárlás legolcsóbban 15 millió forinttól indul a 190 lóerős, 58 kWh-s akkumulátoros, 450 kilométeres hatótávú Life verzióval, míg a 286 lóerős, 77 kWh-s, 600 kilométeres hatótávú modell 19,2 millió forintért, a 299 lóerős, összkerekes csúcsváltozat pedig minimum 20 millió forintért vásárolható meg."
+          },
+          "tolkien": {
+            "title": "A Juhász Tibor kezét dicsérő villamos paripa eljött a magyar rónákra",
+            "body": "A Juhász Tibor mester tervei szerint formált, az ID. 4 örökébe lépő elektromos csoda, az ID. Tiguan megérkezett Magyarország földjére, hogy új fejezetet nyisson a hazai utak krónikájában. A vaskos ezüstkincsekkel megváltható paripák sora a 15 millió forintos áron kapható, 190 lóerős, 450 mérföldnyi (kilométernyi) utat futó Life változattal kezdődik, míg a magasabb rendű, 286 lóerős, 600 kilométeres hatú gyöngyszem 19,2 millióért, a 299 lovas, mind a négy patáján hajtó uralkodói csúcsgép pedig 20 millió forintért hódítható meg."
+          },
+          "reito": {
+            "title": "Villanypóló a garázsban: Juhász Tibor Tiguanja meghódítja a magyar pénztárcákat",
+            "body": "Juhász Tibor formatervező selyemzsinór helyett egy teljesen elektromos szabadidő-autóval, az ID. 4 utódjának szánt ID. Tiguanul lepték meg a magyar piacot, amely mostantól hazánkban is kapható. Akinek van laza 15 millió forintja, máris elviheti a 190 lóerős, 58 kWh-s akkumulátoros, 450 kilométeres hatótávú Life alapmodell volánját, míg a 286 lóerős, 600 kilométeres hatótávú változat 19,2 millióért, a 299 lóerős összkerekes csúcsragadozó pedig minimum 20 millió forint kifizetése után gurulhat ki a szalonból."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -7057,7 +7206,67 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/017d5530-52bd-4550-b09a-fdcf67bfd2aa.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/017d5530-52bd-4550-b09a-fdcf67bfd2aa.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Túl nagyra hízott a NER-ben a kórháztakarítás koronázatlan királya ahhoz, hogy a Tisza csak úgy megszabaduljon tőle",
+        "url": "https://hvg.hu/360/20261218_korhazi-takaritas-szerzodesbontas-kis-szolgyemi-ferenc-tombor-andras-fidesz",
+        "published": "Fri, 18 Dec 2026 05:30:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/017d5530-52bd-4550-b09a-fdcf67bfd2aa.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/itthon/20121112_Szazadveg_tortenete_vitak_Fidesz_Orban/",
+          "https://hvg.hu/itthon/20250709_444-Harom-vadlott-is-arrol-vallott-hogy-a-NER-egyik-hatterembere-Tombor-Andras-allhatott-a-Nagymester-mogott",
+          "https://hvg.hu/kultura/200450HVGFriss58",
+          "https://pulzus.hvg.hu/egeszseg/20261217_dio-szuperelelmiszer-hosszu-elet-longevity-egeszseges-bejgli-zserbo-hokifli-omega-3-rost",
+          "https://hvg.hu/tudomany/20261217_szepsegapolas-egeszseg-okosborotva-okosora-arcmaszk",
+          "https://hvg.hu/elet/20261217_karacsony-es-stresszkezeles",
+          "https://hvg.hu/gazdasag/20261217_karacsony-vasarlas-nyitvatartasi-ido-boltok-uzletek-patikak-vasarok-menetrend-karacsonyra-es-az-ev-vegere",
+          "https://hvg.hu/360/20261218_korhazi-takaritas-szerzodesbontas-kis-szolgyemi-ferenc-tombor-andras-fidesz",
+          "https://hvg.hu/itthon/20261218_uj-eljaras-itelotabla-windisch-laszlo-integritas-hatosag-elnoke-levaltas-biro-ferenc",
+          "https://hvg.hu/360/20261218_fehervar-radio-radio1-radettzky-andras-cser-palkovics-andras-mediatanacs",
+          "https://hvg.hu/cimke/interju",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/itthon/20261217_fidesz-frakcio-evvegi-rendezveny",
+          "https://hvg.hu/itthon/20261217_orban-viktor-interju-tisza-fidesz-evzaro",
+          "https://hvg.hu/itthon/20261217_rogan-antal-meghallgatas-vegrehajtasi-visszaeleseket-feltaro-vizsgalobizottsag",
+          "https://hvg.hu/vilag/20261218_szaharov-dij-europai-parlament-iran-kinzas-halalbuntetes-borton",
+          "https://hvg.hu/vilag/20261218_egyesult-allamok-epstein-ugy-donald-trump-veto-kongresszus-feluliras",
+          "https://hvg.hu/gazdasag/20261217_leminositesi-felulvizsgalat-ala-vonta-az-mbh-bankot-a-moody-s-ratings",
+          "https://hvg.hu/itthon/20261217_hegedus-zsolt-takacs-peter-magyar-mentoszolgalat-alapitvany-porsche-cayenne",
+          "https://hvg.hu/itthon/20261217_bajtarsak-digitalis-polgari-kor-relikviak-bardosi-sandor-ifjabb-schobert-norbert-szalay-bobrovniczky-nogradi-gyorgy-sasvari-sandor-szalai-vivien",
+          "https://hvg.hu/itthon/20261217_matolcsy-meghallgatas-utan-vizsgalobizottsag-borton-csoszi-tisza",
+          "https://hvg.hu/elet/20261218_marabu-feknyuz-bekesseges",
+          "https://pulzus.hvg.hu/egeszseg/20261218_lilly-glp1-tabletta-europai-engedely",
+          "https://pulzus.hvg.hu/pszichologia/20261217_szenvedes-univerzalis-reziliencia-orvos-toth-noemi",
+          "https://hvg.hu/itthon/20261218_idojaras-enyhules-kora-tavaszias-ido-napsutes",
+          "https://hvg.hu/gazdasag/20261217_forrong-kecskemet-egyetem-alapitvany-vagyonvesztes-asz-jelentes",
+          "https://hvg.hu/itthon/20261217_molnar-aron-per-orban-viktor-becsuletsertes",
+          "https://hvg.hu/gazdasag/20261217_biztonsagi-hiba-budapest-belgrad-vasut",
+          "https://hvg.hu/kultura/20261217_kritika-bosszuallok-doctor-doom-ebredese",
+          "https://hvg.hu/360/20261216_median-decemberben-is-kitart-a-derulatas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a11d59e6c73f617caded3ece8215ff1b50b24f2e13a17fa55d8ce1ff5d722a6a",
+        "variants": {
+          "original": {
+            "body": "A 2008 júliusában bejegyzett Ybl Klub Alapítvány tagjai – köztük Giró-Szász András, Lantos Csaba és Tombor András – összefonódtak a belföldi közélet és gazdaság szereplőivel, majd 2009 januárjában Tombor András és Kis-Szölgyémi Ferenc kivásárolta a közbeszerzéseken sikeres B+N Magyarország Kft.-t. A korábban, 2009-ben másfél milliárd forintos árbevétellel és 750 foglalkoztatottal működő, épületek takarításával és üzemeltetésével foglalkozó vállalat irányításának megszerzésében Tombor központi szerepet játszott. A B+N már a kétezres években sorra nyerte a hazai tendereket, például a Miniszterelnökség Közbeszerzési és Gazdasági Igazgatóságának kezelésében lévő egyes irodaépületek takarítására kiírt pályázatot is. Három vádlott egymástól függetlenül vallott arról, hogy Tombornak központi szerepe lehetett az elmúlt időszak egyik legsúlyosabb csalássorozatában."
+          },
+          "tolkien": {
+            "title": "Az Ybl tornyainak árnyéka és a takarítók birodalma",
+            "body": "A belföldi hatalom bástyáit építő körökből emelkedett ki a Fideszhez köthető Ybl Klub Alapítvány, melynek tagjai, köztük Tombor András, Lantos Csaba és Giró-Szász András, mély gyökereket vertek a birodalom alapjaiban. 2009 januárjában Tombor és Kis-Szölgyémi Ferenc kezébe vette a B+N Magyarország Kft. sorsát, így maguk alá gyűrték a másfél milliárdos árbevérzésű, 750 lelket számláló takarító-hadtestet. E sötétlő hálózat gyökerei mélyre nyúltak a hazai közbeszerzések mezején, ahol a vállalat korábban is sorra aratta diadavait, elnyerve például a Miniszterelnökség Közbeszerzési és Gazdasági Igazgatósága alatt lévő irodaépületek tisztántartásának jogát."
+          },
+          "reito": {
+            "title": "Hogyan lett egy takarító-nagyüzemből a NER mindenes cége",
+            "body": "A belföldi üzleti élet sakktábláján 2008 júliusában megalakult az Ybl Klub Alapítvány, amelynek soraiban olyan nevek bukkantak fel, mint Giró-Szász András, Lantos Csaba és Tombor András. Nem tétlenkedtek sokáig: 2009 januárjában Tombor András és Kis-Szölgyémi Ferenc egyszerűen kivásárolta a B+N Magyarország Kft.-t, amely már akkor 750 emberrel és másfél milliárd forintos árbevérzéssel feszített a piacon. A cég ráadásul nem nyúlt mellé a közbeszerzések mezején sem, hiszen a kétezres években sorra húzta be a tendereket, köztük a Miniszterelnökség Közbeszerzési és Gazdasági Igazgatóságának kezelésében lévő irodaépületek takarítását is. Három vádlott független vallomása szerint pedig Tombor nemcsak az üzletben, hanem az elmúlt időszak egyik legsúlyosabb csalássorozatában is központi figurának bizonyult."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -7068,7 +7277,65 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c6bdd373-6706-4b86-a51d-eec58b6d3214.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c6bdd373-6706-4b86-a51d-eec58b6d3214.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "A TikTok szerint politikai indíttatású a kétmilliárd eurós uniós bírság",
+        "url": "https://hvg.hu/gazdasag/20261218_europai-unio-tiktok-birsag-politikai-indittatas",
+        "published": "Fri, 18 Dec 2026 05:18:25 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c6bdd373-6706-4b86-a51d-eec58b6d3214.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/eurologus/20261217_tiktok-europai-bizottsag-digitalis-szolgaltatasokrol-szolo-jogszabaly",
+          "https://pulzus.hvg.hu/egeszseg/20261217_dio-szuperelelmiszer-hosszu-elet-longevity-egeszseges-bejgli-zserbo-hokifli-omega-3-rost",
+          "https://hvg.hu/tudomany/20261217_szepsegapolas-egeszseg-okosborotva-okosora-arcmaszk",
+          "https://hvg.hu/elet/20261217_karacsony-es-stresszkezeles",
+          "https://hvg.hu/gazdasag/20261217_karacsony-vasarlas-nyitvatartasi-ido-boltok-uzletek-patikak-vasarok-menetrend-karacsonyra-es-az-ev-vegere",
+          "https://hvg.hu/360/20261218_korhazi-takaritas-szerzodesbontas-kis-szolgyemi-ferenc-tombor-andras-fidesz",
+          "https://hvg.hu/itthon/20261218_uj-eljaras-itelotabla-windisch-laszlo-integritas-hatosag-elnoke-levaltas-biro-ferenc",
+          "https://hvg.hu/360/20261218_fehervar-radio-radio1-radettzky-andras-cser-palkovics-andras-mediatanacs",
+          "https://hvg.hu/cimke/interju",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/itthon/20261217_fidesz-frakcio-evvegi-rendezveny",
+          "https://hvg.hu/itthon/20261217_orban-viktor-interju-tisza-fidesz-evzaro",
+          "https://hvg.hu/itthon/20261217_rogan-antal-meghallgatas-vegrehajtasi-visszaeleseket-feltaro-vizsgalobizottsag",
+          "https://hvg.hu/vilag/20261218_szaharov-dij-europai-parlament-iran-kinzas-halalbuntetes-borton",
+          "https://hvg.hu/vilag/20261218_egyesult-allamok-epstein-ugy-donald-trump-veto-kongresszus-feluliras",
+          "https://hvg.hu/gazdasag/20261217_leminositesi-felulvizsgalat-ala-vonta-az-mbh-bankot-a-moody-s-ratings",
+          "https://hvg.hu/itthon/20261217_hegedus-zsolt-takacs-peter-magyar-mentoszolgalat-alapitvany-porsche-cayenne",
+          "https://hvg.hu/itthon/20261217_bajtarsak-digitalis-polgari-kor-relikviak-bardosi-sandor-ifjabb-schobert-norbert-szalay-bobrovniczky-nogradi-gyorgy-sasvari-sandor-szalai-vivien",
+          "https://hvg.hu/itthon/20261217_matolcsy-meghallgatas-utan-vizsgalobizottsag-borton-csoszi-tisza",
+          "https://hvg.hu/elet/20261218_marabu-feknyuz-bekesseges",
+          "https://pulzus.hvg.hu/egeszseg/20261218_lilly-glp1-tabletta-europai-engedely",
+          "https://pulzus.hvg.hu/pszichologia/20261217_szenvedes-univerzalis-reziliencia-orvos-toth-noemi",
+          "https://hvg.hu/itthon/20261218_idojaras-enyhules-kora-tavaszias-ido-napsutes",
+          "https://hvg.hu/gazdasag/20261217_forrong-kecskemet-egyetem-alapitvany-vagyonvesztes-asz-jelentes",
+          "https://hvg.hu/itthon/20261217_molnar-aron-per-orban-viktor-becsuletsertes",
+          "https://hvg.hu/gazdasag/20261217_biztonsagi-hiba-budapest-belgrad-vasut",
+          "https://hvg.hu/kultura/20261217_kritika-bosszuallok-doctor-doom-ebredese",
+          "https://hvg.hu/360/20261216_median-decemberben-is-kitart-a-derulatas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "bb50fadc155c79d36269fc94cd51bb41db408abb50caf4d8a7e59e5c13a7ab37",
+        "variants": {
+          "original": {
+            "body": "Az Európai Bizottság 1,91 milliárd eurós bírságot szabott ki a TikTokra a digitális szolgáltatásokról szóló uniós jogszabály (DSA) megsértése miatt, miután a testület szerint a platform függőséget előidéző kialakítása veszélyezteti a felhasználók, különösen a kiskorúak és a sérülékeny felnőttek testi és lelki egészségét. A gyakorlati következmény az, hogy a Külföld rovatban szereplő nemzetközi ügyben az Európai Unióban 189 millió felhasználóval rendelkező vállalatnak meg kell változtatnia az alkalmazás működését, és 2027 májusának végéig cselekvési tervet kell benyújtania a bizottsághoz a jogsértések orvoslására. A TikTok politikai indíttatásúnak nevezte a döntést, mert szerinte a brüsszeli testület figyelmen kívül hagyta a javaslataikat, ezért a vállalat az Európai Unió Bíróságához fordul."
+          },
+          "tolkien": {
+            "title": "A Képernyők Láncverője és a Brüsszel Trónján Ülők Ítélete",
+            "body": "Az Európai Bizottság hatalmas, 1,91 milliárd eurós súlyú sújtással sújtotta a TikTok nevű birodalmat a digitális törvények megszegéséért, mivel a platform végtelen görgetése és kényszeres hálói veszéllyel fenyegetik a lelkeket, különösen a kiskorúakat és a sérülékeny felnőtteket. Ennek nyomán a Külföld rovat tájain kibontakozó összecsapásban az Unió 189 millió alattvalóját számláló hálónak meg kell változtatnia az alkalmazás belső rendjét, és 2027 májusának végéig cselekvési tervet kell tárgyaival a trón elé terjesztenie. A vállalat királyai azonban politikai fondorlatnak kiáltották ki az ítéletet, és hirdetve, hogy a hatalmasságok elvetették békés javaslataikat, az Európai Unió Bíróságának csarnokába mennek igazságért."
+          },
+          "reito": {
+            "title": "A kétmilliárd eurós végtelen görgetés és a brüsszeli büfé",
+            "body": "Az Európai Bizottság egy laza mozdulattal 1,91 milliárd eurós számlát nyújtott be a TikToknak a digitális szolgáltatásokról szóló jogszabály megsértése miatt, mondván, a végtelen görgetés és a videók automatikus indítása éppen elég bajt okoz a kiskorúaknak és a sérülékeny felnőtteknek. Így a Külföld rovat határán a 189 millió uniós felhasználóval büszkélkedő platformnak alaposan át kell szabnia az alkalmazás működését, és 2027 májusának végéig le kell tennie egy hivatalos cselekvési tervet az asztalra. A cég ezt persze tisztán politikai manővernek minősítette, amely szerinte átnézett a jóhiszemű javaslataikon, úgyhogy most bosszúsan az Európai Unió Bíróságához masíroznak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -7088,7 +7355,50 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "A 49ers különleges rekordot állított fel",
+        "url": "https://fuzovelkifele.com/2026/12/a-49ers-kulonleges-rekordot-allitott-fel/?utm_source=rss&utm_medium=rss&utm_campaign=a-49ers-kulonleges-rekordot-allitott-fel",
+        "published": "Fri, 18 Dec 2026 05:34:13 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/hashtag/NFL",
+          "https://x.com/hashtag/49ers",
+          "https://x.com/hashtag/Seahawks",
+          "https://x.com/hashtag/Browns",
+          "https://t.co/j1ZRF5zAWC",
+          "https://x.com/NFL_Stats/status/2133623761987612885",
+          "https://fuzovelkifele.com/tag/san-francisco-49ers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "2b107160aa4c4ddab35a0f3faf1936278fde34251d1e01321dd0508362faffcb",
+        "variants": {
+          "original": {
+            "body": "A 49ers az NFL-ben történelmi szezont hoz, hiszen az eddigi 14 mérkőzéséből mindössze egyszer kapott ki, és megdöntötte a ligarekordot azzal, hogy egy szezonon belül zsinórban 14 meccsen szerzett több yardot aktuális ellenfelénél. Ez a példátlan sorozat azt jelenti, hogy a 49ers eddigi minden egyes összecsapásán felülmúlta ellenfelét a megszerzett yardok tekintetében, megelőzve az 1948-as Browns és a 2025-ös Seahawks 13 meccses rekordját. A korábbi csúcstartó két csapat egyaránt bajnoki címmel zárta az adott idényt, a 49ers pedig most ugyancsak erre pályázik a pontokban mért győzelmek mellett. Az NFL-történelem ezen mérföldköve jól mutatja a csapat dominanciáját ebben a statisztikában, miközben a szerzett yardok és a pontok száma szorosan összefügg."
+          },
+          "tolkien": {
+            "title": "A Yardok Krónikája: A 49ers dicső menete",
+            "body": "Az NFL bajnoki mezején a 49ers csapata történelmi fénnyel ragyog, miután tizennégy gigászi küzdelemből mindössze egyszer talált legyőzőre, és új csúcsot égetett a ligatörténelem kőtábláiba. E büszke hadtest zsinórban tizennégy ütközetben bizonyult hatalmasabbnak a mezőnyben, hiszen minden egyes összecsapásán több yardot harcolt ki aktuális ellenfelénél. Ezzel a diadallal a 49ers maga mögé utasította a letűnt idők bajnokait, az 1948-as Browns és a 2025-ös Seahawks tizenhárom mérkőzéses menetelését. Ahogy az ókori krónikákban e korábbi dicső seregek végül trónra léptek, úgy tekint most a 49ers is a bajnoki korona felé a yardok földjén aratott győzelmek útján."
+          },
+          "reito": {
+            "title": "Yardvadászat felső fokon: A 49ers tarol az NFL-ben",
+            "body": "Az NFL porondján a 49ers olyan elszántsággal zakatol, hogy 14 meccsből eddig mindössze egyszer kaptak ki, miközben gőzerővel tarolják a statisztikákat. A ProFootballStats által is dokumentált bravúr lényege, hogy a 49ers eddigi összes szezonbeli meccsén több yardot gyűjtött az ellenfelénél, ezzel egyenesen megdöntve az NFL all-time rekordját. Ezzel a húzással a 49ers maga mögé utasította az 1948-as Brownst és a 2025-ös Seahawkst is, amelyek egyaránt 13 meccses sorozatig jutottak anno. Mivel mindkét előd beverte a nagykötőt és bajnoki címmel zárta a szezont, a 49ers is erre hajt, bizonyítva, hogy a yardok és a pontok szoros barátságban állnak egymással."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -7099,7 +7409,57 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "A régi Chargers visszatért, magabiztosan nyert a 49ers",
+        "url": "https://fuzovelkifele.com/2026/12/a-regi-chargers-visszatert-magabiztosan-nyert-a-49ers/?utm_source=rss&utm_medium=rss&utm_campaign=a-regi-chargers-visszatert-magabiztosan-nyert-a-49ers",
+        "published": "Fri, 18 Dec 2026 05:22:52 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/NFLPlus",
+          "https://t.co/GL1nMxrty9",
+          "https://x.com/NFL/status/2133739184175407473",
+          "https://t.co/UxvgRjxGqn",
+          "https://x.com/NFL/status/2133736270107148463",
+          "https://t.co/JtB7bNdRY6",
+          "https://x.com/NFL/status/2133760023079899281",
+          "https://t.co/5Amz67PgCG",
+          "https://x.com/NFL/status/2133762582364532914",
+          "https://t.co/Kt5ueq43e7",
+          "https://x.com/NFL/status/2133779817795551305",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://fuzovelkifele.com/tag/los-angeles-chargers/",
+          "https://fuzovelkifele.com/tag/san-francisco-49ers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "448bbed62628fbe49b777afa0de4bb9041e9134efdcc0fe952c5f2bdcee7a4d4",
+        "variants": {
+          "original": {
+            "body": "A 15. forduló nyitányán a San Francisco 49ers magabiztos, 31-21-es győzelmet aratott a Los Angeles Chargers ellen az NFL-ben. A vereség dacára a Chargers a végén szépített a blokkolt mezőnygól visszahordásával, de a sorsfordító hibák, a fumble-ök és a rossz edzői döntések miatt végül alulmaradtak. A 49ers oldalán Brock Purdy remekelt 327 yarddal és 3 touchdownnal, ám Mike Evans és Deebo Samuel sérülése árnyékolta be a sikerüket."
+          },
+          "tolkien": {
+            "title": "A San Francisco-i hadak vihara és a Villámok árnyéka",
+            "body": "Az NFL csatamezején, a tizenötödik ütközet hajnalán a 49ers fiai dicsőségesen törtek előre, és elsöprő győzelmet arattak a Chargers serege felett. A föld színén a San Francisco-i hadak három egymást követő rohammal törték át a védelmet, míg a villámok népe saját hibáik és elveszejtett labdáik miatt alélva rogyott össze. Brock Purdy keze nyomán aranyló yardok ezrei hullottak, ám a győzelem borúját bátor harcosok, Evans és Samuel sebei árnyékolták be. Az NFL ezen viharos napján a Chargers hiába küzdött a sötét végzet ellen, mert a régi idők átka ismét utolérte őket."
+          },
+          "reito": {
+            "title": "Húsz yard és egy rekesz sör: Így darálta le a 49ers a Chargers csapatát",
+            "body": "Az NFL e heti cirkuszában a San Francisco 49ers sima, 31-21-es vereséget osztott ki a Chargersnek, miután az első három támadásból éhgyomrra bekaptak három touchdownt. A Chargers a megszokott formáját hozta: labdaelhagyásokkal, rontott negyedikekkel és olyan edzői húzásokkal szórakoztatta a nagyérdeműt, amelyek után csak a fejét foghatta az ember. Brock Purdy sorra szórta a passzokat, miközben a Chargers a végén egy blokkolt mezőnygóllal kozmetikázott a számokon. Az NFL ezen meccsén a 49ers örömét csak Evans és Samuel sérülése árnyékolta be, míg a Chargers hozta a kötelező, kaotikus formáját."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -7110,7 +7470,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "A Zsoltibácsi-vád most kipukkadt, a tanulságok maradnak",
+        "url": "https://444.hu/2026/12/18/a-zsoltibacsi-vad-most-kipukkadt-a-tanulsagok-maradnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Fri, 18 Dec 2026 07:00:24 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "832c0989469a91af7370f5893819176bc960a76e5be8d305d8ec14e03fbe4d74",
+        "variants": {
+          "original": {
+            "body": "A belföldi közéletet és a Szőlő utcai büntetőügyet éveken át fűtő, bizonyítékok nélküli Zsolti bácsi-vádak 2026-ra kifulladtak, miközben az ügyészség sem talált konkrétumokat a politikusokat érintő sejtetések mögött. Az ellenőrzés nélkül hangoztatott állítások háttérbe szorították a valós gyermekvédelmi áldozatok szenvedését, a Fidesz pedig a tiszás győzelmet hozó 2026-os választások után Bangó Sándor kijelentéseire hivatkozva épít új narratívát. A belföldi politikát és a gyermekvédelmi botrányokat alapjaiban rázó ügyben Semjén Zsolt visszautasította a bűnös viszony vádját, az ügyészség pedig új közleményt adott ki a nyomozásról."
+          },
+          "tolkien": {
+            "title": "A Zsolti bácsi-árnyék eloszlása a belföldi tájon",
+            "body": "A belföldi birodalom mezőin oly sokáig viharként süvöltő, bizonyítékok nélküli Zsolti bácsi-vádak sötét köde 2026-ra végre felszállt a politikai csaták egéről. E vakvágányra futott sejtetések áradata mély sebeket ejtett a Szőlő utcai javítóintézet valódi áldozatainak sorsán, miközben a hatalom termemében Semjén Zsolt hangosan utasította vissza a szelek szárnyán hordozott vádakat. A fegyverek füstje nem ül el teljesen, mert a Fidesz seregei Bangó Sándor szavaira építik új pajzsukat, míg a Központi Nyomozó Főügyészség új krónikát adott ki a sötétben zajló nyomozásokról."
+          },
+          "reito": {
+            "title": "A bizonyítékok nélküli Zsolti bácsi-cirkusz utolsó felvonása",
+            "body": "A belföldi politikai porondon éveken át cirkuszoló, bizonyítékokat hírből sem ismerő Zsolti bácsi-sztori 2026-ra végleg kipukkadt, mint egy túlfújt lufi. A hamis vádak alaposan betettek a Szőlő utcai valódi ügyeknek, de Semjén Zsolt a parlamentben gyorsan tisztára mosta a táblát, kijelentve, hogy semmi köze a sötét ügyekhez. A Fidesz most Bangó Sándor nyomán épít vadonatúj magyarázatot a 2026-os tiszás győzelemre, miközben a Központi Nyomozó Főügyészség újabb hivatalos közleménnyel szállt be a soha véget nem érő adok-kapokba."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -7130,7 +7518,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Rutinróka és börtönlakó visszatér",
+        "url": "https://444.hu/2026/12/18/rutinroka-es-bortonlako-visszater?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Fri, 18 Dec 2026 06:48:54 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "48ca499d86b362dfb32887688f9e1f931d3ea896bb6658dc4d94cae6e840096d",
+        "variants": {
+          "original": {
+            "body": "A belföldi közéletben a 444 napindító hírlevele alapján Rogán Antal sikeresen elkerülte a Facebook-pillanatokra törekvő vizsgálóbizottság kérdéseit, míg a börtönben lévő Matolcsy Györgyöt ugyancsak az MNB-botrányt vizsgáló bizottság hallgatta meg a zárt ülésen. Ezzel párhuzamosan a Lounge Event számláján lévő 10 milliárd forintos összegből eddig csupán a sportrendezvények alvállalkozói felé fennálló tartozások 8,5%-át rendezték, ami nehéz helyzetbe hozza az érintetteket. A belföldi események közé tartozik még a Fidesz-frakció MTK-csarnokbeli évzáró csapatösszetartása, ahol a néma párttagként jelen lévő Orbán Viktor nem szólalt fel, ám a helyszíni interjúban kijelentette, hogy pár hónap múlva több millió frusztrált emberrel fognak ott állni."
+          },
+          "tolkien": {
+            "title": "A Pajzs Mögül Kilépő Árnyak és a Börtön Fogságába Vetett Birodalmi Fejek Krónikája",
+            "body": "A belföldi események viharos seregében Rogán Antal, a rutinos hadvezérként mozgó volt miniszter könnyedén hajolt el a készületlen vizsgálóbizottság nyílvesszői elől, miközben a börtön mélyén sínylődő Matolcsy Györgyöt ugyanezen testület küldöttei vallatták zárt ajtók mögött. E fagyos időkben a Lounge Event kincseskamrájának tízmilliárd ezüstjéből csupán a morzsák – alig nyolc és fél százaléka – jutott el a hűséges alvállalkozók meggyötört seregéhez. Az MTK csarnokának boltozatai alatt a néma uralkodóként tisztelt Orbán Viktor feje felett is elhaladt a szónokok vihara, aki maga csak annyit üzent a jövő homályából, hogy a nép hamarosan milliók fojtogató frusztrációjával találja szembe magát."
+          },
+          "reito": {
+            "title": "Ahol a miniszter elhajol a golyó elől, a jegybankár pedig rács mögül üzen",
+            "body": "A belföldi porondon Rogán Antal lazán elsétált a lőszerét tévesztő vizsgálóbizottság elől, míg Matolcsy Györgyöt a cellája magányában találták meg az MNB-ügyet nyomozó urak. Közben a Lounge Event 10 milliárdos kincsesbányájából eddig csupán egy soványka 8,5%-os morzsát csorgattak át a pórul járt alvállalkozói csapatnak. Az MTK-csarnok füstös lelátóin a Fidesz serege a néma Orbánt ünnepelte, aki a helyszínen elegánsan megjegyezte: nem volt ez egy túl boldog év, de pár hónap múlva legalább millió frusztrált emberrel fognak sorakozni."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
