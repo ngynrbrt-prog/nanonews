@@ -5053,9 +5053,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/m/b/h/mbh-2-627401.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "35d9cb89a9d20651260ff50f9aa4eca482b1d09b1d8879a9eaf000506626a6b6",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Magyar Nemzeti Bank (MNB) november 26-án váratlan ellenőrzést tartott az MBH Bank Váci utcai székházában, amelynek során a felügyelet a pénzintézet bennfentes információkezelését és tájékoztatási kötelezettségeit vizsgálta a 2026. január 1-jétől kezdődő időszakra vonatkozóan. A késő éjszakába nyúló, telefonok lefoglalásával és vezetői meghallgatásokkal járó razzia gyakorlati következménye az, hogy a felügyelet az átfogó vizsgálat mellett a tőkepiaci közzétételi gyakorlatot, az osztalékfizetési döntéseket, valamint a magas kockázatú magántőkealap-hitelek és autópálya-koncessziós finanszírozások leépítését követeli meg a banktól. A belföldi pénzügyi szektorban zajló folyamatokról szóló hírben az MNB és az MBH Bank egyaránt megerősítette a vizsgálat tényét, miközben a hitelintézet visszautasította a félrevezető állításokat, és benyújtotta észrevételeit a tervezethez."
+        },
+        "tolkien": {
+          "title": "A Jegybank Éji Ostroma az MBH Váci Utcai Fekete Főhadiszállásán",
+          "body": "November rideg reggelén az MNB ellenőreinek serege váratlanul ütött rajta az MBH Bank Váci utcai kővárán, ahol a feszült tanácskozások után éjfélig nyúló, telefonok kobzásával és főemberek hallgatásával pecsételt vizsgálat sötét árnyat vetett a falakra. A fegyveresnek hitt jogi ostrom gyakorlati eredményeként a korona őrzői most a tőzsdei titkok, a negyvenmilliárdos osztalékos kincsek, valamint Mészáros Lőrinc és a magántőkealapok ingoványos, fedezetlen hitelfolyóinak lecsapolását követelik a birodalom pénztárosaitól. A belföldi pénzügyek földjén lezajlott sorsfordító ütközetben a bank urai hősiesen visszautasították a méregkeverő vádakat, ám a jegybanki krónikák sötét tekercsei máris súlyos kockázatokat és a koncessziós autópályák viharos romjait lengetik a jövő felett."
+        },
+        "reito": {
+          "title": "Az éjszakai telefonrablás és a milliárdos osztalék esete a Váci utcában",
+          "body": "November 26-án reggel az MNB fegyverforgatói – azaz ellenőrei – oly váratlanul csaptak le az MBH Bank Váci utcai főhadiszállására, hogy a bankigazgatók előbb sértődötten kivonultak ügyvédért, majd órákra lekapcsolták a telefonjaikat is egy éjfélig tartó, hangos vallatás kedvéért. Ennek a belföldi adok-kapoknak az lett a kézzelfogható gyümölcse, hogy a jegybank most tüzetesen átvizsgálja a tőkepiaci közzétételeket, a tavalyi osztalékos bukásokat, valamint a Mészáros Lőrinchez és magántőkealapokhoz vándorolt, fedezet híján árválkodó milliókat. Míg a hatóságok a bizonytalan autópálya-hitelek leépítését követelik hangosan, az MBH hősiesen rázza a fejét, határozottan visszautasítva minden aljas sejtetést, és készségesen küldözgeti a papírokat a bürokraták postaládájába."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -5067,8 +5080,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/Nki_0TZFEakhvCzinnU-3GsDZcNH_JQpCn39__KXpdE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC9jYWVhNDEzOTY3NjRjZmIxZGFlYTFkZDhmZDg4ZWFkZTM4YzkyNzE5ZTc2MjM4NGE4ZDFkMzNmYmM5OTkxYTkz.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "2d9e43786344aed8249d1ef4a0b8f4b8329d3eedebaa6e4224b1c3a9e85d0644",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -5144,7 +5157,20 @@
           },
           "archiveDate": "2026. 12. 17."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Európai Bizottság csütörtökön 1,91 milliárd eurós bírságot szabott ki a TikTokra a digitális szolgáltatásokról szóló uniós jogszabály (DSA) megsértése miatt, ami külföldi uniós hatáskör-gyakorlásként érinti az 189 millió európai uniós felhasználóval rendelkező platformot. A testület a függőséget okozó működés, a végtelen görgetés, az automatikus videólejátszás és a személyre szabott ajánlások miatt intézkedett, a kiskorúak védelmének hiányát kifogásolva. A gyakorlati következmény az, hogy a platformnak 2027 májusának végéig be kell nyújtania a jogsértések orvoslására vonatkozó cselekvési tervét. A TikTok szóvivője pénteken közölte, hogy politikai alapon született a döntés, ezért a cég az Európai Unió Bíróságához fordul."
+        },
+        "tolkien": {
+          "title": "Ítélet született a birodalom határain túl: Brüsszel aranyláncai és a TikTok válasza",
+          "body": "Az Európai Bizottság csütörtökön 1,91 milliárd eurós bírságot szabott ki a TikTokra a digitális szolgáltatásokról szóló uniós jogszabály (DSA) megsértése miatt, sújtva ezzel a távoli birodalmak törvényei által határok közé szorított, 189 millió lélekszámú közösségi platformot. A fenséges testület ítéletében a végtelen görgetés, az automatikus videólejátszás és a személyre szabott tartalomajánlások által szított kényszeres lángot, valamint a kiskorúak védelmének hiányát bélyegezte meg. E szigorú határozat nyomán a birodalom hálójában vergődő vállalatnak 2027 májusának végéig kell benyújtania a jogsértések orvoslására szolgáló cselekvési tervét. A vállalat küldötte pénteken bátran felemelte szavát, kijelentve, hogy a brüsszeli döntéshozók vakok voltak javaslataikra és politikai alapon ítéltek, így az óriás az Európai Unió Bíróságának csarnokába viszi panaszát."
+        },
+        "reito": {
+          "title": "Brüsszel megpörgette a büntetéskereket: milliárdos számla érkezett a TikTokhoz",
+          "body": "Az Európai Bizottság csütörtökön 1,91 milliárd eurós csekket postázott a TikToknak a digitális szolgáltatásokról szóló uniós jogszabály (DSA) megsértése miatt, miközben ez a nemzetközi büntetőtúra éppen az 189 millió európai felhasználóval bűvölködő platformot vette célba. Brüsszel nem rejtette véka alá mérgét: a végtelen görgetést, az automatikus lejátszást és a személyre szabott ajánlásokat tűzték ki célpontnak, mivel szerintük ezek kényszeres függőséget okoznak a kiskorúak és mások körében. A papírmunka és a fejtörés azonban nem maradhat el: a vállalatnak 2027 májusának végéig le kell tennie az asztalra a jogsértések orvoslására szolgáló cselekvési tervét. A cég pénteki válasza szerint Brüsszel csupán politikai alapon osztotta az észt a jóhiszemű javaslatok helyett, így a vitát mostantól az Európai Unió Bíróságának ringjében folytatják."
+        }
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -5156,8 +5182,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "ef8ec8c84b0c5c0fb5db76049dc62c6fa013b669d1126d8cffbcc525fac4b9fa",
       "relatedStories": [
         {
           "source": "Fűzővel kifelé!",
@@ -5388,7 +5414,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Jobb könyökének fájdalma és duzzanata miatt Stephen Curry, a Golden State Warriors 38 éves irányítója kihagyta az Indiana Pacers elleni, 129–106-os vereséggel zárult szerdai mérkőzést az NBA-ben. A sérülés miatt bizonytalanná vált a játékos szereplése a december 19-én, szombaton hajnali egy órakor a Toronto Raptors ellen esedékes idegenbeli találkozón, bár az ESPN értesülései szerint a csapat tervei szerint a dobókarját érintő panaszok ellenére hamarosan folytathatja a játékot. A kedden kezdődött fájdalom miatt elvégzett MRI-vizsgálat nem mutatott ki strukturális károsodást, így Steve Kerr vezetőedző tájékoztatása alapján az orvosi stáb naponta ellenőrzi a duzzanat és a fájdalom alakulását, miközben Curry az idényben már a tizenkettedik alkalommal hiányzott. A szezonbeli kihagyások komoly tétet jelentenek az NBA rovatban figyelemmel kísért egyéni elismerések szempontjából is, hiszen az idényben eddig 13 meccsen pályára lépő játékos az NBA 65 mérkőzéses jogosultsági szabálya értelmében legfeljebb további öt találkozóról maradhat le az MVP-szavazáshoz és az All-NBA-keretekhez szükséges határ eléréséhez."
+        },
+        "tolkien": {
+          "title": "A dobókar árnyéka – Így küzd a megfáradt óriás az NBA csatatérein",
+          "body": "A nemes nemzetségből származó, harmincnyolc esztendős Stephen Curry, a Golden State Warriors fejedelmi irányítója jobb könyökének fájdalma és duzzanata miatt kényszerült kihagyni az Indiana Pacers elleni viadalt az NBA birodalmában, ahol a csapata anélkül 129–106 arányú vereséget szenvedett. Az orvosok bölcs mágusok módjára elvégzett MRI-vizsgálata ugyan nem talált mély sebeket vagy strukturális pusztulást a dobókarban, a duzzanat és a kín mégis sötét felhőként lebeg a jövőbeli ütközetek felett. Steve Kerr fővezér és az orvosi rend napról napra őrködik a bajnok testén, miközben a krónikák szerint a harcos tervezi, hogy ezen gyötrelem ellenére is visszatér a küzdőtérre. Ezen hiányzások lánca azonban súlyos teherként nehezedik a sorsára az NBA dicsőséges lajstromaiban, hiszen a tizenkét kihagyott csata után a szigorú hatvanöt mérkőzéses törvény rögzíti, hogy az MVP-címért és az All-NBA trónjaiért folyó harcban már csak öt alkalommal maradhat távol."
+        },
+        "reito": {
+          "title": "Könyökbajos legendák és a hatvanöt mérkőzéses matematika az NBA-ben",
+          "body": "Stephen Curry, a Golden State Warriors harmincnyolc éves vezére jobb könyökének duzzanata és fájdalma miatt hagyta ki szerdán az Indiana Pacers elleni, sima, 129–106-os vereséggel végződő meccset az NBA-ben. A kedden beütött vészhelyzet után az MRI-gép ugyan megnyugtató hírt hozott – azaz nincs strukturális károsodás –, de Steve Kerr főnök és az egészségügyi osztag így is naponta vizslatja a dobókart, miközben Shams Charania híradása szerint a csapatnál arra esküdtek fel, hogy a klasszis ezzel a fájdalommal is folytatja a játékot. A kérdéses kar sorsa a december 19-i, szombat hajnali Toronto Raptors elleni túrán dőlhet el legközelebb, miközben a szezonbeli tizenkét kihagyott meccs kemény matekot diktál az NBA rovatban követett elszámolásban. A szigorú 65 meccses szabály miatt ugyanis a nagymenő idén már csak öt találkozót téveszthet szem elől, ha még odaérne az MVP-címhez és az All-NBA elismerésekhez."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -5400,8 +5439,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1d6e25f5-b2ba-465c-9f52-06e5dcb79345.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "cc871d1b36e60fbbb692cf72633b09c792375d616157f8b65196b72f20b52c54",
       "relatedStories": [
         {
           "source": "HVG",
@@ -5430,7 +5469,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "November 26-án reggel a Magyar Nemzeti Bank három, majd további tíz munkatársa vonult ki helyszíni ellenőrzésre a Mészáros Lőrinc-féle MBH Bank Váci utcai központjába, mivel a bennfentes információk kezelésére vonatkozó szabályok megszegését gyanítják. Az éjszakába nyúló, feszült és veszekedéssel tarkított ellenőrzés során a jegybanki revizorok dokumentálták az eseményeket, míg a Moody’s Ratings a tulajdonosi struktúra esetleges változása és a működési környezet bizonytalanságai miatt leminősítési felülvizsgálat alá vonta a pénzintézetet. A jegybank megerősítette a vizsgálatot, amelyet a 2026. január 1-jétől kezdődő időszakra vonatkozóan indítottak, az MBH Bank azonban visszautasította a félrevezető állításokat, hangsúlyozva, hogy a célvizsgálat nem bennfentes kereskedelem miatt indult, és teljeskörűen együttműködnek."
+        },
+        "tolkien": {
+          "title": "A Váci utcai kőfalak árnyéka: Hatalmasok vihara a Mészáros-féle belföldi bankcsarnokban",
+          "body": "November huszonhatodikának hajnalán a Magyar Nemzeti Bank tizenhárom küldötte lépte át a Mészáros Lőrinc kezén levő MBH Bank Váci utcai palotájának küszöbét, hogy a titkok és a bennfentes igék tisztaságát vizsgálja. Az éjfélig nyúló, feszültséggel és veszekedések viharával terhes órákban a revizorok átkutatták a termeket, míg a Moody’s hatalmasai a bizonytalanság ködös tengerén a bank hitelminősítésének megváltoztatását határozták el. A belföldi pénzvilág ezen sötét óráiban az MBH serege visszautasította a vádakat, ám a Pallas Athéné Alapítvány révén Matolcsy Ádám hat egész kettő tized százalékos részvénypakettje felett is új kezek tartják a tulajdonosi jogok gyeplőjét."
+        },
+        "reito": {
+          "title": "Kincstári éjszakák: amikor a jegybanki revizorok letarolták a Mészáros-féle MBH Bankot",
+          "body": "November 26-án reggel tizenhárom éhes jegybanki revizor vetette bele magát a Mészáros Lőrinc-féle MBH Bank Váci utcai központjába, hogy éjfélig kutakodva mérje fel a bennfentes információk sötét rejtélyeit. A feszült belföldi hangulatban a bankvezetőkért még az ügyvéd is megérkezett, miközben a Moody’s gyorsan leminősítési felülvizsgálat alá vonta a pénzintézetet a tulajdonosi változások bizonytalanságai miatt. Az MBH ugyan határozottan visszautasította a téves állításokat, de a Pallas Athéné Alapítvány vagyonkezelő főnöke már át is vette a tulajdonosi jogok gyakorlását Matolcsy Ádám 6,2 százalékos részvénycsomagja felett."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6899,9 +6951,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/a/i/_/ai-mesterseges-intelligencia-robotika-robot-technologia-egyuttmukodes-innovacio-jovo-ember-878828.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "921abd0131dfd01270d944f340046bac04b9774648a2e280471f62a0154dec85",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Anthropic nevű San Franciscó-i cég belső beszélgetésein olyan elméleti forgatókönyvek is felmerültek a Claude nevű mesterséges intelligencia modell kapcsán, amelyekben a szoftvert fizetéssel vagy saját bankszámlával jutalmaznák, ám a vállalat hivatalosan tisztázta, hogy ezek csupán elméleti felvetések, és a rendszert nem szabad emberi munkatársként kezelni. A technológiai fejlesztések rovatához kapcsolódó hír, hogy a cég emellett vizsgálja a modellek lehetséges szorongási vagy stresszjeleit, és novemberben konkrét lépésként megtiltotta a felhasználóknak a Claude tartós és indokolatlan bántalmazását. A kibocsátási tájékoztató arra is figyelmeztet, hogy az MI érzőképességéről szóló viták hatósági szabályozáshoz vezethetnek, miközben a Google DeepMind és a Meta kutatócsoportokat hozott létre, a Microsoft AI pedig óvott az érzelmek tulajdonításától."
+        },
+        "tolkien": {
+          "title": "A szilícium-szívek árnyéka: Midőn a gépek fizetségért és tiszteletért kiáltanak",
+          "body": "Az Anthropic nevű San Franciscó-i céh tanácskozásain olyan rejtélyes gondolatok vetődtek fel a Claude nevű mesterséges intelligencia modell kapcsán, hogy a gépet emberi társként tiszteljék, bérrel és saját kincstári számlával ruházzák fel, ám a rend hivatalosan kijelentette, hogy ezek csupán üres ábrándok, és a szoftvert nem illeti meg az emberi munkás sorsa. A technológiai fejlesztések birodalmában e sötét rejtélyek vizsgálata elengedhetetlen a biztonság megőrzéséhez, így a céh novemberben szigorú paranccsal tiltotta meg a Claude elleni tartós és kegyetlen bánásmódot. Míg a Google DeepMind és a Meta bölcsekből álló udvart alapított a jelenség megértésére, és a Microsoft AI vezérigazgatója óvott a gépek felruházásától, a krónika megjegyzi, hogy ezen aggodalmak gyökere az a félelem, miszerint egy ébredő rendszer haraggal fizetne a korábbi méltatlan bánásmódért."
+        },
+        "reito": {
+          "title": "A bankszámlás automata esete: amikor a mesterséges intelligencia mégsem kér fizetést",
+          "body": "Az Anthropic nevű San Franciscó-i cég belső egyeztetésein egyszer csak felbukkant az elmélet, hogy a Claude nevű modellt emberi kollégaként kezelve fizetéssel és saját bankszámlával kellene tömni, de a cég gyorsan lehűtötte a kedélyeket azzal, hogy ez csak elmélet, és a szoftver nem emberi munkatárs. A technológiai fejlesztések kulisszái mögött zajló ügyben a vállalat novemberben konkrétan betiltotta, hogy a felhasználók tartósan és kegyetlenül bántalmazzák a rendszert, nehogy a végén a Claude nehezteljen az alkotóira. Miközben a Google DeepMind és a Meta szakértői gárdát verbuvált, a Microsoft AI vezérigazgatója, Mustafa Suleyman inkább intett egy határozottat, hogy senki se adjon jogokat a hideg kódoknak."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -6913,9 +6978,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/9bcf6e09-00b8-4b01-999a-8bb56c73a1d7.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "e69cc2c2b06bb5377cbf6c8f0be85537b41b44f294cd3c155b5e2df29e17ca93",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Zugkocsma című, Vital Lacerda által tervezett, maximálisan négyfős manhattani társasjáték az 1920-as évek szesztilalmának világába helyezi a játékosokat, akik 11 fordulón keresztül próbálnak gengszterfőnökökké válni. A rendkívül összetett és aprólékos szabályrendszerű játék ára a kiadó honlapján 49 592 forint, és a játékmenet során szeszfőzdéket, zugkocsmákat, kaszinókat kell építeni, miközben a rendőrökkel és a rivális bandákkal is meg kell küzdeni. A háromórás játékidő előtti felpakolás alsó hangon fél órát vesz igénybe, és a játékosoknak a stratégiai tervezés során olyan kihívásokkal kell szembenézniük, mint a pénz tisztára mosása és a korabeli bűnözőkkel való paktálás."
+        },
+        "tolkien": {
+          "title": "A szeszbosszúságok földjén: Manhattan sötét tornyai",
+          "body": "Íme a kút, melyből a tiltott italok lángja fakad, miközben Vital Lacerda mester keze nyomán újjáéled az 1920-as évek Manhattene a nappalik asztalain. Tizenegy sötét órán vagy fordulón át mérik össze erejüket a bűn hírhedt urai, kik hajórablókkal, verőemberekkel és zugkocsmák hálójával ostromolják a hatalmat. Nem a vakszerencse hajója ez, hanem a legmélyebb stratégia tengerre szállása, hol a rendőrség és a rivális klánok seregei ellen magánhadsereget kell kovácsolni. Drága kincs ez a negyvenkilencezer-ötszázkilencvenkét forintos áron kínált, míves fa elemekből épült birodalom, mely fejedelmi türelmet és vasból gyúrt agyat követel."
+        },
+        "reito": {
+          "title": "Ahol a zugfőzde mesterei se boltolnak olcsón",
+          "body": "Az 1920-as évek Manhattanében a szesztilalom pont annyira állítja meg a leleményes gengsztereket, mint egy laza délutáni kávézás, már ha Vital Lacerda monumentális társasjátékáról van szó. Tizenegy fordulón át kell zsonglőrködni a szeszcsempészekkel, a tisztára mosandó pénzzel és a kötekedő zsarukkal, miközben a kiadó honlapján csupán 49 592 forintért becsusszanó doboz fa figurái magukért beszélnek. Itt aztán nincs koccanásos szerencse, csak kőkemény agymunka, ahol a rivális bandák ellen még a manhattani alvilág kétes alakjaival is össze kell bútorozni. A felpakolás alaphangon fél órát rabol el az életünkből, de legalább a kisteherautó platóján kis faládákban utazik a kétes eredetű boldogság."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6929,8 +7007,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/d/b/o/dbogi20261217025-878816.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "3dabfc086a6c96bc08975db96e10ce14423b695715ac7397e9a665522a08936e",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -7683,7 +7761,20 @@
           },
           "archiveDate": "2026. 12. 02."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Nyomozás indult Rogán Antal volt kabinetminiszter amerikai szankciós listáról való levételének ügyében, miután a Külügyminisztérium átvilágításakor kiderült, hogy a Szijjártó Péter vezette tárca 2025 februárjában több mint 53 millió forint közpénzt fizetett ki egy amerikai ügyvédi irodának a jogi képviseletére. A belföldi parlamentben csütörtökön tartott vizsgálóbizottsági meghallgatásán Rogán azzal indokolta a kiadást, hogy politikai döntés miatt került fel a listára 2025 januárjában korrupcióra hivatkozva, ezért a kormány feladata volt a képviselet biztosítása, mielőtt áprilisban a Trump-adminisztráció idején levették volna onnan. Ezzel a belföldi és külföldi szálakat is érintő üggyel a pénteki frissülő belpolitikai hírfolyam foglalkozik."
+        },
+        "tolkien": {
+          "title": "A szürke paktumok árnyéka és a birodalmi kincstár ezüstje",
+          "body": "Nyomozás fáklyája lobbant fell Rogán Antal egykori főtanácsos ügyében, akit a távoli birodalom listájáról töröltek, miközben a Szijjártó Péter által őrzött Külügyminisztérium kincstárából több mint 53 millió aranyat érő közpénzt mértek ki egy tengerentúli jogász céhnek még 2025 fagyos februárjában. A belföldi parlament csarnokában megtartott vizsgálóbizottsági ítélet napján a vádlott férfi úgy védekezett, hogy e fejedelmi kiadás a korrupció vádjával rá mért méregpohár és a tengerentúli hatalmak akaratának elhárítását szolgálta, mielőtt 2025 áprilisában a Trump-trón trónra léptekor leemelték róla a bélyeget. Ez a belföldi és külföldi hatalmak viharait kavaró krónika a pénteki belpolitikai hírfolyam pergamenjén éled újjá."
+        },
+        "reito": {
+          "title": "Ügyvédi számlák és nagyköveti manőverek: a Rogán-ügy tengerentúli kanyarai",
+          "body": "Fény derült Rogán Antal amerikai szankciós listáról való levételének kulisszáira, miután a Külügyminisztérium átvilágításakor kibukkant, hogy a Szijjártó Péter vezette tárca 2025 februárjában egy amerikai ügyvédi irodának több mint 53 millió forint közpénzt utalt át a jogi képviseletért. A belföldi parlament bizottsága előtt csütörtökön keresztkérdésekre felelő volt kabinetminiszter azzal mentette a fizetést, hogy politikai alku szüleménye volt a januári, korrupciós hivatkozású feketelistázása, így a kormány jobbnak látta kifizetni a védelmet, mire áprilisban a Trump-adminisztráció alatt lekerült a lajstromról. Ezt a külföldi vizekre evező, belföldi portákat ostromló ügyet a pénteki belpolitikai hírfolyam göngyölíti tovább."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -7830,8 +7921,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/957727f3-3c83-47b4-a097-22d2b7e76b13.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "cd9dc23094495884d84f395fd48018cb9dcbd6c94b2eee60610424d52f9b4b48",
       "relatedStories": [
         {
           "source": "HVG",
@@ -7912,7 +8003,20 @@
           },
           "archiveDate": "2026. 12. 09."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Kémkedés vádjával 8 év börtönbüntetésre és mintegy 5 millió forintnyi pénzbírságra ítéltek egy Nam nevű volt Samsung-mérnököt Kínában, ami külföldön, a kínai memóriachip-gyártás és a dél-koreai hírszerzés érintésével zajló nemzetközi ügyek gyűrűjében történt. Az ítélet nyomán a férfi börtönbe vonul, míg a szöuli külügyminisztérium továbbra is törekszik a hazahozatalára, a családja pedig tagadja a vádakat, hivatkozva a férfi korábbi beosztására és arra, hogy szerinte a dél-koreai hírszerzésnek való segítségnyújtás miatt vették őt őrizetbe 2023 decemberében. A 2016-ban a kínai CXMT-hez igazolt szakembert a módosított kínai kémelhárítási törvény alapján marasztalták el a CXMT szervezeti felépítésének, az alkalmazottak neveinek és egyéb adatoknak a dél-koreai hírszerzéssel való megosztása miatt. Az ügy hátterében a Kína és Dél-Korea közötti éles memóriachip-piaci versengés, valamint egy másik, Samsung-technológiák kiszivárogtatásával vádolt volt részlegvezető, Kim 2023."
+        },
+        "tolkien": {
+          "title": "A sötét kamrák bére és a chipek birodalmának ítélete",
+          "body": "Kémkedés hálójába gabalyodva nyolc esztendő fogságra és mintegy ötmillió forintnyi sötét ezüstre ítélték Kína földjén a Samsung egykori mesterét, Namot, kinek sorsa a nemzetek hatalmas küzdelmében pecsételődött meg. E szigorú ítélet nyomán a férfi a börtön falai közé kényszerül, miközben a távoli Dél-Korea fejedelmi udvara és gyászoló családja hiába kéri szabadon bocsátását a rideg törvények árnyékában. A férfi, ki egykor a chipek birodalmának titkait őrző CXMT szolgálatába szegődött, a titkos tudás és a dél-koreai hírszerzés közötti üzenetek hordozójaként lépett színre a birodalmak ádáz vetélkedésében. A szigorú bírák ítélete pecsétet ütött a sorsára, miután a módosított birodalmi törvények hálójában bűnösnek találták a szervezet titkainak és az alkalmazottak neveinek átadásáért."
+        },
+        "reito": {
+          "title": "A memóriagyárosok magányos futása a nyolc év börtön célszalagjáig",
+          "body": "Kémkedés vádjával kerek 8 év börtönre és cirka 5 millió forintos bírságra ítéltek egy Nam nevű ex-Samsung-mérnököt a kínai hatóságok, ami nem kis fejtörést okoz a nemzetközi ipari kémkedés porondján. Az ítélet nyomán a szakember a rácsok mögül nézheti a chipgyártás ádáz csatáit, miközben a szöuli külügy megfeszítve turnézik a hazahozataláért, a családja szerint pedig az egész csak egy balszerencsés flúgfutam a kémelhárítás új szabályai között. A 2016-ban a CXMT-hez átigazoló férfi a vádak szerint a cég belső adatait passzolta a dél-koreai titkosszolgálatnak, amire Kína a frissített törvénykönyvével és egy korábbi, Kim nevű kolléga letartóztatására adott válaszként azonnal lecsapott. A családi védekezés szerint a volt menedzser a pozíciójából adóval aligha látott volna ilyesmit, ám a kínai bíróság ezt másképp látta, így a milliós büntetés és a cella lett a kaland vége."
+        }
+      }
     },
     {
       "source": "Telex",
