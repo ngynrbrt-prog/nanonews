@@ -7827,8 +7827,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/d/_/p/d-prg20261216021-878802.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "fbce20f4d5eab2db98e84f931dfa6a3d41f6fd2a1b3136719d7fd20c7ea601ee",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -7948,7 +7948,20 @@
           },
           "archiveDate": "2026. 12. 07."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az ügynökakták nyilvánosságra hozatala kapcsán felmerült nehézségek miatt Forsthoffer Ágnes kijelentette, hogy az együttműködő felek esetleg késve kapták meg az adatokat vagy nem tartották a határidőket, ám a házelnök tudomása szerint erről nem érkezett hivatalos jelzés az Országgyűléshez. A házelnök a lemondását felajánló főigazgatót jó szakembernek nevezte, aki jogsértést nem követett el, és a még folyamatban lévő vizsgálatok eredményének ismeretében hozza meg végleges döntését a távozásáról. Forsthoffer Ágnes a hazai belpolitikai viszonyokról és a parlamenti erőviszonyok alakulásáról is beszélt a Népszabadság interjújában, megjegyezve, hogy új, fiatal politikai szereplők megjelenését tartja elképzelhetőnek."
+        },
+        "tolkien": {
+          "title": "A titkok árnyai és a főigazgató rostája",
+          "body": "Az ügynökakták eldugott tekercseinek feltárása közben az idő fonalai összegabalyodtak, így az együttműködő felek késve vették kézbe az adatokat, bár a házelnök trónusához e nehézségekről még nem érkezett panasz. Forsthoffer Ágnes tiszta lelkű, kiváló szakembernek nevezte a lemondását felajánló főigazgatót, ki semmilyen törvényt nem hágott át a birodalom tengerében. A házelnök a folyamatban lévő vizsgálatok szigorú ítéletére vár, mielőtt végleges pecsétet ütne a sorsdöntő határozatra. A parlament falai között pedig máris új, ifjú szószólók érkezéséről és a jövő politikai csatáiról zengenek a krónikák."
+        },
+        "reito": {
+          "title": "Akták a pácban: Hova tűnt a főigazgató?",
+          "body": "Az ügynökakták ügyében valaki megint elszámolta a naptárat, mert a felek csúszásban voltak az adatokkal, de a házelnök fülébe ebből még egy nyikkanás sem jutott el a Parlamentbe. Forsthoffer Ágnes azonnal kiváló szakembernek bélyegezte a lemondását benyújtó főigazgatót, aki szerinte egyetlen jogszabályi bokorban sem taposott meg semmit. A házelnök csupán a még zajló vizsgálatok zöld vagy piros lámpájára vár, mielőtt döntést hozna a poszt sorsáról. Közben a Népszabadság hasábjain a jövő politikájáról is esett szó, ahol új arcok válthatják fel a régieket."
+        }
+      }
     },
     {
       "source": "HVG",
