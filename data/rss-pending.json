@@ -1893,7 +1893,69 @@
       "categories": [
         "technology"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/3804f4d6-7602-4bf4-9331-dba4bebcb386.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/3804f4d6-7602-4bf4-9331-dba4bebcb386.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Körbeértünk, már AI-t is támad az AI",
+        "url": "https://hvg.hu/tudomany/20261219_aws-ai-kiberbiztonsag-kutatas",
+        "published": "Sat, 19 Dec 2026 09:03:00 Z",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/3804f4d6-7602-4bf4-9331-dba4bebcb386.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20261201_ai8-ai-ugynokok-kiberbunozes-vedekezes",
+          "https://www.facebook.com/hvg.tech",
+          "https://hvg.hu/tudomany/20261219_ai-jatekok-veszelyei-amerikai-tiltas",
+          "https://hvg.hu/tudomany/20261219_aws-ai-kiberbiztonsag-kutatas",
+          "https://hvg.hu/vilag/20261219_az-usa-mar-japan-cegeket-is-szankcional-hogy-vedje-a-chipjeit",
+          "https://pulzus.hvg.hu/tarsadalom/20261218_mesterseges-intelligencia-tanulas-ai-mi-horvath-laszlo-interju",
+          "https://hvg.hu/tudomany/20261218_foxconn-nvidia-b200-chip-lopas-kina",
+          "https://hvg.hu/elet/20261218_zugkocsma-tarsasjatek-kritika-speakesy-vital-lacerda-jatek-ajanlo-new-york-manhattan-szesztilalom-ebx",
+          "https://hvg.hu/itthon/20261218_bkk-karacsonyi-szilveszteri-menetrend-budapest",
+          "https://hvg.hu/tudomany/20261218_elektromos-roller-karacsonyra-xiaomi-nami-navee-segway",
+          "https://hvg.hu/eurologus/20261219_nok-ferfiak-hetkoznapi-egyenlotlensegek-man-spread-mansplaining-kozbegagas-lathatatlan-munka",
+          "https://hvg.hu/itthon/20261219_schadl-gyorgy-kozmedia-kossuth-radio-interju-siofok-hazi-orizet-vegrehajto-korrupcio",
+          "https://hvg.hu/itthon/20261219_fidesz-evzaro-mtk-sportcsarnok-berles-havasi-bertalan-orban-viktor-deutsch-tamas",
+          "https://hvg.hu/elet/20261219_nav-az-online-rendelt-karacsonyi-ajandekok-ketharmadaval-gond-van",
+          "https://hvg.hu/360/20261219_faz-mi-tortenik-a-byd-szegedi-gyaraban",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/gazdasag/20261219_wekerle-plusz-energiahatekonysag-feltetelek-szakemberhiany-finanszirozasi-csapdak",
+          "https://hvg.hu/360/20261219_szeleromu-mekh-gem-kapitany-istvan-megujulo-energia-szeltender",
+          "https://hvg.hu/kkv/20261219_kiszerelescsokkentes-celebration-csoki-mars-karacsony",
+          "https://hvg.hu/itthon/20261219_lakastuzben-halt-meg-egy-idos-ferfi-a-xiii-keruletben",
+          "https://hvg.hu/itthon/20261218_budapest-fovarosi-kozgyules-ingyesen-parkolas-zold-rendszam-vizsglat-kedvezmeny-lakossagi-kezdemenyezes",
+          "https://hvg.hu/itthon/20261218_republikon-fidesz-kdnp-tisza-part-mi-hazank-kozvelemeny-kutatas",
+          "https://hvg.hu/kultura/20261218_meszaros-marta-kossuth-dijas-filmrendezo-meghalt",
+          "https://hvg.hu/cegauto/20261219_szalka-a-fenekbe-fapados-13-9-millio-forintos-legolcsobb-uj-tesla-model-3-teszt-velemeny",
+          "https://pulzus.hvg.hu/egeszseg/20261219_atlag-testhomerseklet-csokkenes-kutatasok",
+          "https://hvg.hu/kultura/20261218_hvg-karacsonyi-konyvajanlo-ajandek-utolso-resz",
+          "https://hvg.hu/vilag/20261218_friss-fotok-krimi-hid-ukrajna-tamadas",
+          "https://hvg.hu/itthon/20261218_matolcsy-adam-elmenekulhetett-oroszorszagbol",
+          "https://hvg.hu/360/20261218_katalin-walesi-hercegne-heal-dokumentumfilm-rak-gyogyulas-kiralyi-csalad",
+          "https://hvg.hu/vilag/20261219_luigi-mangione-brian-thompson-unitedhealthcare-vezerigazgato-brian-thompson-gyilkossag-itelet-35-ev",
+          "https://hvg.hu/360/20261218_gabor-zsazsa-100-eve-halt-meg",
+          "https://hvg.hu/360/20261216_median-decemberben-is-kitart-a-derulatas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "07b696dae546b51ed7bebe517fdce8903d1538d10fc22cb4ec58297a79228712",
+        "variants": {
+          "original": {
+            "body": "Az Amazon Web Services (AWS) MadPot nevű globális megfigyelőrendszere összesítette a vállalati AI-rendszerek ellen irányuló kiberbiztonsági adatokat, amelyek a Technológia rovat fejleményeit mutatják be. A technológiai fejlesztések és a mesterséges intelligenciára épülő szoftverek elleni támadások során 2026 első negyedévében 680 ezer, míg a harmadik negyedévben már 6,2 millió behatolási kísérletet észleltek a világ számos pontján elhelyezett szervereken. A rendszer adatai szerint az üzembe helyezéstől az első támadásig eltelt átlagos idő 2024-ben 19,5 óra volt, ami 2026-ra 107 percre csökkent, a leggyorsabb kísérletet pedig 87 másodperc alatt regisztrálták. Az AWS javaslata szerint a vállalatoknak hitelesítéssel, a jogosultságok korlátozásával és rendszeres biztonsági vizsgálatokkal kell védeniük rendszereiket az új módszerekkel szemben."
+          },
+          "tolkien": {
+            "title": "A digitális erődök ostroma és a gépek árnyéka",
+            "body": "Az Amazon Web Services (AWS) MadPot nevű globális megfigyelőrendszere rögzítette a vállalati mesterségesintelligencia-rendszerek elleni hatalmas viharokat, amelyek hűen tükrözik a Technológia rovat legsötétebb fejleményeit. A rejtekhelyeken épített, hamis bástyák ellen 2026 első negyedévében 680 ezer, míg a harmadik negyedévben már 6,2 millió rosszindulatú próbálkozás zúdult, miközben az új fegyverekkel végrehajtott rohamok ideje 19,5 óráról alig 107 percre, sőt egy alkalommal 87 másodpercre zsugorodott. A küldöttek között egy önállóan kószáló AI-ügynök is megjelent, amely 12,7 perc alatt 94 műveletet hajtott végre hiba nélkül a hamis kincsek után kutatva. Az AWS intései szerint a birodalmaknak hitelesítéssel, szigorú zárakkal és éber őrökkel kell védeniük kapuikat e rejtett veszedelmek ellen."
+          },
+          "reito": {
+            "title": "Hajrá, robotok: nyolcvanhét másodperc és jön a fekete leves",
+            "body": "Az Amazon Web Services (AWS) MadPot nevű csalétekrendszere pontosan kiszúrta, hogyan vetik rá magukat a kiberbűnözők a vállalati AI-rendszerekre, amiről a Technológia rovat legfrissebb fejlesztései mesélnek. Amíg 2024-ben még kibírtak 19,5 órát az újdonsült hálók békében, 2026-ban ez az idő 107 percre olvadt, sőt egy éber próbálkozás már 87 másodperc alatt lecsapott a 680 ezres első negyedéves és a 6,2 milliós harmadik negyedéves rohamdömpingben. Még egy önálló AI-ügynök is feltűnt a színen, amely 12,7 perc alatt hozott össze 94 hibátlan műveletet a hamis adatok gyűrűjében. Az AWS most azt tanácsolja a cégeknek, hogy lakatolják le a hozzáféréseket, kérjenek hitelesítést, és ne hagyják nyitva az ajtót a digitális besurranó tolvajoknak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2219,7 +2281,40 @@
       "categories": [
         "technology"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/a/i/_/ai-mesterseges-intelligencia-mesterseges-intelligencia-tozsde-reszvenypiac-grafikon-arfolyam-b-873508.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/a/i/_/ai-mesterseges-intelligencia-mesterseges-intelligencia-tozsde-reszvenypiac-grafikon-arfolyam-b-873508.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kenneth Rogoff: A 2027-es AI-összeomlás",
+        "url": "https://www.portfolio.hu/gazdasag/20261219/kenneth-rogoff-a-2027-es-ai-osszeomlas-884172",
+        "published": "Sat, 19 Dec 2026 10:00:00 +0100",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/a/i/_/ai-mesterseges-intelligencia-mesterseges-intelligencia-tozsde-reszvenypiac-grafikon-arfolyam-b-873508.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/szerzo/kenneth-rogoff",
+          "https://portfolio.hu/rendezvenyek/konferencia-it/ai-in-business-2027/2176",
+          "https://www.portfolio.hu/on-the-other-hand",
+          "https://profil.portfolio.hu/portfolio-signature/csomagok"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "dfe4fc7abe03cdc2a20fc40e3050f78701fd12abb76d6a344ae17f395f3151d8",
+        "variants": {
+          "original": {
+            "body": "A legtöbb elemző szerint egy esetleges, 2027-es AI-összeomlás az amerikai technológiai részvények piacán és a világszerte befektetőknél súlyosabb recessziót okozna a 2001-es dotkomlufi kipukkanásánál, de enyhébbet a 2008-as válságnál. A technológia és a fejlesztések világát érintő piaci zuhanás azért múlná felül a 2001-es visszaesést, mert a részvények értéke rendkívül magasra szökött a világgazdaság jövedelméhez képest, és a globális szereplők hatalmas összegeket fektettek ezekbe az eszközökbe. A Portfolio Signature PRO szolgáltatás havi díja 2 990 forint, az egyéves hozzáférés pedig 29 845 forintba kerül, amely tízhavi díjért tizenkét havi előfizetést biztosít az olvasóknak. Az elemzés szerint a tőzsdei összeomlás hatása nem erősödne fel a pénzügyi rendszeren keresztül olyan módon, ahogyan a 2008-as jelzáloghitel-válság idején történt."
+          },
+          "tolkien": {
+            "title": "A mesterséges intelligencia birodalmának árnyéka és a 2027-es év próbatétele",
+            "body": "A bölcsek és elemzők látomása szerint egy 2027-es AI-összeomlás súlyos gazdasági vihart hozna az amerikai technológiai részvények birodalmára és a világ többi részére, amely mélyebb sebeket hagyna a 2001-es dotkomlufi bukásánál, ám enyhébb lėtų a 2008-as sötét éveknél. A technológia és a fejlesztések birodalmát megrázó veszedelem azért lenne súlyosabb a kétezer-egyedik esztendőnél, mert ezen kincsek ára a mindenség jövedelméhez képest magasan szárnyal, és a földkerekség népei hatalmas kincseket halmoztak fel bennük. A Portfolio Signature PRO szolgáltatás kapuján havi 2 990 ezüstpénzért, míg az egyéves útlevélért 29 845 forintért léphetnek be a krónika olvasói, utóbbi esetben tíz hónap áráért kapva tizenkét hónap bölcsességét. Ez a pusztulás azonban nem fertőzné meg a pénzváltók egész birodalmát oly kegyetlenül, mint tette azt egykor a jelzálogok mérgezett folyója."
+          },
+          "reito": {
+            "title": "A jövő ígéretei drágák, de a 2027-es tőzsdei fejfájás sem maradhat el",
+            "body": "Ha az AI-hoz kapcsolódó részvények holnap bedőlnek, az amerikai technológiai piac és a világ befektetői egy olyan 2027-es recesszióba néznek bele, amely keményebb lesz a 2001-es dotkomlufi kipukkanásánál, de azért lágyabb a 2008-as pofonnál. A technológia és a fejlesztések frontján ez a zuhanás azért körözi le a kétezer-egyedik évet, mert a papírok ára a világgazdaság jövedelméhez képest csillagászati magasságokba szökkent, és a bolygó többi része is tonnaszámra tolta ide a tőkét. Aki tovább akarja rágni a rágcsálnivalót a Portfolio Signature PRO fedélzetén, az havi 2 990 forintért teheti meg, vagy leperkálhat 29 845 forintot egy egész évre, így tíz hónap áráért tíz plusz két hónapot kap a pénzéért. A bankrendszeren átfutó láncreakció ezúttal elmaradna, vagyis nem ismétlődne meg a 2008-as jelzáloghitel-pánik büntetése."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -2257,7 +2352,41 @@
       "categories": [
         "premier"
       ],
-      "image": "https://cdn.origo.hu/2026/12/g7_vM185HWLesEceYgtlxeyukOjMFz3-97VBH7HLnX8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC83Y2IwODA0MjQxYzk5MDVkMjkwNTIzMjU4MTM5NmUxMmJkMWE2MWU4MDk2NDRlN2FiMjMxNjhjNTA4ODQxZjNk.jpg"
+      "image": "https://cdn.origo.hu/2026/12/g7_vM185HWLesEceYgtlxeyukOjMFz3-97VBH7HLnX8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC83Y2IwODA0MjQxYzk5MDVkMjkwNTIzMjU4MTM5NmUxMmJkMWE2MWU4MDk2NDRlN2FiMjMxNjhjNTA4ODQxZjNk.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Szoboszlai és Kerkez a Premier League gólrekorder párharcában lép pályára",
+        "url": "https://www.origo.hu/sport/sport-futball/2026/12/liverpool-tottenham-premier-league-szoboszlai",
+        "published": "Sat, 19 Dec 2026 09:30:00 +0000",
+        "categories": [
+          "premier"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/g7_vM185HWLesEceYgtlxeyukOjMFz3-97VBH7HLnX8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC83Y2IwODA0MjQxYzk5MDVkMjkwNTIzMjU4MTM5NmUxMmJkMWE2MWU4MDk2NDRlN2FiMjMxNjhjNTA4ODQxZjNk.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/sport/szerzo/szabo-tamas",
+          "https://www.origo.hu/sport/sport-futball/2026/12/liverpool-tottenham-premier-league-szoboszlai/kommentek",
+          "https://www.origo.hu/sport/cimke/liverpool-2",
+          "https://www.origo.hu/sport/cimke/premier-league-2",
+          "https://www.origo.hu/sport/cimke/szoboszlai-dominik-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4ddec7e911f9a35c261ad2e3de515106c4c27cdbeb27c3d984a6cda8284fd360",
+        "variants": {
+          "original": {
+            "body": "A Szoboszlai Dominikot és Kerkez Milost is foglalkoztató Liverpool az angol labdarúgó-bajnokság hétvégi 16. fordulójában a Tottenham Hotspurt fogadja az Anfielden. A Premier League történetében a Liverpool és a Tottenham eddigi összecsapásain született a legtöbb, összesen 211 gól. A mérkőzésen a Liverpool keretébe várhatóan visszatér a pihentetett Szoboszlai, míg a Spurs mezében pályára léphet a korábbi liverpooli játékos, Andy Robertson, Virgil van Dijk azonban térdproblémája miatt hiányozhat."
+          },
+          "tolkien": {
+            "title": "A gólok végeken túli kútja és az Anfield kapui",
+            "body": "Az angol bajnokság tizenhatodik állomásán a Szoboszlai Dominikot és Kerkez Milost is soraiban tudó Liverpool az Anfield szent sziklái között fogadja a három csatája óta zsákmány nélkül bolyongó Tottenham Hotspur csapatát. E két nép viadalában ébredt fel a Premier League történetének leggazdagabb gólözöne, hiszen eddig kétszáztizenegy találat patakja zúdult fel a múltból. Míg a Vörösök seregébe visszatérnek a pihentetett hősök, köztük Szoboszlai, s a védelem oszlopa, Virgil van Dijk térdének sebe miatt talán távol marad, addig az ellenfél pajzsa mögött a régi otthonába visszatérő Andy Robertson léphet harcba."
+          },
+          "reito": {
+            "title": "Húsz év vereségei után egy gólrekorder potyautas az Anfielden",
+            "body": "A Szoboszlai Dominikot és Kerkez Milost is számon tartó Liverpool a Premier League hétvégi 16. fordulójában azt a Tottenham Hotspurt látja vendégül, amely 2011 májusa óta egyszer sem tudott nyerni az Anfielden. A felek eddigi bajnoki randevúi nem kevesebb mint 211 gólt termeltek, ami abszolút csúcs a sorozat történetében, még ha a jelenlegi statisztikák ezt most nem is nagyon akarnák túlzásba vinni. A Poolnál a Ligakupa után ismét bevetésre kész lesz a pihentetett Szoboszlai, míg a Spurs színeiben a régi otthonába látogató Andy Robertson próbál majd borsot törni a hazaiak orra alá, miközben Virgil van Dijk a térdproblémája miatt valószínűleg a lelátóról nézi az eseményeket."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -2322,7 +2451,64 @@
       "categories": [
         "films"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/839e2719-cf25-464a-807f-d0c8a9d48b5a.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/839e2719-cf25-464a-807f-d0c8a9d48b5a.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Horvát Lili filmje nyerte az ifjúsági zsűri díját a 18. Les Arcs Filmfesztiválon",
+        "url": "https://hvg.hu/kultura/20261219_horvat-lili-filmje-nyerte-az-ifjusagi-zsuri-dijat-a-18-les-arcs-filmfesztivalon",
+        "published": "Sat, 19 Dec 2026 10:30:41 Z",
+        "categories": [
+          "films"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/839e2719-cf25-464a-807f-d0c8a9d48b5a.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20260906_hvg-horvat-lili-filmrendezo-interju-jegyzeteim-a-marsrol-velencei-filmfesztival",
+          "https://hvg.hu/kultura/20260904_horvat-lili-jegyzeteim-a-marsrol-danny-boyle-ink-velencei-filmfesztival",
+          "https://hvg.hu/elet/20261218_zugkocsma-tarsasjatek-kritika-speakesy-vital-lacerda-jatek-ajanlo-new-york-manhattan-szesztilalom-ebx",
+          "https://hvg.hu/itthon/20261218_bkk-karacsonyi-szilveszteri-menetrend-budapest",
+          "https://hvg.hu/tudomany/20261218_elektromos-roller-karacsonyra-xiaomi-nami-navee-segway",
+          "https://hvg.hu/eurologus/20261219_nok-ferfiak-hetkoznapi-egyenlotlensegek-man-spread-mansplaining-kozbegagas-lathatatlan-munka",
+          "https://hvg.hu/itthon/20261219_schadl-gyorgy-kozmedia-kossuth-radio-interju-siofok-hazi-orizet-vegrehajto-korrupcio",
+          "https://hvg.hu/itthon/20261219_fidesz-evzaro-mtk-sportcsarnok-berles-havasi-bertalan-orban-viktor-deutsch-tamas",
+          "https://hvg.hu/elet/20261219_nav-az-online-rendelt-karacsonyi-ajandekok-ketharmadaval-gond-van",
+          "https://hvg.hu/360/20261219_faz-mi-tortenik-a-byd-szegedi-gyaraban",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/gazdasag/20261219_wekerle-plusz-energiahatekonysag-feltetelek-szakemberhiany-finanszirozasi-csapdak",
+          "https://hvg.hu/360/20261219_szeleromu-mekh-gem-kapitany-istvan-megujulo-energia-szeltender",
+          "https://hvg.hu/kkv/20261219_kiszerelescsokkentes-celebration-csoki-mars-karacsony",
+          "https://hvg.hu/itthon/20261219_lakastuzben-halt-meg-egy-idos-ferfi-a-xiii-keruletben",
+          "https://hvg.hu/itthon/20261218_budapest-fovarosi-kozgyules-ingyesen-parkolas-zold-rendszam-vizsglat-kedvezmeny-lakossagi-kezdemenyezes",
+          "https://hvg.hu/itthon/20261218_republikon-fidesz-kdnp-tisza-part-mi-hazank-kozvelemeny-kutatas",
+          "https://hvg.hu/kultura/20261218_meszaros-marta-kossuth-dijas-filmrendezo-meghalt",
+          "https://hvg.hu/cegauto/20261219_szalka-a-fenekbe-fapados-13-9-millio-forintos-legolcsobb-uj-tesla-model-3-teszt-velemeny",
+          "https://pulzus.hvg.hu/egeszseg/20261219_atlag-testhomerseklet-csokkenes-kutatasok",
+          "https://hvg.hu/kultura/20261218_hvg-karacsonyi-konyvajanlo-ajandek-utolso-resz",
+          "https://hvg.hu/vilag/20261218_friss-fotok-krimi-hid-ukrajna-tamadas",
+          "https://hvg.hu/itthon/20261218_matolcsy-adam-elmenekulhetett-oroszorszagbol",
+          "https://hvg.hu/360/20261218_katalin-walesi-hercegne-heal-dokumentumfilm-rak-gyogyulas-kiralyi-csalad",
+          "https://hvg.hu/vilag/20261219_luigi-mangione-brian-thompson-unitedhealthcare-vezerigazgato-brian-thompson-gyilkossag-itelet-35-ev",
+          "https://hvg.hu/360/20261218_gabor-zsazsa-100-eve-halt-meg",
+          "https://hvg.hu/360/20261216_median-decemberben-is-kitart-a-derulatas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d60d13d740f1f908dad6ce404d68b43ae19c7c7dbda6853a0f9f3a8179614107",
+        "variants": {
+          "original": {
+            "body": "Horvát Lili Jegyzeteim a Marsról című első angol nyelvű, nemzetközi koprodukcióban készült romantikus drámája nyerte az ifjúsági zsűri díjára a 18. Les Arcs Filmfesztiválon. A Mackenzie Davis és Rupert Friend főszereplésével készült, osztrák, francia, német, bosnyák, montenegrói és amerikai partnerek közreműködésével forgatott alkotás világpremierjét a 83. Velencei Nemzetközi Filmfesztiválon tartották."
+          },
+          "tolkien": {
+            "title": "A Mars ködébe veszett lélek és a Les Arcs-i ifjúság aranyérmes krónikája",
+            "body": "Horvát Lili első angol nyelvű, nemzetközi szövetségben született romantikus drámája, a Jegyzeteim a Marsról nyerte el a 18. Les Arcs Filmfesztivál ifjúsági zsűrijének díját a francia Alpok csúcsai alatt. A Mackenzie Davis és Rupert Friend főszereplésével megidézett történetben a hegyek özönébe tévedt amerikai űrkutató, Margot rejtélyes módon eltűnik a férjével, Sammel való vándorlás közben, majd pusztán a Mars-kutatás gyötrelmes jegyzeteivel tér vissza a saját búcsúztatójára. E sötét és csodás vajúdés Velence fenséges palotái után teremtett utat a 83."
+          },
+          "reito": {
+            "title": "Marsbéli jegyzetek az Alpok csúcsairól: Hogyan hódította meg a Jegyzeteim a Marsról a Les Arcs Filmfesztivált",
+            "body": "Horvát Lili első angol nyelvű, osztrák, francia, német, bosnyák, montenegrói és amerikai összművészeti merénylete, a Jegyzeteim a Marsról behúzta a 18. Les Arcs Filmfesztivál ifjúsági zsűrijének fődíját a francia Alpokban. Mackenzie Davis és Rupert Friend főszereplésével a filmben egy házassági válságból alpesi túrába menekülő amerikai űrkutató, Margot tűnik el a semmibe, majd tér vissza a saját búcsúztatójára, mint egy törölt memóriájú gép, aki görcsösen semmisíti meg a vörös bolygóról szóló füzeteit. A velencei világpremier után nemzetközi fesztiválkörútra induló alkotás tizenhárom év után az első magyar film, amely elhozza ezt az elismerést Szász János 2013-as sikere óta."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2351,7 +2537,35 @@
       "categories": [
         "nba"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/1oIF9zX3y1n-Vp81yGdI5HS3ys_IouTc4niBHWYOJ9c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTgvMWEwYTJmZGI2ZGU0NGRmYzQ1ZTJiMmU0ZWZkZWQ4ZGYwOTYyMzY4N2NiZDNmMmM4NmNhZTUzMTQ1Njk4ZjE2Mg.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/1oIF9zX3y1n-Vp81yGdI5HS3ys_IouTc4niBHWYOJ9c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTgvMWEwYTJmZGI2ZGU0NGRmYzQ1ZTJiMmU0ZWZkZWQ4ZGYwOTYyMzY4N2NiZDNmMmM4NmNhZTUzMTQ1Njk4ZjE2Mg.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Minden héten háború – interjú Milos Konakovval",
+        "url": "https://nemzetisport.hu/kepessport/2026/12/minden-heten-haboru-interju-milos-konakovval",
+        "published": "Sat, 19 Dec 2026 10:48:09 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/1oIF9zX3y1n-Vp81yGdI5HS3ys_IouTc4niBHWYOJ9c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTgvMWEwYTJmZGI2ZGU0NGRmYzQ1ZTJiMmU0ZWZkZWQ4ZGYwOTYyMzY4N2NiZDNmMmM4NmNhZTUzMTQ1Njk4ZjE2Mg.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "ce6857345fa6a4fd9c9b772ec1c69b15876ddd8c9470b57f63432236691bdbc0",
+        "variants": {
+          "original": {
+            "body": "Milos Konakov vezetőedző a Falco kosárlabdacsapatánál arról nyilatkozott, hogy közel tíz éve tartó szombathelyi munkája során meghatározó sikereket ért el a klubbal, miközben a Bajnokok Ligájában és a FIBA Európa-kupában is remek eredményeket tudhatnak maguk mögött. A tréner, aki hat éve tett magyar állampolgársági esküt Szombathelyen, jelenlegi szerződéséből még másfél évig érvényes a mandátuma a csapattal. A gyakorlatban ez azt jelenti, hogy a szakember stabil bázist teremtve a családjával, a magyar válogatott mellett is dolgozva irányítja tovább a sárga-feketéket, miközben a bajnoki címekért és a nemzetközi kupaszereplésekért harcolnak. A hír szorosan kapcsolódik az NBA rovat témáihoz, mivel egy kiemelkedő hazai és nemzetközi kosárlabdacsapat vezetőedzőjének pályafutását, sikereit és hosszú távú sportszakmai terveit mutatja be."
+          },
+          "tolkien": {
+            "title": "A szombathelyi bástya örök őrzője",
+            "body": "Így szól a krónika arról a mesterről, ki a Falco nevezetű kosárlabdacsapat élén a csatatérnek számító parketten dicsőséget hozott Szombathely városának. Milos Konakov, ki hat esztendeje tette le a magyar hűség esküjét, immár közel tíz éve vési nevét az idők könyvébe a Bajnokok Ligája és a FIBA Európa-kupa küzdelmeiben. A sors hozta kötelék révén még másfél évig érvényes pecsét őrzi a tréner hivatalát, hogy a fegyverforgató harcosok vezéreként további diadallal gazdagítsa a hazai kosárlabdasport aranylaplóit. E nemes küzdelem a kosárlabda legmagasabb csúcsait idéző NBA krónikáihoz méltó hőstettel világítja meg a hűség és a győzelem örök harcát."
+          },
+          "reito": {
+            "title": "Hajrá, Falco, azaz tíz év a kispad bűvöletében!",
+            "body": "Milos Konakov, a Falco kosárlabdacsapatának fővezére nem holmi kerti partira érkezett Szombathelyre, hanem csaknem egy évtizedes, trófeákkal kikövezett sikersorozatot hozott össze a Bajnokok Ligájában és a FIBA Európa-kupában. A hat éve már magyar állampolgársági esküt is tett mester nem kapkod: a zsebében lapuló szerződésből még másfél év hátravan, úgyhogy a családi fészket is behálózó szombathelyi bázison egyelőre senki sem pakolja a bőröndöket. A gyakorlatban ez annyit tesz, hogy a kosárlabda hazai csúcsragadozója a magyar válogatott szakmai stábját is erősítve osztja az észt és a győzelmi taktikákat a parketten. Ez a történet annyira passzol az NBA rovat profiljába, mint amikor egy vérbeli edzőóriás huszonhét év helyett éppen tíz évig gyűjti a bajnoki trófeákat egyetlen klub szárnyai alatt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2362,7 +2576,35 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/C24_Tc2ZF0eHDXBGETytgHErMxPmwjuLQKSRmtMlOn8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvYTUwYTkxZDEyMmM3OTU3MTUxYzhiNzg3NjY1MTEzNDExMGZiOTUzZDUyYzVhMmE3YWZlNWNmZWUzMmQ5MDcwNg.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/C24_Tc2ZF0eHDXBGETytgHErMxPmwjuLQKSRmtMlOn8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvYTUwYTkxZDEyMmM3OTU3MTUxYzhiNzg3NjY1MTEzNDExMGZiOTUzZDUyYzVhMmE3YWZlNWNmZWUzMmQ5MDcwNg.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Curling vegyes páros-vb: nem indul az Udvardi-Palancsa, Tatár páros",
+        "url": "https://nemzetisport.hu/teli-sportok/2026/12/curling-vegyes-paros-vb-nem-indul-az-udvardi-palancsa-tatar-paros",
+        "published": "Sat, 19 Dec 2026 10:45:52 +0000",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/C24_Tc2ZF0eHDXBGETytgHErMxPmwjuLQKSRmtMlOn8/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvYTUwYTkxZDEyMmM3OTU3MTUxYzhiNzg3NjY1MTEzNDExMGZiOTUzZDUyYzVhMmE3YWZlNWNmZWUzMmQ5MDcwNg.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "56cf48cd233c939351d7fa47a27caaa34117e980ab134749ebd3709d577f2e7c",
+        "variants": {
+          "original": {
+            "body": "A téli sportok világához tartozó curling vegyes páros-vb-n nem indul az Udvardi-Palancsa, Tatár páros, miután Lőrinc vakbélgyulladás miatti sürgősségi műtétje után hathetes sporttilalom alatt áll. A legfontosabb gyakorlati következmény, hogy a finnországi Lohjában január 4. és 10. között rendezett világbajnokságon a páros helyett a Joó Linda, Kárász Raul páros szerepel majd a mezőnyben."
+          },
+          "tolkien": {
+            "title": "A Jégmezők Bajnoksága: Elnémult a kőcsúsztatók várt harca",
+            "body": "A tél jeges arénájában és a curling vegyes páros-vb viadalán nem indul az Udvardi-Palancsa, Tatár páros, mert Lőrincet vakbélgyulladás sújtotta, és sürgősségi acélmetszés keserítette el sorsát. Az orvosok szigorú ítélete hat hosszú hétre mindenféle sporttevékenységtől eltiltotta a harcost, így a fő szezonbeli megméretés kapui bezáróultak előttük. Ám a téli sportok csarnokának homályából új bajnokok lépnek elő, ugyanis a finnországi Lohjában, január 4. és 10."
+          },
+          "reito": {
+            "title": "Vakbélgyulladás a jégen: Curling-vb csere nélkülözhetetlen alkatrészekkel",
+            "body": "A téli sportok porondján, a curling vegyes páros-vb indulói között hirtelen átalakult a felállás, miután az Udvardi-Palancsa, Tatár páros kiesett a játékból Lőrinc váratlan vakbélgyulladása és sürgősségi műtéte miatt. A doktorok határozott parancsára a sportoló hat hétig legfeljebb a távolból nézheti a köveket, így odalett a szezon fő versenye, amelyre oly sokat készültek. Szerencsére a mezőny nem marad magyar duó nélkül, hiszen a finnországi Lohjában január 4. és 10."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2391,7 +2633,35 @@
       "categories": [
         "tennis"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/rktZMbivNT16WPi_5UcO2SjFem6WvOTahcGuJgGZG9w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvYjUzYTRjM2ZjOWJiMzNjMGE2ODRlNzhlMGZiM2FmMzc4ODVhZDJkOTc5NmY4YjNmNTNiNWRmNDA3YzlhZTFhNA.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/rktZMbivNT16WPi_5UcO2SjFem6WvOTahcGuJgGZG9w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvYjUzYTRjM2ZjOWJiMzNjMGE2ODRlNzhlMGZiM2FmMzc4ODVhZDJkOTc5NmY4YjNmNTNiNWRmNDA3YzlhZTFhNA.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Tizennyolc évig nem játszhat a bundázó szerb női teniszező",
+        "url": "https://nemzetisport.hu/tenisz/2026/12/tizennyolc-evig-nem-jatszhat-a-bundazo-szerb-noi-teniszezo",
+        "published": "Sat, 19 Dec 2026 10:25:09 +0000",
+        "categories": [
+          "tennis"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/rktZMbivNT16WPi_5UcO2SjFem6WvOTahcGuJgGZG9w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvYjUzYTRjM2ZjOWJiMzNjMGE2ODRlNzhlMGZiM2FmMzc4ODVhZDJkOTc5NmY4YjNmNTNiNWRmNDA3YzlhZTFhNA.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "76e99a840617f23a2ac1e122bf5219000d85a5d0d186ffc74489f55a73ce9555",
+        "variants": {
+          "original": {
+            "body": "Tizennyolc évre eltiltották a teniszversenyektől és 70 ezer dolláros pénzbüntetéssel sújtották Nikol Palecsek szerb női teniszezőt, miután a Nemzetközi Teniszelemző Ügynökség (ITIA) fegyelmi határozatot hozott az ügyében. Az ítélet értelmében a sportolónak gyakorlatilag örökös eltiltással kell szembenéznie a pályán, mivel a mérkőzések eredményeinek manipulálása miatt nem léphet pályára. A 23 éves játékos – akit 2025 májusában az 1326. helyen jegyeztek a WTA egyéni világranglistáján – versenyzési engedélyét már tavaly decemberben felfüggesztették."
+          },
+          "tolkien": {
+            "title": "A salakmezők árnya: Nikol Palecsek bukása",
+            "body": "A tenisz szentélyének porában súlyos ítélet sújtotta a huszonhárom esztendős Nikol Palecsek szerb női teniszezőt, akit a Nemzetközi Teniszelemző Ügynökség (ITIA) határozata tizennyolc évre száműzött a versenyek mezőnyéből. Ezzel a gyakorlatilag örökösnek szánt fegyelmi döntéssel a fehér sport pázsitján elsötétült a sorsa, és a 2025 májusában a WTA egyéni világranglistáján még az 1326. helyen jegyzett sportoló fegyvertelenné vált. A tavaly december óta már felfüggesztett engedélyű játékos bűnéül azt rótták fel, hogy 2023 és 2025 között három ütközet kimenetelét hamisította meg, míg további hét viadal elcsalásán fáradozott."
+          },
+          "reito": {
+            "title": "Két évtizedes büntetófékezés a teniszpályán: Nikol Palecsek esete",
+            "body": "Tizennyolc évre szóló pihenőt és egy csinos, 70 ezer dolláros számlát sóztak Nikol Palecsek szerb női teniszező nyakába, miután a Nemzetközi Teniszelemző Ügynökség (ITIA) lezárta a vizsgálatát. A gyakorlatilag örökös eltiltás azonnal megállítja a fehér sport porondján a 23 éves játékost, akinek a WTA egyéni világranglistáján 2025 májusában még az 1326. hely jutott. A fegyelmi határozat szerint a már tavaly december óta parkolópályára tett sportoló 2023 és 2025 között három meccs végét intézte el házon belül, és további hét összecsapás meghamisításával is próbálkozott."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2411,7 +2681,54 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Wembanyama két büntetőt is kihagyott, megszakadt a Spurs győzelmi sorozata",
+        "url": "https://nbanews.hu/wembanyama-spurs-chicago-bulls-vereseg/",
+        "published": "Sat, 19 Dec 2026 10:48:55 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/player/wembanyama-victor-q3pujva680/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://nbanews.hu/basketball/player/dylan-harper-13ajc8ktb0p/",
+          "https://nbanews.hu/basketball/player/norman-powell-ld1ib8uxfl/",
+          "https://x.com/TXFordDealers",
+          "https://t.co/WR1wmCBPuS",
+          "https://x.com/spurs/status/2134110664922918927",
+          "https://x.com/DAZNUS_",
+          "https://t.co/dXWQIIS6Di",
+          "https://x.com/spurs/status/2134128331419455833",
+          "https://t.co/wtktFc4khd",
+          "https://x.com/chicagobulls/status/2134183890361139474",
+          "https://nbanews.hu/basketball/player/joshua-giddey-tmtpu9dqf5/",
+          "https://nbanews.hu/meccsek/",
+          "https://nbanews.hu/boston-celtics-28-tripla-nba-rekord-jayson-tatum/",
+          "https://nbanews.hu/szerzo/fodor-mate/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "2d7dc010125a7fb2a8dbe7c59428895dcac003869322c3f0c25c58a2f5588f6c",
+        "variants": {
+          "original": {
+            "body": "A San Antonio Spurs hat győzelem után 111–107-es vereséget szenvedett az NBA alapszakaszában a Chicago Bullstól a Frost Bank Centerben, miután Victor Wembanyama 9,6 másodperccel a lefújás előtt mindkét büntetőjét elhibázta. A nyugati élmezőnyhöz tartozó Spurs vereségével megszakadt a csapat sorozata, míg Tiago Splitter együttese a mérkőzés utolsó hat pontját szerző Norman Powell vezérletével, hat kétszámjegyű pontot elérő játékossal aratott győzelmet. A találkozón Wembanyama 28 pontot, 13 lepattanót és 5 blokkot gyűjtött, Dylan Harper 25 ponttal zárt, a Chicago pedig utolsó 11 meccséből a nyolcadikat nyerte meg. A Chicago legközelebb magyar idő szerint vasárnap hajnalban Dallasban lép pályára, a Spurs pedig a New Orleans Pelicans otthonában vendégeskedik."
+          },
+          "tolkien": {
+            "title": "A szürreális csarnok ütközete: miden küzdelem dicső kincse hullott porba",
+            "body": "A Frost Bank Center szentélyében a San Antonio Spurs büszke serege hat dicsőséges ütközet után elbukott, miután a Chicago Bulls 111–107 arányban felülkerekedett az NBA alapszakaszának harcmezőjén. Victor Wembanyama, a palánkok égbe nyúló óriása huszonnyolc pontot, tizenhárom lepattanót és öt hősies blokkot zsákmányolt, ám a végítélet óráján, 9,6 másodperccel a harc vége előtt mindkét büntetője célt tévesztett a sötét semmiben. A Tiago Splitter által vezérelt chicagói hadak Norman Powell éles kardcsapásai révén ragadták magukhoz a győzelmet, miközben hat vitéz is kétszámjegyű dicsőséget aratott a tízesztendős tévelygésből feltámadó sasfészekben. A Spurs immár a New Orleans Pelicans kapui felé fordítja tekintetét, hogy lemossa a vereség porát, míg a Bulls dicső serege Dallas földjére vonul tovább."
+          },
+          "reito": {
+            "title": "Büntetőpörzs és chicagói pontvadászat a harcmezőn",
+            "body": "A San Antonio Spurs hatmeccses diadalmenete csúnyán zátonyra futott az NBA alapszakaszában, miután a Chicago Bulls 111–107-re behúzta a győzelmet a Frost Bank Centerben. Victor Wembanyama 28 ponttal, 13 lepattanóval és 5 blokkal szántotta fel a pályát, ám 9,6 szekundummal a végső dudaszó előtt két büntetőt is elpuskázott, pecsétet téve a hazaiak vereségére. A Tiago Splitter vezette vendégeknél Norman Powell hátvédként kisajátította a hajrát, és a Bulls utolsó hat pontját egymaga bedobálva szállította a győzelmet, miközben a chicagóiak hat emberrel termeltek kétszámjegyű pontot. A Spurs a New Orleans Pelicans ellen próbál majd sebeket gyógyítani, a Bulls pedig vasárnap hajnalban Dallasban folytatja a túrát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2458,7 +2775,78 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/a/s/z/aszaly-szarazsag-fold-termofold-mezogazdasag-agrarium-novenytermesztes-vizhiany-544103.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/a/s/z/aszaly-szarazsag-fold-termofold-mezogazdasag-agrarium-novenytermesztes-vizhiany-544103.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Megérkezett az állami segítség: dől a pénz a károsult magyar gazdákhoz év végén",
+        "url": "https://www.portfolio.hu/gazdasag/20261219/megerkezett-az-allami-segitseg-dol-a-penz-a-karosult-magyar-gazdakhoz-ev-vegen-884782",
+        "published": "Sat, 19 Dec 2026 11:35:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/a/s/z/aszaly-szarazsag-fold-termofold-mezogazdasag-agrarium-novenytermesztes-vizhiany-544103.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.facebook.com/bonaszabolcstisza",
+          "https://portfolio.hu/rendezvenyek/konferencia-agrar/agrofood-2027/2192",
+          "https://www.portfolio.hu/gazdasag/20261217/magyar-peter-elarulta-mikor-kapja-meg-magyarorszag-az-eu-penzeket-884202",
+          "https://www.portfolio.hu/gazdasag/20261216/megszolalt-az-agrarminiszter-a-falig-ment-a-kormany-a-tamogatasokkal-de-ez-onmagaban-keves-883968",
+          "https://www.portfolio.hu/gazdasag/20261203/tobb-szazezernyi-hektarnyi-fold-hasznositasa-valtozik-meg-magyarorszagon-881072",
+          "https://www.portfolio.hu/cimke/zöld világ",
+          "https://www.portfolio.hu/cimke/időjárás",
+          "https://www.portfolio.hu/cimke/mezőgazdaság",
+          "https://www.portfolio.hu/cimke/fagy",
+          "https://www.portfolio.hu/cimke/agrárminiszter",
+          "https://www.portfolio.hu/cimke/agrártámogatás",
+          "https://www.portfolio.hu/cimke/aszály",
+          "https://www.portfolio.hu/cimke/jégeső",
+          "https://www.portfolio.hu/cimke/kárenyhítés",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/gazdasag/20261219/eljott-az-igazsag-pillanata-a-hazai-oktatasban-883534",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261219/nagyot-lepett-elore-az-orosz-hadsereg-mikozben-varatlan-politikai-foldindulas-tortent-ukrajnaban-884754",
+          "https://www.portfolio.hu/gazdasag/20261219/kenneth-rogoff-a-2027-es-ai-osszeomlas-884172",
+          "https://www.portfolio.hu/gazdasag/20261219/atirta-a-szabalyokat-a-kormany-kizarjak-a-magantokealapokat-a-magyar-energiapalyazatokbol-884768",
+          "https://www.portfolio.hu/bank/20261219/tobb-mint-100-magyar-telepulesen-telepit-bankautomatat-a-revolut-itt-a-teljes-lista-884756",
+          "https://www.portfolio.hu/podcast/20261218/betiltottak-az-airbnb-t-megis-dragultak-az-alberletek-mi-tortent-terezvarosban-884636",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20261219/tisza-kormany-megszunik-a-35-eves-autopalya-koncesszio-duplajara-no-a-magyar-szeleromupark-884758",
+          "https://www.portfolio.hu/unios-forrasok/20261219/csaknem-tizezren-nyertek-el-tamogatast-az-erasmus-ujra-elerheto-palyazatain-884784",
+          "https://www.portfolio.hu/gazdasag/20261219/megerkezett-az-allami-segitseg-dol-a-penz-a-karosult-magyar-gazdakhoz-ev-vegen-884782",
+          "https://www.portfolio.hu/gazdasag/20261219/megjott-a-friss-meteorologiai-jelzes-magyarorszagrol-szokatlan-idojaras-tombol-megerkezik-a-csapadek-884780",
+          "https://www.portfolio.hu/global/20261219/irani-konfliktus-lekerult-az-amerikai-szankcios-listarol-hat-vallalat-884776",
+          "https://www.portfolio.hu/global/20261219/hatalmas-ejszakai-csapas-oroszorszagra-tobb-szaz-embert-kellett-kimenekiteni-a-drontamadas-utan-884778",
+          "https://www.portfolio.hu/global/20261219/langokban-all-a-vedelmi-es-uripari-multi-telephelye-franciaorszagabn-figyelmeztetest-adtak-ki-a-hatosagok-884774",
+          "https://www.portfolio.hu/gazdasag/20261219/rohamosan-terjed-a-koronavirus-uj-hullama-magyarorszagon-figyelmeztetest-adtak-ki-884772",
+          "https://www.portfolio.hu/unios-forrasok/20261214/giorgia-meloni-szemelyesen-akadalyozhatta-meg-a-magyarorszagot-is-erinto-unios-megallapodast-883546",
+          "https://www.portfolio.hu/global/20261214/megszolalt-putyin-az-amerikai-csucstalalkozon-egy-feltetelt-szabott-a-beke-megkotesehez-883620",
+          "https://www.portfolio.hu/global/20261214/felfedte-putyin-terveit-a-brit-hirszerzes-mindenen-tultesz-ami-jovore-jon-883436",
+          "https://www.portfolio.hu/bank/20261215/par-honapon-belul-eltunik-az-egyik-magyarorszagi-bank-megvan-a-datum-883792",
+          "https://www.portfolio.hu/gazdasag/20261217/megjott-a-legujabb-elorejelzes-ekkor-erkezhet-a-tartos-hideg-magyarorszagra-884388",
+          "https://www.portfolio.hu/podcast/20261217/egyre-borusabb-2027-et-josol-az-orszagnak-az-mnb-884346",
+          "https://www.portfolio.hu/podcast/20261217/a-talaj-megujitasa-hozhatja-el-az-agrarium-kovetkezo-forradalmat-884292",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "34ed896505bf9821b237e3a9f6af975070ac86a0c261adb0b90d9b8b358e81d3",
+        "variants": {
+          "original": {
+            "body": "Bóna Szabolcs agrárminiszter tájékoztatása szerint a december 18-án folyósított forrásokkal az idei tavaszi fagyok, a jégesők és a súlyos aszály okozta jelentős veszteségeket enyhítik a magyar gazdáknál a belföldi Agrárstabilizációs Program keretében. A kifizetések menetét idén jelentősen egyszerűsítették, és az előlegfizetés lehetőségét már minden mezőgazdasági káreseményre kiterjesztették, miközben a rendes kárenyhítő juttatás iránti kérelmek automatikusan előlegigénylésnek is minősültek. Az év végén célba ért támogatás elsődleges célja, hogy a belföldi kárt szenvedett gazdaságok megőrizzék működőképességüket, és biztos pénzügyi háttérrel kezdhessék meg a felkészülést a következő gazdálkodási évre."
+          },
+          "tolkien": {
+            "title": "Az arany esője és a meggyötört magyar mezők: December dicső ajándéka",
+            "body": "Bóna Szabolcs agrárminiszter szava nyomán december tizennyolcadikán bőséges aranyáradat zúdult a magyar föld zord tavaszi fagyok, vad jégesők és perzselő aszály által sújtott gazdáira az Agrárstabilizációs Program szent csarnokából. E bűvös órán a bürokrácia nehéz láncai lehullottak, s minden mezőgazdasági vészhelyzet kapuja feltárult az előleg ígérete előtt, míg a segélyért esdeklő írások maguktól váltak a jövő zálogává. Ez a fagyos év végi kincs arra hivatott, hogy a sebesült magyar gazdaságok ne vesszenek el a pusztulás viharában, hanem erős pajzzsal és megújult erővel tekinthessenek a következő vetés elé."
+          },
+          "reito": {
+            "title": "Ahol a papírok maguktól futnak: Milliók érkeztek a magyar gazdák mentőövként",
+            "body": "Bóna Szabolcs agrárminiszter jóvoltából december 18-án összecsődült az állami segítség, hogy megfricskázza a tavaszi fagyok, a jégesők és az aszály által a magyar földekre szabadított bajokat az Agrárstabilizációs Programban. Nem kellett a termelőknek átverekodniuk magukat a szokásos papírhegyeken, mert a rendszer önjáró módon, egy füst alatt intézte el az előlegigénylést a kárenyhítő kérelmekkel. Így aztán a friss pénz még az év utolsó hajrájában célba ért, hogy a megkopasztott magyar gazdaságok ne a túlélésért küzdve, hanem teli zsebbel kezdhessék a következő szezont."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2514,7 +2902,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/NWgmeHzlWq4dZ0y18oVok1miqgqNKp69gQ4uCejErD0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS80NjE4NWIwMTI1OTZkNGVlOWZmZTAwMWU4OWRmN2Q0OGMyN2YzZTUxMDg5YTIwNjAzMGMxYjRmNjU5NGQyZTkz.jpg"
+      "image": "https://cdn.origo.hu/2026/12/NWgmeHzlWq4dZ0y18oVok1miqgqNKp69gQ4uCejErD0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS80NjE4NWIwMTI1OTZkNGVlOWZmZTAwMWU4OWRmN2Q0OGMyN2YzZTUxMDg5YTIwNjAzMGMxYjRmNjU5NGQyZTkz.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Sorra szűnnek meg a magyarországi munkahelyek, a Tisza-kormány alatt már 13 gyár jelentette be a bezárását",
+        "url": "https://www.origo.hu/belpol/2026/12/gyarbezaras-munkahely-megszunes",
+        "published": "Sat, 19 Dec 2026 10:35:53 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/NWgmeHzlWq4dZ0y18oVok1miqgqNKp69gQ4uCejErD0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS80NjE4NWIwMTI1OTZkNGVlOWZmZTAwMWU4OWRmN2Q0OGMyN2YzZTUxMDg5YTIwNjAzMGMxYjRmNjU5NGQyZTkz.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/tisza-kormany-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "1a9f048e72929305086fb13fd39d7205791a54c853bf3267c3a9cd157d47debd",
+        "variants": {
+          "original": {
+            "body": "A Fidesz-frakció közleménye szerint a Tisza-kormány alatt 13 gyár jelentette be bezárását Magyarországon, ami 7500 ember elbocsátását okozza vagy okozta, miközben a magyar cégek foglalkoztatási mutatószáma 18 havi mélypontra süllyedt. A következő három hónapban minden hatodik magyar cég tervez elbocsátásokat, és négyszer annyian készülnek leépítésre, mint létszámbővítésre az ipari, a kereskedelmi, az építőipari és a szolgáltató szektorban, ahol a legrosszabb helyzet az építőiparban tapasztalható. A közlemény rögzíti, hogy a vállalatok kiszámíthatóságra vonatkozó megítélése és a háztartások következő 12 hónapos pénzügyi kilátása romlott, a magyar vállalkozások pedig 26 féle adóemelést kaptak, miközben a kormány a brüsszeli elvárásokat kiszolgálva a multiknak kedvez."
+          },
+          "tolkien": {
+            "title": "A Gyárak Halála és a 7500 Vándor Sorsa",
+            "body": "A Tisza-kormány napjaiban tizenhárom gyár küldte szét végzetes üzenetét Magyarország földjén, s hétezer-ötszáz lélek vettetik ki otthonából az utcák viharába, míg a cégek foglalkoztatási mutatója tizennyolc havi mélységbe zuhant. Az eljövendő három holdtölte alatt minden hatodik magyar nemzetség és vállalkozás elbocsátásokra készül, négyszer annyi kéz vonul vissza a munkától, mint ahány a gyarapodást keresi az ipar, a kereskedelem, az építészet és a szolgálatok birodalmában, hol az építők sorsa a legsötétebb. Romlás árnyékolja be a gazdák portáinak kiszámíthatóságát és a nép következő tizenkét holdciklusának pénzügyi útját, miközben a hatalom a messzi Brüsszel parancsait leste, a hazai vállalkozások nyakába pedig huszonhatféle adó súlyos terhét rakta."
+          },
+          "reito": {
+            "title": "Adócsomag és gyárbezárás: amikor a mutatók lefelé szaladnak",
+            "body": "A Tisza-kormány ideje alatt tizenhárom gyár dobta be a törölközőt Magyarországon, magával rántva hétezer-ötszáz embert az utcára, miközben a cégek foglalkoztatási mutatója tizennyolc havi mélypontra zuhant. A következő három hónapban minden hatodik magyar cég leépítést tervez, és négyszer annyian pakolnak össze az iparban, a kereskedelemben, az építőiparban meg a szolgáltatóknál, mint ahányan új embereket keresnének. A gazdasági kilátások meg a háztartások pénzügyi jövője egyaránt árnyékba borult, ráadásul a hazai vállalkozások huszonhat féle adóemelést kaptak a nyakukba, mert a kormány a brüsszeli füttyszót követve a multik malmára hajtja a vizet."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -2543,7 +2961,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/N_c49z8tqA9MhEtb74qEAb_jcM_Xmen0Fx8Cpak0_X0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMy8wOTZmM2FjNzY0ZTQ4ZGE2ZjQ1MTk3MzMxM2MyMjlmYWJiZGEzODIzZjU0YTgzMDY5ZTc2NzUzNWZlMjRiODQz.jpg"
+      "image": "https://cdn.origo.hu/2026/12/N_c49z8tqA9MhEtb74qEAb_jcM_Xmen0Fx8Cpak0_X0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMy8wOTZmM2FjNzY0ZTQ4ZGE2ZjQ1MTk3MzMxM2MyMjlmYWJiZGEzODIzZjU0YTgzMDY5ZTc2NzUzNWZlMjRiODQz.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Végső nyugalomra helyezték Gyürk Andrást",
+        "url": "https://www.origo.hu/belpol/2026/12/gyurk-andras-temetes-szentendre-orban",
+        "published": "Sat, 19 Dec 2026 10:07:59 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/N_c49z8tqA9MhEtb74qEAb_jcM_Xmen0Fx8Cpak0_X0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xMy8wOTZmM2FjNzY0ZTQ4ZGE2ZjQ1MTk3MzMxM2MyMjlmYWJiZGEzODIzZjU0YTgzMDY5ZTc2NzUzNWZlMjRiODQz.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/gyurk-andras-3"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "6b9f14ec8813d8c2b7e52a88413a21d90d4e87454619ae60a111f508c50a91ae",
+        "variants": {
+          "original": {
+            "body": "Végső nyugalomra helyezték Szentendrén a december 11-én, tragikus hirtelenséggel elhunyt, 54 éves Gyürk András Fidesz európai parlamenti képviselőt, ami a hazai politikai élet kiemelkedő szereplőinek részvételével zajlott le a belföldi közéletben. Az eseményen – amelyen a családtagok és barátok mellett Orbán Viktor a Fidesz elnöke és Áder János volt köztársasági elnök is részt vett – a család korábbi tájékoztatása szerint nem volt sajtónyilvános. A politikus, aki több mint két évtizeden keresztül képviselte Magyarországot az Európai Parlamentben, hosszú ideje krónikus betegséggel, fizikai fájdalommal és depresszióval élt együtt. 1988-as Fideszhez csatlakozása óta országszerte és a belföldi pártstruktúrákban is meghatározó szerepet töltött be, így a Fidelitas elnökeként, országgyűlési képviselőként és a Fidesz országos kampányainak irányítójaként is dolgozott."
+          },
+          "tolkien": {
+            "title": "A csend órája és az utolsó hazatérés Szentendre földjén",
+            "body": "Végső nyugalomra helyezték Szentendrén a december 11-én elhunyt Gyürk András európai parlamenti képviselőt, kinek halálhírét Orbán Viktor jelentette be, s kivel a belföldi politikai rend vezető alakjai is végső búcsút vettek a hazai földön. A szertartáson, melynek kapui zárva maradtak a nyilvánosság előtt, a gyászoló család és barátok körében ott állt Orbán Viktor, a Fidesz elnöke és Áder János volt köztársasági elnök is, hogy fejet hajtsanak az 54 évet élt, két évtizeden át az Európai Parlamentben szolgáló férfi emléke előtt. Az elhunyt, ki hosszú ideig hordozta a test súlyos betegségének és a lélek sötét árnyainak terhét, 1988 óta láncolta sorsát a közösséghez, vezetve a Fidelitast és irányítva az országos harcokat. Útja véget ért e földön, de a budai Pasaréti templom gyertyáinak lángja és a testvérek, barátok emlékezete őrzi a harcos nevét, ki egykor a haza küldötte volt."
+          },
+          "reito": {
+            "title": "Zárt ajtók mögött és díszes sorfalak között: eltemették Gyürk Andrást",
+            "body": "Végső nyugalomra helyezték Szentendrén a december 11-én elhunyt Gyürk András európai parlamenti képviselőt, akinek utolsó útján a hazai belföldi politika legfőbb alakjai is tisztelegtek. A szertartásról a család korábbi tájékoztatása értelmében a sajtót teljesen kizárták, ám így sem maradt üres a sor: Orbán Viktor Fidesz-elnök és Áder János volt köztársasági elnök is ott volt a gyászolók között a szentendrei búcsúztatáson. Az 54 évesen elhunyt politikus – aki két évtizeden át képviselte Magyarországot Brüsszelben, és korábban a Fidelitas élén, valamint a Fidesz kampányainak irányítójaként is küzdött – a nyilvánosság elől rejtve, hosszú krónikus betegséggel és depresszióval a háta mögött zárta le életútját. A búcsúzók sora, a budai gyertyagyújtások és a korábbi kampányok csataterei után így a belföldi politikai elit végleg búcsút intett a Fidesz egyik legrégebbi arcának."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
