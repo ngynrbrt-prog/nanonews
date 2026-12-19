@@ -1523,3 +1523,72 @@ A teljes kiadási időszak 117 begyűjtött cikkéből **29** kerülhetne a regg
 | Tőzsde | 0 |
 
 Összes egyedi besorolt cikk **29**. Egy cikk minden érintett rovatban egyszer szerepel.
+
+## 23:00
+
+Mérési időszak 2026-12-19 16:06:44–2026-12-19 23:00. Mentés indítása 2026-12-19 23:02:38. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/27bfc4024cdee0a0ee2e606340143a91263502f1) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/27bfc4024cdee0a0ee2e606340143a91263502f1/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 17 | 5 | 0 | 5 | 5 | 5 | 5 | 100,0% | 0 |
+| HVG | 22 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| Nemzeti Sport | 34 | 5 | 0 | 4 | 4 | 4 | 4 | 80,0% | 0 |
+| NBAnews.hu | 2 | 2 | 0 | 2 | 2 | 2 | 2 | 100,0% | 0 |
+| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| 444.hu | 6 | 4 | 0 | 4 | 4 | 4 | 4 | 100,0% | 0 |
+| Portfolio.hu | 10 | 5 | 0 | 5 | 5 | 5 | 5 | 100,0% | 0 |
+| Origo.hu | 41 | 7 | 0 | 7 | 7 | 7 | 7 | 100,0% | 0 |
+| Összesen | 132 | 31 | 0 | 30 | 30 | 30 | 30 | 96,8% | 0 |
+
+Az Összesen sor a kért nyolc forrást mutatja. A Hetedik Sor Közepe további 1 cikket adott a mérési időszakban. Rovatba illik, mindhárom változata elkészült, mentett Commons-képe nincs. Így az összes figyelt forrásból 133 cikk érkezett, közülük 32 alkalmas.
+
+A [hivatalos archívum](https://github.com/ngynrbrt-prog/nanonews/blob/27bfc4024cdee0a0ee2e606340143a91263502f1/data/archive/index.json) legutóbbi száma a december 19-i délutáni kiadás. [16:06:44-kor jelent meg](https://github.com/ngynrbrt-prog/nanonews/actions/runs/50502675560/job/155829483302). Az 57 főcikk a kapcsolódó cikkekkel együtt **59 egyedi cikket** jelentett. Mindegyiknél naprakész volt az Eredeti, a Tolkien és a Rejtő Jenő-változat.
+
+**Az éles szám egyedi cikkei forrásonként** (zárójelben a stílusra várók száma)
+
+Telex 10 (0), HVG 8 (0), Nemzeti Sport 6 (0), NBAnews.hu 5 (0), Fűzővel kifelé! 8 (0), 444.hu 4 (0), Portfolio.hu 11 (0), Origo.hu 7 (0).
+
+### A következő kiadás adatállapota
+
+**Előzetes állapot a 2026-12-20 05:00-ra tervezett reggeli kiadáshoz.** A kiadásig frissebb mentés érkezhet.
+
+- Utolsó RSS-gyűjtés (`lastRssCollection`) – 2026-12-19 22:01:03,482
+- RSS-forráscommit – 2026-12-19 22:01:24
+- A gyűjtés kora 23:00-kor – 58 perc 57 másodperc
+
+A [kiadási kód](https://github.com/ngynrbrt-prog/nanonews/blob/27bfc4024cdee0a0ee2e606340143a91263502f1/refresh_news.py) a 16:00-s tartalmi zárástól számol. A zárás és a nyilvános megjelenés közötti időszakból további 3 cikk szerepel a gyűjtésben. Közülük egy Telex-cikk felel meg a feltételeknek, ezért a reggeli kiadás előzetes adatai és a rovattáblázat ezt is tartalmazzák.
+
+A teljes kiadási időszak 136 begyűjtött cikkéből **33** kerülhetne a reggeli számba. Elkészült 32 Eredeti, 32 Tolkien tollából és 32 Rejtő Jenő-változat. Mindhárom együtt **32 cikknél (97,0%)** áll rendelkezésre. Egy cikknél még mindhárom változat hiányzik a megfelelő verzióban. A mentésben 0 alkalmas cikkhez tartozik érvényes Commons-kép. Mind a 33 cikk észlelési és megjelenési ideje ismert. Az utolsó gyűjtés után érkezett hírekről a mentés nem ad információt.
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 0 |
+| Bayern München | 0 |
+| Manchester United | 0 |
+| Como | 2 |
+| Premier League | 1 |
+| Bajnokok ligája | 0 |
+| F1 | 0 |
+| NBA | 4 |
+| NFL | 0 |
+| Seattle Seahawks | 0 |
+| Kerékpár | 0 |
+| Darts | 0 |
+| Sportgazdaság | 0 |
+| Téli sportok | 0 |
+| Környezetvédelem | 2 |
+| Filmek | 3 |
+| Ingatlan | 0 |
+| Technológia / Fejlesztések | 4 |
+| Tenisz | 0 |
+| Belföldi parlament | 2 |
+| Belföld | 14 |
+| Külföld | 6 |
+| Belföldi tőzsde | 0 |
+| Külföldi tőzsde | 0 |
+| Tőzsde | 0 |
+
+Összes egyedi besorolt cikk **33**. Egy cikk minden érintett rovatban egyszer szerepel.
