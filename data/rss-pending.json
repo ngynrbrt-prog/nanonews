@@ -729,12 +729,12 @@
     },
     {
       "source": "Nemzeti Sport",
-      "published": "Sat, 19 Dec 2026 17:59:00 +0000",
+      "published": "Sat, 19 Dec 2026 18:36:07 +0000",
       "observed": "2026-12-19T19:04:34.954935+01:00",
-      "title": "Helyzetek itt és ott – Szoboszlai a csapatkapitány",
+      "title": "Egyenlített a szünet után a Tottenham a Liverpool ellen",
       "link": "https://nemzetisport.hu/angol-labdarugas/2026/12/szoboszlai-megkapta-a-csapatkapitanyi-karszalagot-a-tottenham-elleni-merkozesre",
       "categories": [],
-      "image": "https://cdn.nemzetisport.hu/2026/12/oEBdCQNACBAAvWkaNn1mDYqxJDcmpc9tzN_Gez9WK7I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvNzFkZjBlYTJlZDNkYzE1MTkxMTRjNTJkNjY2NzljNWY4MzQxYmE1YTg1NzRhYmIyMmYyODMzYjc2NWJjODExMg.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/2Nxx4J-h_KoxicNGqXRDHlrfLtteqsnwI_-5gfUv_EQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvNDM2M2Y3MjYyNWI2ZTM0OTQwNjc0ZWIwZDEyNmI3NjJjY2I3MTc0YmQ3NDA1OTRkYmE5OWQ2YWFhYzFkMjJlZQ.jpg"
     },
     {
       "source": "Nemzeti Sport",
@@ -815,7 +815,7 @@
       "source": "Nemzeti Sport",
       "published": "Sat, 19 Dec 2026 17:11:47 +0000",
       "observed": "2026-12-19T19:04:34.954935+01:00",
-      "title": "Jön a 249. bajnoki derbi az év utolsó fordulójában",
+      "title": "Zachariassen egy büntetőt belőtt, egyet kihagyott, emberelőnyben az Újpest a Fradi ellen",
       "link": "https://nemzetisport.hu/labdarugo-nb-i/2026/12/nb-i-ujpest-ferencvaros-9",
       "categories": [],
       "image": "https://cdn.nemzetisport.hu/2026/12/DM8bsnH6Pf8DVoGxTlR1XIHmbBT8uD0pHKKCnJpUPhM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvNmUzNDA1OWVkNWRkYzM1ZDg5MmVhMTY0MzA0ZGViNjA2YWFhYTI0NTgyYTdmMzYwY2Y0MTJiYmRkZmNkMjM3MA.jpg"
@@ -1384,8 +1384,255 @@
         }
       },
       "preparedVividStyles": true
+    },
+    {
+      "source": "Telex",
+      "published": "Sat, 19 Dec 2026 19:55:06 +0100",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Azt hitte, hogy ajándékok vannak a csepeli karácsonyfa díszdobozaiban, hát lelopta őket",
+      "link": "https://telex.hu/belfold/2026/12/19/azt-hitte-hogy-ajandekok-vannak-a-csepeli-karacsonyfa-diszdobozaiban-lelopta-oket",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261219/1797706184-temp-kk8pgb35b5g65jbahec_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Sat, 19 Dec 2026 19:40:09 +0100",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "NY Times: Az orosz titkosszolgálat állhatott a szerbiai TNT-gyár felrobbanása mögött",
+      "link": "https://telex.hu/kulfold/2026/12/19/orosz-gru-akcio-lehetett-a-szerbiai-tnt-gyar-robbanas",
+      "categories": [
+        "foreign"
+      ],
+      "image": "https://assets.telex.hu/images/20261219/1797705382-temp-gnvf0921ap034iocfgb_cimlap-normal.jpg"
+    },
+    {
+      "source": "Telex",
+      "published": "Sat, 19 Dec 2026 19:10:45 +0100",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Biró Zsombor Aurél: Nem keresztény, nem paraszt",
+      "link": "https://telex.hu/karakter/telextarcak/2026/12/19/biro-zsombor-aurel-nem-kereszteny-nem-paraszt-tarcanovella-irodalom",
+      "categories": [],
+      "image": "https://assets.telex.hu/images/20261217/1797520005-temp-cggqolk5rkut3hdibmm_cimlap-normal.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sat, 19 Dec 2026 19:03:00 Z",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Tényleg megissza a vizünket a mesterséges intelligencia? Szakértők válaszolnak",
+      "link": "https://hvg.hu/tudomany/20261219_szakertok-a-nagy-adatkozpontok-vizfogyasztasarol",
+      "categories": [
+        "technology"
+      ],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bc301060-4ba4-465c-a7ca-67a7d7e842b7.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sat, 19 Dec 2026 19:00:00 Z",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Rántott hús meggyszósszal, ötvenéves süteménnyel, három nővel három generációból – vasárnapi ebéd Pasaréten",
+      "link": "https://hvg.hu/360/20261219_vasarnapi-ebed-pasaret-csalad-generaciok-rantott-hus-husleves",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/29e28a98-b1b5-4ccf-a013-b9144aa7d2eb.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sat, 19 Dec 2026 18:57:13 Z",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Megvannak az ötös lottó nyerőszámai",
+      "link": "https://hvg.hu/elet/20261219_megvannak-az-otos-lotto-nyeroszamai",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e8b8bf86-b4d5-48fe-8f51-d0ba04483c40.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sat, 19 Dec 2026 18:40:00 Z",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "660 méter hosszú bejglikígyót készítettek Tiszabőn",
+      "link": "https://hvg.hu/elet/20261219_660-meter-bejglikigyo-tiszabo",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/27290c95-b2a0-4348-8bf6-c9d583372858.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sat, 19 Dec 2026 18:20:00 Z",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "A padlón kúszott a férje felé Rihanna, amikor lövöldözni kezdtek a házukra",
+      "link": "https://hvg.hu/elet/20261219_rihanna-asap-rocky-lovoldozes-tanuvallomas-birosag",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b81ea906-c165-406c-9404-81c96e148f4f.jpg"
+    },
+    {
+      "source": "HVG",
+      "published": "Sat, 19 Dec 2026 18:05:00 Z",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Kinek oszt lapot Kína a tárgyalóasztalnál?",
+      "link": "https://hvg.hu/hvgkonyvek/20261219_kinek-oszt-lapot-kina-a-targyaloasztalnal",
+      "categories": [],
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/76e85e9c-af0e-49da-8b2c-650bca606a3d.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sat, 19 Dec 2026 19:00:55 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Erste Liga: a Háromszéki Ágyúsok otthonában nyert a BJA",
+      "link": "https://nemzetisport.hu/jegkorong/2026/12/erste-liga-a-haromszeki-agyusok-otthonaban-nyert-a-bja",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/ys7drs3t2XOdDikICvsfW7r1YvjZSm0DSjTE_zpCNHE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvNTJmMjEzMDU2YjgzZWIyNzkzNDc2ZjQ3ZmRmYmE5N2JmMDliZGE5M2QwMDA4NzViYTE4YTE4ODg3ZTQ5YTVkMw.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sat, 19 Dec 2026 18:59:37 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Pulisic az 50. gólját lőtte a Milanban, de Paz válaszolt rá",
+      "link": "https://nemzetisport.hu/olasz-labdarugas/2026/12/pulisic-az-50-goljat-lotte-a-milanban-de-paz-valaszolt-ra",
+      "categories": [
+        "como"
+      ],
+      "image": "https://cdn.nemzetisport.hu/2026/12/quviVs1yb2i6GqekyNiRLOJKq-121Ik5R42fb6xs-MU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvZDAzYWJhOGQ5OTEwMTEyZTMyNGNmNWE5YWY5ZGRiOGQwZjRiOTA2MzU4MjM3NzA2Y2EyN2VmYTBlMDNkNDczNg.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sat, 19 Dec 2026 18:55:55 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Major Veronika és Fábián Sára győzött a sportlövők Bajnokok Ligájában",
+      "link": "https://nemzetisport.hu/jegkorong/2026/12/major-veronika-es-fabian-sara-gyozott-a-sportlovok-bajnokok-ligajaban",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/DaOoUQPG_4VIx3AO0BOVQH3RaGcaQWBNJB8l5endErs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvZWRiNDFlYTRhY2Y1MDgyZTQxNzA1OTA4NjNhN2Q5YTIzZjk3MTY0OTAzZjZjYTdjNGI2OWM2N2YzOTZmYTg1Zg.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sat, 19 Dec 2026 18:50:36 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Preisinger Sándor a derbiről: A kimaradt büntető lélektani fordulatot okozhat",
+      "link": "https://nemzetisport.hu/labdarugo-nb-i/2026/12/preisinger-sandor-a-derbirol-a-kimaradt-bunteto-lelektani-fordulatot-okozhat",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/Ep2D5fEy78lLX1--9HcuwZ30Bs4MMB5abvuPjJq2ZMM/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvMGNjMDgzMTkxYWJjNjEwOWUxYTE2MDAxMDQzNDAzMDgzMTcwYTJlODk1MjFiNjhkMmJiM2MwNDFjZDJhZTM4YQ.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sat, 19 Dec 2026 18:29:05 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Belefért a rossz kanyar is – győzelem a Piros 85-ön",
+      "link": "https://nemzetisport.hu/csupasport/2026/12/belefert-a-rossz-kanyar-is-gyozelem-a-piros-85-on",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/6XSOlSvHIisboR7oth1Kp780ImIfMnyQBNkWdaOf8co/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTQvYWUzODZiMTFmM2U5ZjI5ODA2N2I4YTA3ZGZkMjg5NGYwYzk3Y2NhMjBhMTEyODA3N2JhMjMwNzdmNDdmODFlYg.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sat, 19 Dec 2026 18:16:25 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Dzsudzsák: 250 – ilyen volt az ötgólos DVSC–Paks bajnoki",
+      "link": "https://nemzetisport.hu/labdarugo-nb-i/2026/12/dzsudzsak-250-ilyen-volt-az-otgolos-dvsc-paks-bajnoki",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/khN1sHJxwf83GCC5U-fvqaTuL5A9tUnuscq9hbpEtOc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvODIyOGNkOTI0ZTU0MDQ5ZDk5NDg4ZmQyZjU2ZjJlOTdlZDkwNWNiZTlkMGYwYTI2ZmM2MTAxM2FjMGVkNjllOQ.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sat, 19 Dec 2026 18:10:00 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Női kosár NB I: az utolsó pillanatban verte meg a Csatát az ETO",
+      "link": "https://nemzetisport.hu/kosarlabda/2026/12/noi-kosar-nb-i-az-utolso-pillanatban-verte-meg-a-csatat-az-eto",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/Kn0u7Emp18VoavcSMOCKF0b6ZTD6KwsT7uIRRZfzb2Y/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvODY5ODFjZDA4MmYzNDNkNWFkMDMzMWNhZjEyZjc1YjFlNDI0NDRmYmUzN2ZlYWQxYmU2ZWIxOGZjYTIyNjNhZQ.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sat, 19 Dec 2026 17:57:50 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Férfi kosárlabda NB I: 41 ponttal múlta felül a Falco a Szolnokot",
+      "link": "https://nemzetisport.hu/kosarlabda/2026/12/ferfi-kosarlabda-nb-i-41-ponttal-multa-felul-a-falco-a-szolnokot",
+      "categories": [
+        "nba"
+      ],
+      "image": "https://cdn.nemzetisport.hu/2026/12/3bXzlRio9oCTobWwgzVE7ch8UFy4qxv4N1BJlWnwFsE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvMjEzN2Y0MzY0NDkxZjNiZDU0ZjUzNjU2MzYyNjlhNGQ5ZTA4YjUxOGMwOWQzMGFjMDFjMmQzODJkYzdhZjk2Yg.jpg"
+    },
+    {
+      "source": "Nemzeti Sport",
+      "published": "Sat, 19 Dec 2026 16:58:00 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Öt gól, tíz sárga lap, két piros – Debreceni-góllal nyert a Paks Debrecenben",
+      "link": "https://nemzetisport.hu/labdarugo-nb-i/2026/12/ot-gol-tiz-sarga-lap-ket-piros-debreceni-gollal-nyert-a-paks-debrecenben",
+      "categories": [],
+      "image": "https://cdn.nemzetisport.hu/2026/12/CMKE9zrF2VEP6j2hL9W16P0xrqJpK_yVcyqN6EpWsqI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvMmNhNGY4ZTUyYzJlYjEwYmMzNGZiMmI2ZGNjZDM0MzhmZGI1MDlkYjcyMDIyODcwZDE0NThmYzI1NjY1YTNhMA.jpg"
+    },
+    {
+      "source": "444.hu",
+      "published": "Sat, 19 Dec 2026 19:41:44 +0100",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Tilos lesz részegen horgászni",
+      "link": "https://444.hu/2026/12/19/tilos-lesz-reszegen-horgaszni?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+      "categories": [],
+      "image": ""
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sat, 19 Dec 2026 19:00:00 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Ürességet érzel az ünnepi készülődés közepette? 7 jel, hogy karácsonyi kiégéstől szenvedsz",
+      "link": "https://www.origo.hu/eletmod/2026/12/karacsonyi-kieges-tunetei-unnepi-stressz",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/6qDRRxoVTq-psaD2WcYlmrbjoB8Sxnc14o9MvBlxSfs/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNi83ZmI3ZDhkYzM2NjA4ZjI3NWU2NzdlMWYwODdhOTVmZWNiMmUwNTZkNTJmZDg0OTkxMzUwMDhhOTdkNzJiYWJi.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sat, 19 Dec 2026 18:45:00 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Édesanyja életét akarta megmenteni, belehalt a műtétbe a 23 éves nő",
+      "link": "https://www.origo.hu/nagyvilag/2026/12/majatultetes-halal",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/t7EoSR2owDocN-3bfhIxd0YugHfs6x-D2PrigNYsQPI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9mMTBmYzY1MGI5YzczOWFmOTdjMGZhYzAwZTA3ZmIxYTRjYmEzZTI3ODY0NWVlZWY2M2UzYmUzMmRiN2IxY2Mw.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sat, 19 Dec 2026 18:41:21 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Hiába figyelmeztetett az MNV, évi kétmilliárd forintos számlát hagyhat az államra Magyar Péterék balatoni döntése",
+      "link": "https://www.origo.hu/belpol/2026/12/balatonakarattya-allam-vasarlas-ketmilliard-tisza-kormany",
+      "categories": [
+        "belfold"
+      ],
+      "image": "https://cdn.origo.hu/2026/12/VPaJXyJUVx4F_SrRsjM9U2EpMoaFbSFPM1WMjCjy130/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9lMWMwMDJmMDg3YzVjODM4NjQyN2MzNzY2NDJlYWM5ZTgxZTIzYzVjY2NlN2QxZDBiYzFmMTAzZTEzMWU2MWVi.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sat, 19 Dec 2026 18:37:16 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Két kis hős részesült dicséretben a Parlamentben",
+      "link": "https://www.origo.hu/belpol/2026/12/ket-kis-hos-reszesult-dicseretben-a-parlamentben",
+      "categories": [
+        "parliament",
+        "belfold"
+      ],
+      "image": "https://cdn.origo.hu/2026/12/6uZ8CUr1FBgWrRS5BVAL7mVRAE3e4sfU-uJyGwZz7hc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9hMGI5NjU4MWQ0ZGRjM2E3YzJiN2JlMGE5MDhkZDQ1OWNmZDhhYmYxMzdiMzY3ZTE4ZmFiMWIzNWQwMTE1ZjQ1.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sat, 19 Dec 2026 18:30:00 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Már csak 13 nap van hátra az évből: Baba Vanga három hátborzongató jóslata tartja lázban az embereket",
+      "link": "https://www.origo.hu/nagyvilag/2026/12/baba-vanga-2026-joslat",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/S3r31S4w8gaLX6Yl2vkTpHZnpuE790FVS4kuMmsiaM0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9lM2VhNDdlMDA2NjgzNDE2OWQzNmRiZjgxZWYyZmQ0OTUyYWU2M2YxMTEzZDFkOWM0MjRkZDM0OWZkZmUxOTZh.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sat, 19 Dec 2026 18:15:00 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Sztárban Sztár Gála: kiderült, kit látnának szívesen győztesként az Origo olvasói - Nagyon szoros volt a verseny",
+      "link": "https://www.origo.hu/teve/2026/12/sztarban-sztar-gala-szavazas-der-heni-donto",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/F0c6TmZ_v7ZHRAHRXd0IgW272MjbEfuegfIHhcRuEWc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC8xMTE5OTliNjAxMGIwYTBhYTJjZmRmMWNmMTllMmY4N2JmNjc3MTExZjBjYzliMWZjYTBhZjBlNTg2NDkwY2Y1.jpg"
+    },
+    {
+      "source": "Origo.hu",
+      "published": "Sat, 19 Dec 2026 18:06:00 +0000",
+      "observed": "2026-12-19T20:06:10.101380+01:00",
+      "title": "Megtörték a csendet a Vérlovagok, tisztázták, miért kellett meghozniuk a fájdalmas döntést",
+      "link": "https://www.origo.hu/belpol/2026/12/verlovagok-onkentes-verszallitok-surgossegi-megszunes",
+      "categories": [],
+      "image": "https://cdn.origo.hu/2026/12/xJchb0rJ7ksdUlnXl1HsNXXqf9Kh_w9Si4KbpTxMFtk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS82YTY3MjRhZDY5NDRhNzNjNTFhYmY5ZDE4OWI4OTRhMTQxMjVjMTI4NTM5NWMxYzY5YWQ5Njk0MzlhODNhZDlj.jpg"
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
-  "lastRssCollection": "2026-12-19T19:04:34.954935+01:00"
+  "lastRssCollection": "2026-12-19T20:06:10.101380+01:00"
 }
