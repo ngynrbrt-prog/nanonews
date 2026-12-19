@@ -46,7 +46,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/1994_Seahawks_Chargers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:1994_Seahawks_Chargers.jpg",
+        "author": "Harper J. Cole",
+        "credit": "Own work",
+        "title": "1994 Seahawks Chargers.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "e9bc517e1904b2b6"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -139,7 +150,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261217/1797517668-temp-ibepp3rf0lnj4cglcma_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261217/1797517668-temp-ibepp3rf0lnj4cglcma_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Az Aldi, a BMW és egy sor gigacég is egyedi támogatást kap a kormánytól, de sokakat elért az alkudozás",
+        "url": "https://telex.hu/gazdasag/2026/12/19/hipa-ekd-beruhazas-tamogatas-munkahely",
+        "published": "Sat, 19 Dec 2026 07:01:21 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261217/1797517668-temp-ibepp3rf0lnj4cglcma_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/bruckner-gergely",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "7d1842723dbfa21da325965e5497fadab6bb161c230a9b6cbfa180f48c8ba932",
+        "variants": {
+          "original": {
+            "body": "A december 12-i Magyar Közlönyben huszonkét vállalati beruházás állami támogatásáról döntött a Tisza-kormány, ami többek között az Aldit, a BMW-t és az Opelt is érinti. A HIPA új vezetői, Németh Marcell és Buday Bence által lefolytatott felülvizsgálat során a még szerződéssel nem rendelkező fejlesztéseknél a beígért összegeket egyes projekteknél – mint az Astotec Automotive, a GE Vernova, a Tolnatej vagy a Schneider Electric – csökkentették, míg másoknál, például a BMW-nél, változatlanul hagyták. A döntés következtében a huszonkét vállalat 242 milliárd forintnyi beruházásához összesen 31 milliárd forint állami támogatást hagytak jóvá. A cégek egy része megértéssel fogadta a lépést a feszült költségvetési helyzet miatt, míg mások a lassú folyamatokra és a kiszámíthatóság hiányára panaszkodtak."
+          },
+          "tolkien": {
+            "title": "A kincstár mérlege és az ígéretek árnyéka",
+            "body": "A Tisza urai és a Nemzeti Befektetési Ügynökség vénei, élükön Németh Marcellel és Buday Bencével, számadást tartottak a magyar föld méhének felerősödéséért harcoló vállalataival. Decemberek tizenkettedik napján huszonkét nagyúr – köztük az Aldi, a BMW és az Opel – beruházásainak sorsáról határoztak a Magyar Közlöny tekercsein. Azok a bűvös szavak és még pecséttel le nem pecsételt ígéretek, amelyek egykor bőséges aranyat ígértek a pápai Astotecnek, Veresegyház GE Vernovájának, Szekszárd Tolnatejének vagy a dunavecsei Schneider Electricnek, megtörtek a szűkös esztendők kőtábláin, és némely helyen megfogyatkozva születtek újjá. A királyság kincstárának szűkmarkúsága miatt a 242 ezüstmárkás beruházáshoz csupán 31 milliárd aranyforint jutott, miközben a bajnokok serege némely helyen csendes türelemmel, máshol keserűséggel fogadta a megcsonkított adományokat."
+          },
+          "reito": {
+            "title": "Ahol a bélyegző elmaradt, ott a pénz is zsugorodik",
+            "body": "A Tisza-kormány december 12-én hivatalosan is belemarkolt a kasszába, amikor a Magyar Közlönyben húsznál is több cég – köztük az Aldi, a BMW és az Opel – egyedi támogatási csomagjáról döntött. A HIPA gyeplőjét megragadó Németh Marcell és Buday Bence nem tétlenkedett: szigorú körtelefonok keretében átfésülték a még papíron le nem zsírozott ígéreteket, így az Astotec, a GE Vernova, a Tolnatej és a Schneider Electric is kevesebb állami apróval vigasztalódhatott. A matek végén 242 milliárdos beruházási tömegre jutott 31 milliárdos állami zseton, ami a cégvezetők arcán hol csendes beletörölést, hol pedig a lassú bürokrácia elleni morrogást váltott ki. Míg a BMW megkapta a maga kiszámolt 425 millióját, a többiek rájöttek, hogy a tollvonás hiánya a szerződésen olyan, mint az esernyő nélkül indulás egy kiadós záporban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -177,7 +219,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Magyar Péter felvette Orbán Viktor szerepét",
+        "url": "https://444.hu/2026/12/19/magyar-peter-felvette-orban-viktor-szerepet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Sat, 19 Dec 2026 06:59:27 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "934bf26f92a47227a2b71541aaf098f66cca372740af817620454a4e51ca8a9c",
+        "variants": {
+          "original": {
+            "body": "A szerdai EU-csúcs előtt Ulf Kristersson svéd miniszterelnök bírálta a magyar kormányt és Magyar Pétert, amiért Magyarország nem vesz részt Ukrajna közös hitelből történő finanszírozásában, ezáltal kockáztatva az Unió és Ukrajna túszul ejtését. A döntés hátterében az áll, hogy a 2025 decemberi EU-csúcson Csehország, Magyarország és Szlovákia mentességet kapott a 90 milliárd eurós hitelfelvétel alól, miközben Ukrajna 2027-es költségvetéséből további 70 milliárd euró hiányzik, ami újabb vitákat szül a november óta mélyülő uniós konfliktusban. A belföldi politikai szálat erősíti, hogy Magyar Péter a miniszterelnöki szerephez híven kommentben és videóban is megvédte a közös hitelfelvételt elutasító magyar álláspontot, miközben a német kancellár, Friedrich Merz a befagyasztott orosz vagyon helyett a tagállami fizetést szorgalmazza. A helyzet súlyosságát jelzi, hogy az Európai Bizottság által javasolt 135 milliárd eurónyi hitel után becslések szerint 54 milliárd eurónyi kamat gyűlhet össze, és a teljes törlesztés akár 100 évig is eltarthat."
+          },
+          "tolkien": {
+            "title": "Az Unió Vaskohói és a Háború Árnyéka",
+            "body": "A szerdai EU-csúcson Ulf Kristersson svéd főember emelte szavát a magyar kormány ellen, mert Magyarország elzárkózott az Ukrajnának szánt hitel terhétől, magával rántva az Európai Uniót a bizonytalanság hálójába. A hatalmasok csarnokában Magyar Péter miniszterelnök lépett Orbán Viktor egykori ösvényére, amikor a 444 cikkéhez írt kommentjében és videójában kijelentette, hogy hazánk kimarad a közös pénzverésből és hitelfelvételből. A november óta forrongó, mélyülő viszály gyökere a 2025 decemberi gyűlésig nyúlik vissza, ahol a cseh, a magyar és a szlovák vezetés mentességet nyert a 90 milliárd eurós teher alól. Miközben Friedrich Merz német kancellár fájdalmas diplomáciai kudarcot vallott a befagyasztott orosz kincsek ügyében, az ukrajnai hiány betömésére szánt 135 milliárd eurós hitel kamatai és évszázados törlesztési láncai súlyos árnyékot vetnek a birodalom jövőjére."
+          },
+          "reito": {
+            "title": "Hitelek, bilincsek és a svéd asztaltársaság",
+            "body": "A szerdai uniós csúcs előfutáraként Ulf Kristersson svéd miniszterelnök jól megaszonta a magáét a magyar kormánynak, mondván, Magyarország az uniós szabályok kiforgatásával és a hitelbojkottal túszul ejti az egész EU-t meg Ukrajnát. Erre a helyzetre reagálva Magyar Péter miniszterelnök – éppen átvéve Orbán Viktor tavalyi stafétáját – egy „sepregessen mindenki a saját háza táján” kommenttel, majd egy videóval szögezte le, hogy Magyarország bizony nem száll be az ukrajnai közös hitelbe. A balhé nem a semmiből jött, hiszen a 2025 decemberi csúcson Andrej Babis, Orbán Viktor és Robert Fico triója már kiharcolta a mentességet a 90 milliárdos csomag alól, így Friedrich Merz német kancellár legnagyobb bánatára a befagyasztott orosz vagyon helyett most 135 milliárd eurónyi hitel és a hozzá járó, száz évig fizetendő 54 milliárdos kamathegy borzolja a kedélyeket."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -189,7 +259,76 @@
         "technology",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2307633302-mesterseges-intelligencia-digitalizacio-technologia-adat-adatelemzes-gra-878196.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2307633302-mesterseges-intelligencia-digitalizacio-technologia-adat-adatelemzes-gra-878196.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Félmillió munkahely is kockán foroghat, miközben a magyar cégek lemaradnak az AI-ban",
+        "url": "https://www.portfolio.hu/mkt/20261219/felmillio-munkahely-is-kockan-foroghat-mikozben-a-magyar-cegek-lemaradnak-az-ai-ban-883956",
+        "published": "Sat, 19 Dec 2026 07:00:00 +0100",
+        "categories": [
+          "technology",
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2307633302-mesterseges-intelligencia-digitalizacio-technologia-adat-adatelemzes-gra-878196.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.portfolio.hu/mkt/osszefoglalo/felmillio-munkahely-is-kockan-foroghat-mikozben-a-magyar-cegek-lemaradnak-az-ai-ban-883956",
+          "https://portfolio.hu/rendezvenyek/konferencia-it/ai-in-business-2027/2176",
+          "https://www.portfolio.hu/mkt",
+          "https://www.portfolio.hu/mkt/20261219/felmillio-munkahely-is-kockan-foroghat-mikozben-a-magyar-cegek-lemaradnak-az-ai-ban-883956",
+          "https://www.portfolio.hu/gazdasag/20261219/uj-veszforgatokonyvek-erkeztek-az-ekb-szerint-eldolt-az-europai-gazdasag-sorsa-884464",
+          "https://www.portfolio.hu/global/20261218/ukran-talalat-erte-a-kulcsfontossagu-hidat-diadalittas-jelentes-erkezett-moszkvabol-hireink-az-orosz-ukran-haborurol-penteken-884452",
+          "https://www.portfolio.hu/cimke/KKV",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/munkahely",
+          "https://www.portfolio.hu/cimke/magyar cégek",
+          "https://www.portfolio.hu/cimke/munkaerőpiac",
+          "https://www.portfolio.hu/cimke/digitalizáció",
+          "https://www.portfolio.hu/cimke/magyar közgazdasági társaság",
+          "https://www.portfolio.hu/cimke/produktivitás",
+          "https://www.portfolio.hu/cimke/ai",
+          "https://www.portfolio.hu/cimke/MI",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/podcast/20261218/betiltottak-az-airbnb-t-megis-dragultak-az-alberletek-mi-tortent-terezvarosban-884636",
+          "https://www.portfolio.hu/global/20261218/elszabadultak-az-indulatok-a-vilag-egyik-leggazdagabb-orszagaban-valosagos-tisztitotuz-lobbant-fel-de-a-kormany-megegetheti-magat-883550",
+          "https://www.portfolio.hu/gazdasag/20261218/appok-versenye-igy-valna-egyre-tobb-hetkoznapi-ugyben-megkerulhetetlenne-a-simple-883774",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261217/elet-a-szaldo-utan-883840",
+          "https://www.portfolio.hu/gazdasag/20261218/tisza-kormany-hetfotol-uj-vezetese-lesz-a-kozmedianak-megpecsetelodott-az-autopalya-koncesszio-sorsa-884466",
+          "https://www.portfolio.hu/deviza/20261218/kulonos-mozgas-a-forint-arfolyamaban-884450",
+          "https://www.portfolio.hu/global/20261218/varatlan-fordulat-ukrajnaban-megmozdult-az-ember-aki-zelenszkij-helyere-lephet-884752",
+          "https://www.portfolio.hu/global/20261218/dramai-kuzdelemben-kerekedett-felul-a-francia-kormany-sikerult-atvinni-a-jovo-evi-budzset-884748",
+          "https://www.portfolio.hu/gazdasag/20261218/fontos-valtozas-jon-ausztriaban-a-magyar-autosokat-is-visszafordithatjak-884750",
+          "https://www.portfolio.hu/bank/20261218/megszolalt-a-jegybankelnok-hatalmas-nyomas-ala-kerulhet-az-orosz-tozsde-az-amerikai-bankoriasok-dontese-utan-884744",
+          "https://www.portfolio.hu/global/20261218/szigoru-lepes-a-haboru-miatt-25-szazalekos-vamot-kapnak-a-nyakukba-az-orosz-alapanyagu-termekek-884718",
+          "https://www.portfolio.hu/unios-forrasok/20261214/giorgia-meloni-szemelyesen-akadalyozhatta-meg-a-magyarorszagot-is-erinto-unios-megallapodast-883546",
+          "https://www.portfolio.hu/global/20261214/megszolalt-putyin-az-amerikai-csucstalalkozon-egy-feltetelt-szabott-a-beke-megkotesehez-883620",
+          "https://www.portfolio.hu/global/20261214/felfedte-putyin-terveit-a-brit-hirszerzes-mindenen-tultesz-ami-jovore-jon-883436",
+          "https://www.portfolio.hu/bank/20261215/par-honapon-belul-eltunik-az-egyik-magyarorszagi-bank-megvan-a-datum-883792",
+          "https://www.portfolio.hu/global/20261212/az-izraeli-kulugyminiszter-mar-uzent-orban-anitanak-883198",
+          "https://www.portfolio.hu/podcast/20261217/egyre-borusabb-2027-et-josol-az-orszagnak-az-mnb-884346",
+          "https://www.portfolio.hu/podcast/20261217/a-talaj-megujitasa-hozhatja-el-az-agrarium-kovetkezo-forradalmat-884292",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "3e19c1416f82a07fe31edb9a506293281ee26aae4823444397813634b12ffecc",
+        "variants": {
+          "original": {
+            "body": "A Magyar Közgazdasági Társaság Innovációs és Intellektuális Tőke Szakosztályának kerekasztal-beszélgetésén elhangzottak alapján Magyarországon akár félmillió munkahely is megszűnhet a mesterséges intelligencia terjedése miatt egy lehetséges negatív forgatókönyv szerint. A Technológia / Fejlesztések rovat témájához kapcsolódóan a szakértők rámutattak, hogy a hazai vállalatok MI-használata az OECD-mezőny végén kullog, miközben az IMD rangsorában az ország a 71-ből az 51. helyen áll. A Belföld rovatot érintő hazai adatok szerint a 4,7 millió foglalkoztatott tíz százalékát is érintő változás hátterében a fizikai eszközök túlsúlya és a vezetés, valamint az oktatás gyenge mutatói állnak."
+          },
+          "tolkien": {
+            "title": "A szürke ködök és a mesterséges lángok krónikája",
+            "body": "A Magyar Közgazdasági Társaság szentélyében tartott gyűlésen felhangzott, hogy a messzi földről áradó mesterséges intelligencia vihara Magyarországon akár félmillió munkahelyet is elsöpörhet a jövő homályában. A Technológia / Fejlesztések rovat ösvényeit járva a bölcsek feltárták, hogy e hazai céhek és birodalmak a nemzetek viadalának végén kullognak, s az infrastruktúra oszlopai bár szilárdak, a bizalom és a vezetés kútja megfogyatkozott. A Belföld rovat határain belül ez a sötét igéret a négymillióhétszázezer lélek tizedét érintheti, hacsak a fejedelmek meg nem értik az új idők szavát. A bölcsek mégis úgy határoztak, hogy a szerszámok helyes forgatása aranyat érhet a mindennapokban, ha a vezetői kéz nem remeg meg a hatalmas gépezet gyeplőjén."
+          },
+          "reito": {
+            "title": "Félmillió állás a süllyesztőben, avagy miként próbálja utolérni a magyar cégvilág a jövőt",
+            "body": "A Magyar Közgazdasági Társaság asztalánál kiderült, hogy Magyarországon félmillió munkahely is bánhatja a mesterséges intelligencia rohamát, ha a folyamatok így haladnak tovább. A Technológia / Fejlesztések rovat vonalán mozgó adatok szerint a hazai vállalatok az OECD listájának a legvégén kullognak, ami pont olyan, mint amikor egy csiga próbál versenyezni a száguldó vonattal. A Belföld rovat mezőjét szántó vitában elhangzott, hogy a hazai cégek még mindig inkább a fizikai eszközöket halmozzák, miközben az MI-eszközök már most havi közel négy napnyi szabadidőt hozhatnának a konyhára. A szakértők szerint a gépek ugyan nem veszik el senki kenyerét, de aki nem tanul meg velük bánni, az hamar a partvonalon találja magát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
