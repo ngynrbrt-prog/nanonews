@@ -112,7 +112,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "62d1776d4f979095"
+      }
     },
     {
       "source": "Origo.hu",
@@ -1296,7 +1301,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261219/1797669454-temp-fcaibjc316na6piadkh_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261219/1797669454-temp-fcaibjc316na6piadkh_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "A dolgozóknak a fizetésük egy bizonyos részét vissza kell adniuk a feletteseiknek – derül ki a szegedi BYD-építkezésről készült újabb jelentésből",
+        "url": "https://telex.hu/gazdasag/2026/12/19/byd-szeged-munkajogi-hianyossagok-munkakorulmenyek",
+        "published": "Sat, 19 Dec 2026 09:41:09 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261219/1797669454-temp-fcaibjc316na6piadkh_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/gulyas-adam",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d68964b962fb58d778c74e47cafffbd386f3680fd1e993fe9c810869eabebc77",
+        "variants": {
+          "original": {
+            "body": "A China Labor Watch (CLW) legújabb, októberi és novemberi látogatásokon, közel 40 interjún, bérjegyzékeken és munkaidő-nyilvántartásokon alapuló vizsgálata szerint a szegedi BYD gyár építésén a tavasszal feltárt munkajogi problémák továbbra is fennállnak, és új, részben súlyosabb gyakorlatok is megjelentek, például a dolgozóknak a fizetésük egy bizonyos részét vissza kell adniuk a feletteseiknek. A Csongrád-Csanád megyei illetékes hatóságok az elmúlt hónapokban számos munkaügyi ellenőrzést és munkavédelmi vizsgálatot indítottak, és már összesen 150 millió forint bírságot szabtak ki a belföldi beruházás helyszínén. Az építkezésen 2026 februárjában és júniusában két ember halt meg. A BYD Magyarország a FAZ-nak adott nyilatkozatában kijelentette, hogy vizsgálja a jelentés részleteit, de a problémák elsősorban a beszállítókat érintik, és nem magát a vállalatot, mivel saját alkalmazottai körében egyetlen leírt eset sem történt, és havi rendszerességgel végeznek beszállítói ellenőrzéseket."
+          },
+          "tolkien": {
+            "title": "A szegedi dűlők árnyai: Bírság és bérfizetési láncok a BYD birodalmában",
+            "body": "A China Labor Watch krónikái szerint a szegedi BYD gyár építésének földjén a tavasszal ébredő munkajogi sérelmek nemhogy elhalkultak volna, de új, sötétebb gyökereket vertek, miközben a dolgozóknak a fizetésük egy bizonyos részét vissza kell adniuk a feletteseiknek. E belföldi építkezés falai között a Csongrád-Csanád megyei hatóságok ítéletének súlyaként már 150 millió forint bírság hullott alá az elmúlt hónapok ellenőrzései nyomán, míg 2026 februárjában és júniusában két lélek is eltávozott e földről. Ezen őszi, októberi és novemberi vizsgálódások, közel negyven tanúvallomás és pergamenként őrzött bérjegyzékek árnyékában a BYD így felelt a FAZ vándorainak: a vizsgálatokat maga is rója, ám a sebek a beszállítóknak szóló pallosok nyomai, nem pedig az ő saját népééi, akiket havonta vizsgálnak portyáikon."
+          },
+          "reito": {
+            "title": "Bér-visszaadósdi a szegedi BYD-építkezésen, ahol a hatóságok sem tétlenkednek",
+            "body": "A China Labor Watch friss jelentése szerint a szegedi BYD gyár építésén a tavaszi slágerproblémák még mindig listavezetők, ráadásul olyan új, üde színfoltok is megjelentek, mint hogy a dolgozóknak a fizetésük egy bizonyos részét vissza kell adniuk a feletteseiknek. Mivel ez a belföldi valóság, a Csongrád-Csanád megyei hatóságok is beszálltak a buliba az elmúlt hónapok ellenőrzéseivel, és eddig kereken 150 millió forint bírsággal honorálták a helyzetet, miközben 2026 februárjában és júniusában két haláleset is borzolta a kedélyeket. A BYD a FAZ kérdésére csupán annyit reagált, hogy vizsgálódnak, de a bajokért a beszállítók a felelősek, mert az ő saját udvartartásukban – amelyet havonta ellenőriznek – egyetlen ilyen eset sem fordult elő."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1353,7 +1389,65 @@
         "technology",
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c6d08ec2-9287-4c14-9d53-9c7a4b71a843.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c6d08ec2-9287-4c14-9d53-9c7a4b71a843.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Az USA már japán cégeket is szankcionál, hogy védje a chipjeit",
+        "url": "https://hvg.hu/vilag/20261219_az-usa-mar-japan-cegeket-is-szankcional-hogy-vedje-a-chipjeit",
+        "published": "Sat, 19 Dec 2026 08:00:35 Z",
+        "categories": [
+          "technology",
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c6d08ec2-9287-4c14-9d53-9c7a4b71a843.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/gazdasag/20261208_vadaemeles-kinai-uzletember-nvidia-chip-csempeszet-kina",
+          "https://hvg.hu/tudomany/20261218_foxconn-nvidia-b200-chip-lopas-kina",
+          "https://hvg.hu/elet/20261218_zugkocsma-tarsasjatek-kritika-speakesy-vital-lacerda-jatek-ajanlo-new-york-manhattan-szesztilalom-ebx",
+          "https://hvg.hu/itthon/20261218_bkk-karacsonyi-szilveszteri-menetrend-budapest",
+          "https://hvg.hu/tudomany/20261218_elektromos-roller-karacsonyra-xiaomi-nami-navee-segway",
+          "https://hvg.hu/360/20261219_szeleromu-mekh-gem-kapitany-istvan-megujulo-energia-szeltender",
+          "https://hvg.hu/gazdasag/20261219_wekerle-plusz-energiahatekonysag-feltetelek-szakemberhiany-finanszirozasi-csapdak",
+          "https://hvg.hu/elet/20261219_nav-az-online-rendelt-karacsonyi-ajandekok-ketharmadaval-gond-van",
+          "https://hvg.hu/360/20261219_faz-mi-tortenik-a-byd-szegedi-gyaraban",
+          "https://hvg.hu/vilag/20261219_luigi-mangione-brian-thompson-unitedhealthcare-vezerigazgato-brian-thompson-gyilkossag-itelet-35-ev",
+          "https://pulzus.hvg.hu/egeszseg/20261219_atlag-testhomerseklet-csokkenes-kutatasok",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/kultura/20261218_hvg-karacsonyi-konyvajanlo-ajandek-utolso-resz",
+          "https://hvg.hu/itthon/20261218_budapest-fovarosi-kozgyules-ingyesen-parkolas-zold-rendszam-vizsglat-kedvezmeny-lakossagi-kezdemenyezes",
+          "https://hvg.hu/itthon/20261218_republikon-fidesz-kdnp-tisza-part-mi-hazank-kozvelemeny-kutatas",
+          "https://hvg.hu/kultura/20261218_meszaros-marta-kossuth-dijas-filmrendezo-meghalt",
+          "https://hvg.hu/360/20261218_katalin-walesi-hercegne-heal-dokumentumfilm-rak-gyogyulas-kiralyi-csalad",
+          "https://hvg.hu/itthon/20261218_matolcsy-adam-elmenekulhetett-oroszorszagbol",
+          "https://hvg.hu/vilag/20261218_friss-fotok-krimi-hid-ukrajna-tamadas",
+          "https://hvg.hu/cegauto/20261219_szalka-a-fenekbe-fapados-13-9-millio-forintos-legolcsobb-uj-tesla-model-3-teszt-velemeny",
+          "https://pulzus.hvg.hu/tarsadalom/20261218_mesterseges-intelligencia-tanulas-ai-mi-horvath-laszlo-interju",
+          "https://hvg.hu/360/20261218_david-lisnard-cannes-polgarmester-elnokvalasztas-franciaorszag",
+          "https://hvg.hu/sport/20261219_noi-kezilabda-europa-bajnoksag-franciaorszag-norvegia-elodonto-magyarorszag-bronzmeccs",
+          "https://hvg.hu/vilag/20261218_drontamadas-hajo-fekete-tenger-romania",
+          "https://hvg.hu/360/20261218_tuz-folott-sutni-egy-kulon-szakma-adorjanyi-mariusszal-a-nyarspolgar-bbq",
+          "https://hvg.hu/360/20261218_gabor-zsazsa-100-eve-halt-meg",
+          "https://hvg.hu/360/20261216_median-decemberben-is-kitart-a-derulatas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "7b13e7d03b50b527752272dace5d0293cf7449ad5bffe7bb0e2656cdc92bf5a2",
+        "variants": {
+          "original": {
+            "body": "Az Egyesült Államok Kereskedelmi Minisztériumának ipari és biztonsági hivatala (BIS) 47 szervezetet, köztük három japán vállalatot (Ubitus KK, Visual Technology Inc., NHP Solution Co.) és a szingapúri Megaspeed International Pte indonéziai leányvállalatát vett fel az Entity List jegyzékbe. Ez a technológiai és külföldi vonatkozású intézkedés korlátozza az érintett szervezetek hozzáférését az amerikai termékekhez és technológiákhoz, megakadályozva a Kínába irányuló, exportellenőrzési szabályokat sértő technológiatranszfereket. A hatóság indoklása szerint a cégek közreműködtek a csúcstechnológiás mesterséges intelligencia fejlesztéséhez használt félvezetők és szerverek jogosulatlan végfelhasználókhoz történő továbbításában, illetve fennáll a kockázata annak, hogy fejlett számítástechnikai eszközöket juttatnak illetéktelenekhez. A korlátozási listára Kínában, Indonéziában, Malajziában, Szingapúrban, Dél-Koreában, az Egyesült Arab Emírségekben és Tajvanon működő szervezetekkerültek fel."
+          },
+          "tolkien": {
+            "title": "A tiltott érc láncai: Szigorú ítélet sújtja a távoli révket",
+            "body": "Az Egyesült Államok Kereskedelmi Minisztériumának ipari és biztonsági hivatala (BIS) negyvenhét szervezetet, köztük három japán vállalatot (Ubitus KK, Visual Technology Inc., NHP Solution Co.) és a szingapúri Megaspeed International Pte indonéziai leányvállalatát zárta el az amerikai porták termékeitől és tudásától az Entity List jegyzék szigorú határozatával. E technológiai és birodalmakat érintő külföldi tilalom falat von a mesterséges intelligencia tüzes szikráit hordozó félvezetők és szerverek elől, megfékezve a Kína földjére áramló, tiltott ösvényeken járó küldöncöket. A mélyből feltörő vádak szerint e közvetítők titkos utakon juttatták a csodás ércet a tiltott kezekbe, míg mások távoli tornyokban őrzött számítási hatalommal csábítják a nem engedélyezett urakat. A bélyeg a Kína, Indonézia, Malajzia, Szingapúr, Dél-Korea, az Egyesült Arab Emírségek és Tajvan tartományaiban szétszórt népeket sújtja."
+          },
+          "reito": {
+            "title": "Hűvös chip-biznisz: Negyvenhét szervezet húzta meg a rövidebbet az amerikai hatóságnál",
+            "body": "Az Egyesült Államok Kereskedelmi Minisztériumának ipari és biztonsági hivatala (BIS) negyvenhét szervezetet – köztük három japán céget (Ubitus KK, Visual Technology Inc., NHP Solution Co.) és a szingapúri Megaspeed International Pte indonéziai leányvállalatát – vágott el az amerikai technológia kánaánjától az Entity List jegyzék révén. Ez a globális technológiai játszma és külföldi büntetőexpedíció azonnal elzárja a csapokat a mesterséges intelligencia építőkövei, a félvezetők és szerverek elől, megnehezítve a Kínába igyekvő titkos szállítmányok útját. A hatóság papírjai szerint a cégek csendben segítettek odébbállni az értékes gyorsítóknak, olyan távoli végfelhasználókhoz terelve a számítási kapacitást, akikről Washington nem is hallott szívesen. A pecsét Kína, Indonézia, Malajzia, Szingapúr, Dél-Korea, az Egyesült Arab Emírségek és Tajvan területén működő kalandorokon csattant."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -1400,7 +1494,52 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "28 tripla: egyetlen kosárra az NBA-rekordtól a Boston",
+        "url": "https://nbanews.hu/boston-celtics-28-tripla-nba-rekord-jayson-tatum/",
+        "published": "Sat, 19 Dec 2026 08:34:25 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/utah-jazz-boston-celtics-c7onnauvz1p/",
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://nbanews.hu/basketball/player/jayson-tatum-n4wjlxqwra/",
+          "https://nbanews.hu/wp-content/uploads/2026/12/Kepernyokep-2026-12-19-092858.png",
+          "https://t.co/8luD3hYySn",
+          "https://t.co/V6J0LzGG5g",
+          "https://x.com/celtics/status/2134112357618241991",
+          "https://nbanews.hu/basketball/player/paul-george-lctyfsvggx/",
+          "https://nbanews.hu/basketball/player/payton-pritchard-skcb2xiocq/",
+          "https://nbanews.hu/wp-content/uploads/2026/12/Kepernyokep-2026-12-19-092851.png",
+          "https://www.nba.com/news/celtics-tie-nba-mark-29-3-pointers",
+          "https://nbanews.hu/meccsek/",
+          "https://nbanews.hu/nba-mvp-verseny-doncic-wembanyama-eselyek/",
+          "https://nbanews.hu/szerzo/fodor-mate/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a88d498a831d7f56abd01632ff39404c991a07a580e0fdfb3219910612c58858",
+        "variants": {
+          "original": {
+            "body": "A Boston Celtics 144–129-re győzte le a Utah Jazzt a TD Gardenben az NBA-ben, miután 28 hárompontost értékesített, és mindössze egyetlen sikeres távoli dobás hiányzott a ligarekord beállításához. A mérkőzésen beállítottak egy másik csúcsot is azzal, hogy kilenc különböző játékosuk legalább két hárompontost szerzett, így Joe Mazzulla együttese sorozatban a nyolcadik alapszakasz-mérkőzését nyerte meg. A találkozón Jayson Tatum 30 perc és 22 másodperc alatt 35 pontot, 11 gólpasszt és 6 lepattanót jegyzett, míg a sérülés után visszatérő Paul George kevesebb mint 22 perc alatt 23 pontot termelt. A Celtics magyar idő szerint hétfőn hajnali két órakor a Detroit Pistons ellen folytatja a szereplését, míg a Utah a Cleveland Cavaliers vendége lesz."
+          },
+          "tolkien": {
+            "title": "A zöld-fehér légió tüzes esője – egyetlen nyílvessző választotta el a kortalan dicsőséget",
+            "body": "A TD Garden szent csarnokában a Boston Celtics harcosai 144–129 arányban győzedelmeskedtek a Utah Jazz csapata felett az NBA porondján, miközben huszonnyolc tüzes triplával ostromolták a gyűrűt, s csupán egyetlen magányos távoli találat hiányzott a mindenség rekordjának eléréséhez. E diadalmas esten Joe Mazzulla serege új törvényt is kőbe vésett, hiszen kilenc különböző bajnok hajított legalább két távoli lövést a célba, megpecsételve a csapat sorozatban nyolcadik alapszakaszbeli győzelmét. A csatát Jayson Tatum vezette, aki harmincöt ponttal és tizenegy gólpasszal szántotta fel a parkettet, míg a sebeit nyalogató Paul George húsz pont feletti zsákmánnyal tért vissza a viadalba. A Celtics zöld zászlaja hétfő hajnalban a Detroit Pistons ellen leng tovább, a Jazz pedig a Cleveland Cavaliers otthonában keresi a megváltást."
+          },
+          "reito": {
+            "title": "Húsz centin múlt a csúcs: huszonnyolc triplával alázott a Boston",
+            "body": "A Boston Celtics 144–129-es győzelmet aratott a Utah Jazz felett a TD Gardenben az NBA-ben, miután huszonnyolc hárompontost raktak a helyére, és pontosan egyetlen vakmerő távoli dobás hiányzott a ligaörökranglista megdöntéséhez. A parádét ékesíti, hogy Joe Mazzulla brigádja behúzta a sorozatban nyolcadik alapszakasz-meccsét, ráadásul kilenc különböző játékos küldött be legalább két triplát. Jayson Tatum háromnegyednyi munkával 35 pontot és 11 gólpasszt szállított, a sérülésből visszatérő Paul George pedig 22 perc alatt 23 ponttal keserítette a vendégeket. A Boston hétfő hajnalban a Detroit Pistons otthonában rohamozhat újra, míg a Utah a Cleveland Cavaliers ellen próbálja megállítani a vérzést."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -1493,7 +1632,38 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/wjFejFaIEIlBA7aaEjA-e3FCL_58TNL8u2oDY9-cg4w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC9jMGI4NjdlYzk3ZTQxNmJiODgxMzEzMDMzMDlmOGIxMmQxZGU5YTYxNTA5NDY3ZmE4MzY4OTAyY2U3MWEwYjQ1.jpg"
+      "image": "https://cdn.origo.hu/2026/12/wjFejFaIEIlBA7aaEjA-e3FCL_58TNL8u2oDY9-cg4w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC9jMGI4NjdlYzk3ZTQxNmJiODgxMzEzMDMzMDlmOGIxMmQxZGU5YTYxNTA5NDY3ZmE4MzY4OTAyY2U3MWEwYjQ1.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Magyar Péterék két döntésükkel feladták Magyarország érdekeit",
+        "url": "https://www.origo.hu/belpol/2026/12/erdek-magyar-peter-brusszel-veto-ukrajna-mezogazdasag",
+        "published": "Sat, 19 Dec 2026 08:47:00 +0000",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/wjFejFaIEIlBA7aaEjA-e3FCL_58TNL8u2oDY9-cg4w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOC9jMGI4NjdlYzk3ZTQxNmJiODgxMzEzMDMzMDlmOGIxMmQxZGU5YTYxNTA5NDY3ZmE4MzY4OTAyY2U3MWEwYjQ1.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/kormany-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "16f839ab3e1e99e2fe94238a46e293fbe1c47e1f9b86cde396ccc0eb5146cb5a",
+        "variants": {
+          "original": {
+            "body": "Alig huszonnégy óra alatt kétszer is változtatott álláspontján a Tisza-kormány és Magyar Péter miniszterelnök az Európai Parlamentben és a december 16-i uniós csúcson. Először a hetes cikkely szerinti eljárás lezárásáért cserébe engedtek a migrációs és genderpolitikában, majd feloldották az ukrán csatlakozási vétót, hozzájárulva a mezőgazdaságot, kohéziós politikát és zöld átállást érintő klaszterek megnyitásához is. Orbán Balázs fideszes európai parlamenti képviselő a Magyar Nemzetnek nyilatkozva elmondta, hogy ezen döntések révén Magyarország kiszolgáltatottabb helyzetbe került, komoly gazdasági és szuverenitási árat fizetve, amely érzékeny csapást mérhet a hazai termelőkre. A belföldi parlament és a brüsszeli uniós csúcs eseményeit összekötő nyilatkozat szerint a kabinet ezzel felszámolta a kijevi integráció útjában álló korábbi blokkolásokat, és a 2026-os választási kampányban figyelmeztetett forgatókönyvek váltak valóra, amiket jövőre korrigálni kell."
+          },
+          "tolkien": {
+            "title": "A brüsszeli alkuk árnyéka és a kapituláció napja",
+            "body": "Alig huszonnégy homokszemnyi idő alatt hódolt be kétszer is a Tisza-kormány Brüsszel hatalmának, miközben Magyar Péter miniszterelnök a hazai parlament falaitól egészen a december 16-i uniós csúcs tanácsterméig nyújtotta kezét az alkukhoz. Előbb a hetes cikkely fekete láncainak lezárásáért adták fel a migrációs és genderpolitika bástzáit, majd a birodalmi akarat előtt meghajolva az ukrán csatlakozási vétót is porba hullajtották, utat engedve a mezőgazdaság, a kohézió és a zöld átállás veszedelmes kapuinak. Orbán Balázs fideszes európai parlamenti küldött a Magyar Nemzet krónikájának úgy nyilatkozott, hogy e romboló pálfordulások nyomán az ország kiszolgáltatottabb és sebezhetőbb lett, míg a hazai termelőkre súlyos csapások várnak a külföldi nagyvállalatok malomkövei között. A nemzeti érdekek omladozó bástyái így váltak valóvá a 2026-os viharok közt, s a fáklya majd a jövő évi igazság óráján követel teremtő korrekciót."
+          },
+          "reito": {
+            "title": "Huszadik századi gyorsaság: két nap, két pálfordulás és egy brüsszeli számla",
+            "body": "Alig huszonnégy óra forgatókönyve szerint máris kétszer kapitulált a Tisza-kormány és Magyar Péter miniszterelnök Brüsszel előtt, szép csendben hátat fordítva a korábbi bástyáknak a belföldi parlament és a december 16-i uniós csúcs színpadán. Először a hetes cikkely eljárásának lezárásáért cserébe engedtek a migrációs és genderfronton, majd az ukrán csatlakozási vétót is nyomban feloldották, zöld utat adva a mezőgazdasági, kohéziós és zöld átállásos klasztereknek. Orbán Balázs fideszes EP-képviselő a Magyar Nemzetnek kerek perec megmondta: a sikerkommunikáció mögött sebezhetőbb lett az ország, és a támogatások helyett csak az eladósodás vagy a külföldi nagyvállalatok maradtak a hazai termelők nyakán. A 2026-os kampányból ismerős forgatókönyv így valósággá vált, a számlát pedig jövőre kell majd valahogy kifizetni."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
