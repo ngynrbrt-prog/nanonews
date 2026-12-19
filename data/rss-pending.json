@@ -1403,7 +1403,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261219/1797705382-temp-gnvf0921ap034iocfgb_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261219/1797705382-temp-gnvf0921ap034iocfgb_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "NY Times: Az orosz titkosszolgálat állhatott a szerbiai TNT-gyár felrobbanása mögött",
+        "url": "https://telex.hu/kulfold/2026/12/19/orosz-gru-akcio-lehetett-a-szerbiai-tnt-gyar-robbanas",
+        "published": "Sat, 19 Dec 2026 19:40:09 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261219/1797705382-temp-gnvf0921ap034iocfgb_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/molnar-zoltan",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fe4a5f0e9ae7d3768c7e8786c5cf3c4c8805969ebea1339a4723de9b688235a1",
+        "variants": {
+          "original": {
+            "body": "Amerikai hírszerzők szerint az orosz katonai hírszerző szolgálat, a GRU állhat a szerbiai Prva Iskra gyárat és a Belgrádtól nyugatra, a Száva mentén fekvő Barič környékét romba döntő robbanás mögött. A detonáció 14 halálos áldozatot követelt, több mint 1700-an megsérültek, rengeteg lakóház tetejét levitte, nyílászárókat tört ki, és közeli házakat is összedöntött. A külföldi hírek rovatához kapcsolódó nemzetközi incidensben az orosz külügyminisztérium szeptemberben jelezte, hogy minden európai fegyvergyártó cég potenciális célpontja lehet Oroszországnak, mivel Szerbia hadiipara – amelynek a Prva Iskra fontos robbanóanyag-beszállítója – közvetítőkön keresztül hadianyagot ad el európai országoknak, amik aztán Ukrajnának adják tovább. A szerb hatóságok még vizsgálódnak, és nem zárták ki a szabotázs lehetőségét, ami egy kvázi orosz szövetséges ellen elkövetett támadásként minősülhet."
+          },
+          "tolkien": {
+            "title": "A Barič falait romboló árnyék és a megrendült szövetség haragja",
+            "body": "Amerikai hírszerzők jelentése szerint az orosz katonai hírszerző szolgálat, a GRU keze nyoma égetheti a szerbiai Prva Iskra gyárat és a Száva mentén fekvő Barič vidékét romba döntő pusztítást. A külföld távoli tájait rázza meg a bódító robbanás, amely tizennégy lélek halálát okozta, és több mint ezeregyszáz embert sebzett meg, míg lakóházak tetejét szaggatta le és kőhalommá zúzta az otthonokat. E külső veszedelmek krónikájába vág, hogy Moszkva régtől zord üzenetekkel ostromolta a várost, amiért a szerb föld fegyvereket ad át a távoli harcmezőkre vonszolt Ukrajnának. Ha a titkos vádak igaznak bizonyulnak, ez a csapás olyan sebet ejt egy eddig hűnek hitt szövetségesen, amelynek visszhangja megrengeti az egész birodalmat."
+          },
+          "reito": {
+            "title": "Robbanóanyag a Száva partján: amikor a Moszkvával barátkozó szövetséges lőszert küld a frontra",
+            "body": "Amerikai hírszerzők úgy vélik, hogy az orosz katonai hírszerző szolgálat, a GRU intézhette el azt a hatalmas robbanást, amely a szerbiai Prva Iskra gyárat és a Belgrádtól nyugatra fekvő Barič környékét változtatta romhalmazzá. A külföldi hírek cselekménydús forgatagában ez a detonáció tizennégy halálos áldozatot és több mint ezerhétszáz sérültet hagyott maga után, miközben a lakóházak tetőzeteit és ablakait is elsöpörte. A történet pikantériája, hogy Belgrád eddig szépen eléldegélt a Moszkvának szóló barátkozásból, miközben alul kézen tizennégy millió dollár értékben passzolt át rakétatüzérségi eszközöket a közvetítőkön keresztül Ukrajnát segítő európai országoknak. A szerb hatóságok még vizsgálódnak a szabotázs ügyében, Oroszország pedig korábban nyíltan megmondta, hogy a Kijevet segítő gyárak nem számolhatnak biztonsággal."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1423,7 +1454,73 @@
       "categories": [
         "technology"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bc301060-4ba4-465c-a7ca-67a7d7e842b7.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bc301060-4ba4-465c-a7ca-67a7d7e842b7.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Tényleg megissza a vizünket a mesterséges intelligencia? Szakértők válaszolnak",
+        "url": "https://hvg.hu/tudomany/20261219_szakertok-a-nagy-adatkozpontok-vizfogyasztasarol",
+        "published": "Sat, 19 Dec 2026 19:03:00 Z",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/bc301060-4ba4-465c-a7ca-67a7d7e842b7.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/tudomany/20260512_vizlopas-adatkozpont-qts-georgia",
+          "https://gizmodo.com/just-how-bad-are-ai-data-centers-for-your-local-water-2000795372",
+          "https://hvg.hu/tudomany/20260802_mennyi-az-amerikai-adatkozpontok-vizfogyasztasa",
+          "https://www.facebook.com/hvg.tech",
+          "https://hvg.hu/tudomany/20261219_szakertok-a-nagy-adatkozpontok-vizfogyasztasarol",
+          "https://hvg.hu/tudomany/20261219_ai-jatekok-veszelyei-amerikai-tiltas",
+          "https://hvg.hu/tudomany/20261219_aws-ai-kiberbiztonsag-kutatas",
+          "https://hvg.hu/vilag/20261219_az-usa-mar-japan-cegeket-is-szankcional-hogy-vedje-a-chipjeit",
+          "https://pulzus.hvg.hu/tarsadalom/20261218_mesterseges-intelligencia-tanulas-ai-mi-horvath-laszlo-interju",
+          "https://pulzus.hvg.hu/egeszseg/20261219_karacsonyi-hizas-elkerulese",
+          "https://hvg.hu/elet/20261218_zugkocsma-tarsasjatek-kritika-speakesy-vital-lacerda-jatek-ajanlo-new-york-manhattan-szesztilalom-ebx",
+          "https://hvg.hu/itthon/20261218_bkk-karacsonyi-szilveszteri-menetrend-budapest",
+          "https://hvg.hu/360/20261219_vasarnapi-ebed-pasaret-csalad-generaciok-rantott-hus-husleves",
+          "https://hvg.hu/gazdasag/20261219_ujra-kiirtak-a-par-napja-visszavont-szeleromu-palyazatot-meg-nagyobb-kapacitast-enged-a-kormany",
+          "https://hvg.hu/eurologus/20261219_nok-ferfiak-hetkoznapi-egyenlotlensegek-man-spread-mansplaining-kozbegagas-lathatatlan-munka",
+          "https://pulzus.hvg.hu/egeszseg/20261219_alzheimer-kor-okai-tunetei-megelozese-kosz-jol-kovacs-tibor-professzor",
+          "https://hvg.hu/itthon/20261219_fidesz-evzaro-mtk-sportcsarnok-berles-havasi-bertalan-orban-viktor-deutsch-tamas",
+          "https://hvg.hu/itthon/20261219_ittas-bodult-allapot-horgaszat-horgaszrend-mohosz-eloirasok",
+          "https://hvg.hu/elet/20261219_megvannak-az-otos-lotto-nyeroszamai",
+          "https://hvg.hu/elet/20261219_tippek-trukkok-fotozashoz-karacsony-unnep-csoportkepek",
+          "https://hvg.hu/360/20261219_buhera-kiallitas-kritika-neprajzi-muzeum-magyar-neplelek-hvg",
+          "https://hvg.hu/elet/20261219_parlament-orszaghaz-gyerekek-forsthoffer-agnes-sziamento",
+          "https://hvg.hu/vilag/20261219_ujabb-dront-lott-le-a-roman-legiero-a-fekete-tengeren",
+          "https://hvg.hu/itthon/20261219_brfk-rendorseg-zsolti-bacsi-hamis-vad",
+          "https://hvg.hu/itthon/20261219_halalos-vonatgazolas-tortent-matraszolosnel-ebx",
+          "https://hvg.hu/itthon/20261219_torok-gabor-parlamenti-vizsgalobizottsagok",
+          "https://hvg.hu/elet/20261219_tarsasjatek-ajanlo-fado-haz-a-tudattalan-melyen-a-tea-titka-ebx",
+          "https://hvg.hu/360/20261219_hvg-kix-dokumentumfilm-revesz-balint-mikulan-david-herczog-maria-kulturalis-ajanlo",
+          "https://hvg.hu/360/20261219_hvg-kaukazusi-eroviszonyok-trump-nyomul-ketarcu-politika-betorok-es-kiszorulok",
+          "https://hvg.hu/gazdasag/20261219_wekerle-plusz-energiahatekonysag-feltetelek-szakemberhiany-finanszirozasi-csapdak",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/elet/20261219_660-meter-bejglikigyo-tiszabo",
+          "https://hvg.hu/kultura/20261219_dune-forgalmazo-kina-dalai-lama-jelmez-paul-atreides-premier-vetites-bocsanatkeres",
+          "https://hvg.hu/elet/20261219_hagyomanyos-neveles-lanyok-orosz-iskolak",
+          "https://hvg.hu/vilag/20261219_kaliforniai-marihuana-szervezett-bunozes",
+          "https://hvg.hu/360/20261216_median-decemberben-is-kitart-a-derulatas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c06cf7fb40a35794fed5abb9cc249d4ed7811a6934c7c4320696634bf24acf78",
+        "variants": {
+          "original": {
+            "body": "Komoly lakossági problémává vált az Egyesült Államokban az adatközpontok léte, miután közel 150 tiltakozásra került sor 42 államban az épületek vízhasználata miatt. Az Oregon állambeli The Dalles-ben a Google adatközpontjai a település vízfogyasztásának mintegy 40 százalékát adták, míg egy georgiai Fayetteville-i adatközpont illegálisan szivattyúzott el 113 millió liter vizet, fizetés nélkül. A technológiai és fejlesztési viták középpontjában álló mesterséges intelligencia alapú hiperskálájú adatközpontok – amelyek akár 1 megawatt energiát is felhasználhatnak, és naponta 19 millió liter vizet fogyaszthatnak – komoly kihívást jelentenek a helyi infrastruktúra számára. A szakértők szerint a megoldást a zárt rendszerű folyadékhűtés, az újrahasznosított víz használata és a gondosabb tervezés jelentheti a jövőben."
+          },
+          "tolkien": {
+            "title": "A szomjas gigászok árnyéka a tájon",
+            "body": "Az Egyesült Államok földjén negyvenkét provincián közel százötven gyűlésen emelték fel szavukat a lakosok az adatközpontok hatalmas vízéhsége miatt. Oregoni The Dalles mezővárosában a Google csarnokai emésztették fel a helyiek éltető vizének negyven százalékát, míg Fayetteville földjén egy rejtekhelyen száztizenhárom millió liter vizet csapoltak le titkon, büntetlenül. A mesterséges intelligencia tüzes szekerei, a gigantikus adatközpontok naponta tizenkilenc millió liter vizet nyelnek el hűtésként, próbára téve a helyi források erejét. A technológia mérnökei és őrzői új, zárt keringésű folyadékáramokkal és gondosabb tervezéssel igyekeznek meggátolni, hogy a szomjas gépek kiszárítsák a vidéket."
+          },
+          "reito": {
+            "title": "Folyadékhűtéses cirkusz: amikor a mesterséges intelligencia kiissza a medencét",
+            "body": "Az Egyesült Államokban fortyogó közhangulat miatt már 42 államban, csaknem 150 tiltakozáson vonultak utcára a civilek, miután kiderült, hogy az adatközpontok nemcsak a biteket, de a vizet is tonnaszámra nyelik. Oregoni The Dalles kisvárosában a Google bázisa vitte el a helyi vízfogyasztás 40 százalékát, Fayetteville-ben pedig egy adatközpont egyszerűen elszivattyúzott 113 millió liter vizet fizetés nélkül, miközben a hatóságok kesztyűs kézzel bántak vele. A fejlődés csúcsát jelentő mesterséges intelligencia hiperskálájú adatközpontjai napi 19 millió liter vizet hörpinthetnek fel, miközben a mérnökök szerint a zárt rendszerű folyadékhűtés és a chipek közvetlen áztatása mentheti meg a helyzetet a kiszáradástól."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -1488,7 +1585,35 @@
       "categories": [
         "como"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/quviVs1yb2i6GqekyNiRLOJKq-121Ik5R42fb6xs-MU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvZDAzYWJhOGQ5OTEwMTEyZTMyNGNmNWE5YWY5ZGRiOGQwZjRiOTA2MzU4MjM3NzA2Y2EyN2VmYTBlMDNkNDczNg.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/quviVs1yb2i6GqekyNiRLOJKq-121Ik5R42fb6xs-MU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvZDAzYWJhOGQ5OTEwMTEyZTMyNGNmNWE5YWY5ZGRiOGQwZjRiOTA2MzU4MjM3NzA2Y2EyN2VmYTBlMDNkNDczNg.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Pulisic az 50. gólját lőtte a Milanban, de Paz válaszolt rá",
+        "url": "https://nemzetisport.hu/olasz-labdarugas/2026/12/pulisic-az-50-goljat-lotte-a-milanban-de-paz-valaszolt-ra",
+        "published": "Sat, 19 Dec 2026 18:59:37 +0000",
+        "categories": [
+          "como"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/quviVs1yb2i6GqekyNiRLOJKq-121Ik5R42fb6xs-MU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvZDAzYWJhOGQ5OTEwMTEyZTMyNGNmNWE5YWY5ZGRiOGQwZjRiOTA2MzU4MjM3NzA2Y2EyN2VmYTBlMDNkNDczNg.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "806aed5652c3962f791e001b628c0d344aaefc8edb710df06939ce30b97509a0",
+        "variants": {
+          "original": {
+            "body": "A Serie A szombati első rangadóján a 34 ponttal harmadik helyen álló Milan 1–1-es döntetlent játszott a 32 ponttal ötödik Comóval, amelyen Christian Pulisic megszerezte pályafutása 50. tétmérkőzésen lőtt gólját a milánóiaknál, míg a vendégek találtát Nico Paz jegyezte. A találkozó eredményeként a meccset többet támadó Milan nem tudta győzelemmel növelni pontjait a táblázaton, így a hazaiak maradtak a harmadik, a vendég Comóiak pedig az ötödik helyen. A mérkőzés folyamán a Milan csapata a Como ellen lépett pályára, ahol a hazaiaknál Mario Gila a 27."
+          },
+          "tolkien": {
+            "title": "A Félhold Tornyának Ötvenedik Vére és a Comói Várúr Válasza",
+            "body": "Így esett a Serie A szombati napján, hogy a harmincnégy pontos, harmadik trónusán ülő Milan serege a harminckét pontos, ötödik helyet birtokló Como alakulatával csapott össze a mezőn. Hatalmas küzdelemben a 2023 óta hűségesen szolgáló Christian Pulisic a negyvenedik percben megszerezte a milánói címer alatti ötvenedik dicső találatát, ám a comóiak ifjú bajnoka, Nico Paz a hatvankettedik percben könyörtelenül válaszolt, döntetlenre zúzva a hazaiak győzelmi reményeit. A csatatéren Mario Gila harcos a huszonhetedik percben súlyos térdsérüléssel hullott el, míg a milánóiak hiába ostromolták végül a kaput, a tizenegyesért járó ítéletet a varázslók videója elvette, így a felek 1–1-es fegyvernyugvással zártak. Ezen a fegyverropogásos napon a Sassuolo is győzedelmeskedett a Parma ellen 4–1 arányban, míg a többi birodalom csapatainak küzdelmei is lezajlottak a pénteki és vasárnapi órákban."
+          },
+          "reito": {
+            "title": "Ötvenedik gól a zsákban, de a Como nem kér a milánói vereségből",
+            "body": "A Serie A szombati rangadóján a harmadik helyen tanyázó Milan összecsapott az ötödik Comóval, mire a hazaiaknál Christian Pulisic bevágta a Milanban érvényes 50. gólját, de Nico Paz gyorsan visszaszólt a vendégek nevében egy egyenlítéssel. A milánóiak örömébe némi homokszem került, mert Mario Gilát már a 27. percben le kellett kapni a pályáról egy rossz térd miatt, a végén pedig a 1–1-es döntetlen maradt a táblán a sok hazai helyzet ellenére is."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -1544,7 +1669,35 @@
       "categories": [
         "nba"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/3bXzlRio9oCTobWwgzVE7ch8UFy4qxv4N1BJlWnwFsE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvMjEzN2Y0MzY0NDkxZjNiZDU0ZjUzNjU2MzYyNjlhNGQ5ZTA4YjUxOGMwOWQzMGFjMDFjMmQzODJkYzdhZjk2Yg.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/3bXzlRio9oCTobWwgzVE7ch8UFy4qxv4N1BJlWnwFsE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvMjEzN2Y0MzY0NDkxZjNiZDU0ZjUzNjU2MzYyNjlhNGQ5ZTA4YjUxOGMwOWQzMGFjMDFjMmQzODJkYzdhZjk2Yg.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Férfi kosárlabda NB I: 41 ponttal múlta felül a Falco a Szolnokot",
+        "url": "https://nemzetisport.hu/kosarlabda/2026/12/ferfi-kosarlabda-nb-i-41-ponttal-multa-felul-a-falco-a-szolnokot",
+        "published": "Sat, 19 Dec 2026 17:57:50 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/3bXzlRio9oCTobWwgzVE7ch8UFy4qxv4N1BJlWnwFsE/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTkvMjEzN2Y0MzY0NDkxZjNiZDU0ZjUzNjU2MzYyNjlhNGQ5ZTA4YjUxOGMwOWQzMGFjMDFjMmQzODJkYzdhZjk2Yg.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "8e0b910dc5094f4e5c4c3bd4e0b337a16712ffa390582f922664ec76ac48394c",
+        "variants": {
+          "original": {
+            "body": "A férfi kosárlabda NB I-ben a Falco-Vulcano Energia KC Szombathely 41 pontos, 112–71-es győzelmet aratott az NHSZ-Szolnoki Olajbányász ellen a szombati rangadón. A mérkőzés gyakorlati következményeként a nagyszünet utáni 33-17-es harmadik negyeddel eldőlt találkozón a hazaiaknál a 24 pontot szerző Darrion Trammell lett a legjobb, míg a szombathelyiek 10/2-es, a szolnokiak pedig 8/4-es mérleggel vágták neki a meccsnek a Bajnokok Ligájában és az Európa Kupában való szereplésük mellett. A bajnoki alapszakasz további szombati eredményei szerint az Alba Fehérvár 93–87-re győzte le a sereghajtó Pécs csapatát, a Szeged pedig 83–80-ra nyert a Honvéd vendégeként."
+          },
+          "tolkien": {
+            "title": "A vasi hadak diadalmas vihara a szolnoki bástyák ellen",
+            "body": "A férfi kosárlabda NB I porondján a Falco-Vulcano Energia KC Szombathely serege negyvenegy pontos, fejedelmi 112–71-es diadalt aratott az NHSZ-Szolnoki Olajbányász felett. E roppant ütközetben a Bajnokok Ligáját és az Európa Kupát is megjárt felek összecsapásán a hazaiak a harmadik negyed viharos, harminchárom pontos rohamával söprték el a lángoló alföldi ellenállást. A dicsőség napján a vasiak oldalán Darrion Trammell ragyogott legfényesebben huszonnégy szerzett ponttal, míg a bajnoki mezőny többi csarnokában az Alba Fehérvár és a Szeged is győzedelmeskedett a harcokban."
+          },
+          "reito": {
+            "title": "Negyvenegy pontos leckét adott a Falco a szolnokiaknak a férfi kosárlabda NB I-ben",
+            "body": "A férfi kosárlabda NB I-ben a Falco-Vulcano Energia KC Szombathely 112–71-es kiütéses győzelmet aratott az NHSZ-Szolnoki Olajbányász felett egy olyan szombati rangadón, amelyen a szolnokiak első félidei kilencpontos előnye a harmadik negyedre köddé vált. A gyakorlatban ez azt jelentette, hogy a nagyszünet után mindössze harmincegy pontot kaparó vendégek teljesen összeomlottak a 24 pontos Darrion Trammell és társai ellen, így a vasiak simán hozták a papírformát. A parkett többi sarkában az Alba Fehérvár kilencvenhárom ponttal küldte haza a pécsi sereghajtót, a Szeged pedig huszpontos előnyét szinte eltékozolva is nyerni tudott a Honvéd otthonában."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -1591,7 +1744,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/VPaJXyJUVx4F_SrRsjM9U2EpMoaFbSFPM1WMjCjy130/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9lMWMwMDJmMDg3YzVjODM4NjQyN2MzNzY2NDJlYWM5ZTgxZTIzYzVjY2NlN2QxZDBiYzFmMTAzZTEzMWU2MWVi.jpg"
+      "image": "https://cdn.origo.hu/2026/12/VPaJXyJUVx4F_SrRsjM9U2EpMoaFbSFPM1WMjCjy130/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9lMWMwMDJmMDg3YzVjODM4NjQyN2MzNzY2NDJlYWM5ZTgxZTIzYzVjY2NlN2QxZDBiYzFmMTAzZTEzMWU2MWVi.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Hiába figyelmeztetett az MNV, évi kétmilliárd forintos számlát hagyhat az államra Magyar Péterék balatoni döntése",
+        "url": "https://www.origo.hu/belpol/2026/12/balatonakarattya-allam-vasarlas-ketmilliard-tisza-kormany",
+        "published": "Sat, 19 Dec 2026 18:41:21 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/VPaJXyJUVx4F_SrRsjM9U2EpMoaFbSFPM1WMjCjy130/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9lMWMwMDJmMDg3YzVjODM4NjQyN2MzNzY2NDJlYWM5ZTgxZTIzYzVjY2NlN2QxZDBiYzFmMTAzZTEzMWU2MWVi.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/balaton",
+          "https://www.origo.hu/belpol/2026/12/ado-magyar-peter-tisza-eu-ban-migracio-ukrajna"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ea9940a07bce0ae821803330de5b67eef77b4954852a95ab8e02d07e4b8b7a79",
+        "variants": {
+          "original": {
+            "body": "A Magyar Állam a Magyar Nemzeti Vagyonkezelő Zrt. közreműködésével vételi ajánlatot tehet a balatonakarattyai, Koppány sor 41. szám alatti, korábban a Magyar Nemzeti Bankhoz tartozó Oktatási és Konferencia Központ ingatlanegyüttesére Magyar Péter miniszterelnök és Kármán András pénzügyminiszter megállapodása alapján. A tervezett tranzakciót belföldi helyszínen, a balatoni térségben hajthatják végre, miután Balatonakarattya önkormányzata a december 21-re összehívott rendkívüli képviselő-testületi ülésén tárgyal az elővásárlási jog gyakorlásáról a hat érintett helyrajzi szám vonatkozásában."
+          },
+          "tolkien": {
+            "title": "A balatoni rögök terhe és a vagyonkezelő intő szava",
+            "body": "Az északi vizek partján, Balatonakarattya rögös földjén, a Koppány sor 41. szám alatti Oktatási és Konferencia Központ birtokbavételére indíthat fegyvertelen, ám költskes hadjáratot a Magyar Állam a Magyar Nemzeti Vagyonkezelő Zrt. révén, miután Magyar Péter miniszterelnök és Kármán András pénzügyminiszter egyezséget kötött e belföldi uradalom megszerzéséről. E sorsfordító lépés nyomán évente nettó 1,5–2 milliárd aranyat égető fenntartási számla sújthatja a kincstárat, melyből a puszta üzem 450 milliót, a szolgák bére közel egymilliárdot, míg a falak őrzése havonta 13,9 milliót emészt fel, a jogsértő épületrészek igazítására pedig 100 milliót kell visszatartani."
+          },
+          "reito": {
+            "title": "Balatoni lottóötös: milliárdos számla az állam nyakán",
+            "body": "Magyar Péter miniszterelnök és Kármán András pénzügyminiszter pimasz paktumának köszönhetően a Magyar Állam a Magyar Nemzeti Vagyonkezelő Zrt. révén vételi ajánlatot tehet a balatonakarattyai, Koppány sor 41. alatti egykori MNB-s Oktatási és Konferencia Központra. A belföldi üdülőparadicsom romjai között kibontakozó akció során az állam évente nettó 1,5–2 milliárd forintos számlát kaphat nyakába fenntartási költségként, amiből a normál üzem 450 millió, a személyzet közel egymilliárd, a vagyonvédelem pedig havi 13,9 millió forintot kóstál, miközben a jogszerűtlen részletekre 100 millió forint visszatartását írták elő."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -1603,7 +1787,38 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/6uZ8CUr1FBgWrRS5BVAL7mVRAE3e4sfU-uJyGwZz7hc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9hMGI5NjU4MWQ0ZGRjM2E3YzJiN2JlMGE5MDhkZDQ1OWNmZDhhYmYxMzdiMzY3ZTE4ZmFiMWIzNWQwMTE1ZjQ1.jpg"
+      "image": "https://cdn.origo.hu/2026/12/6uZ8CUr1FBgWrRS5BVAL7mVRAE3e4sfU-uJyGwZz7hc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9hMGI5NjU4MWQ0ZGRjM2E3YzJiN2JlMGE5MDhkZDQ1OWNmZDhhYmYxMzdiMzY3ZTE4ZmFiMWIzNWQwMTE1ZjQ1.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Két kis hős részesült dicséretben a Parlamentben",
+        "url": "https://www.origo.hu/belpol/2026/12/ket-kis-hos-reszesult-dicseretben-a-parlamentben",
+        "published": "Sat, 19 Dec 2026 18:37:16 +0000",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/6uZ8CUr1FBgWrRS5BVAL7mVRAE3e4sfU-uJyGwZz7hc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xOS9hMGI5NjU4MWQ0ZGRjM2E3YzJiN2JlMGE5MDhkZDQ1OWNmZDhhYmYxMzdiMzY3ZTE4ZmFiMWIzNWQwMTE1ZjQ1.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/orszaggyules-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f56e72ce1f64bf078ac76cbf3ece55431ddeda7ebc3c5556081471848ad030bf",
+        "variants": {
+          "original": {
+            "body": "Az Országházban tartott szombati hagyományos gyerekkarácsonyi ünnepségen, amelyen hatszáz gyermek vett részt, Forsthoffer Ágnes Országgyűlés elnöke házelnöki dicséretben részesítette Katona Botondot a Dunából kimentett két kisgyermekért, valamint Filip Medárdot, aki a rosszul lévő édesanyjához hívta a 112-es segélyhívót. A hazai törvényhozás épületében rendezett eseményen a résztvevőkön túl további hatszáz gyermek kap ajándékcsomagokat, míg a helyszínen karácsonyi produkciók, sportolók, művészek, valamint arcfestés, lufihajtogatás és kézműves programok várták a látogatókat. A program házigazdája kiemelte, hogy ez a ház mindannyiunké, és fontosnak tartja a kapuk megnyitását a látogatók előtt. A rendezvény során a gyerekek bejárhatják az Országház nevezetességeit is."
+          },
+          "tolkien": {
+            "title": "A dicsőség napja az ezerarcú Törvényhozás csarnokában",
+            "body": "A törvényhozás ősi, nemes palotájában, ahol hatszáz ifjú vándor gyűlt össze a hagyományos ünnepen, Forsthoffer Ágnes házelnök dicséretben részesítette a bátor lelkű Katona Botondot, aki mély vizekből mentett ki két gyermeket, és a hűséges Filip Medárdot, akinek segélyhívása bajban lévő édesanyján segített. A szombati napon a gyermekkarácsony fénylő ajándékai nemcsak a jelenlévőkhöz, hanem további hatszáz ifjúhoz is eljutnak a falakon túl. Az Országház kapui megnyíltak, hogy a nevezetességek, népszerű előadók, neves sportolók és művészek mellett kézműves programok és lufihajtogatás örvendeztessék meg a látogatókat. Ez a kőbe zárt palota most mindenkié lett, felejthetetlen élményt hagyva a gyermekek szívében."
+          },
+          "reito": {
+            "title": "Parlamenti karácsony: mentett gyerekek, segélyhívás és lufihajtogatás",
+            "body": "Szombaton hatszáz gyerek lepte el a Parlamentet a hagyományos gyerekkarácsonyi ünnepségen, ahol Katona Botond a Dunából mentett ki két apróságot, Filip Medárd pedig a rosszul lévő édesanyjához riasztotta a 112-t, amisért mindketten házelnöki dicséretet kaptak Forsthoffer Ágnestől. A házigazda szerint ez a palota nemcsak a törvényhozásé, hanem mindenkié, amit mi sem bizonyít jobban, mint a helyszínen lévő hatszáz gyereken túl további hatszáz ajándékcsomag. Az Országház nemes falai között neves sportolók, művészek, karácsonyi produkciók, arcfestés és lufihajtogatás várta a népet. A látogatók szabadon bejárhatták a nevezetességeket, míg a házelnök asszony életre szóló élményként élte meg az első itteni karácsonyát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
