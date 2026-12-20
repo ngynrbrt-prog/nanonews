@@ -4309,7 +4309,37 @@
       "categories": [
         "films"
       ],
-      "image": "https://assets.telex.hu/images/20261218/1797587904-temp-0qprdnuve21o4njhoaf_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261218/1797587904-temp-0qprdnuve21o4njhoaf_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Csak körbejárni lehet, hogy mitől válik valaki halhatatlanná",
+        "url": "https://telex.hu/karakter/kultura/2026/12/20/bertok-laszlo-dokumentumfilm-ha-kolto-akarsz-lenni-pecs-kolteszet",
+        "published": "Sun, 20 Dec 2026 13:31:18 +0100",
+        "categories": [
+          "films"
+        ],
+        "image": "https://assets.telex.hu/images/20261218/1797587904-temp-0qprdnuve21o4njhoaf_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/klag-david"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4b0a92d30aef7ebeee1274563c1682565022236ac80201cfcc4fa9828ad1ed54",
+        "variants": {
+          "original": {
+            "body": "Mostantól online is megtekinthető a Bertók László Kossuth- és József Attila-díjas költő életéről és hagyatékáról szóló, Bartha Máté rendezte Ha költő akarsz lenni című dokumentumfilm. Az online elérhetőségnek köszönhetően a novemberi, Trafóban tartott Karakter Kortárs Minifesztiválos premier és a Verziós vetítések után most egy még szélesebb közönség is láthatja a filmet. A beszélőfejes, Pécsről szóló városfilmet, családi legendáriumot és versillusztrációkat is tartalmazó alkotás kvázi főszereplője a költő fia, Bertók Attila, aki a 2020-ban elhunyt szerző művészetéről és örökségének gondozásáról mesél. A film a Bertók-projekt felkérésére készült, és archív felvételek, valamint írókkal, költőkkel készült beszélgetések útján járja körbe a halhatatlanság és az emlékezet kérdéseit."
+          },
+          "tolkien": {
+            "title": "A halhatatlanság kapui: Bertók László öröksége a vásznon",
+            "body": "Mostantól a széles világ előtt is kitárulnak a kapuk, ugyanis online is megtekinthetővé vált a Bartha Máté által rendezett, Ha költő akarsz lenni című dokumentumfilm, amely a 2020-ban elhunyt Kossuth- és József Attila-díjas költő, Bertók László életét és örökségét tárja fel. Ez az archív kincsekből, költők szavaiból és a pécsi utcák krónikájából szőtt film elhozza a nézőknek a halhatatlanság nehéz kérdését, amelyben a költő fia, Bertók Attila őrzi az apai életmű szent lángját. A novemberi, Trafóbeli premier és a Verziós utazások után a mű mostantól szabadon árad, hogy a költészet és a családi legendárium mély vizein át utat találjon a lelkekhez. A Bertók-projekt felkérésére született alkotás a feledés homályával dacolva kutatja, miként válhat az emberi szó kőbe vésett, örök emlékezetté."
+          },
+          "reito": {
+            "title": "Költő a pácban: online csatartérben a Bertók-hagyaték",
+            "body": "Mostantól a kanapé kényelméből is elkapható a Ha költő akarsz lenni című dokumentumfilm, amely a 2020-ban elhunyt Kossuth- és József Attila-díjas pécsi költő, Bertók László életét és hagyatékát veszi górcső alá Bartha Máté rendezésében. Az online premierrel a Trafóban novemberkor indult Karakter Kortárs Minifesztivál és a Verzió után a mozgókép végül a digitális vadon széles tömegeire szabadult. A filmben a költő fia, Bertók Attila tolja a szekeret, miközben archív felvételek és beszélőfejes költőtársak próbálják megfejteni a halhatatlanság titkát egy olyan művész után, aki még a publikációs füzeteit is szigorú szabályok szerint vezette. A Bertók-projekt által megrendelt mozi nem az olvasásra akar rákényszeríteni senkit, inkább azt mutatja meg, hogyan épít valaki saját mitológiát, miközben a családi örökség zökkenőit simítgatja."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
