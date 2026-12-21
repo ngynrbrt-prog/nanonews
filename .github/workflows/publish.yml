@@ -20,7 +20,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,5 +32,4 @@ jobs:
       - name: Esedékes kiadások közzététele
         run: |
           set -euo pipefail
-          bash .github/scripts/refresh-batch.sh official 90s
-          bash .github/scripts/refresh-batch.sh official 90s
+          bash .github/scripts/publish-due.sh

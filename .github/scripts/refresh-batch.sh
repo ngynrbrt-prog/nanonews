@@ -7,6 +7,8 @@ git config user.name 'github-actions[bot]'
 git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
 if [[ "$mode" == official ]]; then
   export NANONEWS_SNAPSHOT_REF=origin/main
+fi
+if [[ "$mode" == official && -z "${NANONEWS_PINNED_CUTOFF:-}" ]]; then
   # A scheduled run can start a few minutes before the edition cutoff.
   # Wait before pulling main so the cutoff snapshot is available locally.
   read -r hour minute second <<< "$(TZ=Europe/Budapest date '+%H %M %S')"
@@ -33,7 +35,9 @@ refresh_window_open() {
   done
 }
 
-for attempt in 1 2 3; do
+attempts=3
+if [[ "${NANONEWS_LONG_RETRY:-}" == 1 ]]; then attempts=1; fi
+for ((attempt=1; attempt<=attempts; attempt++)); do
   if [[ "$mode" != official && "$mode" != post-publish ]] && ! refresh_window_open; then
     echo "Edition window: deferring NANONews batch $mode."
     exit 0
@@ -41,7 +45,17 @@ for attempt in 1 2 3; do
   git pull --ff-only origin main
   base=$(git rev-parse HEAD)
   echo "Starting NANONews batch: $mode"
-  NANONEWS_MODE="$mode" timeout --foreground --kill-after=10s "$time_limit" python -u refresh_news.py
+  if NANONEWS_MODE="$mode" timeout --foreground --kill-after=10s "$time_limit" python -u refresh_news.py; then
+    :
+  else
+    status=$?
+    # The orchestrator required a clean data directory before this job.
+    if [[ "$mode" == official && -n "${NANONEWS_ATTEMPT_DIR:-}" ]]; then
+      git restore --source="$base" --staged --worktree -- data/
+      git clean -fd -- data/
+    fi
+    exit "$status"
+  fi
   git add -- data/
   if git diff --cached --quiet; then
     echo "No data changes: $mode"
@@ -66,5 +80,9 @@ for attempt in 1 2 3; do
   fi
   # Recompute against the new edition if another workflow committed concurrently.
   git reset --hard "$base"
+  if [[ "$mode" == official && -n "${NANONEWS_ATTEMPT_DIR:-}" && -s "$NANONEWS_ATTEMPT_DIR/snapshot" ]]; then
+    export NANONEWS_PINNED_CUTOFF="$(<"$NANONEWS_ATTEMPT_DIR/cutoff")"
+    export NANONEWS_PINNED_SNAPSHOT="$(<"$NANONEWS_ATTEMPT_DIR/snapshot")"
+  fi
 done
 exit 1

@@ -339,15 +339,29 @@ def earthquake_details(story):
     return places, parse_published(story.get("published")), strength
 
 
-def stories_are_similar(left,right,allow_same_source=False):
-    if not left.get("source") or not right.get("source"):
+def similarity_features(story):
+    """Prepare immutable-in-use matching inputs once per story per pass."""
+    source = story.get("source")
+    if not source:
+        return source, None, None, False, None, None
+    quake = earthquake_details(story)
+    weather = None if quake is not None else winter_weather_day(story)
+    if quake is not None or weather:
+        return source, quake, weather, False, None, None
+    title = story.get("title", "")
+    body = story.get("variants", {}).get("original", {}).get("body", "")
+    return source, None, None, nvidia_event_story(story), story_tokens(title), story_tokens(title + " " + body)
+
+
+def similarity_features_match(left, right, allow_same_source=False):
+    left_source, left_quake, left_weather_day, left_nvidia, left_title, left_tokens = left
+    right_source, right_quake, right_weather_day, right_nvidia, right_title, right_tokens = right
+    if not left_source or not right_source:
         return False
-    left_quake = earthquake_details(left)
-    right_quake = earthquake_details(right)
     if left_quake is not None or right_quake is not None:
         if left_quake is None or right_quake is None:
             return False
-        if not allow_same_source and left["source"] == right["source"]:
+        if not allow_same_source and left_source == right_source:
             return False
         left_places, left_at, left_strength = left_quake
         right_places, right_at, right_strength = right_quake
@@ -358,29 +372,33 @@ def stories_are_similar(left,right,allow_same_source=False):
         if left_strength is not None or right_strength is not None:
             return abs(left_at - right_at) <= timedelta(hours=12)
         return False
-    left_weather_day = winter_weather_day(left)
-    right_weather_day = winter_weather_day(right)
     if left_weather_day or right_weather_day:
         return left_weather_day == right_weather_day
-    if not allow_same_source and left["source"] == right["source"]:
+    if not allow_same_source and left_source == right_source:
         return False
-    if nvidia_event_story(left) and nvidia_event_story(right):return True
-    left_title=story_tokens(left.get("title",""))
-    right_title=story_tokens(right.get("title",""))
-    shared_title=left_title&right_title
-    left_tokens=story_tokens(left.get("title","")+" "+left.get("variants",{}).get("original",{}).get("body",""))
-    right_tokens=story_tokens(right.get("title","")+" "+right.get("variants",{}).get("original",{}).get("body",""))
-    shared=left_tokens&right_tokens
-    union=left_tokens|right_tokens
-    title_ratio=len(shared_title)/max(1,min(len(left_title),len(right_title)))
-    overlap=len(shared)/max(1,len(union))
-    return (len(shared_title)>=2 and title_ratio>=0.3) or (len(shared)>=5 and overlap>=0.12)
+    if left_nvidia and right_nvidia:
+        return True
+    shared_title = len(left_title & right_title)
+    if shared_title >= 2 and shared_title / max(1, min(len(left_title), len(right_title))) >= 0.3:
+        return True
+    shared = len(left_tokens & right_tokens)
+    if shared < 5:
+        return False
+    union_size = len(left_tokens) + len(right_tokens) - shared
+    return shared / max(1, union_size) >= 0.12
+
+
+def stories_are_similar(left, right, allow_same_source=False):
+    return similarity_features_match(similarity_features(left), similarity_features(right), allow_same_source)
+
 
 def group_similar_stories(items):
     pending=list(items);grouped=[]
+    features = {id(item): similarity_features(item) for item in pending}
     while pending:
         lead=pending.pop(0)
-        matches=[item for item in pending if stories_are_similar(lead,item)]
+        lead_features = features[id(lead)]
+        matches=[item for item in pending if similarity_features_match(lead_features, features[id(item)])]
         if not matches:
             grouped.append(lead);continue
         match_ids={id(item) for item in matches}
@@ -397,15 +415,20 @@ def all_story_records(story):
         yield from all_story_records(related)
 
 def attach_archived_stories(items,archive_records):
-    candidates=sorted(archive_records,key=lambda pair:pair[0],reverse=True)
+    candidates = []
+    for archived_at, archived_story in sorted(archive_records, key=lambda pair: pair[0], reverse=True):
+        key = reference_key(archived_story.get("url", ""))
+        if all(key):
+            candidates.append((archived_at, archived_story, key, similarity_features(archived_story)))
     for lead in items:
         current_group=[lead]+list(lead.get("relatedStories",[]) or [])
+        current_features = [similarity_features(story) for story in current_group]
         related=lead.setdefault("relatedStories",[])
         known_urls={reference_key(record["url"]) for record in current_group + related if record.get("url")}
-        for archived_at,archived_story in candidates:
-            key=reference_key(archived_story.get("url",""))
-            if not all(key) or key in known_urls:continue
-            if any(stories_are_similar(current,archived_story,allow_same_source=True) for current in current_group):
+        for archived_at, archived_story, key, archived_features in candidates:
+            if key in known_urls:
+                continue
+            if any(similarity_features_match(current, archived_features, allow_same_source=True) for current in current_features):
                 item=dict(archived_story)
                 item["archiveDate"]=archived_at.strftime("%Y. %m. %d.")
                 item.pop("relatedStories",None)
@@ -493,7 +516,7 @@ published_before=set()
 archived_similarity_records={}
 latest_official_at=None
 latest_official_path=None
-today_issued_numbers=set()
+issued_official_slots=set()
 issue_files=list(Path("data/archive").glob("*.json"))+[Path("data/latest.json")]
 for file in issue_files:
     if file.name=="index.json" or not file.exists():continue
@@ -505,8 +528,10 @@ for file in issue_files:
             latest_official_at=issue_at
             latest_official_path=file
         scheduled_at=parse_published(edition_data.get("scheduledAt")) or issue_at
-        if scheduled_at and scheduled_at.date()==now.date():
-            today_issued_numbers.add(edition_data.get("issueNumber") or ISSUE_HOURS.get(scheduled_at.hour))
+        if scheduled_at:
+            number = edition_data.get("issueNumber") or ISSUE_HOURS.get(scheduled_at.hour)
+            if number in ISSUE_HOURS.values():
+                issued_official_slots.add((scheduled_at.date(), number))
         edition_stories=edition_data.get("stories",[])
         published_before.update(story_key(record.get("url","")) for story in edition_stories for record in all_story_records(story) if record.get("url"))
         if file.parent.name=="archive" and issue_at:
@@ -888,13 +913,29 @@ stories=[]
 due_slots = [
     (now.replace(hour=hour, minute=0, second=0, microsecond=0), number)
     for hour, number in sorted(ISSUE_HOURS.items())
-    if hour <= now.hour and number not in today_issued_numbers
+    if hour <= now.hour and (now.date(), number) not in issued_official_slots
 ]
+pinned_value = os.getenv("NANONEWS_PINNED_CUTOFF")
+if publish_only and pinned_value:
+    pinned = parse_published(pinned_value)
+    if not pinned or pinned.hour not in ISSUE_HOURS or pinned != pinned.replace(minute=0, second=0, microsecond=0) or pinned > now:
+        raise SystemExit(f"Invalid pinned NANONews cutoff: {pinned_value}")
+    number = ISSUE_HOURS[pinned.hour]
+    target = (pinned.date(), number)
+    if target in issued_official_slots:
+        print(f"Official issue at {pinned.isoformat()} is already published; no retry.", flush=True)
+        raise SystemExit(0)
+    if any(slot > target for slot in issued_official_slots):
+        raise SystemExit(f"A newer official issue already exists; refusing to publish stale cutoff {pinned.isoformat()}")
+    due_slots = [(pinned, number)]
 if publish_only and not due_slots:
     print("No unpublished official issue is due today.", flush=True)
     raise SystemExit(0)
 scheduled_at, scheduled_issue_number = due_slots[0] if publish_only else (None, None)
 cutoff = scheduled_at if publish_only else now
+attempt_dir = os.getenv("NANONEWS_ATTEMPT_DIR")
+if publish_only and attempt_dir:
+    (Path(attempt_dir) / "cutoff").write_text(cutoff.isoformat() + "\n", encoding="utf-8")
 previous_cutoff = parse_published(previous_edition.get("contentCutoff")) or latest_official_at
 collect_new_edition=manual or publish_only
 prepare_in_background=bool(api_key) and background
@@ -909,13 +950,15 @@ inbox_path=Path("data/rss-pending.json")
 snapshot_ref=os.getenv("NANONEWS_SNAPSHOT_REF")
 snapshot_sha=None
 if publish_only and snapshot_ref:
-    snapshot_sha=subprocess.check_output(
+    snapshot_sha=os.getenv("NANONEWS_PINNED_SNAPSHOT") or subprocess.check_output(
         ["git", "log", "-1", f"--before={cutoff.isoformat()}", "--format=%H",
          snapshot_ref, "--", str(inbox_path)],
         text=True,
     ).strip()
     if not snapshot_sha:
         raise SystemExit(f"No saved inbox found by {cutoff.isoformat()}")
+    if attempt_dir:
+        (Path(attempt_dir) / "snapshot").write_text(snapshot_sha + "\n", encoding="utf-8")
     inbox_state=json.loads(subprocess.check_output(
         ["git", "show", f"{snapshot_sha}:{inbox_path}"], text=True,
     ))
@@ -1209,6 +1252,8 @@ if publish_only and not stories:
                     "sourceHash": hashlib.sha256(b"").hexdigest(),
                 })
     if not stories:
+        if os.getenv("NANONEWS_LONG_RETRY") == "1":
+            raise SystemExit("NANONews retry did not find any eligible stories; the previous edition remains live.")
         print("::warning::No eligible stories. Keeping the last edition and retrying on the next run.")
         raise SystemExit(0)
     recovered = True

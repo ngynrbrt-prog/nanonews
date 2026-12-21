@@ -26,7 +26,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 16
+    timeout-minutes: 27
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,8 +39,7 @@ jobs:
         if: github.event_name == 'schedule'
         continue-on-error: true
         run: |
-          bash .github/scripts/refresh-batch.sh official 90s
-          bash .github/scripts/refresh-batch.sh official 90s
+          bash .github/scripts/publish-due.sh
 
       - name: RSS-gyűjtés és mentés
         if: github.event_name != 'workflow_dispatch'

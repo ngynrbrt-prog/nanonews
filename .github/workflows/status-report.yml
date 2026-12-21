@@ -33,8 +33,7 @@ jobs:
         if: github.event_name == 'schedule'
         continue-on-error: true
         run: |
-          bash .github/scripts/refresh-batch.sh official 90s
-          bash .github/scripts/refresh-batch.sh official 90s
+          bash .github/scripts/publish-due.sh
 
       - name: Generate and save report
         env:
