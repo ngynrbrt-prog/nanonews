@@ -1197,8 +1197,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/p/a/r/parlament-879215.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "bea8ba243a1a241a04c2b06cc3f2c997af5f8af5473b01b0b44c14588bd77171",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -5512,7 +5512,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Magyar Péter miniszterelnök vezetésével hétfőn 13 órakor kezdődik az Országgyűlés kétnapos rendkívüli ülése, amely a karácsony előtti törvényalkotási hajrá részeként a belföldi parlament napirendjére tűzte a rendészeti, sport-, oktatási, gyermekügyi és állami vagyongazdálkodási törvények módosítását, valamint több kétharmados támogatást igénylő sarkalatos rendelkezést is. A képviselők ezen a rendkívüli ülésen vitatják meg ezeket a javaslatokat, amelyek alapvetően érintik a belföldi jogrendszer kulcsfontosságú területeit."
+        },
+        "tolkien": {
+          "title": "A Tanács hívása: Mikor a törvényhozók csarnoka a szent ünnep küszöbén egybe gyűl",
+          "body": "Így esett, hogy a fagyos téli napon, mikor a karácsony árnyéka már a birodalom fölé borult, a belföldi parlament tornyai között megkondult a harang, és a törvényhozók rendkívüli tanácsülésre gyűltek össze. Magyar Péter miniszterelnök első szava nyitotta meg a kapukat a méltóságos Házban, hol a belföldi törvények sorsa dől el e nehéz órában. A mesterek és vezérek a rendészet, a sport, valamint a gyermekek és az állam kincseinek védelmét szolgáló sarkalatos törvények felett vitatkoznak, hogy a birodalom rendje megmaradjon. E gyűlés tétje a jövő, mert a kétharmados eskük pecsétje éles kardként szab irányt a nép életének."
+        },
+        "reito": {
+          "title": "Parlamenti gyorsvonat: Karácsony előtt még gyorsan megváltják a világot",
+          "body": "Hétfőn délután egy órakor pontban kinyíltak a belföldi parlament vaskapui, mert a karácsonyi bejgli áhítata előtt a tisztelt ház tagjai még gyorsan összeültek egy kétnapos rendkívüli menetre. A show-t mi más is nyithatná meg, mint maga Magyar Péter miniszterelnök, aki elsőként ragadja magához a szót a pulpituson. A belföldi képviselők eközben olyan apróságokkal ütik el az időt, mint a rendészeti szabályok, a sporttörvények, meg a gyerekek és az állami vagyon sorsa, ráadásul ne feledjük, néhány sarkalatos paragrafushoz még kétharmados bűvésztrükk sem árt. Mire a Mikulás elcsomagol, a törvények máris a nyakunkon lógnak."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6666,9 +6679,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/ZBKcdMopnjc4Emja_I2S0AOmgJ0AD0d2b0puBc7M0xk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjAvNjAzMGMyYmQxYTUxMmI3OTdiZWU0YjE4NTM1OTMyYTkyOTZjNjZmYTU2YjhiYjU1MGNjZWFiMDE3OTNmMDZkMw.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "059a8d631ddb5edf18e1a969d6209ad7a1b344af6d685ed401f9ed86c5d90d0c",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Szedmák Zita nyilatkozata alapján a Premier League mérkőzéseinek közvetítései során a kiemelkedő látványvilág – a stadionok, a gyepszőnyeg és a grafika – miatt ragad le a néző a képernyő előtt más bajnokságokhoz képest. A PL-közvetítések felvezetéséhez a produkciós csapat profi klipeket és bejátszásokat küld, és a sorozatban nagyon jól emelik ki a témákat, valamint a történeteket. Szedmák Zita friss élményként említette, hogy Londonban járt Premier League-meccsen, ahol a mérkőzésnap reggelén mindenki mezben van, a lefújás után fél órával pedig már nyoma sincs a tömegnek. Említést tett arról is, hogy az előző idény elején a Community Shieldet, vagyis az angol Szuperkupát a helyszínről, a Wembley-ből közvetítették, a pálya szélén lévő stúdióból."
+        },
+        "tolkien": {
+          "title": "A Ködös Sziget Gyepének Krónikája és az Angol Ligák Fénye",
+          "body": "Így esett, hogy a Premier League mezei és stadionjai túlszárnyalják a déli és keleti birodalmak küzdelmeit, miként a gyepszőnyegek zöldje és a látványos grafikák fénylő rúnaírásai rabul ejtik a szemlélőt. A ligák dicső krónikásai profi mozgóképekkel és emlékezetes történetekkel élesztik újjá a harcok szellemét, hogy húsz tél múlva is zengjék a hősök tetteit. Londont megjárva a vándor látta, amint a harc napján harcosok lepik el az utcákat, majd a küzdelem végeztével fél óra alatt nyom nélkül eloszlik a sereg. A Wembley csarnokában, a füves porond széléről pedig magasra hágott a dicsőség, mikor a Community Shield viadalát onnan hirdették a népnek."
+        },
+        "reito": {
+          "title": "Fűnyírók, grafikák és a Wembley legszebb percei",
+          "body": "A Premier League meccseinél a gyepszőnyeg, a stadionok és a profi grafikák hozzák azt a látványt, ami miatt a néző a képernyő előtt ragad a spanyol vagy olasz meccsek helyett. A produkciós csapat olyannyira kitesz magáért, hogy a főcímek és a történetmesélés után az embernek egyszerűen libabőre lesz. Londonban járva ráadásul az a furcsa helyzet adódott, hogy a mérkőzésnap reggelén mindenki mezben rohangál, a lefújás után fél órával meg már a lábnyomát sem találja az ember a tömegnek. A hab a tortán pedig az volt, amikor az előző idény elején az angol Szuperkupát, a Community Shieldet közvetítették a Wembley pálya szélén felállított stúdiójából."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -6680,8 +6706,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/4Xv5d5UQUDSEm14eyqVJV9KYy42MzyO2HgBEecTg1og/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yMS85M2E0ODk4M2NlZDhiMzFkOTRmOGEzMWUwOGY2NTU5MjhhYzU4ZGFlNmExMjg3ZjVhYmQ0ODYzNGM5NDAyNGQ3.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "d77d847d0c9a87a9183385a89e63b7b85b9d3e38be501566f77899bd07f4c274",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -6713,7 +6739,20 @@
           },
           "archiveDate": "2026. 12. 01."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Mayo Clinic Proceedings folyóiratban publikált tanulmányban finn és kanadai kutatók több mint száz ember bevonásával vizsgálták a szaunázás rövid és hosszú távú élettani hatásait, mintegy 180 anyagcsereterméket elemezve a résztvevők vérmintáiban. A Technológia és fejlesztések rovatba tartozó vizsgálat első, 63 szív- és érrendszeri kockázati tényezővel rendelkező résztvevőt számláló kísérletében a körülbelül harmincperces szaunázás után olyan változásokat figyeltek meg a vérben, amelyek arra utalnak, hogy a szervezet átmenetileg nagyobb mértékben hasznosíthatja a zsírokat energiaforrásként, ami a tanulmány vezető szerzője, Jari Laukkanen kardiológus szerint bizonyos testmozgás alatti anyagcsere-folyamatokra hasonlít. A nyolc héten át tartó második kísérletben 47, korábban mozgásszegény felnőttet osztottak három csoportba, és azoknál, akik a rendszeres testmozgást szaunázással kombinálták, csökkent az LDL-koleszterin, míg emelkedett a HDL szintje, bár a kutatás korlátai miatt a kizárólag szaunázó csoport hiányában a két módszer önálló hatásait nem lehetett teljesen elkülöníteni, és a fogyást sem igazolták az eredmények."
+        },
+        "tolkien": {
+          "title": "A Hő Temploma és a Változó Vértenger Krónikája",
+          "body": "Finn és kanadai bölcsek gyűjtöttek össze száz embert a Mayo Clinic Proceedings lapjain nyilvánosságra hozott vizsgálatukban, hogy a szaunázás rövid és hosszú távú élettani hatásait, valamint mintegy 180 anyagcsereterméket elemezzenek a résztvevők vérmintáiban. A Technológia és a testi fejlesztések csarnokához köthető első próbatételben hatvanhárom, szívbaj viharaitól fenyegetett lélek lépett a gőzbe, hol a harmincpercnyi izzadás után olyan változások jelei tűntek fel a vérben, melyek szerint a test zsírokat kezdhet használni energiaforrásként, s Jari Laukkanen kardiológus főkutató szerint e folyamatok a fizikai munkák izzadását idézik. A nyolc hosszas héten át tartó második próba során negyvenhét, addig tétlen vándor osztatott három táborba, s kik a test edzését a szauna forróságával elegyíték, azoknál csökkent az ártalmas LDL, míg nőt az üdvös HDL koleszterin szintje. E krónika korlátai azonban megőrzik, hogy e forró kamra önálló erejét nem különítették el tisztán az edzéstől, és a súlyvesztés titkát sem nyilatkozták ki e veretek."
+        },
+        "reito": {
+          "title": "Izzadságcseppek a mérlegen: amikor a szauna és a tudomány összecsap",
+          "body": "Finn és kanadai kutatók rángattak be több mint száz embert a laborba, hogy a Mayo Clinic Proceedings hasábjain megmutassák a szaunázás rövid és hosszú távú élettani hatásait, miközben 180 anyagcsereterméket bogarásztak ki a vérmintákból. A Technológia rovat mérnöki pontosságát idéző első menetben 63, szív- és érrendszeri kockázattal küzdő alany ült be körülbelül fél órára a szaunába, ahol a vérük olyan változásokat produkált, mintha a szervezet hirtelen zsírból égetne energiát, Jari Laukkanen kardiológus legnagyobb örömére a mozgás metabolikus tempóját idézve. A nyolcheti folytatásban 47 lusta felnőttet passzoltak három külön csoportba, és lám, akik a mozgást szaunával fejelték meg, azoknál lement az LDL-koleszterin, míg felszökött a jó fajta HDL szintje. Persze a csodakúra itt megállt: kontrollcsoport híján a szaunát nem tudták különválasztani a mozgástól, és a mérleg sem mutatott biztos fogyást."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -10723,8 +10762,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/m/a/g/magyar-peter-879317.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "edb1a7dfb0da90cf7ab16fea1044fa4d715f1b9cb3bf77d24724bf6b2e15d105",
       "relatedStories": [
         {
           "source": "Telex",
@@ -10768,8 +10807,21 @@
           ],
           "image": "https://cdn.origo.hu/2026/12/ArPiX0oBwgKvb7o5rRboNGtRgQ8aBNhxdZGzGbZllL0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8xNC80ZWYwMTBjNzU5OGM5YzYxZTMyMmJiOGY5NTUwNTk3NjdjNjBmMDJlZTkzZTFlYmZjNmU4MjRkZmY0ZTRhMmYw.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "33a795b12297772008b4eaf40721b731827a2ad8043b8b7331718efb0cb8172b",
+          "variants": {
+            "original": {
+              "body": "Az Országgyűlés mai ülésén Magyar Péter miniszterelnök, valamint a parlamentben 141 fővel jelen lévő Tisza frakció, továbbá a Mi Hazánk, a KDNP és a Fidesz képviselői szólaltak fel a karácsonyi időszakban tartott vitanapon, amelyen a kormányzati intézkedések mellett szó esett a végrehajtási rendszerről, a migrációs és uniós kérdésekről, valamint a gazdasági adatokról is. A napirend előtti felszólalásokat követően az Országgyűlés interpellációkkal, azonnali kérdésekkel és válaszokkal folytatta munkáját, majd vita következik a Törvényalkotási Bizottság módosító javaslatáról, valamint a köztársasági elnök által Alaptörvény-ellenesség miatt visszaküldött, a sport területén működő szervezetekben való részvétellel kapcsolatos egyes összeférhetetlenségi szabályok megállapításáról szóló törvényről. Az ülésen a jogszabályi viták lezárása után további bizottsági jelentések és összegző módosító javaslatok vitái szerepelnek a programban, a napirendi események után pedig a képviselőknek még lesz lehetőségük felszólalni."
+            },
+            "tolkien": {
+              "title": "A Tanácsterem Viharai: Midőn a Törvény Hozói és a Korona Védői Összecsaptak",
+              "body": "Az Országgyűlés magas kőcsarnokában, hol a tél dermesztő lehelete érintette a falakat, a Tisza száznegyvenegy küldötte és a miniszterelnök lépett a szószékre, hogy számot vessen az elmúlt esztendők viharaival. A királyi paloták és nemesi seregek helyett a frakciók vezérei – Toroczkai László, Rétvári Bence és Bóka János – emelték szavukat a nép sorsáról, miközben a Törvényalkotási Bizottság asztalán a köztársasági elnök által visszaküldött, összeférhetetlenségről szóló törvény várta sorsát. E napon a parlamenti padsorokból nem fegyverek csörgése, hanem a gazdaság viharairól és a jövő évi terhekről szóló szavak hangzottak fel, s a tanácskozás tüze végül az interpellációk és a bizottsági jelentések végtelen mezőin égett tovább."
+            },
+            "reito": {
+              "title": "Bejgli, Vétó és Más Víg Vontatottságok: Így Készül a Törvény a Parlamentben",
+              "body": "Az Országgyűlés pazar színházában Magyar Péter miniszterelnök és a Tisza 141 fős csapata indította a napot, miközben a Mi Hazánk, a KDNP és a Fidesz vezérei – Toroczkai László, Rétvári Bence és Bóka János – azon nyomban fel is szántották a parlamenti porondot a karácsonyi békesség legnagyobb ámulatára. A szópárbajok után az ünnepi hangulatot gyorsan felváltotta a könyörtelen valóság: interpellációk, azonnali kérdések, majd a köztársasági elnök által visszaküldött, sportegyesületi összeférhetetlenségi törvény vitája következett a Törvényalkotási Bizottság örömére. A nap végén, mikor a bizottsági jelentések és módosító javaslatok garmadája is terítékre került, a képviselők még arra is kaptak lehetőséget, hogy a hivatalos menetrend lezárása után is hallassák a hangjukat."
+            }
+          }
         },
         {
           "source": "444.hu",
@@ -12643,7 +12695,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Magyar Péter miniszterelnök a parlament hétfői ülésén mondott beszédében bejelentette, hogy szerdán 10 milliárd euró, mintegy 3700 milliárd forint érkezik Magyarország számlájára Brüsszelből, miközben az április 12-i rendszerváltás nyomán 141 tiszás képviselő kezdte meg munkáját az Országgyűlésben. A kormányfő beszámolója szerint a 2026-os évben többek között a 120 ezer forintos nyugdíjminimum négy-ötszörösére emeléséről, az egészségügyi források 500 milliárd forintos növeléséről, valamint több mint 600 ezer közszolgálatban dolgozó kétszámjegyű béremeléséről döntöttek. A jogalkotási és parlamenti folyamatok során a Tisza frakcióban 44 női képviselő dolgozik, nő a házelnök, és törölték a rendeleti kormányzást, valamint megszüntették a Szuverenitásvédelmi Hivatalt is. A gyakorlati következmény az, hogy a lehívott uniós források mellett a megvalósult szociális, gazdasági és intézményi intézkedések – köztük a béremelések, a nyugdíjminimum emelése és a törvényi változások – közvetlenül átalakítják az ország működését a parlament falai között és azon kívül is."
+        },
+        "tolkien": {
+          "title": "A nemzet krónikája: fény gyúl a törvényhozás csarnokában",
+          "body": "Magyar Péter miniszterelnök a parlament hétfői ülésén a hazáról szóló nagyszabású krónikájában hirdette meg, hogy szerdán 10 milliárd euró, azaz mintegy 3700 milliárd forint érkezik Brüsszel kincstárából a magyar számlákra, míg a tavaszi rendszerváltás napján 141 hű tiszás vitéz foglalta el helyét a nemzet házában. A Törvényhozás csarnokaiban az idén a nyugdíjminimum négy-ötszörösére nőtt, az egészségügy sáfárai pedig több mint 500 milliárd forintos többletet és több mint 600 ezer közszolgálati dolgozó béremelését könyvelhették el, miközben a frakció soraiban 44 asszony emelte szavát, és női kéz vezeti a házat is. A csillagok járása szerint a rendeleti kormányzat sötét árnya eloszlott, a Szuverenitásvédelmi Hivatal kőfalai leomlottak, és a nép fiai új útra léptek. E pátosszal teli történelmi órában a hazatérő kincsek és az új törvények ereje örökre megváltoztatja az ország sorsát, megnyitva a kaput egy tiszta, békés jövő előtt."
+        },
+        "reito": {
+          "title": "Tízezer euró Brüsszelből: amikor a bürokraták is telefonhoz kapnak",
+          "body": "Magyar Péter miniszterelnök a parlament hétfői cirkuszában jelentette be, hogy szerdán 10 milliárd euró, azaz cirka 3700 milliárd forint csilingel be Brüsszelből a magyar számlákra, miközben az április 12-i nagy dobás után már 141 tiszás képviselő koptatja a padokat az Országgyűlésben. A törvényhozás gépezete nem kímélt senkit: a nyugdíjminimumot a négy-ötszörösére lőtték fel, az egészségügybe több mint 500 milliárd forintot pumpálnak, és több mint 600 ezer közszolgálati dolgozó örülhet a kétszámjegyű fizetésemelésnek. A Tisza-frakcióban eközben 44 nő adja az ütemet, nő a házelnök, a rendeleti kormányzásnak meg persze a Szuverenitásvédelmi Hivatalnak pedig annyi, mint szélvésznek a nyári esernyő. Ennek a menünek a végén a pénztárcák megtelnek, a brüsszeli transzfer megérkezik, a parlamentben pedig kő kövön nem marad a megszokott rutinból."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -13016,8 +13081,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/hLtawIlqR5WIy12ZRVao02kLsZ5iYHoQMeN5qGQI7Z0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yMS8xMjdjZDFlN2E3ZTRjNThkMjU3NGZhYWViYmU3MzNmMjA0NTU2ZWNjODAwZTM5M2UyYTYzYTBjNGQ4ZmE5MDBi.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "6ee3c96efc1c6f439e973a70704f1423939e577d355563fb9fea2fd8d5bcbdeb",
       "relatedStories": [
         {
           "source": "HVG",
@@ -13117,7 +13182,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A chilei Vera C. Rubin Obszervatórium tízéves tudományos programjában huszonöt magyar kutató és szakember vesz részt, akik a Naprendszer eddig ismeretlen égitestjeinek felkutatásában is közreműködnek. A technológiai fejlesztések eredményeként a rendszer háromnaponta készít felvételeket a déli égboltról, és az észlelt változásokról akár hatvan másodpercen belül értesítést küldhet. A fejlesztések részeként mesterséges intelligenciát alkalmaznak a változó fényességű csillagok azonosításához és osztályozásához, emellett a Naprendszer külső régióiban található objektumokat, kisbolygókat és a feltételezett kilencedik bolygót is vizsgálják."
+        },
+        "tolkien": {
+          "title": "A déli égbolt őrsége és a rejtett égitestek krónikája",
+          "body": "A chilei Vera C. Rubin Obszervatórium tízéves csillagászati programjában huszonöt magyar kutató és szakember emelte magasra fáklyáját a Naprendszer eddig ismeretlen égitestjeinek felkutatásában. E fenséges technológiai fejlesztések során a déli égboltról háromnaponta születnek új felvételek, és a rohanó fényváltozásokról akár hatvan másodpercen belül hír érkezik a csillagvizsgálókba. A mesterséges intelligencia titkos rúnáit hívják segítségül a változó fényű csillagok osztályozásához, miközben a külső sötétség halvány objektumait, kisbolygókat, a rejtőzködő kilencedik bolygót és a távoli csillagrendszerekből érkező üstökösöket is vizsgálják."
+        },
+        "reito": {
+          "title": "Távcsövek, mesterséges északi fény és a kilencedik bolygó nyomában",
+          "body": "A chilei Vera C. Rubin Obszervatórium tízéves tudományos kalandjába huszonöt magyar kutató és szakember is beszállt, hogy kifüstölje a Naprendszer eddig ismeretlen égitestjeit. A technológiai arzenál nem szórakozik: háromnaponta lekapja a déli égboltot, és ha valami mocorog, akár hatvan másodpercen belül hívja a kutatókat a futóhomok helyett égi jelzésekkel. Mesterséges intelligenciát vetnek be a villódzó csillagok megzabolázására, miközben a Naprendszer legmélyebb zugaiból vadásszák a halvány kisbolygókat, a rejtélyes kilencedik bolygót és a messzi világokból idtévedt üstökösöket."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -13130,8 +13208,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "65f7d7ae9b7875efe84ffb277d7e304bc3a6b84c68b98da981b65d07e7994c16",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -14134,7 +14212,20 @@
           "sourceHash": "01c0d9f83b7718d559cb9305ca8ac109a2ab42e3a14e0ed90b0a01c1692d7e47",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A belföldi parlament plenáris ülésén Magyar Péter napirend előtti felszólalásában arról beszélt, hogy egy új ellenzéket szeretne látni a Fidesz romjain, miközben a Házban felcsendült a Mennyből az angyal, és Forsthoffer Ágnes is bevonult. A miniszterelnök összefoglalta az elmúlt hónapok eseményeit, emellett Rétvári Bence (KDNP) és Bóka János (Fidesz) is felszólalt, utóbbi április 12. utáni hazatéréseket is említve a belföldi események kapcsán. A vitában szó esett még a szélerőműpályázatról, a Zsolt-bácsi-ügyről, a fertődi iskolaigazgató kirúgásáról, a migrációs paktumról, valamint a szombati napon Koszovóban és Bosznia-Hercegovinában tett látogatásokról."
+        },
+        "tolkien": {
+          "title": "A Mennyből zengő ének és a Fidesz roskadozó várfalai",
+          "body": "A belföldi parlament kőcsarnokában, hol Forsthoffer Ágnes méltóságteljes bevonulásakor a Mennyből az angyal szent dallama zendült fel, Magyar Péter emelte fel szavát a Fidesz romjain éledő új ellenzékért. A hatalmas viták viharában Rétvári Bence és Bóka János is felemelte szavát a belföldi népek gyülekezetében, míg a miniszterelnök az elmúlt idők viharait és a demokrácia rögös útját rótta fel. A harcok és a vádak dacára a gyakorlati következményként e napon Magyar Péter a bicskei gyermekotthon bástyafalai felé indult, hogy ajándékokkal vigasztalja a rászorulókat."
+        },
+        "reito": {
+          "title": "Bejgli, csengő és a genderúthenger felemelkedése",
+          "body": "A belföldi parlamentben a Mennyből az angyal dallamára vonult be Forsthoffer Ágnes, mire Magyar Péter rögtön bejelentette: új ellenzéket vizionál a Fidesz romjain. Miközben a belföldi ülésteremben Rétvári Bence bevetette a soha senki által nem használt genderúthenger kifejezést, Bóka János a Zsolt-bácsi-üggyel és a migrációs paktummal kavarta fel a kedélyeket, Magyar pedig a saját csengőjével adott hangot a helyzetnek. A maratoni szópárbaj gyakorlati következményeként a felek elengedték a gyeplőt, Magyar Péter pedig a parlamentből egyenesen a bicskei gyermekotthonba robogott az ajándékokkal."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -14146,9 +14237,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/874bd86d-d0b6-4a6d-8a49-f6ffbbdbdde0.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "4863af46740310428e1d2131cba9a71a5be61307c897c09c94c6b0662b4e0094",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Roman Abramovics, a Chelsea FC volt tulajdonosa pártfogóként segítette a Kreml által támogatott, pénzmosással foglalkozó A7 csoport 2024-es megalakulását és felfuttatását, amely a nyugati pénzügyi szankciók elkerülésének legfontosabb eszköze. A külföldi fizetési hálózatként működő A7 mögött a szökésben lévő moldovai oligarcha, Ilan Shor áll, míg a cég tulajdonosai Shor mellett az orosz állami PSB hitelező. A külföld rovat híreként ismertetett ügyben a kiszivárgott adatok szerint Abramovics közvetlenül az indulás előtt 15 aranyrudat adott el a csoportnak 11,5 millió dollárért, régi üzlettársa pedig legfeljebb 42 milliárd rubel, azaz 440 millió dollár értékű forgó hitelkeretet biztosított számukra, míg az Egyesült Államok Pénzügyminisztériuma októberben jelentős transznacionális bűnszervezetnek minősítette a hálózatot."
+        },
+        "tolkien": {
+          "title": "A Hatalom Aranyló Hálói és az Alvilág Kincsei",
+          "body": "Roman Abramovics, a Chelsea FC egykori ura pártfogóként egyengette a Kreml által felépített, a nyugati tilalmakat megkerülő A7 pénzmosó csoport útját külföld hatalmas kiterjedésű birodalméban. A sötét hálózat, melyet a bujdosó moldovai főúr, Ilan Shor és az orosz állami PSB hitelező tart kezében, százával falja a fedőcégeket, hogy dollármilliárdokat juttasson a Kreml kincstárába és a Rosznyefty hatalmas gépezetébe. Az ősi alkuk sötétjében Abramovics tizenöt aranyrúddal, tizenegymillió-ötszázezer dollárért indította útnak a sereget, míg hű társa negyvenkét milliárd rubeles – négyszáznegyvenmillió dollárt érő – mérhetetlen hitelkúttal táplálta a vállalkozást. E végzetes frigy nyomán az Egyesült Államok Pénzügyminisztériuma októberben méltságát vesztett, jelentős transznacionális bűnszervezetként bélyegezte meg a hálózatot, amely nyersanyagexporttal és fegyverekhez illő szállítmányokkal tartja életben a háború lángját."
+        },
+        "reito": {
+          "title": "Aranyrudak, Rubeldollárok és a Szankciók Elkerülésének Kézikönyve",
+          "body": "Roman Abramovics, a Chelsea FC korábbi főnöke mecenatúrával indította útjára a Kreml kedvenc pénzmosó vállalkozását, a 2024-ben alakult A7-es csoportot, amely a külföld színpadán egymaga küzd a nyugati szankciók ellen. A moldovai szökésben lévő oligarcha, Ilan Shor és az orosz állami PSB hitelező birtokában lévő hálózat számlák hamisításával és száznyi fedőcéggel tolja át a dollármilliárdokat a Rosznyeftyhez. A nagylelkűség persze kézzelfogható: Abramovics 15 aranyrudat paszolt át a cégnek 11,5 millió dollárért, egy régi üzlettársa pedig 42 milliárd rubeles, azaz 440 millió dolláros forgó hitelkerettel tömte ki a kasszájukat. Az üzlet menete annyira meggyőzőre sikeredett, hogy az Egyesült Államok Pénzügyminisztériuma októberben hivatalosan is jelentős transznacionális bűnszervezetnek minősítette a szárnyaló alakulatot."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -14160,8 +14264,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/t/i/t/titan-ballisztikus-raketa-atombomba-usa-371004.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "e6f78cf6d49182550cba4302bf142c6bbe2a3a4a0d29fe41132cad888ea167df",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -14420,7 +14524,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Egyesült Államok külföldön zajló fegyverkezési és védelmi fejlesztései keretében a Pentagon bejelentette a Northrop Grumman fővállalkozásában készülő új interkontinentális ballisztikus rakétarendszer beszerzését, amely az 1970-es évek óta szolgálatban álló Minuteman III rakétákat váltja le. A 2027 nyarára várt első tesztindítással és a 2030-as évek első felére tervezett kezdeti műveleti képességgel induló, összesen 659 rakétát érintő program azért kapcsolódik a külügyi és nemzetközi biztonsági eseményekhez, mert a fejlesztést és a 450 új siló megépítését a nemzetközi fegyverzetkorlátozás meggyengülése, a New START egyezmény 2026 februári lejártta, valamint Oroszország Szarmat rakétái és Avangard hiperszonikus siklójárművei indokolták. A 2075-ig hadrendben maradó fegyverek elhelyezése öt szövetségi államban – Montana, Észak-Dakota, Wyoming, Nebraska és Colorado – történik meg, a kivitelezési nehézségek és a kiugró költségek miatt pedig a Pentagon a szárazföldi erők műszaki hadtestét is bevonta a munkába. A program során 24 indításvezérlő központot és mintegy nyolcezer kilométernyi optikai kábelt is kiépítenek."
+        },
+        "tolkien": {
+          "title": "A mélyből feltörő fém harsonája és a silók újjászületése",
+          "body": "Az Egyesült Államok földjén, az északi vidékek öt tartományának – Montana, Észak-Dakota, Wyoming, Nebraska és Colorado – mélyén hosszan nyúló, ősi fegyverek cseréjéről határoztak, miután a New START nevű egyezmény köteléke 2026 februárjában véget ért, Oroszország pedig Szarmat fegyverekkel és Avangard siklójárművekkel lépett a porondra. A Northrop Grumman mesterei által kovácsolt, az 1970-es évektől szolgáló Minuteman III eszközök helyére lépő új, 2027 nyarán induló próbákra ítélt és 2075-ig tartó időkig szánt rendszerek fémteste 659 darabos sereget számlál majd. A legsötétebb következmény, hogy a fenséges sasok népét idéző légierő, miután régi silóik porrá omlottak, kénytelen volt a föld népének műszaki hadtestét hívni segítségül a 450 kőből és acélból épülő kapu megemelésére, ami régi viszályok parazsát élesztette újra a két fegyveres rend között. A kezdeti hatalmas diadalmas műveleti korlátokat a 2030-as évek első napjaiban érhetik el, míg a szentélyeket 24 vezérlőcsarnok és nyolcezer kilométernyi tüzes optikai fonál köti majd egyetlen hatalmas hálóvá."
+        },
+        "reito": {
+          "title": "Hatvan év után megint lyukat ásnak a prérin, de most legalább a hadsereg is morog",
+          "body": "Az Egyesült Államok védelmi gépezete úgy döntött, hogy hatvan év után megint épít egy köteg rakétasilót, miután Oroszország az Avangard és Szarmat nevű ajándékaival, valamint a 2026 februárjában lejáró New START egyezmény hiányával alaposan feladta a leckét. A Northrop Grumman által kalapált, a Minuteman III nyugdíjazását hozó új fegyverekből a Pentagon összesen 659 darabot vásárol, amelyekből 400 darab és 450 teljesen új siló kap helyet Montana, Észak-Dakota, Wyoming, Nebraska és Colorado homokos vagy sziklás talajában. A mindennapi poén az egészben, hogy a légierő, miután rájött, hogy a régi betonozás alkalmatlan, a katonai építkezésekhez átpasszolta a nehéz fizikai munkát a szárazföldi erők műszaki hadtestének, mire utóbbiak azonnal morogni kezdtek, hogy ők lapátolnak a fekete levesben, miközben a fegyver feletti parancsnokságot továbbra sem kapják meg. Az első tesztindításra 2027 nyarán kerül sor, a rendszer pedig a tervek szerint a 2030-as évek elején éri el a kezdeti műveleti képességét, hogy aztán egészen 2075-ig ott figyeljen a huszonnégy indításvezérlő központ és a nyolcezer kilométernyi optikai kábel társaságában."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -14432,9 +14549,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/GArIV_AabZ6qgQEZevekQibrQHu9tjibDbZS41WUZhU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjEvY2NhMWIwODI1YjIzNmVkMTY5Y2FkNzEwMTFjYzQ0MWI0ZTI4NzcyMDQ0MGJkYTUyOWY2M2YyZjhmNDNjN2NiMw.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "301da1684529a8c980517538bc6e009ecbd5f971a5bc11258203b9f4a17ddc49",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Novak Djokovics teniszező és edzője, a novemberi párizsi mestertorna után befejezték az együttműködésüket a férfi tenisz világában, így a 40 éves Viktor Troicki májusban indult és az idény végéig szóló megbízatása lezárult. A felek közös munkája alatt Djokovics megnyerte az 500-as kategóriájú pekingi tornát, ami az idei egyetlen tornagyőzelme volt. A 39 éves – a világranglistán jelenleg 12. helyen álló – teniszező Athénban már Boris Bosnjakovics edző irányításával kezdi meg a felkészülést a következő idényre."
+        },
+        "tolkien": {
+          "title": "A Bajnok és a Mester útjai elváltak a tenisz szent gyepén",
+          "body": "Novak Djokovics teniszező és a sorsfordító novemberi párizsi mestertorna viharai után lezárta szövetségét a férfi tenisz birodalmában hűségre esküdt mesterével, a 40 éves májusban csatlakozó Viktor Troickival. Ez a frigy csupán az idény végéig hordozta a dicsőséget, melynek fényében a bajnok csupán egyetlen aranyat, az 500-as kategóriájú pekingi torna győzelmét aratta le. Ám az idő kerekei nem állnak meg, így a világranglistán 12. helyen álló, 39 esztendős vándor Athén kapujában már Boris Bosnjakovics új vezetésével kezdi meg fegyverkovácsolását a következő idény harcaira."
+        },
+        "reito": {
+          "title": "Edzőcserés támadás: Djokovics új navigátorral vág neki a teniszpályáknak",
+          "body": "Novak Djokovics teniszező és a novemberi párizsi mestertorna után leköszönő edzője, Viktor Troicki hivatalosan is lezárták a májusban megkötött, az idény végéig szóló közös kalandot a tenisz világában. A felek közös mérlege egy darab 500-as kategóriájú pekingi trófeát mutat, ami idén az egyetlen tornagyőzelmük volt. A világranglistán jelenleg 12. helyen álló, 39 éves játékos azonban nem tétlenkedik, hiszen Athénban már Boris Bosnjakovics parancsai szerint gyűri a kilométereket a következő idény felkészülési frontján."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -14447,9 +14577,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7cb5be12-4418-4faa-96a4-54ee2359dd4a.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "6a220b97b82c4a111e1359141e0a9f6d9c864f03eb9d5daf3e2b6339d5c31635",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Jensen Huangnak, az Nvidia elnök-vezérigazgatójának 2026-ban történt lemondása és újbóli kinevezése érintette a technológiai szektort és a vállalati fejlesztéseket, valamint a külföldi sajtóban megjelenő elemzéseket Niall Ferguson révén. A gyakorlatban ez a vezérigazgatói botrány rávilágított arra, hogy a legsikeresebb cégek fénykorukban is autokráciákkként működnek, ami tanulságokkal szolgál az irányításukra vonatkozóan. A Timesban megjelent kommentár szerint az esetből hét további megszívlelendő lecke is levonható a kém-szex botrány főhősének állásba való visszahelyezésén keresztül. A cikk emellett kitekintést nyújt a konzolokon túli mobil- és számítógépes játékok piacára, valamint vendégül látja Sólyomi Dávidot, az OsztalékPortfólió alapítóját."
+        },
+        "tolkien": {
+          "title": "A birodalom trónusának árnyéka és a vezér sorsa",
+          "body": "Jensen Huang, az Nvidia fejedelmi rangú elnök-vezérigazgatója 2026 esztendejében megrázta a világot hirtelen lemondásával és dicsőséges újbóli kinevezésével, amint azt Niall Ferguson krónikája a Times lapjain megénekelte a technológia birodalmában és a távoli külhoni vidékeken. E hatalmas vállalkozás sorsa leckéül szolgál az utókornak, feltárva, hogy a legsikeresebb birodalmak is autokráciákként dacolnak az idővel, és nem köztársaságok törvényei szerint igazgatják sorsukat. A kém-szex viharából visszatért vezér réve hét további bölcsességet is ránk hagytak a krónikások, miközben a digitális portékák és a konzolokon túli játékok birodalmában is új ösvények nyílnak. A messziről érkezett Sólyomi Dávid, az OsztalékPortfólió alapítója pedig tanúbizonyságot tesz a számok és a vagyon rejtett ösvényeiről."
+        },
+        "reito": {
+          "title": "A vezér, aki visszatért a táblához: Huang és az Nvidia kalandjai",
+          "body": "Jensen Huang, az Nvidia elnök-vezérigazgatója 2026-ban lesokkolta a technológiai világot és a külföldi elemzőket azzal, hogy egy kém-szex botrány közepette lemondott, majd gyorsan vissza is ült a főnöki székbe. A gyakorlatban ez a huszárcsíny arra világít rá Niall Ferguson Times-beli írása szerint, hogy a legsikeresebb cégek bizony autokráciák, és hiába a csillogás, nem köztársaságként működnek. A botrány után még hét darab megszívlelendő leckét is osztottak a néppel a vezér újbóli kinevezése alkalmából, miközben a technológiai fejlesztések és a konzolokon túli mobil- és pc-játékok piacán is szétnézhet a vásárló. A hab a tortán, hogy a műsorba bejelentkezett Sólyomi Dávid is, az OsztalékPortfólió alapítója, hogy elhozza a rideg valóságot a számok nyelvén."
+        }
+      }
     },
     {
       "source": "Fűzővel kifelé!",
@@ -14461,8 +14604,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "907a6fe59e9177db29c815738b2cff9559bd7304946ff5d3c5104278e4deb3ec",
       "relatedStories": [
         {
           "source": "Fűzővel kifelé!",
@@ -14583,7 +14726,20 @@
           },
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Carolina Panthers a Cincinnati Bengals 45-20-as legyőzésével és a Buccaneers vereségével sorozatban másodszor megnyerte az NFC Southt a National Football League-ben, miután a 3-5-ös kezdés után a legutóbbi hat mérkőzéséből ötöt megnyert. Ez a fordulópont a Bryce Young vezette támadósor kiemelkedő statisztikai fejlődését hozta magával, amely a mérkőzéseken a passz- és futójáték mutatóiban is jelentősen előrelépett a 10-15. hét között a SumerSports adatai szerint. A chicagói Bearst győző Josh Allen, az utolsó percben fordító Broncos, valamint az NFC Eastet vezető Giants mellett a Panthers a 9-4-es mérleggel érkező Cincinnatit győzte le 500 yardot termelve, az elmúlt két héten pedig franchise-rekordot jelentő 97 pontot szerzett."
+        },
+        "tolkien": {
+          "title": "A Párducok Bajnoki Ébredése és a Földrengés Utáni Diadal",
+          "body": "A sötét és bizonytalan kezdetek hamvából a Carolina Panthers fiai diadalmasan emelkedtek fel az NFC South trónjára a National Football League viadalában, miután a 9-4-es diadallal érkező Cincinnati Bengals seregét 45-20-ra elsöpörték a Buccaneers elbukása mellett. Az első nyolc viadal gyötrelmes napjai után a Bryce Young vezette seregek az utolsó hat ütközetből ötöt megnyertek, az elmúlt két holdtöltés alatt pedig 97 pontot zúdítottak az ellenfelekre, új örökre szóló nemzetségi rekordot vésetve kőbe. A SumerSports írnokainak jegyzelyei szerint a 10-15. hét szent esztendejében a passz- és futójáték fegyverei sosem látott erőre kaptak, a Bengals elleni 500 yardos roham pedig a Seahawks, a Rams és a Packers népeit is rettegésbe ejtette a közelgő végső háború előtt."
+        },
+        "reito": {
+          "title": "Hogyan nyert nyolc vereség után a Panthers? Sehogy, mert hatból ötöt behúztak!",
+          "body": "A Carolina Panthers a Cincinnati Bengals 45-20-as kiütésével és a Buccaneers lógó orrú vereségével zsinórban másodszor húzta be az NFC South bajnoki címét a National Football League-ben. A 3-5-ös botladozós kezdés után a gárda hirtelen észbe kapott, és a legutóbbi hat meccséből ötöt megnyerve az utóbbi két hétben 97 pontot pakolt fel, ami új franchise-rekord a klub történetében. A Bryce Young irányította brigád a SumerSports adatai szerint a 10-15. hét között a ligaszerte rettegett statisztikákat produkált, miután a Bengals ellen 500 yardot termeltek, Young négy touchdown passzt osztott ki, Chuba Hubbard pedig 100 yardot és két touchdownt futott."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -14596,9 +14752,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/c6IZUQRUIGJV3sH4Kh3lTBJY6FdCPN1Kq1hwNn6yk8I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yMS84NDBlYjY4ZjMyZjE0OTI2OTQyZTBlZmRlMGE4MjMxMjkyNDMzOTAwODJhMDEzY2MwYTk4MjFiMzQ3ZDMwOGM5.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "6aaf8ba6341d7450f913bbfdbd3d927baec82e55e509fb21b04342f7c6458f7c",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Farkas Csongor, a Tisza Párt országgyűlési képviselője és édesanyja, Sebestyén Katalin érintett abban a törökszentmiklósi iskolaigazgatói pályázatban, amelyet a Karcagi Tankerületi Központ írt ki október 1-jén, és amelynek kapcsán a politikus a sajtót bírálta. A helyzet gyakorlati következménye az, hogy a véleményező értekezleten a jelenlegi vezető, Szécsi Pál 32 támogató és nyolc elutasító szavazatot kapott, míg Sebestyén Katalin pályázatát négyen támogatták és 36-an ellene voksoltak, a végső döntést pedig az oktatási és gyermekügyi miniszter hozza meg 2027. január 18-ig. A belföldi parlament szereplői közül Németh Balázs fideszes és Farkas Csongor tiszás országgyűlési képviselő, valamint Rétvári Bence KDNP-elnök is nyilatkozott az ügyekről, amelyek során a Karcagi Tankerületi Központ negyedik helyen végzett, vitatott kinevezésű vezetője, Gyuricskóné Horváth Ágnes szerepe, valamint egy fertődi igazgató menesztése is felmerült."
+        },
+        "tolkien": {
+          "title": "A törökszentmiklósi várkapu árnyéka és a tankerület hatalmasai",
+          "body": "Farkas Csongor tiszás országgyűlési képviselő édesanyja, Sebestyén Katalin pályázta meg a törökszentmiklósi Hunyadi Mátyás Magyar–Angol Két Tanítási Nyelvű Általános Iskola igazgatói tisztségét, amelyet a Karcagi Tankerületi Központ hirdetett meg október 1-jén. A véleményező gyűlésen a régi vezető, Szécsi Pál 32 támogatót gyűjtött, míg a kihívó édesanya csupán négyet, a végső szót pedig 2027. január 18-ig az oktatási és gyermekügyi miniszter mondja ki. A belföldi parlament és a hazai közélet csarnokaiban Németh Balázs fideszes képviselő, Rétvári Bence KDNP-elnök és a frakciók viharaiban megismert Gyuricskóné Horváth Ágnes tankerületi vezető neve is összefonódik e hatalmi küzdelmekkel, amelyek során más intézmények sorsa is megpecsételődött."
+        },
+        "reito": {
+          "title": "Iskolaigazgatók vihara: Pályázatok, mamák és tankerületi manőverek",
+          "body": "Farkas Csongor tiszás országgyűlési képviselő édesanyja, Sebestyén Katalin is ringbe szállt a törökszentmiklósi Hunyadi Mátyás Magyar–Angol Két Tanítási Nyelvű Általános Iskola igazgatói székéért, amelyet a Karcagi Tankerületi Központ írt ki október 1-jén. A tantestületi meccsen a közel három évtizede uralkodó Szécsi Pál 32 voksot zsákolt be, míg a rivális helyettes csupán négyet kapott, a végső pecsétet pedig 2027. január 18-ig az oktatási és gyermekügyi miniszter üti rá az iratokra. A belföldi parlament és a politika porondján Németh Balázs fideszes képviselő, Rétvári Bence KDNP-elnök, valamint a listák negyedik helyéről élre törő, Farkas korábbi frakciótársa, Gyuricskóné Horváth Ágnes tankerületi vezető is alaposan kiveszi a részét a balhéból."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -23255,9 +23424,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/d4582f4b-53b2-40e7-9f15-f07e9466f668.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "25ce1cf1cd0dba26d24f5791b719eef3076a714fd43c3b30f8c13725c1da64cd",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Január 1-jén délelőtt 10 órától a belföldi gazdasági élet híreként a felszámolás alatt álló Agroloop Hungary Kft. üllői, feketekatonalégy-lárva alapú biokonverziós és rovarfehérje-feldolgozó üzemének gép- és berendezés-állományára lehet licitálni az Elektronikus Értékesítési Rendszerben 4,2 milliárd forintos kikiáltási áron. Az Áder János volt államfő bolygóvédő alapítványának magántőkealapját is vonzó, több mint 12,3 milliárd forintból felépített, de tavaly közel 10 milliárdos veszteséget termelő gyár eszközei önmagukban nem, csak a teljes technológiai rendszerrel – a Montenergy Kft. 341 642 700 forintos becsértékű harmadik fél tulajdonában lévő épületgépészeti és légtechnikai rendszereivel, valamint a bérelt csarnokkal – együtt üzemképesek."
+        },
+        "tolkien": {
+          "title": "A feketekatonalégy lárváinak csarnoka és a pusztulás árverése",
+          "body": "Így esett a belföldi hazai földön, hogy az Agroloop Hungary Kft. üllői rovarfehérje-feldolgozó üzemének romhalmazává vált gép- és berendezés-állományára január 1-jén délelőtt 10 órától nyitják meg a kapukat a licitálók előtt az Elektronikus Értékesítési Rendszerben, 4,2 milliárd ezüstpénzzel határozott kikiáltási áron. Az Áder János egykori fővezér bolygóvédő alapítványának kincseit is magába szippantó, tizenkétmilliárdot emésztő üzemcsarnok lárvák helyett csupán tízmilliárdos sebeket és mély veszteséget szült, míg végül a csőd vihara el nem ragadta. A teljes feltámadáshoz azonban nem elegendő e puszta fémhalmaz, hiszen a Montenergy Kft."
+        },
+        "reito": {
+          "title": "A lárvagyár esete a biokonverzióval, a csőddel meg a milliárdokkal",
+          "body": "A belföldi ipar térképén meglehetősen sajátos fordulattal január 1-jén délelőtt 10 órától le lehet porolni a csekélyke 4,2 milliárd forintos kikiáltási árat, ugyanis az Elektronikus Értékesítési Rendszerben kalapács alá kerül a felszámolás alatt álló Agroloop Hungary Kft. üllői rovarfehérje-feldolgozó üzemének gép- és berendezés-állománya. Az egykor Áder János bolygóvédő alapítványának magántőkealapját is megédesítő, 12,3 milliárdból felhúzott, de lárva helyett csupán 10 milliárdos veszteséget hozó agrár-csodát most potom pénzért, bérlettel és némi jogi bűvészmészszel együtt árulják. Akit visz a hév, az jövő hét szerdán délelőtt 10 óráig – a kezdő nap előtti második munkanapig – kénytelen befizetni 126 millió forint ajánlati biztosítékot, ha nem akar lemaradni a buliról."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -23549,9 +23731,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e935fa42-c12e-4b5f-b68f-524ace93eeb5.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "536a15f9f042bbb0bfa3e8d77caa5bce4191ac6292e997e245fc6a77c1c40639",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Több hazai járműgyártó üzem, köztük az Audi győri gyára, a Mercedes-Benz kecskeméti üzeme és a Suzuki esztergomi gyára jelentett be téli termelési szünetet a belföldi iparban. Az Audi járműgyártása 24 napig, 2026. december 19-től 2027. január 11-ig szünetel, míg a Suzuki esztergomi egysége 12 napra, 2026."
+        },
+        "tolkien": {
+          "title": "A győri és esztergomi üszkös csarnokok téli csendje",
+          "body": "Az Audi győri bástyáinál a járműgyártás fémcsarnokai huszonnégy napra némulnak el a 2026. december 19-én kezdődő és 2027. január 11-éig tartó fagyos időszakban. E napokon a gépek mély alvásba merülnek, míg a Mercedes kecskeméti műhelyei 2026."
+        },
+        "reito": {
+          "title": "Csavarkulcsok és karácsonyfák: amikor a magyar gyárak is kifújják magukat",
+          "body": "Az Audi győri gyárában huszonnégy napos téli pihenőre vonulnak a gépsorok 2026. december 19. és 2027. január 11."
+        }
+      }
     },
     {
       "source": "BringaSport",
@@ -23563,8 +23758,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "484aca51543f99c670247ffff9032b4c37ebf278c905bf37c9310518c52c3876",
       "relatedStories": [
         {
           "source": "Nemzeti Sport",
@@ -23622,7 +23817,20 @@
           },
           "archiveDate": "2026. 12. 15."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A miskolci Fényi Gyula Jezsuita Gimnázium szomszédságában megrendezett DVTK East Cross terepkerékpáros versenyen 130 induló mérte össze tudását a CX Magyar Kupa hatodik, egyben utolsó állomásán. A kerékpáros sorozat összetett győzelmét a nőknél Szekeres Viktória, a férfiaknál pedig Podgornik Milán szerezte meg. A leghosszabb távon Storcz-Nagy Réka volt a leggyorsabb, míg a futamot Kiss Benedek nyerte. A magyar terepkerékpáros szezon következő eseménye 2027."
+        },
+        "tolkien": {
+          "title": "A vaspatavek utolsó viadala Miskolc bércei alatt",
+          "body": "A miskolci Fényi Gyula Jezsuita Gimnázium szomszédságában emelkedő mezőkön ezer veszedelemmel dacolva százharminc kerékpáros küzdött meg a CX Magyar Kupa hatodik, sorsdöntő viadalán, a DVTK East Cross viadalán. A megmérettetés végén a fémlovasok harcában a nőknél Szekeres Viktória, míg a férfiak bajnoki ösvényén Podgornik Milán ragadta magához az összetett elsőséget. A porond leggyorsabb vándora a nők hosszú távján Storcz-Nagy Réka maradt, a záró futam dicsőségét pedig Kiss Benedek aratta le. A vaspatavek krónikája szerint a terepkerékpárok serege 2027."
+        },
+        "reito": {
+          "title": "Pedálkaland Miskolcon: a sártenger bajnokai",
+          "body": "A miskolci Fényi Gyula Jezsuita Gimnázium szomszédságában rohamozó 130 kerékpáros tette emlékezetessé a CX Magyar Kupa hatodik, szezonzáró DVTK East Cross állomását. A pedálforgatás nagy összecsapásában Szekeres Viktória és Podgornik Milán vitték haza az összetett trófeát, miközben a pályán Storcz-Nagy Réka és Kiss Benedek osztották a leckét a mezőnynek. A kétkerekű hadművelet ezzel nem ér véget, hiszen 2027. január 10-én Kamaraerdőn az országos bajnokság jön a következő fejezetként."
+        }
+      }
     },
     {
       "source": "BringaSport",
@@ -23634,8 +23842,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "1b2afd7114dbf0e24773e40d5a76a76caa6a8d54fc66f5729b0c733bbb08250a",
       "relatedStories": [
         {
           "source": "BringaSport",
@@ -23679,7 +23887,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "December 19-20-án Antwerpenben és Koksijde-ban rendezték meg a terepkerékpáros Cyclo-Cross Világkupa 4. és 5. fordulóját, amelyen a magyar versenyzők is rajthoz álltak a kerékpársport elit mezőnyében. Antwerpenben az elit nők között a lágyéksérüléssel küzdő Vas Blanka feladta a versenyt, míg a magyar bajnok Bruchner Regina a 49."
+        },
+        "tolkien": {
+          "title": "A Homok és Sár Krónikája: Küldetés a Cyclo-Cross Világkupa szentélyében",
+          "body": "December tizenkilencedikén és huszadikán Antwerpen és Koksijde kapuinál csapott össze a terepkerékpárosok nemesi serege a Cyclo-Cross Világkupa viadalán, ahol a magyar bajnokok és ifjú kerékpáros hősök is feszítették izmaikat. Az antwerpeni mezőny fagyos porában Vas Blanka lágyéksérülés árnyéka miatt feladni kényszerült a küzdelmet, míg Bruchner Regina acélos akarattal küzdötte át magát a célvonalon. Koksijde homokdűnéi között aztán feltámadt a magyar szárnyalás: Vas Barnabás idei legfényesebb helyezését aratta, míg a sebeit feledő Vas Blanka és a hűséges csapattársak diadalmasan teljesítették a nehéz, homokos pálya próbatételeit. A kerékpáros trónusért folyó harcban Sara Casasola és Mathieu van der Poel arattak megfellebbezhetetlen győzelmeket a hősies küzdőtéren."
+        },
+        "reito": {
+          "title": "Pedálcsata a homokban: Amikor a magyar kerékpárosok bevették Antwerpent és Koksijdét",
+          "body": "December 19-én és 20-án Antwerpen és Koksijde aszfaltján meg homokján indult be a terepkerékpáros cirkusz a Cyclo-Cross Világkupa negyedik és ötödik felvonásán, ahol a magyar kerékpáros delegáció is letette a névjegyét. Antwerpenben Vas Blanka lágyéksérülés miatt kényszerült idő előtt leszállni a nyeregből, Bruchner Regina viszont kitartóan gurult be a 49. helyre, hogy aztán Koksijde homokos kínzókamrájában a sérüléséből visszatérő Blankával együtt újabb kilométereket gyűrjön le. A koksijdei homokdűnék között az utánpótlás is megmutatta, mit tud: Szalay Boldizsár, Kemény Gergő, Hegedűs Heléna és a 19."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -24491,9 +24712,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8c315db7-1550-4785-a406-af796e471be1.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "3eba8b3088caa3d3e847bd7b6ec8e49bcddf790a22f64da79e5e58990f3ed56a",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Hétfőn és kedden ül össze idén utoljára az Országgyűlés, amit Hallerné Nagy Anikó alelnök friss Facebook-posztjában egy zárójeles kérdőjellel is jelölt, így a képviselők ezen a két napon tárgyalnak az államfő által visszaküldött, sportvezetőket érintő összeférhetetlenségi törvényről is. A gyakorlati következmény az, hogy a plenáris ülésen hétfőn Magyar Péter napirend előtti felszólalásával indul a munka, míg a szavazásokra kedden kerül sor, ekkor döntenek a miniszterelnök és a frakciók heti legfeljebb egyszeri napirend előtti felszólalásáról is. Az Országgyűlés utolsó idei ülésén tárgyalt sportvezetőket érintő jogszabályok és a frakciók felszólalási rendjének módosítása közvetlenül kapcsolódik a belföldi parlament rovat eseményeihez. A hír belföldi eseményeit az Országgyűlés hétfői és keddi ülése, valamint a digitálisan is megvásárolható játékokat és vendégszereplőket is említő hazai közéleti hírek sora teszi teljessé."
+        },
+        "tolkien": {
+          "title": "A Ház utolsó gyűlése és a Törvények árnyéka",
+          "body": "Hétfőn és kedden gyűl össze utoljára idén az Országgyűlés a hatalmas csarnokok mélyén, amint azt Hallerné Nagy Anikó alelnök is kétségek közepette, egy zárójeles rúnával vágta kőbe a friss hírben, érintve a sportvezetőket megfeddő, az államfő által visszaküldött törvényt is. E döntések nyomán a hétfői nap Magyar Péter szavával hajnalodik, a keddi nap pedig pecsétet ver azon határozatra, melyben a miniszterelnök és a frakciók napirend előtti szóljait heti egy alkalomra törik meg. E fenséges csarnokokban zajló viták és a belföldi parlament törvényhozási viharai formálják e krónika gerincét. A birodalom belföldi tájain pedig nemcsak az ország sorsáról döntő ülések zajlanak, hanem ajándékokként kínált portékák és vendégek is színesítik a mindennapok krónikáját."
+        },
+        "reito": {
+          "title": "Végkiárusítás a parlamentben: idényzáró törvényhozás sorban állás nélkül",
+          "body": "Hétfőn és kedden tartja idén utolsó szeánszát az Országgyűlés – legalábbis Hallerné Nagy Anikó alelnök friss Facebook-posztjának óvatos, zárójeles kérdőjele szerint –, miközben a parlament mezején a sportvezetőket érintő, államfő által visszaküldött összeférhetetlenségi törvény is terítékre kerül. A gyakorlatban ez azt jelenti, hogy hétfőn Magyar Péter indítja a bálat interpellációkkal, kedden pedig szavaznak arról, hogy a miniszterelnök és a frakciók hetente legfeljebb egyszer ugorhassanak neki a napirend előtti felszólalásnak. A belföldi parlament rovat tiszteletére a képviselők még az év vége előtt gyorsan letudják a nagy ütközeteket a padsorok között. A belföldi hírek ezen túl a digitális ajándékokon és a stúdió vendégén át hozzák el a hétköznapok fura keverékét."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -24505,9 +24739,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/fXb1aWX4Tye3Y-RYxy7qeaXijH4YnWddAbamsPYExdI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yMS9hYzljODczZGUwMDU4N2ZkZjY0ZDc1NDllYTNmZmE0YWM4ZjNkZjQzNTFlM2Y1NDhmYmIzNjFiYjM1OTA0NTNm.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "0a31cac58d2e7782c59f1000bf66309108054bebe501a20605b5df836d333890",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Geotermikus kutatási programot indít a Mol Budapest területén a fölszín alatti hőenergia hasznosítási lehetőségeinek felmérésére, miután a társaság hétfői közlése szerint már megkapta a szükséges hatósági engedélyt. A gyakorlatban ez azt jelenti, hogy jelenleg a földtani adatok elemzése zajlik, a tervek szerint 2027-ben műszeres vizsgálatok, háromdimenziós szeizmikus mérések indulnak, és kedvező eredmények esetén 2030-ban megkezdődhet a geotermikus hőtermelés. A belföldi főváros távfűtésének és ipari hőellátásának fenntarthatóbbá tétele érdekében végzett eljárás során a speciális mérőjárművek keltette enyhe talajrezgéseket érzékelőkkel rögzítik, hogy részletes térbeli képet kapjanak a geológiai szerkezetekről. A Mol-csoport kutatás-termelés, zöld energiaátmenetért felelős vezetője, Kapes Dávid tájékoztatása alapján a cél a földgázfelhasználás és a szén-dioxid-kibocsátás mérséklése, amelyhez hasonló technológiát Bécsben, Münchenben, Koppenhágában, valamint a hazai Szegeden és Százhalombattán is alkalmaztak már."
+        },
+        "tolkien": {
+          "title": "A főváros mélyének tűzözöne – A Mol kincskeresése a föld alatt",
+          "body": "Föld alatti tűz és a mélység rejtett hője után kutat a Mol Budapest területén, miután a társaság hétfőn kézhez kapta a hatósági engedélyt a titkok feltárására. A birodalom ezen szegletében a gyakorlati következmény az, hogy a földtani adatok elemzése már fut, 2027-ben pedig fémcsodák és műszeres vizsgálatok, háromdimenziós szeizmikus mérések kezdődnek, hogy 2030-ban – kedvező csillagállás és sikeres fejlesztések esetén – megfoganhasson a geotermikus hőtermelés. A belföldi főváros sorsát érintő expedíció során a földfelszín alatt járó, speciális szekerek keltette enyhe rezgéseket érzékeny fülekkel lesik, hogy a mély üregek és kőzetrétegek térképét kirajzolják. Kapes Dávid, a Mol-csoport zöld utat kereső vezére szerint e nemes munka nyomán a földgáz lángja szelídülhet, Bécs, München, Koppenhága, valamint a távoli Szeged és Százhalombatta példáját követve szolgálva a tiszta energiát."
+        },
+        "reito": {
+          "title": "Budapest talpadi rejtélyei: a Mol szeizmikus kalandba kezd a beton alatt",
+          "body": "A Mol hivatalosan isengedélyt kapott arra, hogy hétfői bejelentése szerint alászálljon Budapest gyomrába, és geotermikus kutatási programmal térképezze fel a főváros alatti hőenergiát. A gyakorlatban ez azt jelenti, hogy a geológiai adatok átforgatása után 2027-ben különleges mérőjárművekkel kezdenek enyhe talajrezgéseket keltő szeizmikus méréseket, 2030-ban pedig – ha minden feltétel stimmel – elindulhat a geotermikus hőtermelés. A belföldi helyszínen zajló akció során a föld alatti hullámokat érzékelőkkel fogják el, hogy pontos képet kapjanak arról, miként lehetne kevesebb földgázzal és szén-dioxid-kibocsátással fűteni a várost. Kapes Dávid, a zöld energiaátmenetért felelős vezető emlékeztetése szerint a bécsi, müncheni, koppenhágai, valamint szegedi és százhalombattai rokon leckék után most a fővárosi beton alatt is bevetik a technológiát."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -24519,9 +24766,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e7d05de0-ae0c-4979-913b-dbb025058090.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "c3ced26a79199045babc69421d363424f41732a65cd2727f7908068f9a584f36",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A választások előtt tévedő, majd önvizsgálatot tartó Nézőpont Intézet december 8. és 11. között felvett, ezerfős reprezentatív kutatása szerint a keresztények relatív többsége is a Tisza Pártot támogatja Magyarországon. A decemberi adatok alapján a felnőtt magyarok 50 százaléka szavazna a Tisza Pártra, 24 százaléka a Fidesz–KDNP-re és 9 százaléka a Mi Hazánkra, ami októberhez képest nem jelent érdemi változást."
+        },
+        "tolkien": {
+          "title": "A Nézőpont Intézet új krónikája a magyar hit és a pártok viharos mezsgyéjéről",
+          "body": "A választások sötét viharában elbukott, majd belső számvetést tartó Nézőpont Intézet december 8. és 11. között ezer lélek megkérdezésével új méricskélésre kelt, amelyben a keresztények hűségét és a magyarok sorsát pecsételő pátszimpátiákat vizsgálták. E fagyos téli napok mérlege szerint a hazai népesség felét kitevő Tisza Párt magasan szárnyal ötven százalékkal, míg a Fidesz–KDNP huszonnégy, a Mi Hazánk pedig kilenc százalékon áll az októberi idők óta szinte mozdulatlanul."
+        },
+        "reito": {
+          "title": "A Nézőpont Intézet pálfordulása: amikor a hívők is Tiszát fújnak a decemberi szélben",
+          "body": "A választási fiaskó után önvizsgálatot tartó Nézőpont Intézet december 8. és 11. között ezerfős, friss mintával tér vissza a porondra, hogy megmérje a magyar lelkület és a pártok viszonyát. Az eredmények szerint a felnőtt magyarok kereken fele a Tisza Pártra szavazna decemberben, míg a Fidesz–KDNP 24, a Mi Hazánk pedig 9 százalékon stagnál az októberi szintekhez képest."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
