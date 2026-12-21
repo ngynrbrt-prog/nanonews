@@ -3216,7 +3216,38 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Atlanta Hawks – Oklahoma City Thunder élő",
+        "url": "https://nbanews.hu/atlanta-hawks-oklahoma-city-thunder-elo/",
+        "published": "Sun, 20 Dec 2026 23:30:00 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/atlanta-hawks-oklahoma-city-thunder-c7ooc7q03pb/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c6b1f547afe228502c6f2789fb069c32a181a2e7a4ecc26b2c6a23e9ece82eee",
+        "variants": {
+          "original": {
+            "body": "Az Atlanta Hawks az Oklahoma City Thunder ellen lép pályára az atlanta-i State Farm Arena helyszínén, a találkozót pedig élő szöveges közvetítésben követik a kosárlabda-mérkőzés adatai alapján készült, mesterséges intelligenciával előállított előzetes szerint. A mérkőzés gyakorlati következménye, hogy a szurkolók élő szöveges közvetítésen keresztül követhetik az eseményeket. A korábbi egymás elleni eredmények az ANWP adatai szerint szerepelnek, bár a lista nem feltétlenül teljes, és a legutóbbi meccsek hiányozhatnak is. Az automatikusan készült előzetes utolsó frissítése magyar idő szerint 2026."
+          },
+          "tolkien": {
+            "title": "A Sasok és a Villámok viadala a State Farm csarnokában",
+            "body": "Az Atlanta Hawks csapata az Oklahoma City Thunder ellen vonul hadba a mesterséges intelligencia által megidézett előzetes tanúsága szerint az atlanta-i State Farm Arena falai között, míg krónikások élő szöveges közvetítésben rögzítik a küzdelmet. E csata gyakorlati következménye, hogy a rajongók az élő közvetítés révén nem maradnak le a pályán zajló ütközet egyetlen pillanatáról sem. Az ANWP ősi tekercsei megőrizték a felek korábbi összecsapásainak emlékét, ám e jegyzékek nem teljesek, és a legfrissebb ütközetek hiányozhatnak belőlük. A jövő homályából előtűnő, gépi értelemmel szőtt előzetes utolsó frissítése magyar idő szerint 2026."
+          },
+          "reito": {
+            "title": "Kosárlabda-csetepaté az Atlantai Arénában: Hawks kontra Thunder",
+            "body": "Az Atlanta Hawks és az Oklahoma City Thunder csap össze az atlanta-i State Farm Arena parkettáján, az eseményről pedig mesterséges intelligencia által lapátra lapátolt, automatikus előzetes számol be élő szöveges közvetítés kíséretében. A gyakorlati eredmény az, hogy a nézők a szöveges tudósítás fonalát követve izgulhatják végig a pályán történteket anélkül, hogy lemaradnának a lényegről. Az ANWP adatbázisa ugyan őrzi a múlt viharainak emlékeit, de a statisztikák listája nem teljes, és a legutóbbi meccsek adatai hiányozhatnak belőle. Az automata tollából származó, futurisztikus előzetes utolsó frissítése 2026."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
