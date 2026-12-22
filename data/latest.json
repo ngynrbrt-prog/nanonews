@@ -15360,8 +15360,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/rkRpjKUnFKrotDid3Te1ncyPEhf9Y2-vQDXfbfjFZ1I/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yMi82ZmVhMDRlMWMyMmFlYzJhMzk3NWY5NGNmN2JlNTY0NmY5MDg5YTgxMGM5NTEzYzJmOTk5M2M5MzhiMDdiOTAy.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "5e9138365851876f0286e5231a31ac7e30b671578d62235624cabbbc18290bb1",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -16083,7 +16083,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Gyöngyösi István, a Tisza sarkadi országgyűlési képviselője és a Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság alelnöke önkormányzati bérlakásban él Sarkadon, miközben havonta bruttó 2 357 087 forint tiszteletdíjat kap, és az Országgyűlés Hivatala is bérel számára egy 52 négyzetméteres budapesti lakást havi 326 577 forintért. A sarkadi bérlakás megléte miatt a helyi ingatlanpiaci és szociális helyzetben az a gyakorlati következmény, hogy míg a település mind a 93 önkormányzati lakása foglalt és több mint százan állnak a várólistán, a város két új szociális bérlakás építését tervezi egy városrehabilitációs program keretében. A belföldi parlament és a belföldi közélet eseményeihez kapcsolódóan a képviselő Rogán Antal meghallgatásán vívott ki országos ismertséget, amelynek során Török Gábor politológus a vizsgálóbizottságok stratégiájáról írt kritikát, a képviselő pedig utolsó megszólalásában elismerte, hogy csak egy közösségi oldalas videó kedvéért moralizált az áldozatokra hivatkozva. A Magyar Nemzet és a BEOL beszámolói szerint az eset a 2026."
+        },
+        "tolkien": {
+          "title": "A sarkadi kincstár árnyéka és a budapesti hajlék krónikája",
+          "body": "Gyöngyösi István, a Tisza sarkadi országgyűlési képviselője és a Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság alelnöke önkormányzati bérlakás birtokosa Sarkad földjén, holott 2026 novemberében bruttó 2 357 087 ezüstpénznek felelő javadalmazást, éves szinten pedig több mint 28 millió forintot keres, s ráadásul az Országgyűlés Hivatala is fenntart számára egy 52 négyzetméteres fővárosi hajlékot havi 326 577 forintért. Ezen juttatások és ingatlanok súlya alatt a sarkadi közösség várakozásra ítéltetett, hiszen a település mind a 93 önkormányzati lakása foglalt, a sorban pedig több mint százan torlódnak, míg a város új szociális otthonok emelésére készül egy városrehabilitációs program vizein evezve. A belföldi parlament csarnokában és a belföldi tájak szerteágazó ösvényein a férfi Rogán Antal meghallgatásán szerzett nevet, ám Török Gábor krónikás feljegyzései szerint a kérdezők stratégiája megkérdőjeleződött, a képviselő maga pedig utolsó szavaiban elismerte, hogy a videók homályos forgatagáért hozott áldozatot a moralizálás oltárán. A Magyar Nemzet és a BEOL által rögzített tanúságok szerint a történet ezen számai és dátumai formálják a jelen idők krónikáját."
+        },
+        "reito": {
+          "title": "A havi kétmillió forintos hajléktalan esete a sarkadi sorral",
+          "body": "Gyöngyösi István, a Tisza sarkadi országgyűlési képviselője és a Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság alelnöke önkormányzati bérlakásban húzza meg magát Sarkadon, miközben 2026 novemberében bruttó 2 357 087 forintos tiszteletdíjat kap, és az Országgyűlés Hivatala is fizet egy 52 négyzetméteres budapesti lakást havi 326 577 forintért. A gyakorlati eredmény az, hogy míg a képviselő zsebébe évente több mint 28 millió forint vándorol, Sarkad mind a 93 önkormányzati lakása csordultig van, a hivatalos várólistán pedig több mint száz szerencsétlen sorakozik, kényszerítve a várost egy szociális városrehabilitációs program keretében megvalósuló két új lakás megtervezésére. A belföldi parlament és a belföldi közélet színpadán a képviselő Rogán Antal meghallgatásán tette le a névjegyét, ahol Török Gábor politológus éles kritikával illette a bizottsági stratégiát, a főhős pedig egy videó kedvéért beismerte, hogy csak a közösségi média oltárán áldozott a moralizálással. A Magyar Nemzet és a BEOL adatai szerint a történet minden számadata és részlete a helyén van, kiegészítésre nem szorul."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -18718,8 +18731,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e9bd4bc2-710e-4d30-b25a-7e4e0eae4070.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "459b5719b4fcbf2795cde5f1e7d02c2d9a93e5485b9e36e4093edc9ff5bec8ba",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -18799,7 +18812,20 @@
           },
           "archiveDate": "2026. 12. 05."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A TV2 Csoport vezérigazgató-helyettese, Fischer Gábor kedden közös képet posztolt az RTL Klub korábbi Formula–1-es közvetítőpárosával, Palik Lászlóval és Czollner Gyulával, miközben a cég már novemberben megerősítette, hogy pályázik a 2028-tól esedékes Formula–1-es közvetítési jogokra. A sorozatwiki.hu információi szerint a TV2 Csoport a streamingszolgáltatása kínálatába venné fel a futamokat, míg a platformról maga Fischer nem beszélt. A köztévétől elkerülő, 2011 végén az RTL-től váltott duó esetleges visszatérése azért is időszerű, mert hetek óta arról hallani, hogy a közmédia 2028-tól nem közvetíti a sorozatot."
+        },
+        "tolkien": {
+          "title": "A régiek visszatérése és az éter birodalmának új seregei",
+          "body": "Fischer Gábor, a TV2 Csoport vezérigazgató-helyettese kedden Palik Lászlóval és Czollner Gyulával, az RTL Klub egykori dicső Formula–1-es közvetítőpárosával pózolva üzent, miután a novemberi Big Picture konferencián megerősítette: a csatorna hivatalosan is pályázik a 2028-tól szabadon maradó közvetítési jogokra. A sorozatwiki.hu krónikája szerint a harcmező ez alkalommal a streamingszolgáltatás rejtélyes birodalma lesz, miközben a pletykák fellegei szerint a közmédia ezen évtől már átadja a sáfárkodást. Az ódon időkben, 2011 végén a duó elszakadt az MTV-től, ám most a legendás csapat újjászületésének árnyéka vetül a jövőre. E hír hallatán a nézők serege feszülten figyeli, vajon újra a régi hangok harsognak-e majd a sebesség katedrálisában."
+        },
+        "reito": {
+          "title": "Palik és Czollner az éterben: a TV2-s nagytakarítás és a streaming futamok",
+          "body": "Fischer Gábor, a TV2 Csoport vezérigazgató-helyettese kedden egy hamisítatlan mosolygós fotóval hozta össze a régi RTL-es Formula–1-es álompárt, Palik Lászlót és Czollner Gyulát. A novemberi Big Picture konferencián már elejtett morzsákból kiderült: a TV2 igyekszik lecsapni a 2028-tól felszabaduló közvetítési jogokra, miután a pletykák szerint a közmédia búcsút int a sorozatnak. A sorozatwiki.hu szerint a sebesség mámorát ezúttal a TV2 streamingszolgáltatásának kínálatába csomagolnák be, bár maga Fischer mélyen hallgatott arról, pontosan hol is gurulnak majd le a járművek a képernyőről. Az egykori dicső duó visszatéréséről szóló sejtelmes poszt így pont abban a pillanatban vetíti előre a nagy váltást, amikor a nézők még a régi emlékekből próbálnak tankolni."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -18811,8 +18837,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/c5e96d32-bea0-491b-9301-c0e7f22b04fd.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "e1f465b13b97c6509289ddf7451f1af1922b44fa5240c3d7b0cf0807745c7c21",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -18885,7 +18911,20 @@
           },
           "archiveDate": "2026. 12. 22."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Ausztriában 2027. január 1-jétől átlagosan 50 százalékkal emelkednek és országosan egységesítik az eddig tartományonként eltérő közlekedési bírságokat, ami külföldi hírként érinti az autósokat. A szigorítás miatt a szabálytalan parkolás 60 euróba (22 ezer forint), az indexelés elmulasztása 70 euróba (25 600 forint), a stoptábla figyelmen kívül hagyása 80 euróba (29 300 forint), a piros lámpán áthajtás és a belső sáv indokolatlan használata egyaránt 100 euróba (36 600 forint), a szabálytalan jobbról előzés 115 euróba, a leállósáv jogosulatlan használata 130 euróba, a mentési folyosó kialakításának elmulasztása pedig 200 euróba (73 200 forint) kerül. Lakott területen a legfeljebb 10 kilométer/órás sebességtúllépés 60 euró, autópályán ugyanez 40 euró, míg a nagyobb mértékű gyorshajtás 400 és 6000 euró közötti bírságot és jogosítványbevonást vonhat maga után, az egységesített tarifák pedig a legfeljebb 365 eurós, jellemzően kamerás vagy traffipaxos ellenőrzéseket érintik."
+        },
+        "tolkien": {
+          "title": "Az osztrák utak új törvénye: bírságok árnyéka borul a vándorokra",
+          "body": "Ausztriában a tartományok egykori törvényeit maga mögött hagyva, 2027. január 1-jétől az osztrák állam egységesíti és átlagosan 50 százalékkal emeli a közlekedési bírságokat, súlyos terhet róva az utakon járó autósokra a külföldi tájakon. A szabályok szigorodása nyomán a szabálytalan parkolás 60 euróba (22 ezer forint), az indexelés elmulasztása 70 euróba (25 600 forint), a stoptábla elkerülése 80 euróba (29 300 forint), a piros lámpa átlépése és a belső sáv birtoklása egyaránt 100 euróba (36 600 forint), a jobbról való előzés 115 euróba, a leállósáv taposása 130 euróba, a mentési folyosó hiánya pedig 200 euróba (73 200 forint) kerül a vétkeseknek. A sebes vágtákért lakott területen 60 euró, autópályán 40 euró jár a legkisebb túllépésért, míg a nagyobb mértékű gyorshajtás 400 és 6000 euró közötti sötét veremnel, valamint a jogosítvány elvesztésével fenyeget a legfeljebb 365 eurós, kamerák és traffipaxok lencséje által postázott büntetések terhén."
+        },
+        "reito": {
+          "title": "Drága mulatság lesz a gyorshajtás: Osztrák tarifa-cunami indul januártól",
+          "body": "Ausztriában 2027. január 1-jétől átlagosan 50 százalékkal nőnek és országosan egységesítik a közlekedési bírságokat, ami alaposan átírja a külföldön szabálytalankodó autósok pénztárcájának tartalmát. A fix tételek szerint a parkolási hiba 60 euró (22 ezer forint), az index elhagyása 70 euró (25 600 forint), a stoptábla átrobogása 80 euró (29 300 forint), a piros lámpás kaland és a belső sáv bitorlása egyaránt 100 euró (36 600 forint), a jobbról előzés 115 euró, a leállósáv használata 130 euró, a mentési folyosó elmaradása pedig 200 euró (73 200 forint) veszteséget jelent. A sebességmérők se kímélnek senkit: lakott területen 10 km/h túllépés 60 euró, autópályán 40 euró, a komolyabb tempóért pedig 400-tól egészen 6000 euróig terjedő csekket és jogosítvány-bevonást postáznak a legfeljebb 365 eurós, kamerás és traffipaxos ellenőrzések után."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -18898,9 +18937,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261222/1797940917-temp-lt4v0ucild9oelbdoid_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "089d10933e31efb0ccb14ed7780d7972f66dc37c7a183648c858dc273066b185",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Novák Előd, a Mi Hazánk képviselője a keddi belföldi parlamenti ülésen ügyrendi javaslatban kérte, hogy a Tisza frakció adja át neki az idejéből a szolidáris időátadás hamarosan törlendő lehetősége miatt, mire a belföldi törvényhozásban Bujdosó Andrea három percet ajándékozott neki. A gyakorlati következmény az, hogy a képviselő karácsonyi ajándékként három percet kapott a Tisza időkeretéből az 5 perc helyett, miközben egy készülő javaslat éppen ötről nyolc percre emelné a hozzászólás időtartamát. Novák Előd mosolyogva megköszönte a felajánlást, bár jelezte, hogy nagyvonalúbb ajánlatra számított, de nem kíván telhetetlen lenni. A 34 oldalas összegző javaslatra vonatkozó vita így a kapott percekkel egészült ki."
+        },
+        "tolkien": {
+          "title": "A percek harca a törvényhozás csarnokában",
+          "body": "Novák Előd, a Mi Hazánk nemes bajnoka a keddi belföldi parlamenti tanácskozás során emelte fel szavát, s a Tisza frakció kincstárából kért időt ajándékba a hamarosan elhomályosuló időátadás jogán. A belföldi népgyűlés falai között Bujdosó Andrea e szavakra felelve három percet mért ki a birtokukból a képviselő úr számára, amíg a szigorú törvények ezt még engedik. Ennek nyomán a harmincnégy oldalas irat feletti vitában a frakciónak járó öt perces időkeret kiegészült, jóllehet egy másik javaslat a jövőben ötről nyolc percre növelné e beszédek idejét. Novák Előd arca mosolyra fakadt a hír hallatán, s bár bőségesebb adományra vágyott, méltatlankodás nélkül elfogadta a három percet."
+        },
+        "reito": {
+          "title": "Három perc karácsonyra a parlamenti büfé árnyékában",
+          "body": "Novák Előd, a Mi Hazánk fenegyereke kedden a belföldi parlament porondján ügyrendi cselszövéssel állt elő, amikor a Tisza frakció időkeretéből kuncsörgött át egy szeletet karácsonyi ajándékként, amíg a belföldi törvényhozásban még meg nem pecsételődik az átadható percek sorsa. A gyakorlatban ez azt jelentette, hogy Bujdosó Andrea elegánsan kivágott három percet a Tisza készletéből, miközben az említett javaslat amúgy is ötről nyolc percre növelné az alapeseti hozzászólási időt. Novák Előd széles mosollyal vette tudomásul a kiszabott kegyet, majd bölcsen megállapította, hogy bár többre vágyott, nem akar telhetetlennek látszani a harmincnégy oldalas dokumentum árnyékában."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -18913,9 +18965,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2162021951-humanoid-robot-robot-automatizalas-mesterseges-intelligencia-gyartas-rob-835402.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "c7e5a38e24f30e1b9145f9cef50d4635e2640d9d42b618bcc8b66202a890b461",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Portfolio.hu oldalon megjelent cikk szerint Nouriel Roubini úgy véli, hogy a mesterséges intelligencia (AI) miatt ismét relevánssá válnak Karl Marx tézisei a kapitalizmus alulfogyasztásáról és a proletárforradalom veszélyéről, miközben a Portfolio Signature PRO szolgáltatásra havi 2 990 forintért vagy éves, 29 845 forintos díjért – ami 10 havi díjért 12 havi szolgáltatást jelent – lehet előfizetni. A gyakorlati következmény az, hogy az olvasók ezen összeg megfizetésével érhetik el a cikk folytatását és a kapcsolódó szolgáltatásokat. A tartalom a technológiai fejlesztések hatásait elemző külföldi gazdasági és társadalmi folyamatokat érinti, amelyek a tőke és a munkajövedelmek változásán keresztül kapcsolódnak a modern jóléti rendszerekhez és a fizetős előfizetési modellekhez."
+        },
+        "tolkien": {
+          "title": "A gépek hajnala és a tőke árnyéka",
+          "body": "Nouriel Roubini látomása szerint a mesterséges intelligencia tüze éleszti újjá Marx ősi téziseit az alulfogyasztás viharáról és a munkások várható lázadásáról. E sötét igék fogságában a Portfolio Signature PRO kapui is megnyílnak az utazók előtt, ahol havi 2 990 ezüstpénzért vagy évi 29 845 aranyért – mely utóbbi tíz hónap áráért tizenkét havi bölcsességet ad – mérődik a tudás. E rítusok elvégzése nyomán a Technológia és Fejlesztések birodalmában, valamint a Külföld távoli vidékein járók teljességében ismerhetik meg a jóléti hálók és a tőke örök harcának krónikáját. A vándor e kulcs birtokában léphet át a le zárt kapukon, hogy szemlélje a gépek korának sorsfordító viharait."
+        },
+        "reito": {
+          "title": "Marx, a robotok és a tizenkét hónapos bűvészmutatvány",
+          "body": "Nouriel Roubini legfrissebb okfejtése szerint a mesterséges intelligencia korában Marx örökbecsű tézisei – mint az alulfogyasztás és a proletárforradalom – váratlanul visszatérnek a színpadra. A gyakorlatban ez azt jelenti, hogy miközben a technológia és a külföldi gazdaságok sorsán merengünk, a Portfolio Signature PRO szolgáltatására havi 2 990 forintért, vagy éppen az éves, 29 845 forintos akciós csomagért – ami tíz havi áron kínál tizenkét havi olvasnivalót – befizetve tudhatjuk meg a történet végét. Nincs itt semmi rejtély, csupán tiszta matematika: a tőke áramlik, a munkás inni kér, a fizetős cikk pedig kinyílik a pénztárca rezdülésére. Így fonódik össze a marxista gazdaságtan és a modern előfizetési díjak könyörtelen valósága egyetlen, jól kiszámított üzletté."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -18927,9 +18992,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/v/i/h/vihar-isztanbul-torokorszag-363610.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "d8e64803576addd675922ace35502004f3fa293999585c8a7cccdee73e99b19d",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A török jegybank 2027 végére 21 százalékos inflációs célt tűzött ki Törökországban. Ha nem következik be 90 és 110 dollár közötti olajár-sokk, a pénzromlás üteme a jelenlegi gazdaságpolitikai irányvonal fenntartásával a 20–23 százalékos sávba csökkenthető. Novemberben az éves infláció az októberi 29,8 százalékról 30,1 százalékra gyorsult. A török jegybank a devizatartalékok meredek apadása miatt szüneteltette a kamatcsökkentési ciklust, és a 36 százalékos irányadó kamat helyett áttért a 39 százalékos egynapos hitelkamat alkalmazására."
+        },
+        "tolkien": {
+          "title": "A futóhomok árnyéka és a huszonegyedik esztendő ígérete",
+          "body": "A török jegybank hírnökei 2027 végére szóló, huszonegy százalékos inflációs célt véstek kőbe Törökország birodalmában. Ha a haragos olajárak vihara – mely kilencven és száztíz aranydárda közt lebeg – elkerüli e tájat, a pénz romlásának áradata a huszon és huszonhárom százalék közötti mederbe szelídül. Az elszánt kormányzat bástyái közt a novemberi napokon a drágulás tüze harminc és egytized százalékra szökött az októberi huszonkilenc és nyolctized százalékos magasságból. Mivel a kincstár aranytartalékainak kútja leapadt, a nagytanács befagyasztotta a kamatok zuhanását, és a harminchat százalékos láncok helyett a harminckilenc százalékos egynapos hitelkamat nehéz vasát vetette ki a bankok népére."
+        },
+        "reito": {
+          "title": "Olajfoltok a kincstárban: huszonegy százalékos célpont Törökországban",
+          "body": "A török jegybank elegánsan kitűzte a 2027-es év végére szóló 21 százalékos inflációs célt Törökországban. Ha a fekete arany hordónkénti ára nem ugrik 90 és 110 dollár közötti magasságokba, a pénzromlás üteme önként elsétál a 20–23 százalékos sávba. Novemberben az éves infláció egy csinos kis lépéssel az októberi 29,8 százalékról 30,1 százalékra kerekedett. Amikor a devizatartalékok hirtelen feneketlennek bizonyultak, a jegybank azonnal leállította a kamatcsökkentési parádét, és a 36 százalékos irányadó kamat helyett inkább a 39 százalékos egynapos hitelkamat gyeplőjét rántotta meg."
+        }
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -18941,8 +19019,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "0117313ac379cf984529840a381f359980d62dd739783525db16d41d2e355104",
       "relatedStories": [
         {
           "source": "Nemzeti Sport",
@@ -19046,7 +19124,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Phoenix Suns 119–113-ra győzött a Minnesota Timberwolves vendégeként az NBA-ben, míg a Cleveland Cavaliers 107–100-ra verte a címvédő New York Knickset. A Suns sorozatban ötödik győzelmét aratta Devin Booker 40 pontjával, a büntetővonalon kialakult 12 pontos különbség pedig kétszerese volt a végeredménybeli hatpontos differenciának. A Cavaliers a tavalyi keleti konferenciadöntő visszavágóján nyert Sam Merrill 26 pontjával és idénycsúcsot jelentő, összesen 107 hárompontos kísérlettel zárult mérkőzésen. A Jalen Brunson nélkül fellépő Knicks legutóbbi tizenegy találkozójából a nyolcadikat veszítette el Karl-Anthony Towns 22 pontos és 19 lepattanós dupla duplája ellenére is."
+        },
+        "tolkien": {
+          "title": "Az Arany Nap és a Kék Sereg viadala a büntetők pallóján",
+          "body": "A Phoenix fiai Devin Booker vezetésével 119–113 arányban győzedelmeskedtek a minnesotai földön, miközben a Timberwolves harmadik egymást követő vereségének keserű serlegét ürítette ki. A büntetővonal sorsfordító ítéletei tizenkét pontos rést vájtak a felek közé, kettőzve a végső összecsapás hatpontos szakadékát, elhozva a napfényes csapat ötödik diadalát. Ezzel simult egybe a keleti birodalom trónusért vívott harca, hol a Cleveland Cavaliers 107–100-ra győzte le a címvédő New York Knickset Sam Merrill lángoló nyílzáporai közepette. Karl-Anthony Towns magányos óriásként küzdött a sebesült hősök csarnokában, ám a sötét árnyak és a kihagyott lehetőségek súlya alatt a Knicks újabb vereségbe hullott."
+        },
+        "reito": {
+          "title": "Büntetők fogságában és hárompontosok viharában az NBA parkettáján",
+          "body": "Devin Booker 40 pontos parádéval vezette a Phoenix Sunst a Minnesota elleni 119–113-as idegenbeli diadalhoz, miközben a Timberwolves a kihagyott büntetői miatt áshatná el magát. A vendégek a büntetővonalról hozták össze azt a 12 pontos előnyt, amely pont kétszerese volt a meccs végén taftoló hatpontos különbségnek. Nem ment jobban a címvédő New York Knicksnek sem, amely Jalen Brunson nélkül 107–100-ra kikapott a Cleveland Cavalierstől a ligarekordot hozó 107 hárompontos kísérlet délutánján. Karl-Anthony Towns ugyan zsinórban a huszonhetedik dupla dupláját szállította 22 ponttal és 19 lepattanóval, de csapata így is tizenegy meccsből a nyolcadik vereségét könyvelhette el."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -19058,8 +19149,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261221/1797889190-temp-ebtun31jk4tj5bopjgc_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "1a230a3c891768ffdace57d44aea7d18a044804150cd1b4fbc63a47c36c0457e",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -19089,7 +19180,20 @@
           },
           "archiveDate": "2026. 12. 09."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A 2026-os év során Donald Trump amerikai elnök fokozatosan elveszítette népszerűségét és azt a képet, hogy bármit megtehet. A folyamatot olyan események indították el és mélyítették el, mint a Venezuela elnökének elrablása, a sikertelen grönlandi csatlakozási kísérlet, a megállapodással végződő iráni háború, valamint a növekvő üzemanyagárak és a megélhetési költségek. Emellett belföldi krízisek is gyengítették a pozícióját: a saját pártján belüli törést hozó Epstein-ügy iratai nyilvánosságának ellenzése, a minneapolisban halálos áldozatokat követelő, brutális idegenrendészeti akciók miatti civilek elleni fellépés, valamint a republikánusok hatalmas veresége a november eleji félidős választáson, ahol a képviselőház egészét és a szenátus egyharmadát újraválasztották. A novemberi választások után a Demokrata Párt szerzett többséget a kongresszus mindkét házában, ami új vitákat nyitott a jövő évi vizsgálatokról és törvényhozásról."
+        },
+        "tolkien": {
+          "title": "A Korona Súlyának Elemésztődése és a Fehér Ház Báltermének Árnyéka",
+          "body": "Az óriások és birodalmak sorsát mérlegre tévő 2026-os esztendőben Donald Trump uralkodó elveszítette hatalmának sérthetetlennek hitt páncélját és a nép kegyét. A Fehér Ház falai között a saját bálterem fényeire ügyelő, de a benzin árának emelkedését és a megélhetési nehézségeket félresöprő vezér léptei alatt megremegett a föld, amikor a venezuelai elnök elrablása, a grönlandi birodalomegyesítés kudarca és az iráni háború füstje borította el a tájat. A MAGA-mozgalom hűséges sátrain belül is rések nyíltak, miután a vezér szembehelyeződött Jeffrey Epstein sötét aktáinak feltárásával, Minneapolis utcáin pedig a bőrszín szerint válogató, kegyetlen idegenrendészeti akciók vérbe és polgári feszültségbe fojtották a rendet. A november eleji félidős választások viharában a képviselőház és a szenátus egyharmadának urnái elsöpörték a republikánusok seregét, átengedve a hatalmat a fegyelmezett Demokrata Pártnak."
+        },
+        "reito": {
+          "title": "Ketrecharc a Fehér Házban, avagy hogyan lett lufi Trump teljhatalmából",
+          "body": "A 2026-os esztendő ott kezdődött, hogy Donald Trump elnök Venezuela államfőjének elrablásától a grönlandi telekvásárlási álmokig mindent kipróbált, ám az év végére pont a mindent szabad illúziója foszlott szét darabjaira. A Fehér Házban saját születésnapjára szervezett ketrecharcos gála és a saját bálterem szépítgetése remekül mutatott a benzinfogyasztást és a megélhetési költségeket fájlaló amerikaiak szemében, miközben az iráni háború is meghozta a várt üzemanyagár-robbanást. Az Epstein-akták körüli titkolózás tüstént összehozta a saját pártos elégedetlenséget a MAGA-táborban, a minneapolisi idegenrendészeti razziák brutalitása és a két amerikai állampolgár halála pedig végleg utcára rángatta a békés civileket. A november eleji félidős választáson aztán a kongresszus alsóháza és a szenátus egyharmada csúfosan rásózta a republikánusokra a vereséget, miután a demokraták fegyelmezett, korrupcióellenes kampánnyal letarolták a táblát."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
