@@ -1610,3 +1610,69 @@ A 16:00-s zárás és a megjelenés közötti cikk mindhárom változata elkész
 | Tőzsde | 0 |
 
 Összes egyedi besorolt cikk **43**. Egy cikk minden érintett rovatban egyszer szerepel.
+
+## 23:00
+
+Mérési időszak 2026-12-22 16:01:45–2026-12-22 23:00. Mentés indítása 2026-12-22 23:05:02. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/28e8c61d3613abf500b888452b70416fee573b31) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/28e8c61d3613abf500b888452b70416fee573b31/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 16 | 4 | 0 | 3 | 3 | 3 | 3 | 75,0% | 8 |
+| HVG | 29 | 11 | 0 | 9 | 9 | 9 | 9 | 81,8% | 2 |
+| Nemzeti Sport | 17 | 6 | 0 | 3 | 3 | 3 | 3 | 50,0% | 1 |
+| NBAnews.hu | 2 | 2 | 0 | 2 | 2 | 2 | 2 | 100,0% | 0 |
+| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| 444.hu | 14 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| Portfolio.hu | 36 | 20 | 0 | 17 | 17 | 17 | 17 | 85,0% | 5 |
+| Origo.hu | 48 | 6 | 0 | 6 | 6 | 6 | 6 | 100,0% | 3 |
+| Összesen | 162 | 52 | 0 | 43 | 43 | 43 | 43 | 82,7% | 19 |
+
+A főtábla a nyolc megadott forrást összesíti. A [délutáni szám](https://github.com/ngynrbrt-prog/nanonews/actions/runs/51089494413/job/157756112121) 16:01:45-kor jelent meg. A [határidőig közzétett állapotban](https://github.com/ngynrbrt-prog/nanonews/actions/runs/51170217375/job/158038316776) (22:09:15) a kapcsolódó cikkekkel együtt 149 egyedi cikkből 20 várt az Eredeti, Tolkien vagy Rejtő Jenő változat pótlására vagy frissítésére. Hiányzó észlelési idő 0 rekordnál, ismeretlen megjelenési idő 0 besorolható jelöltnél. 
+
+A kiadási kód 16:00-kor zárta le a délutáni számot. A zárás és a nyilvános megjelenés között 1 további, rovatba illő cikk jelent meg. A táblázatok a nyilvános megjelenés óta érkezett cikkeket mutatják. A 16:00-s zárást alkalmazva a kiadás összesen 53 cikkből készülhetne, mert A Hetedik Sor Közepe 16:01:13-kor megjelent cikke is bekerülhetne a Filmek rovatba.
+
+**Az éles szám egyedi cikkei forrásonként** (zárójelben a stílusra várók száma)
+
+Telex 26 (8), HVG 28 (2), Nemzeti Sport 8 (1), NBAnews.hu 4 (0), Fűzővel kifelé! 11 (0), 444.hu 13 (0), Portfolio.hu 48 (5), Origo.hu 10 (3), BringaSport 1 (1).
+ A főtáblán kívüli forrásokkal együtt összesen **20** cikk vár feldolgozásra.
+
+### A következő kiadás adatállapota
+
+Tervezett kiadás **2026-12-23 05:00**. Az utolsó RSS-gyűjtés (`lastRssCollection`) ideje 2026-12-22 22:05:11, a gyűjtés kora a méréskor 54 perc 49 másodperc. Az RSS-forráscommit ideje 2026-12-22 22:07:55.
+
+A mérési időszakban az összes figyelt forrásból **52 egyedi cikk** lenne alkalmas a kiadásra. Ebből 43 Eredeti, 43 Tolkien tollából és 43 Rejtő Jenő-változat készült el. Mindhárom változat 43 cikknél áll rendelkezésre. A [kiadási kód](https://github.com/ngynrbrt-prog/nanonews/blob/28e8c61d3613abf500b888452b70416fee573b31/refresh_news.py) a következő számhoz is kereshet képeket. A mentésben az alkalmas cikkek egyikénél sincs érvényes Commons-kép. Ez előzetes adatállapot, a kiadásig frissebb mentés érkezhet.
+
+A 16:00-s zárás és a megjelenés közötti cikk mindhárom változata elkészült. Ezzel együtt a teljes mentésből 53 cikkhez 44 Eredeti, 44 Tolkien és 44 Rejtő Jenő-változat lenne elérhető. Mindhárom 44 cikknél kész (83,0%).
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 0 |
+| Bayern München | 1 |
+| Manchester United | 0 |
+| Como | 0 |
+| Premier League | 0 |
+| Bajnokok ligája | 0 |
+| F1 | 2 |
+| NBA | 3 |
+| NFL | 0 |
+| Seattle Seahawks | 0 |
+| Kerékpár | 0 |
+| Darts | 1 |
+| Sportgazdaság | 0 |
+| Téli sportok | 2 |
+| Környezetvédelem | 2 |
+| Filmek | 4 |
+| Ingatlan | 0 |
+| Technológia / Fejlesztések | 10 |
+| Tenisz | 0 |
+| Belföldi parlament | 6 |
+| Belföld | 18 |
+| Külföld | 17 |
+| Belföldi tőzsde | 1 |
+| Külföldi tőzsde | 1 |
+| Tőzsde | 0 |
+
+Összes egyedi besorolt cikk **52**. Egy cikk minden érintett rovatban egyszer szerepel.
