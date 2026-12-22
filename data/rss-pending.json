@@ -102,7 +102,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_P%C3%A9nz%C3%BCgyminiszt%C3%A9rium_budav%C3%A1ri_%C3%A9p%C3%BClete_%282023%29_%28cropped%29.jpg/960px-A_P%C3%A9nz%C3%BCgyminiszt%C3%A9rium_budav%C3%A1ri_%C3%A9p%C3%BClete_%282023%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:A_P%C3%A9nz%C3%BCgyminiszt%C3%A9rium_budav%C3%A1ri_%C3%A9p%C3%BClete_(2023)_(cropped).jpg",
+        "author": "Carl Ha",
+        "credit": "Own work",
+        "title": "A Pénzügyminisztérium budavári épülete (2023) (cropped).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "0b7c612c9c8fb112"
+      }
     },
     {
       "source": "HVG",
@@ -4711,7 +4722,35 @@
       "categories": [
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/0zgsePzU0w22eTM1qtHe-HK44cqiQwAYIliK_TeRHvo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjIvYjZhZWZiYzRiMjFkYTY5YjNlZTBjOTYwZWEzM2RkYWU4YjhiY2QyMzg3YjQ3MDQ2MTA0NGJiNThiNjAzMWM5Yw.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/0zgsePzU0w22eTM1qtHe-HK44cqiQwAYIliK_TeRHvo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjIvYjZhZWZiYzRiMjFkYTY5YjNlZTBjOTYwZWEzM2RkYWU4YjhiY2QyMzg3YjQ3MDQ2MTA0NGJiNThiNjAzMWM5Yw.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Darts-vb: Anderson és Van Veen is szettveszteség nélkül jutott tovább",
+        "url": "https://nemzetisport.hu/egyeb-egyeni/2026/12/darts-vb-anderson-es-van-veen-is-szettveszteseg-nelkul-jutott-tovabb",
+        "published": "Tue, 22 Dec 2026 22:58:34 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/0zgsePzU0w22eTM1qtHe-HK44cqiQwAYIliK_TeRHvo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjIvYjZhZWZiYzRiMjFkYTY5YjNlZTBjOTYwZWEzM2RkYWU4YjhiY2QyMzg3YjQ3MDQ2MTA0NGJiNThiNjAzMWM5Yw.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "64bde1589aa30f573a91a4c39190d8359294b5b7e45379d9204cae377eb6bde4",
+        "variants": {
+          "original": {
+            "body": "A PDC-világbajnokság londoni 2. fordulójában a darts sportágban Raymond van Barneveld 3:1-re legyőzte Dirk van Duijvenbodét, Gary Anderson 3:0-ra múlta felül Michael Smitht, Gian van Veen szettveszteség nélkül, 3:0-ra győzte le Henry Coateset, míg Ross Smith 3:1-es arányban kerekedett felül Robert Owenen. A mérkőzések következményeként a győztes játékosok továbbjutottak a londoni világbajnokságon, míg a vesztesek számára lezárult ez a szakasz. Az összecsapások során többek között Anderson 109.98-as, míg Van Veen 103.64-es átlagot is elért a táblánál. A találkozók végkimenetele eldöntötte a 2."
+          },
+          "tolkien": {
+            "title": "A dárdatörés csarnokai: hősök viadala a londoni szentélyben",
+            "body": "A PDC-világbajnokság londoni mezőnyének porondján a darts ádáz küzdelmében Raymond van Barneveld harcos szellemben 3:1-re gyűrte le Dirk van Duijvenbodét, míg a viadal skót nagymestere, Gary Anderson 3:0-val lépett túl Michael Smithen. A rohamok sűrűjében Gian van Veen méltóságteljes, szettveszteség nélküli 3:0-s diadalt aratott Henry Coates felett, Ross Smith pedig viharos csatában, 3:1-gyel kerekedett felül Robert Owenen. E fegyverforgatók a precizitás nyílvesszőivel – mint Anderson 109.98-as és Van Veen 103.64-es átlagos erejével – küzdöttek meg a táblánál, eldöntve a sorsukról szóló örök ítéletet. A győzedelmes dalnokok e diadallal biztosították helyüket a bajnokság következő kapui előtt."
+          },
+          "reito": {
+            "title": "Nyilak a célkeresztben: amikor a kiszállók mondják ki a végszót",
+            "body": "A londoni PDC-világbajnokság dartsos színpadán Raymond van Barneveld 3:1-re intézte el Dirk van Duijvenbodét, miután ellenfele sorra puskázta el a nyilas esélyeket a kiszállóknál. Gary Anderson egyetlen leget ajándékozva Michael Smithnek 3:0-s tanmesét tartott a 109.98-as átlagról, míg Gian van Veen szintén 3:0-val gyűrte le Henry Coateset, noha a meccs végén a duplák igencsak megizzasztották. Ross Smith ugyancsak 3:1-gyel küldte haza Robert Owent, miután a walesi még a 140-es kiszállónál is rossz sorrendbe dobott. A matek végül kíméletlen volt: a győztesek ünnepelhetnek a tábla mellett, a vesztesek pedig átböngészhetik a statisztikákat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -4824,7 +4863,80 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/r/gerendas-janos-mfb-879591.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/r/gerendas-janos-mfb-879591.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "230 milliárd forintos tőkeemelést kap az MFB",
+        "url": "https://www.portfolio.hu/bank/20261222/230-milliard-forintos-tokeemelest-kap-az-mfb-885345",
+        "published": "Tue, 22 Dec 2026 23:28:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/r/gerendas-janos-mfb-879591.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.portfolio.hu/bank/20261202/900-millio-euroval-szall-be-az-eib-a-magyar-energetikai-fejlesztesekbe-880844",
+          "https://www.portfolio.hu/bank/20261201/unios-penzeso-vissza-nem-teritendo-tamogatassal-johet-a-berlakasprogram-880376",
+          "https://www.portfolio.hu/gazdasag/20261217/vizsgalat-indul-a-demjan-tokeprogramnal-jovahagyas-utan-is-penz-nelkul-maradtak-cegek-884256",
+          "https://www.portfolio.hu/bank/20261222/kemenyen-belenyult-a-kormany-a-tobb-ezer-milliardos-tokealapokba-teljesen-atirjak-az-eddigi-rendszert-885159",
+          "https://www.portfolio.hu/gazdasag/20261216/mar-csak-par-napot-kell-varni-ezermilliardokat-utal-brusszel-a-magyar-koltsegvetesbe-884164",
+          "https://www.portfolio.hu/bank/20261202/kozos-beruhazasi-platformot-hoz-letre-az-mfb-es-az-eib-880724",
+          "https://www.portfolio.hu/cimke/gazdaságfejlesztés",
+          "https://www.portfolio.hu/cimke/tőkeemelés",
+          "https://www.portfolio.hu/cimke/kormányhatározat",
+          "https://www.portfolio.hu/cimke/mfb",
+          "https://www.portfolio.hu/cimke/közlöny",
+          "https://www.portfolio.hu/cimke/magyar fejlesztési bank",
+          "https://www.portfolio.hu/cimke/magyar állam",
+          "https://www.portfolio.hu/cimke/átcsoportosítás",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/uzlet/20261222/esett-amerika-utottek-a-chipgyartokat-885125",
+          "https://www.portfolio.hu/uzlet",
+          "https://www.portfolio.hu/global/20261222/ultimatumot-kapott-europa-orosz-invaziotol-tart-a-nato-hatalma-haborus-hirek-kedden-885137",
+          "https://www.portfolio.hu/podcast/20261222/hasitott-iden-a-bux-megneztuk-mi-van-a-szamok-mogott-885171",
+          "https://www.portfolio.hu/global/20261222/jovore-sem-lesz-bekesebb-hely-a-vilag-itt-van-negy-olyan-regio-ahol-2027-ben-is-ropogni-fognak-a-fegyverek-884350",
+          "https://www.portfolio.hu/gazdasag/20261222/befagyo-frontvonalak-rekord-katonai-budzsek-mit-hozhat-2027-az-ukrajnai-haboruban-884963",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261222/egyre-nagyobb-erdeklodes-ovezi-az-icaur-magyarorszagi-erkezeset-885025",
+          "https://www.portfolio.hu/premium/20261221/harom-uj-okosoraval-bovitette-hazai-kinalatat-a-honor-884654",
+          "https://www.portfolio.hu/premium/20261221/egy-kamionnyi-gondoskodas-25-ezer-reggelit-adomanyozott-a-nadudvari-884276",
+          "https://www.portfolio.hu/gazdasag/20261222/figyelem-nagy-valtozas-jon-az-autopalya-matricaknal-magyarorszagon-sok-autos-fellelegezhet-885347",
+          "https://www.portfolio.hu/bank/20261222/230-milliard-forintos-tokeemelest-kap-az-mfb-885345",
+          "https://www.portfolio.hu/uzlet/20261222/sulyos-biztonsagi-rest-talaltak-az-iphone-okon-ezeket-a-keszulekeket-erinti-a-veszelyes-sebezhetoseg-885341",
+          "https://www.portfolio.hu/befektetes/20261222/egyetlen-uzleti-dontes-miatt-bukhatja-eletre-szolo-szerzodeset-lebron-james-885339",
+          "https://www.portfolio.hu/global/20261222/felszalltak-oroszorszag-felelmetes-tu-22-es-bombazoi-riadot-fujt-ukrajna-885335",
+          "https://www.portfolio.hu/befektetes/20261222/megcsinalta-a-spacex-majdnem-egy-nap-utan-tert-vissza-a-foldre-a-kozel-huszemeletes-monstrum-a-levegoben-kaptak-el-885333",
+          "https://www.portfolio.hu/uzlet/20261222/az-eddig-hittnel-sokkal-sulyosabb-a-problema-atveri-az-emberi-felugyeletet-a-mesterseges-intelligencia-az-ellenorzo-rendszerek-is-hazudnak-885331",
+          "https://www.portfolio.hu/global/20261222/beismertek-az-ukranok-igaz-amit-az-oroszok-mondtak-a-legendas-fp-9-es-raketakrol-885329",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261218/fontos-valtozas-jon-ausztriaban-a-magyar-autosokat-is-visszafordithatjak-884750",
+          "https://www.portfolio.hu/gazdasag/20261219/rohamosan-terjed-a-koronavirus-uj-hullama-magyarorszagon-figyelmeztetest-adtak-ki-884772",
+          "https://www.portfolio.hu/gazdasag/20261218/radioaktiv-hulladek-tarolot-epitenek-magyarorszagon-mar-a-korzet-is-megvan-884448",
+          "https://www.portfolio.hu/gazdasag/20261217/megjott-a-legujabb-elorejelzes-ekkor-erkezhet-a-tartos-hideg-magyarorszagra-884388",
+          "https://www.portfolio.hu/podcast/20261222/ot-eve-nem-voltak-ennyire-ovatosak-a-hedge-fundok-mitol-tartanak-a-befektetok-885059",
+          "https://www.portfolio.hu/podcast/20261222/ez-mar-nem-valsag-hanem-az-uj-normal-vegleg-felborult-az-aram-ara-884538",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ebee4d59f3a87e90ffbeb4f0043d9353ca26c158a9284fe266a05657b1317594",
+        "variants": {
+          "original": {
+            "body": "A kormány friss döntése értelmében 230 milliárd forintos tőkeemelést kap az MFB Magyar Fejlesztési Bank Zártkörűen Működő Részvénytársaság a Gazdaságfejlesztési Keret cím terhére. A hazai intézményt és a belföldi gazdasági szereplőket érintő változás révén a magyar állam végrehajtja a tőkeemelést az 1455/2026. (XII. 22.) Korm."
+          },
+          "tolkien": {
+            "title": "A kincstár bősvérű áradata: Aranyat kap az MFB",
+            "body": "A magyar állam hatalmas mértékű, 230 milliárd forintos tőkeemelést határozott el az MFB Magyar Fejlesztési Bank Zártkörűen Működő Részvénytársaság javára az 1455/2026. (XII. 22.) Korm. határozat által, a kedd esti közlöny hírnöke szerint."
+          },
+          "reito": {
+            "title": "Nincs megállás: Kétmilliárdos nagyságrendű pénzeső hull az MFB-re",
+            "body": "A kedd esti közlönyből kiderült, hogy a kormány az 1455/2026. (XII. 22.) Korm. határozat alapján úgy döntött: alaposan kitömik az MFB Magyar Fejlesztési Bank Zártkörűen Működő Részvénytársaságot."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
