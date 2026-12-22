@@ -1,0 +1,67 @@
+# NANONews állapotjelentés – 2026-12-23
+
+## 00:00
+
+Mérési időszak 2026-12-22 16:01:45–2026-12-23 00:00. Mentés indítása 2026-12-23 00:05:00. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/cde835a7667a4a278c9cc8f1d44feccd1398f9bb) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/cde835a7667a4a278c9cc8f1d44feccd1398f9bb/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 18 | 6 | 0 | 6 | 6 | 6 | 6 | 100,0% | 8 |
+| HVG | 29 | 11 | 0 | 11 | 11 | 11 | 11 | 100,0% | 2 |
+| Nemzeti Sport | 24 | 9 | 0 | 9 | 9 | 9 | 9 | 100,0% | 1 |
+| NBAnews.hu | 2 | 2 | 0 | 2 | 2 | 2 | 2 | 100,0% | 0 |
+| Fűzővel kifelé! | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| 444.hu | 14 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| Portfolio.hu | 36 | 20 | 0 | 20 | 20 | 20 | 20 | 100,0% | 5 |
+| Origo.hu | 48 | 6 | 0 | 6 | 6 | 6 | 6 | 100,0% | 3 |
+| Összesen | 171 | 57 | 0 | 57 | 57 | 57 | 57 | 100,0% | 19 |
+
+A főtábla a nyolc megadott forrást összesíti. A [délutáni szám](https://github.com/ngynrbrt-prog/nanonews/actions/runs/51089494413/job/157756112121) 16:01:45-kor jelent meg. A [határidőig közzétett állapotban](https://github.com/ngynrbrt-prog/nanonews/actions/runs/51182452707/job/158080633689) (23:09:01) a kapcsolódó cikkekkel együtt 149 egyedi cikkből 20 várt az Eredeti, Tolkien vagy Rejtő Jenő változat pótlására vagy frissítésére. Hiányzó észlelési idő 0 rekordnál, ismeretlen megjelenési idő 0 besorolható jelöltnél. 
+
+A kiadási kód 16:00-kor zárta le a délutáni számot. A zárás és a nyilvános megjelenés között 1 további, rovatba illő cikk jelent meg. A táblázatok a nyilvános megjelenés óta érkezett cikkeket mutatják. A 16:00-s zárást alkalmazva a kiadás összesen 58 cikkből készülhetne, mert A Hetedik Sor Közepe 16:01:13-kor megjelent cikke is bekerülhetne a Filmek rovatba.
+
+**Az éles szám egyedi cikkei forrásonként** (zárójelben a stílusra várók száma)
+
+Telex 26 (8), HVG 28 (2), Nemzeti Sport 8 (1), NBAnews.hu 4 (0), Fűzővel kifelé! 11 (0), 444.hu 13 (0), Portfolio.hu 48 (5), Origo.hu 10 (3), BringaSport 1 (1).
+ A főtáblán kívüli forrásokkal együtt összesen **20** cikk vár feldolgozásra.
+
+### A következő kiadás adatállapota
+
+Tervezett kiadás **2026-12-23 05:00**. Az utolsó RSS-gyűjtés (`lastRssCollection`) ideje 2026-12-22 23:05:39,823, a gyűjtés kora a méréskor 54 perc 20 másodperc. Az RSS-forráscommit ideje 2026-12-22 23:07:50.
+
+A mérési időszakban az összes figyelt forrásból **57 egyedi cikk** lenne alkalmas a kiadásra. Ebből 57 Eredeti, 57 Tolkien tollából és 57 Rejtő Jenő-változat készült el. Mindhárom változat 57 cikknél áll rendelkezésre. A [kiadási kód](https://github.com/ngynrbrt-prog/nanonews/blob/cde835a7667a4a278c9cc8f1d44feccd1398f9bb/refresh_news.py) a következő számhoz is kereshet képeket. A mentésben az alkalmas cikkek egyikénél sincs érvényes Commons-kép. Ez előzetes adatállapot, a kiadásig frissebb mentés érkezhet.
+
+A 16:00-s zárás és a megjelenés közötti cikk mindhárom változata elkészült. Ezzel együtt a teljes mentésből mind az 58 cikkhez rendelkezésre állna az Eredeti, a Tolkien és a Rejtő Jenő-változat (100,0%).
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 0 |
+| Bayern München | 1 |
+| Manchester United | 0 |
+| Como | 0 |
+| Premier League | 0 |
+| Bajnokok ligája | 0 |
+| F1 | 2 |
+| NBA | 4 |
+| NFL | 0 |
+| Seattle Seahawks | 0 |
+| Kerékpár | 0 |
+| Darts | 3 |
+| Sportgazdaság | 0 |
+| Téli sportok | 2 |
+| Környezetvédelem | 2 |
+| Filmek | 5 |
+| Ingatlan | 0 |
+| Technológia / Fejlesztések | 10 |
+| Tenisz | 0 |
+| Belföldi parlament | 6 |
+| Belföld | 18 |
+| Külföld | 18 |
+| Belföldi tőzsde | 1 |
+| Külföldi tőzsde | 1 |
+| Tőzsde | 0 |
+
+Összes egyedi besorolt cikk **57**. Egy cikk minden érintett rovatban egyszer szerepel.
