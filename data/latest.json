@@ -10415,8 +10415,21 @@
           ],
           "image": "https://assets.telex.hu/images/20261221/1797861026-temp-drbbosgopoov3bfjhgj_cimlap-normal.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "6dd64a0afca4df9bbd2d2c5b3a95b441f60f4809730794e99e41407d5c0b92f0",
+          "variants": {
+            "original": {
+              "body": "Kedd délután az Országgyűlés 133 igen és 47 nem szavazattal, 6 tartózkodással elfogadta az egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú törvények módosítását, amely kibővíti a gyógyszerészek és az okleveles kiterjesztett hatáskörű ápolók vényírási jogát, valamint a háziorvosok számára is hozzáférhetővé teszi a legérzékenyebb egészségügyi adatokat. Az új szabályozás következtében a háziorvosok a korlátozások feloldásával, az EESZT-ben előre rögzített szakmai indokkal megismerhetik a betegek pszichiátriai, pszichológiai, valamint bőr- és nemibeteg adatait is, ha az súlyos veszély elhárításához szükséges. A gyógyszerészek és ápolók elektronikus vényen is rendelhetnek gyógyszert a patika vezetőjének vagy a háziorvosnak az engedélyével, de gyógyszerész csak terápiát folytathat, legfeljebb 30 napra elegendő adagot írhat fel, és a gyógyszert a betegnek személyesen kell kiváltania. A kormány a kétnapos rendkívüli ülésen a folyamatban lévő javaslatok mielőbbi elfogadásával indokolta a lépést, amelynek célja a digitális egészségügy betegbiztonsági kockázatainak felszámolása."
+            },
+            "tolkien": {
+              "title": "A Törvénycsarnok igehirdetése és az Élet Fonalának Új Szövedéke",
+              "body": "Kedd délután az Országgyűlés tanácstermében 133 igen, 47 nem és 6 tartózkodó szó mellett pecsételték meg az egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú törvények módosítását, mely hatalmat ad gyógyszerészeknek és okleveles kiterjesztett hatáskörű ápolóknak a vényíráshoz, míg a választott háziorvosok előtt megnyitja a legféltettebb, legmagasabb szenzitivitású adatokat is. E sorsfordító döntés által a gyógyítók immár akadálytalanul látják a lélek és a test legrejtettebb sebeit, a pszichiátriai, pszichológiai és bőr- és nemibeteg ellátás titkait is, ha a súlyos veszedelem elhárítása ezt parancsolja. A gyógyszerész és az ápoló a patika vezérének vagy a háziorvosnak jóvoltából elektronikus tekercset formálhat, ám a gyógyszerész csupán az ősi ösvényt folytathatja legfeljebb harminc napra, és a vándornak magának kell megérkeznie a gyógyító portájára. A rendkívüli gyűlés hírnökei a törvények mielőbbi érvényesülését hirdették, hogy a digitális világ árnyéka eloszoljon a rászorulók felett."
+            },
+            "reito": {
+              "title": "A gyógyszerész vényre menő ügye és a háziorvos mindentlátó szeme",
+              "body": "Kedd délután az Országgyűlésben 133 igen, 47 nem és 6 tartózkodás mellett átszaladt az egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú törvények módosítása, amelytől a gyógyszerészek és az okleveles kiterjesztett hatáskörű ápolók hirtelen receptíró tollat kapnak, a háziorvosok pedig az EESZT-ben a legérzékenyebb adatokhoz is korlátozás nélkül hozzáférhetnek. Ennek köszönhetően a doktorok hivatalos indokkal már a pszichiátriai, pszichológiai, valamint bőr- és nemibeteg aktákban is kotorászhatnak, ha valakit éppen súlyos veszély fenyeget. A patikusok és ápolók is oszthatnak e-vényt, de csak akkor, ha a főnök vagy a háziorvos áldását adja rá, ráadásul a gyógyszerész nem kezdhet új terápiát, legfeljebb harminc napra írhat fel adagot, és a gyógyszerért a betegnek személyesen kell bekanyarodnia a patikába. A kormány a kétszámmal nagyobb, kétnapos rendkívüli ülésen gyorsan lezavarta a procedúrát, hogy végre kigyomlálják a digitális bürokrácia útvesztőit."
+            }
+          }
         },
         {
           "source": "HVG",
@@ -10891,8 +10904,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261222/1797938741-temp-1au5kvdb6r2hcjlaedj_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "174ca88521bac20c526835aea52fa71b72793806348a2133348ee83d99e5be33",
       "relatedStories": [
         {
           "source": "Telex",
@@ -10926,7 +10939,20 @@
           },
           "archiveDate": "2026. 12. 03."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Kedden a parlament 138 igen és 47 nem szavazattal, tartózkodás nélkül elfogadta az árkötöttségi törvény eltörlését, ami közvetlenül érinti az új könyvek árusítását és a kiadókat a belföldi parlamenti döntések és a belföldi könyvpiac területén. Ez azt jelenti, hogy 2027. január 1-jétől a kiadók megszabadulnak a megjelenéstől számított egy éven át kötelező, legfeljebb 10 százalékos árrögzítéstől, így a friss kötetekre ismét nagyobb kedvezményeket adhatnak majd. A 2024 óta érvényben lévő, korábbi szigorú szabályozás helyébe lépő módosítást Tarr Zoltán terjesztette az Országgyűlés elé december 1-jén, miután a kormány november 18-án jóváhagyta azt."
+        },
+        "tolkien": {
+          "title": "A betűk láncának törése a Ház falai között",
+          "body": "A belföldi parlament márványcsarnokában a törvényhozók százharmincnyolc igaz szavazattal, negyvenhét ellenében, egyetlen bizonytalan hang nélkül megpecsételték a kötetek árát bilincsbe verő rendelet sorsát, közvetlenül megérintve a belföldi hazai könyvkiadást és az olvasók népét. E szent határozat nyomán kétezer-huszonhét első napján végleg lehullnak a korlátok, és a frissen született könyvek oldalait újra szabadon övezheti a mélyebb kedvezmény áldása a tízszázalékos fék fogsága helyett. Tarr Zoltán kézcsapása és a kormány novemberi jóváhagyása nyomán az Országgyűlés porondjára emelkedett az indítvány, hogy lezárja a könyvszakma évtizedes, nehéz vándorútját. Így vált valóra a törvény eltörlése, amely a belföldi parlament padsorai közül kiindulva formálja át a honi könyvek sorsának menetét."
+        },
+        "reito": {
+          "title": "Olcsóbb betűk parlamentje: lekerül a lakat a könyvesboltok polcairól",
+          "body": "A belföldi parlament kedd délutáni számtanóráján 138 igen és 47 nem szavazat kíséretében hivatalosan is hátrahagyták a könyvek árait eddig szigorúan fogó bilincset, ami alaposan felkavarja a belföldi könyvpiaci állóvizet. A gyakorlatban ez azt jelenti, hogy 2027. január 1-jétől a kiadók végre levegözhetnek, és a friss kötetekre a jelenlegi, szűkmarkú 10 százalékos kedvezmény helyett nagyobb árengedményeket is kiereszthetnek a markukból. A Tarr Zoltán által december 1-jén behozott és a kormány által november 18-án már lepecsételt indítvány ezzel pontot tesz a könyvszakma évtizedes, eddig süket fülekre talált lobbizásának végére."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -10939,9 +10965,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2210584845-tozsde-reszvenypiac-reszveny-technikai-elemzes-kereskedes-befektetes-840180.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "02f22148cb44614408ba45fce716a20c51c38fbb095c65979a413ac2bf0bf698",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Európai Adatvédelmi Testület elfogadta a 38/2026. számú véleményét a GDPR 10. cikke szerinti adatkezelésről, amelyet a svéd adatvédelmi hatóság kezdeményezett. Ez a hivatalos állásfoglalás határozza meg a jövőben a személyes adatok védelmének és az uniós jogszabályoknak a kereteit az érintett területen."
+        },
+        "tolkien": {
+          "title": "A Joga Törvényeinek Ősi Őrzői és a Svéd Földek Hangja",
+          "body": "Az Európai Adatvédelmi Testület szent tanácsa egybehangzó akarattal elfogadta a 38/2026. számú véleményt, mely a GDPR tizedik cikkének titkos ösvényeit világítja meg. E szigorú határozatot a messze északról, a svéd hatóság birodalmából kiinduló kérés hívta életre a birodalmi törvények jegyében. Ezen éleslátó iránymutatás pecsétje örökre megváltoztatja az adatok sötét labirintusában bolyongó lelkek sorsát és kötelességeit."
+        },
+        "reito": {
+          "title": "Ahol a Svéd Hatóság Kopogtat, ott az Adatvédelmi Testület Válaszol",
+          "body": "Az Európai Adatvédelmi Testület hivatalosan is áldását adta a 38/2026. számú véleményre, amely a GDPR 10. cikke szerinti adatkezelés sötét titkait boncolgatja. A svéd adatvédelmi hatóság annyira belelendült a dologba, hogy személyesen kezdeményezte ezt a csodás kis papírt."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -10953,9 +10992,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/h/o/r/hormuz-879539.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "3c140a1949e2ee4b1aea32a493c6197e5997874e5402e30e0590be6f9c0e8957",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Irán kedden az Egyesült Államokat tette felelőssé egy dél-iraki légicsapásért, amelyben három iráni és egy iraki állampolgár vesztette életét, míg a közel-keleti olajszállítási útvonalakon történt támadások nyomán a Brent olaj ára 2,5 százalékkal közel 93 dollárra, a WTI pedig 2,6 százalékkal 83,8 dollárra emelkedett. Ezzel párhuzamosan az amerikai kongresszus által elfogadott, fejlett chipek exportjára vonatkozó szigorúbb szabályok és a közel-keleti eszkaláció hatására a Nasdaq 100 határidős indexe 1,6 százalékos mínuszban állt, az Nvidia árfolyama pedig több mint 5 százalékkal esett a nyitás előtti kereskedésben. A dél-iraki légicsapás áldozatai között az iráni Forradalmi Gárda tanácsadói és egy iraki milícia parancsnoka is szerepeltek, Teherán pedig válaszlépéseket helyezett kilátásba. A Bászra kikötőjénél és a Hormuzi-szoros térségében történt incidensek, valamint az olajkínálat esetleges kiesése a szállítási és biztosítási költségek emelkedésén keresztül drágítják az energiahordozókat, amelyek mindkét olajfajta esetében közel kéthetes csúcsot eredményeztek."
+        },
+        "tolkien": {
+          "title": "Amikor a homok tüzet hány, és a mélység ára egekbe szökik",
+          "body": "Irán seregei az Egyesült Államokat kiáltották ki bűnösnek egy dél-iraki vérontásért, amelyben három iráni lélek és egy iraki harcos vesztette el halandó életét, a Forradalmi Gárda tanácsadóinak és egy milícia parancsnokának vérét ontva. A Hormuzi-szoros és a Bászra kikötője felett átok ül, miután tankerek sorsa törik meg a békét, a kőolaj áradó folyama pedig drágábbá vált, a Brent hordónkénti ára közel 93 dollárra, a WTI-é pedig 83,8 dollárra szökött fel a kéthetes csúcs magasságába. A távoli tengerentúli birodalom csarnokaiban, a kongresszus törvényei által megbilincselt chipek exportja és e fegyveres viharok sötét árnyai vetülnek a piacokra, minek következtében a Nasdaq 100 indexe mélybe zuhant, és az Nvidia aranyló részvényei is több mint öt százalékkal süllyedtek a hajnali homályban."
+        },
+        "reito": {
+          "title": "Olaj a tűzre és chipek a levesbe: amikor a Közel-Kelet rángatja a tőzsdét",
+          "body": "Irán kedden rögvest Washingtonra osztotta a felelősség fekete péterét egy dél-iraki légicsapásért, amely négy áldozatot – köztük a Forradalmi Gárda tanácsadóit és egy iraki milíciaparancsnokot – követelt, mire Teherán méregerős válaszlépésekkel fenyegetőzött. Nem elég a fegyvercsörgés, Bászra közelében és a Hormuzi-szoros környékén a hajók is áldozatul estek a támadásoknak, aminek köszönhetően a Brent hordónkénti ára kerek 93 dollárra, a WTI pedig 83,8 dollárra ugrott, elérve a kéthetes csúcsot. Mindehhez az amerikai kongresszus is hozzátette a magáét a fejlett chipek exportszabályainak szigorításával, aminek hatására a Nasdaq 100 határidős indexe 1,6 százalékos gyomrost kapott, az Nvidia pedig több mint 5 százalékos eséssel indította a napot a nyitás előtt."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -10983,8 +11035,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/o/r/s/orszaghaz-parlament-telen-639749.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "220f2f8a0e36ba69cd06743ebc930b8a57a4c4549b8373f816f1482f2c89c343",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -11225,7 +11277,20 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A kormánypárt képviselői által kezdeményezett házszabálymódosítást 133 igen és 52 nem szavazattal fogadta el a belföldi parlament, ami alapjaiban érinti az Országgyűlés működését, a Tisza képviselőit, valamint a plenáris ülések és a bizottságok szabályait. A 2027. február 1-jén – Baka András köztársasági elnök aláírása esetén – hatályba lépő változtatások nyomán jövő februártól hetente csak egyszer lesznek napirend előtti felszólalások, megszűnik a képviselői helyettesítés a bizottságokban, és a plenáris üléseken kizárólag az Országgyűlés Hivatala készíthet videófelvételt és élő közvetítést, míg a sajtónak és a képviselőknek ezt tiltják. Az új előírások értelmében a letartóztatott képviselők tiszteletdíjuk felét kapják meg, az európai parlamenti képviselők pedig nem szólalhatnak fel a plenáris üléseken, de az uniós ügyekkel foglalkozó állandó bizottság nyilvános ülésein részt vehetnek tanácskozási joggal."
+        },
+        "tolkien": {
+          "title": "A Törvények Csarnokának Új Rendje",
+          "body": "A belföldi parlament márványcsarnokában a kormánypárt kezdeményezésére 133 igennel és 52 nemmel pecsételték meg a Ház ősi szabályait, amelyek mélyen érintik a Tisza képviselőit és az Országgyűlés egészét. 2027. február első napján, ha Baka András köztársasági elnök kezete rányomja a pecsétet, új idők szelének fuvallata tör be: a plenáris ülések sora ritkul, a szónokok hangját megnyirbálják, és a Hivatal vaspáncélos őrei veszik át a kizárólagos jogot a krónikás képek rögzítésére. A bilincsbe vert főemberek kincseinek fele zárolva várat ítéletre, az idegen földről jött követek pedig elveszítik hangjukat a fő gyűlésen, csupán a bizottságok homályosabb szegletében suttoghatnak."
+        },
+        "reito": {
+          "title": "Házszabály-keringő: kevesebb duma, szigorúbb kassza",
+          "body": "A belföldi parlamentben a kormánypárti mesterek 133 igen és 52 nem szavazattal szuszakolták át a házszabálymódosítást, amely alaposan felkavarja a Tisza képviselőinek és az Országgyűlés népének mindennapjait. Ha Baka András köztársasági elnök 2027. február 1-jén aláírja a paksamétát, a képviselői hiányzások után járó pénzelvonás megszűnik, a letartóztatottak bérfele pedig letéti számlára vándorol, ahonnan vagy a Hivatalhoz, vagy a tulajdonoshoz kerül. A brüsszeli térfélen játszó EP-képviselők eközben kiiratkoznak a plenáris felszólalásokból, és átvonulnak az uniós bizottságba bámészkodni, míg a hazai porondon a videózás jogát kizárólag a Hivatal kapja meg, így a tiltott helyen kamerázó képviselőre egynapos pihenő vár."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -11237,9 +11302,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/t/r/a/tranzakcios-illetek-banki-dijak-bankszamla-atutalas-illetek-bankok-szamlacsomag-lakossag-ma-879531.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "0cfda51ba67f5577d0e544978480979cc5f1fa46166f3b4d496913d8cbccc2da",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A belföldi bankszektort és a lakossági, valamint vállalati ügyfeleket, továbbá az olyan nemzetközi fintech szolgáltatókat, mint a Wise és a Revolut, az év eleji tranzakciós illeték változásai és az abból fakadó díjmódosítások érintik. Január elsejétől az átutalások és postai befizetések utáni tranzakciós illeték 0,45 százalékos maradt, de a magánszemélyeknél a mentességi sáv 50 ezer forintról 150 ezer forintra nő, míg az egy tranzakció utáni maximális összeg 20 ezerről 30 ezer forintra, a devizaváltási megbízások kiegészítő illetékének plafonja szintén 30 ezer forintra emelkedik. A lakossági szegmensben a legtöbb nagybank – az Erste, a K&H, az MBH és a Raiffeisen – a 150 ezer forintos illetékmentességet azonnal, 2027. január elsejétől érvényesíti, a 30 ezer forintos plafonemelést pedig február közepétől vezeti be, miközben a vállalati ügyfeleknél a drágulást január és február folyamán léptetik életbe, a Wise pedig január 4-étől módosítja díjait."
+        },
+        "tolkien": {
+          "title": "A kincstári terhek árnyéka: változó ezüst és arany a hazai számlák kapuinál",
+          "body": "A belföldi pénzintézetek csarnokait, a magyar föld lakóinak millióit, a cégek birodalmait, valamint a Wise és a Revolut távoli réveiből érkező vitorlásokat is eléri a tranzakciós terhek változása. Az átutalások és postai befizetések sáfárkodása továbbra is a megbízások 0,45 százalékát követeli, ám a magánszemélyek számára az adómentesség szent határa ötvenezerről százvönven ezer ezüstre, azaz forintra hág fel, míg a terhek legfelső korlátja húszezer helyett harmincezer forintra hízik, és a devizaváltás rablánca is ekkora plafonig nyúlik. Az Erste, a K&H, az MBH és a Raiffeisen seregei már január első napján felmutatják a mentesség ajándékát, míg a harmincezres felső korlát vasökle csak február közepén sújt le a lakosságra, a vállalatok rendjében pedig már január és február fagyos napjain megkezdődik a drágulás. E szigorú rendelkezések nyomán a kisebb összegek vándorlása könnyebb teherrel indul útnak a számlák rengetegében, ám a hatalmas kincsek átköltése és a céges kifizetések nehezebb préssé váltak a kirótt ezüstök miatt."
+        },
+        "reito": {
+          "title": "Banki rablóhuzavona: százezerrel kitolt mentesség és harmincezres felső plafon",
+          "body": "A hazai lakosságot, a nagybankokat – név szerint az Erstét, a K&H-t, az MBH-t és a Raiffeisent –, a vállalati számlák birtokosait, valamint olyan nemzetközi fenegyerekeket, mint a Wise és a Revolut, alaposan nyakon csípi az év eleji tranzakciós illetékcsavar. Az állami sarok maradt a régi 0,45 százalék, de a magánszemélyek bűvös mentességi határa hirtelen felszökött 50 ezerről 150 ezer forintra, miközben a tranzakciónkénti felső korlát 20 ezerről 30 ezerre, sőt a devizaváltás extrája is pont ugyanennyire kúszott fel. A bankok ráadásul kettős mércével játszanak: az Erste, a K&H, az MBH és a Raiffeisen a 150 ezres ajándékot azonnal, már 2027. január 1-jén beadja a közösbe, de a 30 ezres felső határ drágulásával február közepéig várnak, a cégeknél pedig már januárban és februárban learatják a nehezét."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -11251,9 +11329,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/v/a/s/vasarlas-kiskereskedelem-szilveszter-nyitvatartas-unnepi-nyitvatartas-karacsony-munkaszuneti-879525.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "5d24e5222f6b114ce8af940dca885f2c0411eac81c3e3dec4bcc1c571ed6d30e",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Belföldön a karácsonyi ünnepek és az év vége miatt a nagy élelmiszerláncok, a kiskereskedelmi üzletek, a posták, a gyógyszertárak, valamint a bevásárlóközpontok és gyorsétteremláncok is módosított nyitvatartási renddel működnek. December 24. és 26. között a legtöbb bolt és szolgáltatóhely teljes egészében zárva tart, míg szilveszterkor és az újév napján eltérő, gyakran rövidített zárási időpontok lépnek érvénybe."
+        },
+        "tolkien": {
+          "title": "A Nagy Pihenő Napjai: Így zárulnak a kapuk az esztendő végén",
+          "body": "Belföldön a fenyőünnep előtti utolsó órákban a kereskedelem csarnokai kitárják kapuikat a népek előtt, hogy felkészüljenek a közelgő csendre. Három napon át, december huszonnegyedikétől huszonhatodikáig azonban lakat kerül a boltok és posták ajtajára, és a tűzhelyek körüli pihenés veszi át a hatalmat. A változás következményeként a vándoroknak és a háziaknak a szenteste előtti kedden és szerdán kell megrohamozniuk a kamrákat, mert az év utolsó napján már csak rövidített órák szerint nyílnak meg a bazárok. Így a készletek felhalmozásának ideje most jött el, mielőtt a mély téli csend és a zárva tartó kapuk korszaka ráköszönt a hazai utakra."
+        },
+        "reito": {
+          "title": "Ünnepi nyitva-csukás: Amikor a polcok is szabadságra mennek",
+          "body": "Belföldön a boltok, a posták és a gyorséttermek idén is betartják a háromnapos karácsonyi szünetet, így december 24. és 26. között hiába is kopogtatna bárki a zárva tartó portákon. A rohamot a vásárlók kedden és szerdán este 11-ig kinyitó hipermarketekben (például a Tescónál, az Auchannál és a Metrónál) veszik át, ahol a tömeg még utoljára megrohamozza a kasszákat."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -11266,8 +11357,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261222/1797942807-temp-tanj0g6brvdi4ehaknl_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "89edf81abef3cd5d260e645b5482c413616b473922e8b7311963e39a035cd831",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -11350,7 +11441,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Kedd délután az Országgyűlés elfogadta a házszabály és az országgyűlési törvény módosítását, amelyet a Tisza Párt 133 jelen lévő képviselője támogatott, míg 53 ellenzéki képviselő nemmel szavazott. A Baka András köztársasági elnök aláírásától függően 2027. február 1-jén hatályba lépő változtatások értelmében februártól hetente csak egyszer lesznek napirend előtti felszólalások, amely a miniszterelnökre és a kormány tagjaira is kiterjed, emellett korlátozzák a személyes érintettség miatti felszólalási időt egy percre, eltörlik a hiányzásokért járó tiszteletdíj-csökkentést, csökkentik a fegyelmi büntetések maximális mértékét, valamint megtiltják a sajtónak és a képviselőknek a plenáris ülések videózását. A gyakorlatban ez azt jelenti, hogy szűkülnek a kormányfői felszólalási lehetőségek és a képviselői videózás jogai, miközben enyhülnek a büntetések, és megszűnnek a szavazási hiányzások anyagi szankciói."
+        },
+        "tolkien": {
+          "title": "A Törvények Csarnokának Új Rendje és a Hallgatás Palástja",
+          "body": "A Fény és Vita csarnokában a Tisza Párt százharminchárom jelen lévő követe pecsételte meg a Ház rendjét, míg ötvenhárom ellenzéki pajzs emelkedett ellene, hogy Baka András köztársasági elnök kézjegye után, 2027. február első napján kezdetét vegye az új kor. A napirendek tiszta forrása megfogyatkozik, a szónokok ideje egyetlen lélegzetvételre olvad, a hiányzók aranyát pedig nem mérik többé büntetés mérlegén, miközben a krónika ércbe vésett tolla egyedül a Hivatal kezébe adatik, a fegyveres vagy renitens kezeket pedig súlyos hónapok sötét fogsága sújtja. E változások nyomán a csarnok falai között csendesebb mederbe terelődik a szó ereje, a letartóztatott fejedelmek kincse rejtett kelyhekbe kerül, a harsány képek és a hiányzások vihara pedig elcsitul a törvény szigorú mértékje alatt."
+        },
+        "reito": {
+          "title": "Ahol a hiányzó képviselő is pénzre vált, a kamera pedig lakat alá kerül",
+          "body": "Kedden délután a parlament – a Tisza Párt 133 szavazatával 53 ellenében – átírta a házszabályt és az országgyűlési törvényt, így ha Baka András köztársasági elnök is rábólint, 2027. február 1-jén élesedik az új felállás. Ettől kezdve a napirend előtti viták heti egy alkalomra apadnak, a személyes sérelmeket egy percben kell lezárni, a hiányzásokért eddig járó büntetéseket pedig elfelejtik, miközben a plenarista videózás jogát egy tollvonással kizárólag az Országgyűlés Hivatalának tartják fenn. A gyakorlatban ez azt jelenti, hogy a tisztségviselők büntetései három hónapra zsugorodnak, a lakat alá helyezett EP-képviselők csak bizottságban moroghatnak, a letartóztatottak fizetésének felét pedig letéti számlán őrzik a bírósági ítéletig."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -11363,9 +11467,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/t/h/e/the-brick-dronfelvetel-realis-wam-879513.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "85f8d7f8cb8be1f5ccad8aa49e670ca9501258b84f1a14152d3307fe8eb3db9e",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Raiffeisennel kötött finanszírozási szerződést a fejlesztő a budapesti, Széll Kálmán tértől sétatávolságra lévő, The Brick elnevezésű irodaház-konverziós lakóingatlan-projektre. A megállapodás értelmében a bank a Realis WAM kezelésében álló Realis 1 Ingatlanfejlesztő Alap projektjét finanszírozza, amely a külföldi ingatlanfejlesztési piaci trendekhez hasonlóan a meglévő épületszerkezet megtartásával valósul meg. A decemberben kezdődő, nyolc emeletes, 80 lakásos lakóépület kialakítása 2028 második negyedévére várható befejezéssel ér véget. Ezzel a megállapodással a fővárosi ingatlanpiacon egy újabb jelentős átalakítás kap tőkeinjekciót a külföldi gazdasági hírekben is gyakran elemzett banki finanszírozási struktúrák keretében."
+        },
+        "tolkien": {
+          "title": "A Téglák Krónikája: Új alapok a Széll Kálmán tér árnyékában",
+          "body": "A Széll Kálmán tér szomszédságában, a megkövesedett irodák falai között nyolc emelet magas lakóhely születik meg a Raiffeisen bank pénzügyi pajzsával és a Realis WAM által őrzött Realis 1 Ingatlanfejlesztő Alap akarata szerint, The Brick néven. A december fagyos hajnalán ébredő építkezés során kő kövön marad a régi vázak megtartásával, hogy a konverzió szent műveként 80 lakás emelkedjen a magasba. A csillagok járása és a szerződés pecsétje szerint a munka 2028 második negyedévének napján éri el kapuit. Ez a gazdag ingatlanbefektetési áramlás új mederbe tereli a főváros és a külföldi tőkepiacok kapcsolatának sorsát."
+        },
+        "reito": {
+          "title": "A tégla, a bank és a nyolc emelet csodás esete",
+          "body": "A Raiffeisen rábólintott a pénztárcanyitásra, így a Széll Kálmán tér közelében álló, The Brick nevű irodaházból hamarosan nyolc emeletes, 80 lakásos lakóingatlan lesz a Realis WAM által kezelt Realis 1 Ingatlanfejlesztő Alap jóvoltából. A decemberben rajtoló ingatlanfejlesztési hadművelet nem pepecsel az alapok lebontásával, hanem a meglévő épületszerkezet megtartásával, konverziós bravúrral hozza tető alá a lakásokat 2028 második negyedévére. Ezzel a külföldi pénzügyi alapok mintájára működő hazai ingatlanpiacon a banki gurítással a beton és a tégla végre megkapja a magáét."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
