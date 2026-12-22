@@ -86,8 +86,21 @@
           ],
           "image": "",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "deb4113e56d07cdd8522f57c61e67df945af45c8107f071ec1b1f9b6f600e22b",
+          "variants": {
+            "original": {
+              "body": "A parlament 133 igen és 53 nem szavazattal elfogadta a Tisza Párt novemberben kezdeményezett házszabály-módosítását, amely érinti a belföldi törvényhozás plenáris üléseit és a képviselők felszólalási rendjét. A gyakorlati következmény az, hogy a képviselőcsoportok és a miniszterelnök is csak hetente egyszer kapnak napirend előtti felszólalási lehetőséget, miközben rövidebbé válnak a beszédek, tilossá válik a videókészítés az ülésteremben, és az európai parlamenti képviselők kizárólag az európai uniós ügyekkel foglalkozó bizottság ülésein vehetnek részt tanácskozási joggal. A Tisza Párt belföldi parlamentben benyújtott indítványa a tartalmasabb munkát és a működés átláthatóbbá tételét célozta meg. Ezzel a szigorítással és átszervezéssel a plenáris ülések formátuma és a belföldi politikai szereplők napirendi joga is alapvetően megváltozik."
+            },
+            "tolkien": {
+              "title": "Az Igazság Csarnokának Új Törvényei",
+              "body": "Az országgyűlés kőbe vésett oszlopai között a belföldi parlament 133 igennel és 53 nemmal, ellenvetés nélkül pecsételte meg a Tisza Párt novemberi kezdeményezésére született házszabály-módosítást. E szigorú rendelet nyomán a belföldi törvényhozás szent terében a képviselőcsoportok és a miniszterelnök is csupán egyetlen alkalommal emelhetik fel szavukat az ülés minden hetében, míg a beszédek hossza megfogyatkozik, a mozgóképek rögzítése pedig örökre tiltottá válik az ülésterem belső fertályán. Az európai parlamenti küldöttek ettől fogva száműzetnek a plenáris csarnokokból, és csupán az uniós ügyek bizottságának homályos tanácskozásain formálhatják a jövőt tanácskozási joggal. A Tisza e mélyreható átalakítással a belföldi parlament munkájának tisztaságát és fegyelmét hívta életre, hogy a szó se pazarlódjék hiába."
+            },
+            "reito": {
+              "title": "Videótilalom és heti egy menet a Tisza szerint",
+              "body": "A belföldi parlament 133 igen és 53 nem szavazattal simán rábólintott a Tisza Párt novemberi házszabály-módosítására, így aztán alaposan átrajzolódott a belföldi törvényhozás menetrendje. A gyakorlatban ez azt jelenti, hogy a képviselőcsoportok és maga a miniszterelnök is hetente pontosan egyszer kap napirend előtti felszólalási lehetőséget, ráadásul rövidülnek az idők, a kamerákat pedig el kell felejteni az ülésteremben. Az európai parlamenti képviselők sem fognak már a plenáris üléseken beszélni, mert a belföldi parlament új szabályai szerint csak az uniós ügyekkel foglalkozó bizottság ülésein vehetnek részt tanácskozási joggal. A Tisza mindezt azzal indokolta, hogy tartalmasabb és lényegre törőbb munkát akar ösztönözni a tisztelt házban."
+            }
+          }
         },
         {
           "source": "HVG",
@@ -9982,9 +9995,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-md/n/e/m/nemzetgazdasagi-miniszterium-kiskereskedelem-inflacio-ngm-megtakaritas-kiskereskedelmi-forgalo-698135.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "d3f0900a2f531f139f83566e070f926687382514e701d1d844f7e34ff573e334",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A belföldi háztartások körében elvégzett, november 19. és 25. közötti MNB-felmérés szerint a rosszabb következő évre készülők aránya a munkaképes korúaknál 26 százalékra, a nyugdíjasoknál 34 százalékra emelkedett a belföldi gazdasági környezetben. A megkérdezett lakosság körében a nehezebb időszakra való felkészülés elsődleges okaként az infláció emelkedése szerepel, miközben a jelzáloghitelt felvenni tervezők aránya 2,7 százalékra esett vissza az Otthon Start Program október 27-i kivezetését követően."
+        },
+        "tolkien": {
+          "title": "A belföldi háztartások völgyében sötétülő árnyak és a lassan lohadó remény krónikája",
+          "body": "A belföldi földek lakói, ezerháromszáz tűzhely őrzői gyűltek össze lélekben az MNB novemberi nagytanácsán, mikor a nehéz esztendők szelleme kiterjesztette szárnyát a tartományok felett. A munkaképes nép körében huszonhatra, míg az öregek sátraiban harmincnégy százalékra hízott azok tábora, kik viharos időkre és éhező esztendőkre számítanak a dráguló idők szele miatt. Miközben a kincstár kapui és az Otthon Start lángoszlopai október 27-én kialudtak, a hitelszerződés fonalát szövők serege alig 2,7 százalékra olvadt, és a megtakarítások aranyló halmai is ötvenhat százalékra apadtak. E sötétlő órán a lakosság a közelgő veszedelem súlya alatt megfontoltabban veti meg lábát a mindennapok ösvényein, s a bizonytalanság fagyos lehelete fékezi a belföldi porták pénzügyi terveit."
+        },
+        "reito": {
+          "title": "Infláció a kanyarban, hitel a múlté: így készülődik a belföldi lakosság a fekete levesre",
+          "body": "A belföldi fronton az MNB november 19. és 25. között levezényelt 1300 fős hadművelete rögzítette a pillanatot, amikor a lakosság megelégelte a napos időt: a munkaképes pesszimisták tábora 26 százalékra, a nyugdíjasoké pedig 34 százalékra hízott. Az Otthon Start Program október 27-i búcsúzenéje után a jelzáloghitelre vágyók serege kecses huszárvágással 2,7 százalékra zsugorodott, míg a spórolós kedvűek aránya 56-ra, az állampapírra lesők King Kong-szerű tábora pedig 13,3 százalékra esett."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -9996,8 +10022,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/f/_/3/f-35-izrael-tamadas-ellencsapas-megtorlas-public-domain-706649.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "99d5583b7db27153e956e2784b37e4bffb6cea604a409a8841e8b91ea6c977e5",
       "relatedStories": [
         {
           "source": "NBAnews.hu",
@@ -10045,7 +10071,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Netanjahu volt kormányfő december 9-én, egy nappal az Ejzenkot-kormány hivatalba lépése előtt írásos parancsot adott egy Irán elleni támadás végrehajtására, amelyet a december 11-i hatalomátadáson ismertettek az új vezetőssel, ám Liberman még aznap lefújta az akciót a vezérkari főnökkel egyeztetve. Ezzel a külföldi eseménnyel összefüggésben a felek élesen vitatkoznak a történtekről: Ejzenkot tagadja a tájékoztatást, Liberman koholmánynak minősítette a szavakat, a katonai rádió szerint pedig a vezérkari főnök ellenezte az akciót, mert Washington elzárkózott a közös hadművelettől. A vita nyomán Ejzenkot Floridába utazva arra kérte Rám Ben Barakot, a Kneszet ideiglenes külügyi és védelmi bizottságának elnökét, hogy a tények tisztázása érdekében hívja össze a hírszerzési albizottság rendkívüli ülését. A Miniszterelnöki Hivatal felszólította az érintetteket a nyilvános kiteregetés befejezésére, míg a Kneszet bejelentette, hogy Ben Barak zárt meghallgatást kezdeményez és beidézi az illetékes tisztviselőket, miután felállnak a végleges parlamenti bizottságok."
+        },
+        "tolkien": {
+          "title": "A Hatalom Árnyéka és a Meg nem Vívott Csata Krónikája",
+          "body": "A Közel-Kelet földjén Netanjahu, a volt kormányfő december kilencedikén, az Ejzenkot-kormány hivatalba lépésének küszöbén írásos parancsot adományozott a fegyveres vezetésnek egy Irán elleni hadműveletre, amelynek tervét Guy Markizeno katonai titkár és Shmuel Ben Ezra nemzetbiztonsági tanácsadó terjesztette elő december tizenegyedikén. E rovat külföldi eseményeinek forgatagában e gyúlékony parancs nyomán mély szakadék tátongott, ám Liberman napfényes órákban egyeztetett a vezérkari főnökkel, és a fegyvereket lecsendesítve lefújta a küzdelmet. Míg a felelősség terhétől hangos a távol-keleti vidék, Ejzenkot Floridába indult Donald Trump amerikai elnök elé, Rám Ben Barak pedig a Kneszet kapuin belül zárta össze a tanácskozást, hogy a homályba merült terveket vizsgálatra idézze meg a titkos kamrákban. E féktelen vita vihara ellenség malmára hajtja a vizet, így a Miniszterelnöki Hivatal szigorú parancsban intette rendre a szócséplőket, nehogy a nyilvánosság lángja felemssze az ország békéjét."
+        },
+        "reito": {
+          "title": "Így ne indíts háborút két kávé között: Netanjahu különös esete a lebukott iráni tervvel",
+          "body": "December 9-én Netanjahu volt kormányfő egy éles kanyarral írásos parancsot adott egy Irán elleni katonai csapásra, éppen egy nappal az Ejzenkot-kormány hivatalba lépése előtt, ám a külföldi hírek ezen látványos fejezete gyorsan fordulatot vett. A külpolitikai csatatéren játszódó ügyben a december 11-i hatalomátadáson még részletesen ismertették az önálló és a közös amerikai-izraeli csapás dátumait is a titkárokkal, de Liberman azon frissiben egyeztetett a vezérkari főnökkel, és határozott mozdulattal lefújta az egészet. Az eredmény egy hangos adok-kapok lett: míg Ejzenkot mit sem tudott a küszöbön álló buliról, Liberman simán koholmánynak nevezte a mesét, a vezérkari főnök pedig Washington elzárkózása miatt amúgy sem akart egyedül rohamozni. Végül Ejzenkot Floridába repült Donald Trumphoz, Rám Ben Barak pedig azzal a lendülettel zárt bizottsági ülést hívott össze, hogy számon kérje a nyilvánosság előtt összevissza beszélt titkokat, miközben a Miniszterelnöki Hivatal arra kérte a társaságot, hogy azonnal fejezzék be a teregetést, mielőtt még tényleg baj lesz."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -10305,8 +10344,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2278128026-ormenyorszag-ormeny-zaszlo-nagykovetseg-epulet-kaukazus-orszag-d-879543.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "18e855f55edd660396fbc9641a977f2de74328445624cbddaa338d0c7240de4b",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -10388,7 +10427,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Moszkva és Jereván diplomáciai feszültségei közepette Szergej Nariskin, az SZVR vezetője arról beszélt, hogy a nyugati országok Örményországot vették célba, és azt akarják, hogy az ukrajnai sorsra jusson az Oroszországgal való kapcsolatok megszakításával. A külföldi hírek rovatához kapcsolódó nemzetközi politikai konfliktusban Alen Szimonyan örmény politikus arra utalt a Telegramon, hogy jobb lenne kerülni az ország fenyegetését és az ukrajnaihoz hasonló fegyveres konfliktusok megismétlését. A két ország viszonyát tovább nehezíti, hogy Örményország 2025 tavaszán törvényt fogadott el az európai uniós csatlakozási folyamat megkezdéséről, amire reagálva Vlagyimir Putyin orosz elnök a szövetségek közötti választásra szólította fel Jerevánt. A helyzetet továbbá az is árnyalja, hogy az EGU tagállamai kedden tartanak tanácskozást, amelyen Dmitrij Peszkov tájékoztatása szerint Örményország tagságának kérdése is napirendre kerül."
+        },
+        "tolkien": {
+          "title": "A birodalmi árnyék árja: Jereván sorsa a mérlegen",
+          "body": "A messzi észak titkos tanácsteremben Szergej Nariskin, az SZVR nagytudású ura felemelte szavát, kijelentve, hogy a nyugati birodalmak seregei Örményországot vették célba, hogy Ukrajna sorsára juttassák azt. Ez a külföldi földeket rengető nemzetközi viszály a ködös határokon túl dörömböl, ahol Alen Szimonyan vészjósló kérdésekkel intett az ukrajnai pusztítás borzalmai ellen. A fagyos szövetségek évszázados láncai recsegnek, miután Örményország 2025 tavaszán törvényt hirdetett az uniós utakon való járásról, Vlagyimir Putyin trónjáról pedig felelősségre vonás és választás kiáltása hangzott fel. Az Eurázsiai Gazdasági Unió hatalmasai pedig ezen a keddi napon gyűlnek össze egekig érő vitára, hogy Dmitrij Peszkov szavai szerint megpecsételjék vagy megóvják Jereván tagságának sorsát a birodalom asztalánál."
+        },
+        "reito": {
+          "title": "Ahol a Kreml iránti hűség és az uniós rózsák csatája zajlik",
+          "body": "Szergej Nariskin, az SZVR főnöke a FÁK-tagállamok ülésén nem kímélte a szavakat, amikor kijelentette: a nyugatiak azon mesterkednek, hogy Örményország lemásolja Ukrajna sorsát, és hátat fordítson az orosz barátságnak. A külföldi ügyek színpadán Alen Szimonyan azonnal fel is tette a kérdést a Telegramon, hogy vajon Kinzsal és Oresnyik rakéták célozzák-e majd Jerevánt a különleges műveletek nevében. A moszkvai fejfájást csak tetézi, hogy Örményország 2025 tavaszán törvénybe iktatta az uniós csatlakozási út kezdetét, mire Putyin elnök azonnal választ követelt a szövetségek útvesztőjében. A történet pikantériája pedig az, hogy az EGU keddi tanácskozásán Dmitrij Peszkov szerint pont ezt a csökönyös tagsági kérdést terítik majd szét az asztalon."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -10401,8 +10453,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "2054fcb56c8aafc22d4df48d266b0b083745f2b13842ce7310647651f0c5ac3c",
       "relatedStories": [
         {
           "source": "Telex",
@@ -10891,7 +10943,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Országgyűlés keddi döntése értelmében a tűzoltóság január 1-jétől visszakapja nevét, és Országos Tűzoltó és Polgári Védelmi Parancsnokság néven folytatja munkáját, a parlamentben pedig a jövőben nem lehet majd videózni az ülésteremben. Ez a belföldi parlamenti jogalkotás és belföldi rendészeti, valamint közhatalmi szabályozás többek között azt a gyakorlati következményt hozza, hogy áprilistól a helyi feladatokat a hivatásos tűzoltóparancsnokságok és őrseik veszik át a kirendeltségektől, emellett nő a rendvédelmi dolgozók illetménye is. December 31-én megszűnik a Nemzeti Pedagógus Kar, átalakul a pedagógusképzés, bővül a tankönyvek választéka, és a gyógyszerészek, valamint az okleveles kiterjesztett hatáskörű ápolók is jogosulttá válnak receptek kiírására. Az iskolaérettségről az Oktatási Hivatal helyett az óvodapedagógusok, az óvodavezetők és a szülők döntenek közösen, míg a vagyongazdálkodásban, a vasúti pályaudvarok hasznosításában és a felszámolási eljárásokban – ahol 100 millió forint felett független értékbecslő kötelező – szigorúbb szabályok lépnek életbe."
+        },
+        "tolkien": {
+          "title": "A Tűz Őrzőinek Új Neve és a Ház Törvényei",
+          "body": "Az Országgyűlés belföldi törvényhozási csarnokában dőlt el, hogy a belföldi rendvédelem lánglelkű fiai január első napján visszanyerik ősi nevüket, így a katasztrófavédelem Országos Tűzoltó és Polgári Védelmi Parancsnokság néven éled újjá, míg az ülésterem szent falai között szigorú tilalomként elnémul a mozgóképek rögzítése. E méltóságteljes határozatok nyomán április virradatával a helyi terhek súlyát a hivatásos tűzoltóparancsnokságok és őrseik veszik vállukra a kirendeltségektől, a fegyveres szolgálók pedig bérük emelkedésének örvendhetnek. Az oktatás birodalmában az év utolsó napján porlad el a Nemzeti Pedagógus Kar, miközben az iskolaérettség titkát az óvodapedagógusok, óvodavezetők és szülők hármas szövetsége fejti meg, a gyógyító arts mesterei, a gyógyszerészek és az okleveles kiterjesztett hatáskörű ápolók pedig új jogot nyernek az írnoki receptek papírra vetésére. A vagyonok és vasutak birodalmában szigorú lakatok zárulnak, a felszámolási viharokban pedig százmillió aranyat érő határ felett független értékbecslő igazságos mérlege dönt."
+        },
+        "reito": {
+          "title": "A Tűzoltó Nevet kap, a Gyógyszerész meg tollat – Törvényözön a belföldi palotában",
+          "body": "Az Országgyűlés belföldi üléstermében karácsony előtt olyat húztak, hogy a tűzoltóság január 1-jétől visszakapja a nevét, és Országos Tűzoltó és Polgári Védelmi Parancsnokságként menetel tovább, miközben a parlamenti padsorokból hivatalosan is száműzték a kamerázást. Ez a belföldi törvényhozási akció a gyakorlatban azt eredményezi, hogy áprilistól a helyi balhékat a kirendeltségek helyett a hivatásos tűzoltóparancsnokságok és őrseik kezelik, a rendvédelemben pedig pénztárca-nyugtató illetményemelés jön. December utolsó napján pont kerül a Nemzeti Pedagógus Kar pályafutására, az iskolaérettség pecsétjét pedig a hivatal helyett mostantól az óvodapedagógus, az óvodavezető és a szülők közös triója üti rá a gyerekekre, miközben gyógyszerészek és okleveles kiterjesztett hatáskörű ápolók is nekiláthatnak receptet írni. A szigorú pénzügyi és vagyoni szabályok között a százmillió forintos határt elérő felszámolásoknál kötelező lesz független értékbecslőt hívni, az állami cég-részesedések pedig legfeljebb 15 évig nem mozdulhatnak a helyükről."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -13124,9 +13189,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-lg/f/e/l/felrobbant-egy-kriptopenz-megorulnek-erte-a-befektetok-283833.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "7416ea2d91004d82230ae7dc83d6c8a5a024aad363d080bcaa2bd0f437ab9768",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Európai Unióban a kriptoeszközök piacairól szóló, MiCA névre hallgató rendelet szabályozza a kriptoszolgáltatásokat, amelynek értelmében 2024. december 30-i hatálybalépése után idén július 1-jétől már kizárólag érvényes MiCA-engedéllyel lehet ilyen szolgáltatást nyújtani. Az engedéllyel rendelkező szolgáltatók választása jelentősen csökkenti a működési kockázatokat, mivel az uniós jogszabályok szigorú vagyonelkülönítési, felelősségvállalási, átlátható díjazási és díjmentes panaszkezelési kötelezettségeket írnak elő számukra. A Magyar Nemzeti Bank kriptopiaci vezető elemzője és jogi szakértője által összegzett piaci változások a hazai befektetési és pénzügyi szektor szereplőit, valamint a lakossági ügyfeleket is közvetlenül érintik."
+        },
+        "tolkien": {
+          "title": "A MiCA rúnái: Új rend őrzi a digitális kincseket",
+          "body": "Midőn az európai birodalmak törvényhozói megpecsételték a MiCA rendeletét, a kriptoeszközök sötét és kanyargós birodalmában új, szigorú törvények léptek életbe: 2024. december 30-i kihirdetése után idén július 1-jétől már csak a pecsétes engedéllyel bíró őrzők nyújthatnak szolgáltatást. E szent és megmásíthatatlan szabályok bástyaként emelkednek a pénzügyi viharok ellen, megvédve a vándorok vagyonát a csalárd árnyaktól és a felelőtlen alkuszoktól. A Magyar Nemzeti Bank éber krónikásai és törvénytudói által felügyelt piacokon a letétek elválasztása vasfegyelemmel óvja a kincseket a hitelezők seregétől, tisztább ösvényt nyitva a jog keresőinek."
+        },
+        "reito": {
+          "title": "Papírok nélkül ne is bazározz: Így tarol a MiCA a kripto dzsungelében",
+          "body": "A brüsszeli bürokraták úgy döntöttek, hogy elég volt a vadnyugati anarchiából, így a 2024. december 30-án életbe lépett MiCA-rendelet után idén július 1-jétől már csak az a kriptohuszár nyújthat szolgáltatást az EU-ban, akinek pecsétes papírja van a zsebében. Ez a kis adminisztratív apróság annyit tesz a gyakorlatban, hogy a szolgáltatók hirtelen kénytelenek különválasztani a saját zsebüket az ügyfelek pénzétől, ami komoly fejtörést okozhat a trükkös cégeknek. A Magyar Nemzeti Bank adatbázisában szimatoló ügyfelek mostantól feketén-fehéren láthatják, kivel állnak szemben, ráadásul a panaszokat is ingyen és magyarul kell letárgyalniuk az uraknak."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -13154,8 +13232,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/823630f0-4718-4ea2-8d71-307e27693319.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "e95226dd58e697d8fb2c3f039fdf4bf2e395b3e50b08c086b7f0c3b07804fb70",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -14444,7 +14522,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Országgyűlés keddi ülésén Magyar Péter miniszterelnök megköszönte a képviselőknek és a közvéleménynek a május 9-i parlamenti alakuló ülés óta végzett közös munkát, kiemelve, hogy a rendszerváltás óta ez volt a legsűrűbb jogalkotás. A kormányfő a belföldi parlament üléseinek soha nem látott lakossági követését is méltatta, miközben áldott karácsonyt és sikeres új évet kívánt. Ezen a belföldi parlamenti ülésen a miniszterelnök gratulált frakciótársának, a 2025 szeptembere óta a feleségén keresztül a sógorának számító Melléthei-Barna Mártonnak kisfia születéséhez. A hír érinti a Pesti Központi Kerületi Bíróságon bíróként dolgozó Magyar Péter húgát és a fia születésével immár öt gyermek édesapjává vált Melléthei-Barna Mártont."
+        },
+        "tolkien": {
+          "title": "Az Orлік Házának Krónikája és a Családfa Új Hajtása",
+          "body": "A keddi napon az Országgyűlés csarnokában Magyar Péter miniszterelnök mondott köszönetet a május 9-i első gyűléstől szőtt közös munkáért, kijelentve, hogy e falak között a rendszerváltás hajnala óta a legsűrűbb törvényhozás suhant át. A nép fiai soha nem látott éberséggel követték a belföldi parlament tanácskozásait, amely a kormányfő szava szerint nem csupán üres színház, hanem valódi küzdőtér volt. E dicső napon a miniszterelnök áldott karácsonyt és magyar sikerekben gazdag esztendőt kívánt, egyúttal méltltatva a belföldi közélet sorait is. Gratulációját fejezte ki a tiszás frakciótársnak, a testvérét 2025 szeptembere óta feleségül bíró Melléthei-Barna Mártonnak, akinek karjaiban egy újszülött kisfiú, immár az ötödik gyermek született meg."
+        },
+        "reito": {
+          "title": "Parmezán a Parlamentben, azaz így gyarapodik a Tisza és az ország",
+          "body": "Kedden az Országgyűlésben Magyar Péter miniszterelnök kiértékelte a május 9-i alakuló ülés óta lezajlott hajrát, megállapítva, hogy a belföldi parlament történetében ritkán váltották egymást ilyen sűrűn a törvények. A belföldi politikai élet ezen ünnepén a kormányfő megköszönte a soha nem látott nézőszámot, majd az ünnepek jegyében békés karácsonyt és sikeres új évet kívánt a népnek. A nagy összegzés közepette nem maradhatott el a legfrissebb családi leltár sem: gratulált frakciótársának, Melléthei-Barna Mártonnak kisfia születéséhez. Az ötödik gyermekét ünneplő boldog apa 2025 sseptembere óta a miniszterelnök húgának férje, így a sógorság hivatalosan is eggyel több pelenkával bővült, miközben az édesanya a Pesti Központi Kerületi Bíróság bírói székét cserélte le ideiglenesen a családi fészekre."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -14457,9 +14548,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/e28a43e5-c971-4955-9e54-a377af24a0fd.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "bab3725a27fc22dd2768108b89b6559596318be6786be4da7626bd6a2d564ec3",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Országgyűlés év végi ülésén elfogadott jogszabályok értelmében megszűnik a Nemzeti Pedagógus Kar és a Nemzeti Közszolgálati Egyetemen a pedagógusképzés, miközben az Országos Katasztrófavédelmi Főigazgatóság január elsejétől Országos Tűzoltó és Polgári Védelmi Parancsnokság néven folytatja munkáját, áprilistól pedig tűzoltó-parancsnokságok váltják a helyi katasztrófavédelmi kirendeltségeket. A törvénymódosítások előkészítik a rendvédelmi állomány bérfejlesztését, átalakítják az iskolaérettségi döntéshozatalt az Oktatási Hivatal helyett az óvoda és a szülők bevonásával, bővítik a tankönyvválasztékot, valamint visszaállítják a régi utónév-szabályokat is. Mivel a Nemeskürty István Tanárképző Kar egyes képzései nem rendelkeznek akkreditációval, az érintett hallgatók az oktatási tárca közlése szerint más egyetemen folytathatják tanulmányaikat. A Nemzeti Pedagógus Kar az év végével jogutód nélkül szűnik meg, feladatait az Oktatási Hivatal veszi át, az utóneveknél pedig a Nyelvtudományi Kutatóközpont dönt a jegyzékről a régi szabályok szerint."
+        },
+        "tolkien": {
+          "title": "A Törvény Házának Változásai és a Lángok Őreinek Új Neve",
+          "body": "Az Országgyűlés utolsó gyűlésén a képviselők döntése nyomán az Országos Katasztrófavédelmi Főigazgatóság hamvaiból Országos Tűzoltó és Polgári Védelmi Parancsnokság néven éled újjá, áprilistól pedig a helyi kirendeltségek helyén tűzoltó-parancsnokságok őrködnek majd. E szigorú határozatok vihara elsöpri a Nemzeti Pedagógus Kart, amely az év végén jogutód nélkül vész el, míg a Nemzeti Közszolgálati Egyetem falai között elnémul a pedagógusképzés éneke, új utat kényszerítve az akkreditáció hiánya miatt más egyetemek felé terelt ifjakra. A törvények új mederbe terelik az ifjak iskolaérettségének sorsát is, amelyetantúl az óvoda és a szülők határoznak meg, és a régi idők törvényéhez híven az utónevek mezsgyéjét is újjáalakítják a Nyelvtudományi Kutatóközpont szigora szerint. E változások nemcsak a bérfejlesztés ígéretét hozzák el a rendvédelem fegyvereseinek, hanem mély sebeket is vájnak az érintett intézmények és hallgatók sorsában."
+        },
+        "reito": {
+          "title": "Tűzoltók a színen, megszűnt kuckók és a nevek birodalma",
+          "body": "Az Országgyűlés év végi hajrájában jól megszórták a törvénykönyvet: január elsejétől az Országos Katasztrófavédelmi Főigazgatóság Országos Tűzoltó és Polgári Védelmi Parancsnokságként menetel tovább, áprilistól pedig a helyi kirendeltségek átadják a stafétát a tűzoltó-parancsnokságoknak. A nagy ütemben hozott döntések nem kímélték a Nemzeti Pedagógus Kart sem, amely az év végével búcsúzik a mezőnytől, miközben a Nemzeti Közszolgálati Egyetemen is leáll a pedagógusképzés, az akkreditáció hiányában rekedt hallgatóknak pedig az oktatási tárca ígér útbaigazítást más egyetemek felé. Az új menetrend szerint az iskolaérettségről az Oktatási Hivatal helyett az óvoda és a szülők döntenek, az utónevek terén pedig visszatérnek a régi szabályok, így a Nyelvtudományi Kutatóközpont kezébe kerül az anyakönyvezhető nevek sorsa. Mindehhez ráadásul a rendvédelem is megkapja a jövő évi bérfejlesztés és pótlékemelés alapjait, miközben az intézményi átrendeződések alaposan felkavarták a kedélyeket."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -14471,8 +14575,8 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/ngpau1XK8tnCbMKXwGE928p5pqMccHjLxMWJJtm7HKo/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjIvNDhkNGU4NDE1MGJlYmRmMmE4YjhmMGJhZDM4MjI5ZDgyYWU5Y2QzZTBkYWU0MTA5N2I1NjlkNzYzM2E3YTk3MQ.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "cefb356a4a487c44c89c2fa57a495b328ccd1063c3bbb3977f89289d3578a8b6",
       "relatedStories": [
         {
           "source": "Fűzővel kifelé!",
@@ -14514,7 +14618,20 @@
           },
           "archiveDate": "2026. 12. 16."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az NFL alapszakaszának 15. fordulójában a Buffalo Bills 34–28-ra legyőzte a Chicago Bearst, megszakítva ellenfele nyolcmeccses győzelmi sorozatát, míg Josh Allen a századik alapszakaszmeccs-győzelmét aratta irányítóként. A győzelem révén a Buffalo hibátlanul teljesített az NFC Északi csoportjának csapatai ellen, ami jól mutatja a csapat kiemelkedő formáját a rájátszás előtt. A mérkőzésen D."
+        },
+        "tolkien": {
+          "title": "A bivalyok vihara és az északi birodalom hódítói",
+          "body": "Íme, a napok könyvében megíratott, hogy a Buffalo Bills serege 34–28 arányban diadalmaskodott a Chicago Bears vitézei felett, megtörve nyolc csatán átívelő győzedelmes menetelésüket. Josh Allen, a századik győzelmét arató vezér karja által, hibátlan győzelmet aratott az északi tartományok összes népe ellen. D. J."
+        },
+        "reito": {
+          "title": "Hajrá, Bivalyok: amikor a medve is sapkát húz",
+          "body": "A Buffalo Bills 34–28-as osztállyal leckéztette meg a Chicago Bearst, véget vetve a medvék nyolcmeccses veretlen bulijának az NFL alapszakaszának 15. fordulójában. Josh Allen a századik alapszakaszbeli győzelmével ünnepelt, míg D. J."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -14526,8 +14643,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/68a0035f-3b84-4bdf-9323-6d0329c61deb.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "1eec1fca20d87b4f1800119caa1715c29db40a96839678591f5d6c223b254167",
       "relatedStories": [
         {
           "source": "HVG",
@@ -14614,7 +14731,20 @@
           },
           "archiveDate": "2026. 11. 28."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az április 12-i országgyűlési választáson a Tisza Párt a listás szavazatok 53,2 százalékával 141 mandátumot szerzett a 199 fős parlamentben, ami földcsuszamlásszerű győzelmet és alkotmányozó többséget jelent Magyarországon. A Tisza-kétharmad nyomán a 16 év után ellenzékbe szoruló Fidesz–KDNP 38,6 százalékkal 52 képviselői helyhez jutott, míg a Mi Hazánk 5,6 százalékkal 6 mandátumot ért el. Az eredmények rácáfoltak a kormányközeli közvélemény-kutatókra, míg a Medián előre jelezte a Tisza győzelmét és a mandátumok pontos számát is eltalálta. A választási változások a Honvédelmi Minisztériumot is átalakították, ahol Ruszin-Szendi Romulusz váltotta Szalay-Bobrovniczky Kristófot, megkezdődött a HM vezetésének átszervezése, és a Tisza-kormány alatt a védelmi kiadások a GDP két százalékán maradtak."
+        },
+        "tolkien": {
+          "title": "A birodalom átrendeződése – Amikor a fegyverek árnyékában új kor virradt",
+          "body": "Az április 12-i országgyűlési választáson a Tisza Párt a listás szavazatok 53,2 százalékával, 141 mandátumot szerezve aratott földcsuszamlásszerű győzelmet a 199 fős parlamentben, kettétörve a Fidesz tizenhat éves uralmát Magyarország belföldi porondján. E történelmi áradásban a Fidesz–KDNP 38,6 százalékkal mindössze 52 képviselői helyhez jutott, a Mi Hazánk pedig 5,6 százalékkal 6 mandátumot mondhatott magáénak, míg a Medián jóslata pontosan megjósolta e viharos hatalomváltást. A Honvédség bástyáin is új szelek fújtak, hiszen Ruszin-Szendi Romulusz lépett a tárca élére Szalay-Bobrovniczky Kristóf helyébe, s bár a Tisza-kormány alatt a védelmi kiadások a GDP két százalékán horgonyoztak le, a fegyverforgatók rendje is átszerveződött. Ezen események nyomán a belföldi hatalom palotája újjáépült, megpecsételve a kormánypártok sorsát."
+        },
+        "reito": {
+          "title": "A kassza ugrott, a Fidesz pedig néz: Így tarolt a Tisza a belföldi porondon",
+          "body": "Az április 12-i országgyűlési választáson a Tisza Párt a szavazatok 53,2 százalékával és 141 mandátummal söpörte be a győzelmet a 199 fős parlamentben Magyarországon, bebizonyítva, hogy a Medián jóslata nem a levegőbe beszélt. A tizenhat éve a kormánynál lévő Fidesz–KDNP 38,6 százalékkal csupán 52 helyet kapott, a Mi Hazánk pedig 5,6 százalékkal 6 mandátumot csípett el, csúfosan rácáfolva a kormányközeli intézetek korábbi méréseire. A belföldi erőviszonyok átrendeződése a honvédséget sem kímélte, ahol Ruszin-Szendi Romulusz vette át a miniszteri széket Szalay-Bobrovniczky Kristóftól, miközben a Tisza-kormány alatt a védelmi kiadások maradtak a GDP két százalékán, a SAFE-hitelnek pedig csak a harmadát kérték. Ezzel a húzással a politikai sakktábla összes figurája új mezőre került."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -14626,8 +14756,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/226d1f49-a79f-4638-91c5-264a031078ef.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "17e19d35ea58cb0f239d0c6cd91784103203e3f01fb3ee642c73ea72f992078d",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -14660,7 +14790,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A szombathelyi Mesebolt Bábszínházat és működési helyét, a Megyei Művelődési és Ifjúsági Központ (MMIK) épületét fenntartó Művészeti Népfőiskola Őrvidék Ház Kft. jelentősen emeli a bérleti díjakat és szigorítja a fűtési feltételeket 2027-től, ami miatt a színház akár utcára is kerülhet. A bérleti díj a korábbi 744 ezer forintról alaphelyzetben havi 1,5 millió forintra, míg a gyermekek számára megfelelő fűtés biztosítása esetén havi 2,86 millió forintra emelkedhet, miközben a bérbeadó január 1-jével történő kiürítést is kilátásba helyezett. Ez a helyzet nehéz próbatétel elé állítja a belföldi kulturális élet egyik elismert gyermekszínházi műhelyét, amely harmincegy éve működik a szombathelyi épületben, de a bérbeadó szerint a magánalapítvány nem felelős egy önkormányzati fenntartású intézmény kiszámítható működéséért."
+        },
+        "tolkien": {
+          "title": "A Mesebolt csarnokai és az Őrvidék fagyos árnyai",
+          "body": "A szombathelyi Mesebolt Bábszínház ősi otthonát, az MMIK falait birtokló Művészeti Népfőiskola Őrvidék Ház Kft. oly mértékű teherrel sújtja a műhelyt, amelyből a tisztes megmenekülés esélye alig pislákol. A havi 744 ezer ezüstöt számláló bérlet 2027-re 1,5 millióra, a gyermekek fagyos napjait elűző meleg megkívánta áron pedig 2,86 millió forintra hág, miközben a bérbeadó hatalma szilveszteri kiürítéssel fenyeget. E sötét órában a belföldi gyerekszínház szentélye a fagy birodalmává válhat, mert a tulajdonosok többé nem fedezik a tetemes rezsit, az új állam urai pedig még nem emelték pajzsukat a veszélybe sodort társulat fölé."
+        },
+        "reito": {
+          "title": "Hóban, fagyban, kilakoltatásban: így mulat egy szombathelyi bábszínház",
+          "body": "A szombathelyi Mesebolt Bábszínház és otthona, az MMIK épülete annyira rácsodálkozott a Művészeti Népfőiskola Őrvidék Ház Kft. jóvoltából érkező számlákra, hogy a 744 ezres bérleti díj hamarosan havi 1,5 millióra, fűtéses csomagban pedig 2,86 millió forintra hízik 2027-től. A bérbeadó pimasz eleganciával közölte, hogy a bérlőnek nincs joga feltételeket szabni, és ha a gyerekek nem akarnak 8 fokban fagyoskodni, akkor az emelt árat kell fizetni, vagy január 1-jével csomagolhatnak. Ez a belföldi ingatlanpiaci blődli tökéletesen megmutatja, milyen az, amikor a NER-közelből örökölt palota fenntartása közepette a színház igazgatója és a helyi önkormányzat a kormány segítségéért kapkod."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -14686,8 +14829,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ed270031-82e6-4468-8337-fbc96ee22078.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "1ad49ccc2a7fc0b7571de235f7f9939f74784750d95bfa19addecd076273f1e0",
       "relatedStories": [
         {
           "source": "BringaSport",
@@ -14956,7 +15099,20 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Csalás gyanúja miatt nyomoz a rendőrség Szűcs Kornél kétszeres válogatott labdarúgó Miskolcon vásárolt, majd a földhivatal által július 17-én törölt tulajdonjogú lakása ügyében. A belföldi ingatlanért, a bútorokért és a teremgarázsos parkolóhelyért összesen megfizetett, közel százmillió forintot, pontosan 102 millió forintot a focista visszaköveteli a tulajdonostól, aki vitatja az elállás jogszerűségét. Szűcs augusztusban ismeretlen tettes ellen feljelentést tett, miután kiderült, hogy az ingatlan két korábbi üzlettárs pereskedésének tárgya volt. A belföldi eset kapcsán érdemes megemlíteni, hogy hasonló ügybe keveredett Kopasz Bálint olimpiai bajnok kajakozó is, akinek egy vállalkozással kötött építési szerződés során 91 millió forintért cserébe egy félkész, életveszélyes ház jutott."
+        },
+        "tolkien": {
+          "title": "A holtak földjére épített vár: a tébolyult miskolci birtokper krónikája",
+          "body": "Csalás vádjával és a belföldi hatóságok sötét nyomozásával sújtva fosztották meg július 17-én Szűcs Kornél kétszeres válogatott labdarúgót a miskolci földeken emelt hajléktól, miután a földhivatal kíméletlenül elsöpörte tulajdonjogát. A harcos által kifizetett, számlálhatatlan kincsek – 65 millió forint az ingatlanért, 20 millió a bútorokért, és 10 millió a teremgarázsért – mind egy titkos pereskedés hálójába hullottak, így a hősnek augusztusban ismeretlen tettes ellen kellett felkelnie és 102 milliót követelnie. E belföldi földek viharai elől nincs menekvés, hiszen Kopasz Bálint olimpiai bajnok kajakozó is hasonló sorsra jutott, kinek 91 millió forintja árán csupán egy életveszélyes, porrá zúzott kőhalom maradt."
+        },
+        "reito": {
+          "title": "A százmilliós parkoló esete: amikor a miskolci lakás egyszer csak füstté válik",
+          "body": "A belföldi igazságszolgáltatás színpadán nyomoz a rendőrség Szűcs Kornél kétszeres válogatott labdarúgó lakásvásárlása ügyében, mert a földhivatal egy szép napon egyszerűen törölte a tulajdonjogát. A focista hiába perkált le áprilisban 65 milliót a lakásért, 20 milliót a bútorokért és 10 milliót a teremgarázsért, július 17-én mégis az orra előtt csukták be a kiskaput két pereskedő üzlettárs korábbi vitája miatt. Mivel a tulajdonos nem akar fizetni az elállás után, Szűcs augusztusban 102 millió forintos követeléssel és feljelentéssel indított rohamot ismeretlen tettes ellen. Hogy a belföldi kalandok sose érjenek véget, Kopasz Bálint olimpiai bajnok kajakozó is hasonló cipőben jár, bár ő 91 millióért csupán egy olyan életveszélyes épületet kapott, amit tüstént le kellett bontatnia."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -15089,9 +15245,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/7686e84c-cb9f-4397-81ff-0c6f1323499c.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "972fa2b8b515f9895b694cd0d4db5754b34c19dada1073a39958919f156e6e59",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A külföldi hírek rovatában szereplő elemzés szerint az 5 millió lakosú Szlovákia került a nemzetközi figyelm középpontjába, mivel a jövő szeptemberi szlovák választás alkalmával a liberális demokráciáért vívott harc és az ukrajnai háború frontvonala fut keresztül az országon. A John Kampfner, a londoni RUSI vezető munkatársa által megfogalmazottak szerint Pozsony lett a fő hídfőállás az orosz katonai hírszerzés számára, mivel a Fico-kormány tárt karokkal fogadja az újonnan akkreditált orosz diplomatákat, miközben Magyarországon Orbán Viktor esetleges választási veresége után lehűlt a levegő Moszkva kémjei körül. Ez a külföldi politikai fordulat azt eredményezi, hogy az orosz nagykövetség fokozta tevékenységét a szlovák fővárosban. A nemzetközi biztonságpolitikai változások alapvetően határozzák meg az ország helyzetét a jövő szeptemberi szlovák választás előtt."
+        },
+        "tolkien": {
+          "title": "A Kárpátok árnyéka: Hol a tűzvonal meghúzódik",
+          "body": "Az ötmilliós szlovák birodalom földjén, a jövő szeptemberi szlovák választás küszöbén a liberális demokráciáért és az ukrajnai háború sorsáért vívott küzdelem tüzes vonala fut keresztül. Mint azt John Kampfner, a londoni RUSI fejedelmi intézetének munkatársa a nyugati követek szavai nyomán feltárta, Pozsony kapui kitárultak az orosz katonai hírszerzés seregei előtt, miközben Magyarország bércein Orbán Viktor veresége után megfagyott a levegő a moszkvai kémek körül. E birodalmi átrendeződés következtében a Fico-kormány karjait szélesre tárva fogadja az újonnan érkező követeket, az orosz nagykövetség pedig viharos sebességgel fokozta ármánykodó tevékenységét a szlovák főváros szívében. E sötét mélyvízi áramlatok közepette a külföldi tájak sorsa dől el ezen a kis európai hídfőálláson."
+        },
+        "reito": {
+          "title": "Kémek a Dunánál: Amikor Pozsony kapitulál a moszkvai delegáció előtt",
+          "body": "Az ötmilliós Szlovákia békésnek hitt rögbi-pályáján fut keresztül a nemzetközi politika legújabb frontvonala, ahol a jövő szeptemberi szlovák választás tétje immár a liberális demokrácia sorsa és az ukrajnai háború árnyéka. A londoni RUSI nagytudású munkatársa, John Kampfner gyűjtése szerint a nyugati diplomaták legnagyobb meglepetésére Pozsony lett Moszkva új fő hídfőállása, miután a magyar oldalon Orbán Viktor bukása után hűvösre fordult az idő a kémek számára. A Fico-kormány eközben tárt karokkal ugrik bele az újonnan akkreditált orosz diplomaták ölelésébe, az orosz nagykövetség pedig akkora elánnal fokozza a tevékenységét a szlovák fővárosban, hogy csak úgy füstölnek a drótok. E külföldi játszmák eredményeként a kis ország egy szempillantás alatt a nemzetközi hírszerzés legforróbb játszóterévé változott."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -15103,8 +15272,8 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/iF75Qre6Kakk6UDNToRARnsC_EDhYAaN1hBMVyk1cnU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjIvOTM1MGQyYTA3YjEyY2VmOTYyMDZmMDk0NTVmNTEzYmZhOGZmOGQyMDIxYzg2NzkxM2I3NjIzOTM0ODczZDJkNw.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "6fe5ccc4faab25979160de4350a6adb2344f15535e40aded577e7eb9c4cbbe82",
       "relatedStories": [
         {
           "source": "Nemzeti Sport",
@@ -15346,7 +15515,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Szolnok férfi kosárlabdacsapata szerződtette a háromszoros finn bajnok, Európa- és világbajnokságot is megjárt Mikael Kantonen kosarast, mivel Khalil Brantley és Krnjajszki Borisz sérülése miatt a klub nehéz helyzetbe került az NB I-ben. A 29 éves, 197 centis, irányítóként és hátvédként is bevethető játékos az előző idényben a Kataja Basket együttesével a finn bajnoki döntőig jutott és a rájátszásban meccsenként 12.6 pontot átlagolt, a jelenlegi szezont pedig a román Argeş Piteşti csapatánál kezdte, ahol novemberben egy mérkőzésen 28 pontot szerzett. A gyakorlati következmény az, hogy az új légiós a tervek szerint jövő szerdán, az MVM-OSE Lions ellen debütál a piros-feketéknél. Az érintett NB I-es klub számára a keret megerősítése elengedhetetlenné vált a kulcsjátékosok kiesése okozta nehézségek kompenzálására."
+        },
+        "tolkien": {
+          "title": "A északi bajnok érkezése a Olaj csarnokába",
+          "body": "A Szolnok férfi kosárlabdacsapata az NB I küzdelmeiben szerződtette a háromszoros finn bajnok, Európa- és világbajnokságot is megjárt Mikael Kantonen kosarast, miután Khalil Brantley és Krnjajszki Borisz sérülése súlyos sebeket ejtett a kereten. A harmincadik évéhez közelítő, 197 centis, irányítóként és hátvédként is viharzó harcos korábban a Kataja Basket pajzsait segítve jutott a döntőig 12.6 pontos rájátszásbeli átlaggal, míg az idén az Argeş Piteşti seregénél novemberben egyetlen ütközetben 28 pontot villantott. E váratlan erősítés nyomán a harcos a tervek szerint jövő szerdán, az MVM-OSE Lions ellen lép először parkettre az Olaj színeiben. E viharvert idényben a csapat így kap új pajzsot a sebesült hősök helyére, hogy helytálljon a bajnokság csatáiban."
+        },
+        "reito": {
+          "title": "Finnek az Olajban: amikor a sérülések írják a szerződést",
+          "body": "A Szolnok férfi kosárlabdacsapata az NB I-ben igazolta le a háromszoros finn bajnok, valamint Európa- és világbajnokságot megjárt Mikael Kantonen kosarast, mivel Khalil Brantley és Krnjajszki Borisz kidőlése komoly fejtörést okozott a szakvezetésnek. A 29 éves, 197 centis mindenes korábban a Kataja Basket élén 12.6 pontos rájátszásbeli átlaggal menetelt a finn fináléig, az idei évadot pedig az Argeş Piteşti-nél kezdte, ahol novemberben egyetlen meccsen 28 pontot szórt be. A friss papírok pecsétje azt jelenti, hogy az új mindenes a tervek szerint jövő szerdán, az MVM-OSE Lions ellen már a pályán mutatkozik be az Olaj mezében. Ezzel a rotációs gondok hirtelen kapnak egy északi erősítést, pont akkor, amikor a maródiak listája telítődött."
+        }
+      }
     },
     {
       "source": "Origo.hu",
