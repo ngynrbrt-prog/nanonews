@@ -1056,3 +1056,70 @@ A reggeli megjelenés óta az összes figyelt forrásból rögzített 217 egyedi
 | Tőzsde | 0 |
 
 Összes egyedi besorolt cikk **90**. Egy cikk minden érintett rovatban egyszer szerepel.
+
+## 14:00
+
+Mérési időszak 2026-12-22 05:02:12–2026-12-22 14:00. Mentés indítása 2026-12-22 14:04:59. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/c99b77583bd255d2b1588b60e1f77c1882b13a9c) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/c89cdb8e49e1958860f6b8502d998d5bcf3a86d3/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 39 | 18 | 0 | 10 | 10 | 10 | 10 | 55,6% | 0 |
+| HVG | 56 | 18 | 0 | 6 | 6 | 6 | 6 | 33,3% | 0 |
+| Nemzeti Sport | 24 | 5 | 0 | 3 | 3 | 3 | 3 | 60,0% | 2 |
+| NBAnews.hu | 3 | 3 | 0 | 2 | 2 | 2 | 2 | 66,7% | 0 |
+| Fűzővel kifelé! | 11 | 11 | 0 | 8 | 8 | 8 | 8 | 72,7% | 1 |
+| 444.hu | 21 | 11 | 0 | 8 | 8 | 8 | 8 | 72,7% | 0 |
+| Portfolio.hu | 54 | 33 | 0 | 20 | 20 | 20 | 20 | 60,6% | 0 |
+| Origo.hu | 49 | 9 | 0 | 5 | 5 | 5 | 5 | 55,6% | 0 |
+| Összesen | 257 | 108 | 0 | 62 | 62 | 62 | 62 | 57,4% | 3 |
+
+A főtábla a nyolc megadott forrást összesíti. A további források közül A Hetedik Sor Közepe és a BringaSport egy-egy cikkét gyűjtötte be a rendszer. Közülük csak a BringaSport cikke illik rovatba. Ehhez még nincs mentett Commons-kép vagy kész változat. A következő kiadás adatai és a rovattáblázat ezt a cikket is tartalmazzák.
+
+A [hivatalos reggeli szám](https://github.com/ngynrbrt-prog/nanonews/blob/c89cdb8e49e1958860f6b8502d998d5bcf3a86d3/data/archive/2026-12-22-0500.json) [05:02:12-kor jelent meg](https://github.com/ngynrbrt-prog/nanonews/actions/runs/50968221558/job/157347285496). A [08:58:40-kor közzétett állapotban](https://github.com/ngynrbrt-prog/nanonews/actions/runs/51005378499/job/157468578144) a kapcsolódó cikkekkel együtt **60 egyedi cikkből 3** várt az Eredeti, Tolkien vagy Rejtő Jenő-változat pótlására vagy frissítésére.
+
+**Az éles szám egyedi cikkei forrásonként** (zárójelben a stílusra várók száma)
+
+Telex 10 (0), HVG 5 (0), Nemzeti Sport 11 (2), NBAnews.hu 3 (0), Fűzővel kifelé! 1 (1), 444.hu 7 (0), Portfolio.hu 16 (0), Origo.hu 6 (0), A Hetedik Sor Közepe 1 (0).
+
+### A következő kiadás adatállapota
+
+**Előzetes állapot a 2026-12-22 16:00-ra tervezett délutáni számhoz.** A kiadásig frissebb mentés érkezhet.
+
+- Utolsó rögzített RSS-gyűjtés (`lastRssCollection`) 2026-12-22 13:04:04,548
+- Az RSS-forráscommit ideje 2026-12-22 13:06:44
+- A gyűjtés kora 14:00-kor 55 perc 55 másodperc
+
+A reggeli megjelenés óta az összes figyelt forrásból rögzített 259 egyedi cikkből a [kiadási szabályok](https://github.com/ngynrbrt-prog/nanonews/blob/c99b77583bd255d2b1588b60e1f77c1882b13a9c/refresh_news.py) alapján **109 cikk** kerülhetne a délutáni számba. Elkészült 62 Eredeti, 62 Tolkien és 62 Rejtő Jenő-változat. **Mindhárom változat 62 cikknél áll rendelkezésre (56,9%).** A többi 47 cikknél még egyik változat sem készült el. Az alkalmas cikkek egyikéhez sem mentettek érvényes Commons-képet. A legutóbbi gyűjtés utáni hírekről a mentés nem ad információt.
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 0 |
+| Bayern München | 0 |
+| Manchester United | 0 |
+| Como | 0 |
+| Premier League | 0 |
+| Bajnokok ligája | 1 |
+| F1 | 0 |
+| NBA | 5 |
+| NFL | 11 |
+| Seattle Seahawks | 1 |
+| Kerékpár | 1 |
+| Darts | 1 |
+| Sportgazdaság | 0 |
+| Téli sportok | 1 |
+| Környezetvédelem | 7 |
+| Filmek | 4 |
+| Ingatlan | 0 |
+| Technológia / Fejlesztések | 7 |
+| Tenisz | 1 |
+| Belföldi parlament | 13 |
+| Belföld | 45 |
+| Külföld | 36 |
+| Belföldi tőzsde | 0 |
+| Külföldi tőzsde | 1 |
+| Tőzsde | 0 |
+
+Összes egyedi besorolt cikk **109**. Egy cikk minden érintett rovatban egyszer szerepel.
