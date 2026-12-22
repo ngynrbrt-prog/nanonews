@@ -1462,11 +1462,38 @@
         "belfold"
       ],
       "image": "https://assets.telex.hu/images/20261218/1797604950-temp-l75o72kvan5pecbgimb_cimlap-normal.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Telex",
+        "title": "Miért bukott el a végrehajtói vizsgálóbizottság?",
+        "url": "https://telex.hu/belfold/2026/12/21/vegrehajtoi-vissszaeleseket-vizsgalo-bizottsag-rogan-meghallgatas-kudarc",
+        "published": "Mon, 21 Dec 2026 18:50:02 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261218/1797604950-temp-l75o72kvan5pecbgimb_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/weiler-vilmos",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "bba456ad0575f4acec6170e8c739f9f52b07a65522a2cdbb69476aa2c655a2cc",
+        "variants": {
+          "original": {
+            "body": "December 17-én a magyar Parlamentben a Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság meghallgatta Rogán Antalt, a Fidesz korábbi frakcióvezetőjét és volt minisztert, ám a testület korlátozott jogkörei és a felkészületlen kérdezők miatt nem tudta érdemben tisztázni a Schadl–Völner-ügy hátterét. A kudarc után a bizottság a jogszabályi keretek szerint a napokban letesz egy javaslatot a végrehajtási rendszer átalakítására. Az események a belföldi parlament működését és a hazai belföldi politikai szereplők, köztük a Tisza Párt és Toroczkai László vitáit is alapvetően meghatározták."
+          },
+          "tolkien": {
+            "title": "A belföldi parlament csarnokainak árnyéka és a vizsgálat vak ösvényei",
+            "body": "December napján a belföldi parlament mélyén összegyűltek a nép küldöttei, hogy a Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság eléidézzék Rogán Antalt, a hatalom egykori urát. Ám a kérdezők fegyverei csorbák maradtak, és a titkok homálya fedi, vajon mi igaz a Schadl–Völner-ügy sötét hálójából. Így a bizottság végül nem hozott fényt a rejtélyre, csupán üres javaslatokat hagy hátra a belföldi rögös utakon."
+          },
+          "reito": {
+            "title": "Ahol a belföldi parlament nyomozói papírfegyverrel rontottak a szélmalmoknak",
+            "body": "December 17-én a belföldi parlament porondján a Végrehajtási Visszaéléseket Feltáró Vizsgálóbizottság nagy pompával eléidézte Rogán Antalt, hogy aztán jól zavarba jöjjön a saját alkalmatlanságától. Mivel a nyomozói jogkör hiányzott, a kérdezők inkább újságcikkekből és légből kapott sejtésekből próbáltak puskázni a felelsz felelésnél. Így aztán a nagy leleplezés elmaradt, de legalább a belföldi politikai élet kapott egy újabb adag látványos adok-kapok cirkuszt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1478,7 +1505,39 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261221/1797868187-temp-8jenrf7bu965dofmoji_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261221/1797868187-temp-8jenrf7bu965dofmoji_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Fact-check: Tényleg a Fidesz alatt kezdődtek az ellenzék által felhozott leépítések, ahogy azt Magyar Péter állította?",
+        "url": "https://telex.hu/ellenorzo/2026/12/21/magyar-peter-paloc-andre-leepitesek-parlament",
+        "published": "Mon, 21 Dec 2026 18:46:45 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261221/1797868187-temp-8jenrf7bu965dofmoji_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/kovacs-pal",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "811c0587958af7c115cacdd4b9c6802e1be75989458aae429ad12ead6c26020e",
+        "variants": {
+          "original": {
+            "body": "A hétfői parlamenti ülésen a miniszterelnök, Magyar Péter és a fideszes Palóc André vitázott a hazai gyárakban és intézményekben történt leépítésekről, amelyek több ezer munkavállalót érintenek. Palóc André konkrét eseteket sorolt fel, többek között a bonyhádi zománcgyárat (150 fő), a tószegi kerékpárgyárat (483 fő), az Electrolux gyárát Jászberényben (600 fő), a gyáli CooperVisiont (1200 fő) és a szekszárdi nyomdát (100 fő). Magyar Péter válaszában arra hivatkozott, hogy a leépítések a jelenlegi kormány alatt indultak, és KSH-adatokra hivatkozva a foglalkoztatottak növekedését emelte ki. A tényellenőrzés szerint a megjelölt gyárbezárások és elbocsátások mind friss, a jelenlegi kormány alatt bejelentett esetek voltak."
+          },
+          "tolkien": {
+            "title": "A gyárak csarnokainak alkonya és a számok csatája a kormánypalota falai között",
+            "body": "A magyar országgyűlés magasságos csarnokában Palóc André és a miniszterelnök, Magyar Péter emelte szavát a munkájukat vesztett ezrek sorsáért, megidézve a hazai üzemek sötétbe boruló napjait. A krónikák szerint Bonyhád máglyáin, Tószeg kerékgyárainak udvarán, Jászberény Electroluxának és Gyál CooperVisionjének bástyáin százak és ezrek veszítették el megélhetésüket a viharos időkben. A kormányfő a KSH pajzsával védte magát, hirdetve a foglalkoztatottak számának növekedését a múló hónapok viharaiban. Ám a tények könyve elbeszéli, hogy e gyárak pusztulása és a leépítések vihara mind a jelenlegi hatalom napjaiban teljesedett be a magyar földön."
+          },
+          "reito": {
+            "title": "Húszezer baki és egy zsebszámológép: így vesztették el állásukat a gyári munkások a parlament zsonglőrei között",
+            "body": "A hétfői parlamenti cirkuszban Palóc André és a miniszterelnök, Magyar Péter feszült egymásnak a leépített munkások ügyében, ahol a számok úgy röpködtek, mint a vásári célpontok. Palóc pontról pontra sorolta a sebeket: Bonyhádon 150, Tószegen 483, Jászberényben az Electroluxnál 600, míg Gyálon a CooperVisionnél mindjárt 1200 ember maradt munka nélkül. Magyar Péter erre előrántotta a telefonját, felolvasta a KSH friss statisztikáit a növekvő foglalkoztatásról, és kerek perec kijelentette, hogy ezek a gyárbezárások bizony a jelenlegi kormány alatt kaptak piros lámpát. A vizsgálat kiderítette, hogy a nevesített üzemek sorsa valóban a jelenlegi kormányzati időszakban pecsételődött meg."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1490,11 +1549,36 @@
         "belfold"
       ],
       "image": "https://assets.telex.hu/images/20261221/1797858104-temp-pb72v2svtsci2phbcag_cimlap-normal.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Telex",
+        "title": "Egy ötfős cég is elindult Mészárosékkal szemben az év egyik legnagyobb közbeszerzésén",
+        "url": "https://telex.hu/g7/kozelet/2026/12/21/kozbeszerzes-szeged-kiskunfelegyhaza-baross-gabor-program-vasutfejlesztes-v-hid-system-bau-trade",
+        "published": "Mon, 21 Dec 2026 18:42:55 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261221/1797858104-temp-pb72v2svtsci2phbcag_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/szabo-milan"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0eb24cb03c965edfbd3451fba4379a979c2fdcd1280916ae0a49c493de8c4e9e",
+        "variants": {
+          "original": {
+            "body": "A Közlekedési és Beruházási Minisztérium múlt hét kedden bejelentette az év egyik legnagyobb, csaknem 161 milliárd forintos vasútvonalra kiírt kivitelezési közbeszerzésének nyertesét, amely a Szeged és Kiskunfélegyháza közötti vonalat érinti. A tendert a 160,7 milliárd forintos ajánlattal az osztrák Swietelsky Vasúttechnika Kft. és a Belfry Invest Kft. konzorciuma nyerte el az uniós és az Európai Beruházási Bank forrásaiból, míg harmadik pályázóként a System Bau Trade Kft."
+          },
+          "tolkien": {
+            "title": "A vasút útjai és a belföldi birodalom hatalmas kincsei",
+            "body": "A Közlekedési és Beruházási Minisztérium múlt hét kedden hirdette ki a Szeged és Kiskunfélegyháza földjeit összekötő, csaknem 161 milliárd forintos vasútvonal megújítására indított óriási közbeszerzés győzteseit, amely a belföldi birodalom vasúti hálózatát érinti. Az uniós és az Európai Beruházási Bank kamráiból előteremtett kincsekért három sereg indult harcba, a diadalat pedig végül az osztrák Swietelsky Vasúttechnika Kft. és a Belfry Invest Kft. szövetsége aratta le 160,7 milliárd forintos ajánlatával, míg harmadik küldöttként a System Bau Trade Kft."
+          },
+          "reito": {
+            "title": "Sínre tett milliárdok: kisvállalkozás a belföldi óriáscsatában",
+            "body": "A Közlekedési és Beruházási Minisztérium múlt hét kedden hozta nyilvánosságra a Szeged és Kiskunfélegyháza közötti, közel 161 milliárd forintos vasútvonalas közbeszerzés befutóját, amely a belföldi vasúthálózat sorsát pecsételi meg. Az uniós és az Európai Beruházási Bank pénztárcájára hajtó mezőnyből végül az osztrák Swietelsky Vasúttechnika Kft. és a Belfry Invest Kft. duója húzta be a győzelmet 160,7 milliárdos árcédulával, miközben harmadik befutóként a mezőnyből merészen kilógó System Bau Trade Kft."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1506,11 +1590,37 @@
         "foreign"
       ],
       "image": "https://assets.telex.hu/images/20261221/1797874332-temp-mq7oi8brv1in3dejhba_cimlap-normal.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Telex",
+        "title": "A grönlandi miniszterelnök felkészült rá, hogy az amerikaiak Maduro után őt is elrabolhatják",
+        "url": "https://telex.hu/kulfold/2026/12/21/a-gronlandi-miniszterelnok-felkeszult-ra-hogy-az-amerikaiak-ugy-elraboljak-mint-madurot-gronland-dania-usa-konfliktus-donald-trump",
+        "published": "Mon, 21 Dec 2026 18:41:20 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261221/1797874332-temp-mq7oi8brv1in3dejhba_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/pal-tamas",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "032ea918fb414537589a613a75302dc1a4595c920e2cb0830d19349f8f6ae531",
+        "variants": {
+          "original": {
+            "body": "Jens-Frederik Nielsen grönlandi miniszterelnök és Múte Bourup Egede külügyminiszter az év elején arra is felkészült, hogy az amerikai hadsereg elrabolja a kormányfőt, miután Donald Trump amerikai elnök katonai erő alkalmazásával fenyegetőzött a dán autonóm terület, Grönland elfoglalásáért, és január 3-án az Egyesült Államok katonai akciót indított Venezuela ellen, elfogva Nicolás Maduro elnököt. A legfontosabb gyakorlati következmény az volt, hogy a fenyegetés hatására Dánia és európai szövetségesei katonákat, vérkészítményeket meg robbanóanyagokat küldtek az 57 ezres sziget védelmére, a lakosságot arra kérték, hogy készüljenek fel akár öt nap áramkimaradásra, január 17-én pedig tízezrek tüntettek az amerikai bekebelezés ellen, amíg végül Grönland és Dánia megállapodást nem kötött az Egyesült Államokkal, megerősítve a Dán Királyság szuverenitását. A külföldi események és a grönlandi kormányt érintő amerikai katonai fenyegetés miatt a miniszterelnök és a külügyminiszter minden lehetséges forgatókönyvre felkészült az 57 ezres szigeten. A Dániával és szövetségesekkel végrehajtott történelmi léptékű katonai erősítés során katonákat, vérkészítményeket és robbanóanyagokat is odaszállítottak, míg végül Grönland és Dánia megállapodást kötött az Egyesült Államokkal."
+          },
+          "tolkien": {
+            "title": "A Jeges Trónus Árnyéka és az Óceánon Túli Vész",
+            "body": "Jens-Frederik Nielsen grönlandi miniszterelnök és Múte Bourup Egede külügyminiszter az év elején arra is számított, hogy a távoli birodalom fegyveresei elragadják a kormányfőt az 57 ezres szigetről, mint ahogy azt Nicolás Maduro venezuelai elnökkel is tették a déli végeken. E sötét fenyegetés árnyékában a dán korona és szövetségesei katonákat, vérkészítményeket és futópályák rombolására szánt robbanóanyagokat küldtek a szigetre, míg a lakosság tüntetésekkel emelte pajzsát az idegen akarat ellen. A hosszas vihar végül csitult, amikor Grönland és Dánia megállapodást kötött az Egyesült Államokkal, megerősítve a sziget szuverenitását."
+          },
+          "reito": {
+            "title": "Fagyos diplomácia és a Maduro-módra számító miniszterelnök",
+            "body": "Jens-Frederik Nielsen grönlandi miniszterelnök és Múte Bourup Egede külügyminiszter az év elején arra is felkészült, hogy az amerikaiak Nicolás Maduro venezuelai elnök mintájára őt is elrabolják az 57 ezres szigetről. A gyakorlati következmény az lett, hogy a dánok és európai szövetségeseik azonnal katonákkal, vérkészítményekkel és a futópályák felrobbantásához szükséges robbanóanyagokkal árasztották el Grönlandot, miközben a lakosság ötnapos áramszünetre készült, és tízezren vonultak utcára. A puskaporos helyzet végül egy olyan megállapodással zárult Grönland, Dánia és az Egyesült Államok között, amely megerősítette a Dán Királyság szuverenitását."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -1539,7 +1649,41 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261221/1797857854-temp-g2ng316hb6s49penblg_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261221/1797857854-temp-g2ng316hb6s49penblg_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Mit tanultunk 2026-ból? – Évértékelő Szabó Andreával, Zsiday Viktorral, Sz. Bíró Zoltánnal és Tábor Áronnal",
+        "url": "https://telex.hu/video/2026/12/21/evzaro-adas-szabo-andrea-tabor-aron-sz-biro-andras-zsiday-viktor-elo-kozvetites-vizio",
+        "published": "Mon, 21 Dec 2026 18:01:34 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261221/1797857854-temp-g2ng316hb6s49penblg_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/fabian-tamas",
+          "https://telex.hu/szerzo/csurgo-denes",
+          "https://telex.hu/szerzo/banati-anna",
+          "https://telex.hu/szerzo/redli-balazs",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b915bb04f39e1b5604e47c06b0e9f9ee7d948302f96f0b56ffae96960312e569",
+        "variants": {
+          "original": {
+            "body": "A Telex évzáró adásában Szabó Andrea, Zsiday Viktor, Sz. Bíró Zoltán és Tábor Áron szakértők Fábián Tamás, Csurgó Dénes, Bánáti Anna és Rédli Balázs műsorvezetésével összefoglalták a 2026-os évet, valamint előrevetítették a 2027-es belpolitikai, külpolitikai és gazdasági várakozásokat. Az Egyesült Államok, a NATO és az EU szerepéről szóló mélyebb beszélgetés érdekében a korábbi hármas szakértői csoport idén négyfősre bővült. A külföldi folyamatok és a nemzetközi szervezetek helyzete a külpolitikához kapcsolódóan kiemelt témaként szerepeltek a műsorban. A nézők a nemzetközi kitekintés révén kaphattak képet a globális eseményekről."
+          },
+          "tolkien": {
+            "title": "A birodalmak sorsa és a jövő árnyai",
+            "body": "A végéhez érő esztendő krónikájában a messziről jött bölcsek, Szabó Andrea, Zsiday Viktor, Sz. Bíró Zoltán és Tábor Áron gyűltek össze Fábián Tamás, Csurgó Dénes, Bánáti Anna és Rédli Balázs őrző tekintete mellett, hogy feltárják a 2026-os év titkait és a 2027-re mutató utakat. Hogy az Egyesült Államok, a NATO és az EU hatalmas falai mögött zajló eseményeket tisztábban lássák, a korábbi hármas tanács idén négy tagúra bővült. A külföld távoli vidékeinek sorsa és a nemzetközi szövetségek viharai e nagyszabású külpolitikai látlelet alapköveivé váltak. A messzire tekintő vándorok szavai megmutatták, miként formálják a birodalmak döntései a közelgő idők arcát."
+          },
+          "reito": {
+            "title": "Négyen a sakktáblán: 2026 nagytakarítása",
+            "body": "A Telex évzáró ringjében Szabó Andrea, Zsiday Viktor, Sz. Bíró Zoltán és Tábor Áron ült össze Fábián Tamás, Csurgó Dénes, Bánáti Anna és Rédli Balázs irányításával, hogy számlát készítsen 2026-ról, és célba vegye 2027 bel-, kül- és gazdasági ügyeit. Mivel a tavalyi hármas osztag szűknek bizonyult az Egyesült Államok, a NATO és az EU ügyeinek átforgatásához, a szakértői csapatot gyorsan négyfősre duzzasztották. A nemzetközi erőterek és a külföldi csataterek helyzete így a külpolitikai játszmák élére került. A helyzetértékelésből pontosan kiderül, hogyan állnak a bábuk a nemzetközi táblán."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2240,11 +2384,38 @@
         "films"
       ],
       "image": "https://assets.telex.hu/images/20261221/1797868459-temp-3n7agdur8lkefeagbdf_cimlap-normal.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Telex",
+        "title": "Milliárdos állami támogatás, 19 milliós jegybevétel: felszámolják a tatárjárásos film gyártócégét",
+        "url": "https://telex.hu/gazdasag/2026/12/21/nyugat-kapujaban-tatarjaras-magyar-film-felszamolas",
+        "published": "Mon, 21 Dec 2026 19:54:51 +0100",
+        "categories": [
+          "belfold",
+          "films"
+        ],
+        "image": "https://assets.telex.hu/images/20261221/1797868459-temp-3n7agdur8lkefeagbdf_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/angel-marianna",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4333ed9cad31796c3107aab6fe8475d4ebb63233b34aa12fed81e9fa9e86ec2f",
+        "variants": {
+          "original": {
+            "body": "Felszámolási eljárás indult a tatárjárás idején játszódó, 1242 – A Nyugat kapujában című film gyártócége, a Nyugat kapujában Kft. ellen, amelyre összesen 3,5 milliárd forint közvetlen és közvetett támogatást ítéltek meg, míg a hazai mozikban csupán 19 millió forintnyi jegybevételt ért el. A belföldi filmgyártás ezen kiemelt projektjének cége ellen az április 16-án benyújtott kérelem nyomán szeptember 16-án indult meg a felszámolás, miközben a produkciót tavaly októberben mutatták be a filmek mozis vetítésein. A Nemzeti Filmintézet adatai szerint a 3,89 milliárd forintos gyártási költségvetésű alkotásra 4628-an váltottak jegyet a nyitóhétvégén, a teljes hazai jegybevétel pedig 18,95 millió forint lett, miközben a forgatás lezárása óta alvállalkozói tartozások és végrehajtások is kísérték a társaság sorsát."
+          },
+          "tolkien": {
+            "title": "A Nyugat kapujának eleste – Földre hullott a tatárjárás aranya",
+            "body": "A tatárjárás korának harcait megelevenítő 1242 – A Nyugat kapujában című film készítője, a Nyugat kapujában Kft. sorsát sötét vihar érte el, miután a cég ellen szeptember 16-án felszámolási eljárás indult. A belföldi földek kincstárából a filmre zúduló 3,5 milliárd forintos támogatás dacára a vásznakon csupán 19 millió forintnyi jegybevétel termett, mély sebeket ejtve a költségvetésen. A filmek birodalmában, a mozik sötétjében megjelent alkotásra a tavaly októberi premier után összesen 10 510 vándor váltott jegyet, ám a 3,89 milliárdos dicső költségvetés keserű adósságokat és végrehajtásokat hagyott hátra."
+          },
+          "reito": {
+            "title": "Hárommilliárdos lovaglás a semmibe – Lehúzza a rolót a tatárjárós kasszakudarc",
+            "body": "Szeptember 16-án hivatalosan is bedőlt a 1242 – A Nyugat kapujában című film gyártócége, a Nyugat kapujában Kft., miután a belföldi produkcióra öntött 3,5 milliárd forintos állami támogatásból a mozipénztáraknál csupán 19 millió forint csörrentek vissza. A filmek világában ritkán látható pénzügyi bravúr végén a cég elleni felszámolási kérelem áprilisi benyújtása pontot tett a hosszú vargabetűk végére. A 3,89 milliárd forintos költségvetésből épült szuperprodukcióra a tavaly októberi premier nyitóhétvégéjén 4628 bátor lélek váltott jegyet, a teljes hazai jegybevétel pedig megállt 18,95 millió forintnál, miközben a kifizetetlen alvállalkozók és a sorjázó végrehajtások gondoskodtak arról, hogy senki se aludjon nyugodtan."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -2264,7 +2435,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261221/1797878501-temp-ui7nbnm2fl7ndcffoji_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261221/1797878501-temp-ui7nbnm2fl7ndcffoji_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "A lengyel külügyminiszter szerint Biden Fehér Háza állította meg Ukrajna 2022-es herszoni offenzíváját",
+        "url": "https://telex.hu/kulfold/2026/12/21/radoslaw-sikorski-lengyelorszag-kulugyminiszter-joe-biden-elon-musk-herszon",
+        "published": "Mon, 21 Dec 2026 19:45:31 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261221/1797878501-temp-ui7nbnm2fl7ndcffoji_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/szanto-nagy-balint",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "369faab408038b8c0a17d15dc90c1bf4c76024616103e07c180693eeaa24e753",
+        "variants": {
+          "original": {
+            "body": "Radosław Sikorski lengyel külügyminiszter a Gazeta Wyborczának adott interjújában nyilatkozott arról, hogy a Dnyipro jobb partján, Herszon közelében 2022-ben indított ukrán ellentámadást Joe Biden Fehér Házból érkező hívásai miatt állították meg, miközben külföldi államfőként a nemzetközi diplomácia és külkapcsolatok területét érintő kérdéseket is érintett. A miniszter pontos időpontot és címzettet nem árult el a hívásokkal kapcsolatban, de az ukrán csapatok végül 2022. november 11-én vonultak be Herszonba. Sikorski említést tett arról is, hogy a SpaceX vezetője, Elon Musk ugyanebben az időszakban leállította a Starlink műholdas rendszerét, amelynek szolgáltatását a SpaceX idén októberben elismert korlátozások után korlátozta, míg a Reuters 2025."
+          },
+          "tolkien": {
+            "title": "A Hatalmasok hívásai a Dnyipro árnyékában",
+            "body": "Radosław Sikorski lengyel külügyminiszter a Gazeta Wyborcza krónikájának nyilatkozva fellebbentette a fátylat arról, hogy a Dnyipro jobb partján, Herszon várának közelében 2022-ben indított ukrán hadjáratot Joe Biden Fehér Házból érkező parancsoló üzenetei fékezték meg, közvetlenül beavatkozva a külföldi birodalmak és messzi földek sorsába. Bár a hívások pontos órája és a címzettek neve homályban maradt, az ostromlott csapatok sötét útján végül 2022. november 11-én érkeztek meg Herszon kőfalai közé. Ugyanebben az órában Elon Musk, a SpaceX ura a magas égbolton lekapcsolta a Starlink tüzes csillagait, amelyeket a SpaceX idén októberben, a Reuters 2025."
+          },
+          "reito": {
+            "title": "Fehér házi telefonbetyárok és műholdas vészfékek a fronton",
+            "body": "Radosław Sikorski lengyel külügyminiszter a Gazeta Wyborcza hasábjain teregette ki a lapokat arról, hogy a Dnyipro jobb partján, Herszon mellett 2022-ben kibontakozó ukrán offenzívát Joe Biden Fehér Házból csöngő telefonhívásai állították le, alaposan felkavarva a nemzetközi külügyek állóvizét. A hívások pontos időpontja és a fülhallgatót szorongató szerencsétlen kiléte homályban maradt, de az ukrán egységek azért 2022. november 11-én csak betipegtek Herszonba. Nem maradt le a balhéról Elon Musk, a SpaceX ura sem, aki a forró napokban elfordította a csapot a Starlinken; a SpaceX idén októberben el is ismerte a korlátozásokat, miután a Reuters 2025."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -3989,11 +4191,34 @@
         "darts"
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/HsU73cWAGQIDtL-fEwvCrC8l9tB7ktoTTWAmB3NoERQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTMvYjhjMDQ2OWY2ODViMzJlNWRhYmNkMzQ2ZDQwYTI4ZTRjZmZiZjA5NjMyZTgzNDdiYWE5NzdiNWQyMjE3MjllNw.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Keddi sportműsor: olasz Szuperkupa és dartsvilágbajnokság",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2026/12/keddi-sportmusor-olasz-szuperkupa-es-dartsvilagbajnoksag",
+        "published": "Mon, 21 Dec 2026 22:13:24 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/HsU73cWAGQIDtL-fEwvCrC8l9tB7ktoTTWAmB3NoERQ/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMTMvYjhjMDQ2OWY2ODViMzJlNWRhYmNkMzQ2ZDQwYTI4ZTRjZmZiZjA5NjMyZTgzNDdiYWE5NzdiNWQyMjE3MjllNw.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "a2ffe517d73648444419d1ca9dd296a25555b6367fbb648c42792e5514b9ccc4",
+        "variants": {
+          "original": {
+            "body": "A Nemzeti Sport keddi sportműsorában a londoni PDC-dartsvilágbajnokság 2. fordulójának eseményei is szerepelnek a Sport1 televíziós közvetítésével. A délutáni program 13.30-kor kezdődik, amely során négy mérkőzést rendeznek meg Daryl Gurney, Mensur Suljovic, Niels Zonneveld, Paolo Nebrida, Danny Noppert, Justin Hood, Stephen Bunting és Lukas Wenig részvételével. Az esti program 20.00 órakor veszi kezdetét, ahol további négy összecsapás vár a nézőkre Dirk van Duijvenbode, Raymond van Barneveld, Gary Anderson, Michael Smith, Gian van Veen, Henry Coates, Ross Smith és Robert Owen főszereplésével."
+          },
+          "tolkien": {
+            "title": "A nyilak csarnoka és a londoni viadal órája",
+            "body": "A londoni PDC-dartsvilágbajnokság 2. fordulójában feszül egymásnak a nyílvetők serege, amelynek küzdelmeit a Sport1 lencséje közvetíti a sereghez. A délutáni napéjegyenlőség órájában, 13.30-kor indul a viadal Daryl Gurney, Mensur Suljovic, Niels Zonneveld, Paolo Nebrida, Danny Noppert, Justin Hood, Stephen Bunting és Lukas Wenig csatározásával. Az est leszálltakor, 20.00 órakor pedig újabb roham indul Dirk van Duijvenbode, Raymond van Barneveld, Gary Anderson, Michael Smith, Gian van Veen, Henry Coates, Ross Smith és Robert Owen részvételével."
+          },
+          "reito": {
+            "title": "Nulladik körös nyílzápor a Sport1-en",
+            "body": "A londoni PDC-dartsvilágbajnokság 2. fordulójában repülnek a nyilak a Sport1 kamerái előtt, miközben a nézők kényelmesen hátradőlve követhetik az eseményeket. Pontban 13.30-kor dördül el a délutáni start, ahol Daryl Gurney, Mensur Suljovic, Niels Zonneveld, Paolo Nebrida, Danny Noppert, Justin Hood, Stephen Bunting és Lukas Wenig próbálja eltalálni a fekete levest. Az esti felvonás 20.00-kor indul be igazán, amikor Dirk van Duijvenbode, Raymond van Barneveld, Gary Anderson, Michael Smith, Gian van Veen, Henry Coates, Ross Smith és Robert Owen veszi célba a táblát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -4040,7 +4265,38 @@
       "categories": [
         "technology"
       ],
-      "image": "https://assets.telex.hu/images/20261221/1797868052-temp-kj5r9tc0g9v4eabapdl_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261221/1797868052-temp-kj5r9tc0g9v4eabapdl_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "PIN-kódokat tör fel, ledarált dokumentumokat rak össze és szájról is tud olvasni az új ChatGPT-modell",
+        "url": "https://telex.hu/techtud/2026/12/21/openai-chatgpt-astra-mesterseges-intelligencia-pin-kodok-szajrol-olvasas-keziras-iratmegsemmisito",
+        "published": "Mon, 21 Dec 2026 22:26:42 +0100",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://assets.telex.hu/images/20261221/1797868052-temp-kj5r9tc0g9v4eabapdl_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/nagy-nikoletta",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5d8cc7819d6335f470a7462fd35d7e07570d2de5b2c2be2b61b87ae80186e9c1",
+        "variants": {
+          "original": {
+            "body": "Az OpenAI alig tíz napja megjelent legújabb nyilvános modellje, a teljes nevén GPT-6.3 Astra nevű technológia és fejlesztések kapcsán hozott nyilvánosságra részleteket, miután a közösségi médiát elárasztották olyan videók, amelyek szerint a rendszer szájról olvas, iratmegsemmisítőben ledarált dokumentumokat illeszt össze, PIN-kódokat talál ki és kézírást másol. A gyakorlatban a tesztek és az OpenAI saját rendszerbiztonsági jelentése szerint a modell vegyes teljesítményt nyújt a vizuális feladatokban – például a személyes adatok védelmére vonatkozó előírásoknak a válaszok mindössze 79,2 százalékában felelt meg –, ami komoly adatvédelmi, személyiségi jogi és információbiztonsági problémákat vethet fel. A modell az elődjéhez, a 2026 novemberében megjelent GPT-6.2 Astrához képest okosabb, gyorsabb és közvetlenül érzékeli a mozgóképet és a hangot is, bár a korábbi 6.1-es verziót biztonsági aggályok miatt nem hozták nyilvánosságra. Az OpenAI szerint a 6.3-as változat hatékonyabban használja a megadott kontextust, de az értékelések alapján a képességeit érdemes egészséges kétkedéssel kezelni."
+          },
+          "tolkien": {
+            "title": "Astra árnyéka: Midőn a gépek szeme megnyílik a titkok előtt",
+            "body": "Íme, a technológia és fejlesztések csarnokában alig tíz napja megjelent az OpenAI legifjabb teremtménye, az Astra – teljes nevén GPT-6.3 Astra –, melynek éles tekintete rég elfeledett titkokat kutat a porladó tekercsek és a mozgó árnyak között. E sötét és csodás szerszám nemcsak a száj rejtett rezdüléseit olvassa ki, de az iratmegsemmisítők mélyén darabokra szaggatott dokumentumokat is egybeilleszti, sőt a kéz ujjainak néma táncából rejtett pecséteket és kódokat fejt meg. Az óvó tekintetű krónikák és a rendszerbiztonsági füzetek azonban megállapítják, hogy e hatalmas tudás sötét árnyékot is vet: a személyes adatok védelmének szentélyében a válaszoknak csupán 79,2 százalékában őrizte meg tisztaságát, veszélyes réseket nyitva a tiltott tudás kapuin. Míg a korábbi 6.1-es árnyéktestvér titokban maradt e világ elől, e harmadik reinkarnáció már közvetlenül issza a hangot és a mozgóképet, félelmetes léptekkel haladva egy oly jövő felé, hol semmi sem marad rejtve a mindent látó szemek elől."
+          },
+          "reito": {
+            "title": "Astra, a papírdarálókból feltámadó kiber-detektív",
+            "body": "A technológia és fejlesztések porondján alig tíz napja berobbant az OpenAI legfrissebb büszkeséggel vegyes fejtörője, az Astra névre hallgató GPT-6.3 Astra, amely rögtön cirkuszi látványossággá változtatta az internetet a szájról olvasó, kódfeltörő és darabokra szaggatott papírokat legózó trükkjeivel. A gyakorlatban ez azt jelenti, hogy a rendszer a videók alapján éppúgy képes összeilleszteni egy lehámozott társadalombiztosítási kártyát, mint amilyen lendülettel elbukik a magyar nyelvű teszteken vagy éppen a személyes adatok védelmének szigorú vizsgáján, ahol a válaszoknak csupán 79,2 százalékában tudott vonalban maradni. Az elődjénél, a 2026 novemberében kiadott GPT-6.2 Astránál okosabbnak és gyorsabbnak szánt, közvetlenül mozgóképet és hangot érzékelő modell így egyszerre tűnik egy orwelli csodafegyvernek és egy olyan széteső csetbotnak, amely a legmagasabb fokozaton is csak nagy nehézségek árán hozza össze a kívánt betűket."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -4060,7 +4316,38 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Charlotte Hornets – Philadelphia 76ers élő",
+        "url": "https://nbanews.hu/charlotte-hornets-philadelphia-76ers-elo/",
+        "published": "Mon, 21 Dec 2026 23:30:00 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/charlotte-hornets-philadelphia-76ers-c7oocnvle3s/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "e98c397c04c8074c09b47ffe341beaa95cef44dbbd63c15a35c37cd3cc5d0e80",
+        "variants": {
+          "original": {
+            "body": "A Charlotte Hornets és a Philadelphia 76ers összecsapása érinti a Charlotte-ban található Spectrum Centert, miután a mesterséges intelligencia által generált előzetes alapján a hazai csapat fogadja ellenfelét az NBA-ben. A találkozó gyakorlati következménye, hogy a felek egymás elleni mérlegét a 76ers vezeti 4–1-re, miután az október 31-i mérkőzésen 109–104-es philadelphiai győzelem született. Az automatikusan készült összefoglaló adatai szerint a hír utolsó frissítése 2026. december 22-én 00:30-kor történt magyar idő szerint."
+          },
+          "tolkien": {
+            "title": "A dárda és a darázs csarnoka: megmérettetés a Spectrum falai között",
+            "body": "A Charlotte Hornets és a Philadelphia 76ers viadala érinti a charlotte-i Spectrum Centert, miközben a mesterséges intelligencia által szőtt krónika szerint a hazaiak fogadják ellenfelüket az NBA porondján. E háborús történet legfőbb hozadéka, hogy a Philadelphia serege 4–1 arányú fölénnyel uralkodik az összecsapások krónikájában, felelevenítve az október 31-i napot, mikor is 109–104 arányban diadalmaskodtak. Az égi jelek és a számok tanúsága szerint ezen írás utolsó frissítése 2026. december 22-én, magyar idő szerint 00:30-kor pecsételődött meg."
+          },
+          "reito": {
+            "title": "Kosárözön Charlotte-ban: a 76ers megint a darazsak fészkébe les",
+            "body": "A Charlotte Hornets és a Philadelphia 76ers randevúja érinti a charlotte-i Spectrum Centert, miután egy mesterséges intelligencia által összedobott előzetes rántja le a leplet az NBA-csapatok csatájáról. A mérkőzés áldásos következménye, hogy a Philadelphia már 4–1-re repeszt az egymás elleni örökmérlegben, köszönhetően az október 31-i, 109–104-es skalpjuknak. A gépi ész által legyártott menetrend utolsó frissítése 2026. december 22-én, pontban 00:30-kor futott be magyar idő szerint."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -4072,7 +4359,36 @@
         "parliament",
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Soha senki ne szálljon katonai szállítógépre!",
+        "url": "https://444.hu/2026/12/22/soha-senki-ne-szalljon-katonai-szallitogepre?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Tue, 22 Dec 2026 00:21:40 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "3d3a724d2dd4a41f0d47909639df0c715659d41a28d329f4fdbb74fd5ba8c5c8",
+        "variants": {
+          "original": {
+            "body": "A parlament hétfői ülésén karácsonyi énekléssel vette kezdetét a nap, miközben a Tisza Párt kezdeményezése szerint februártól a letartóztatásban lévő képviselők – Hankó Balázs havi bruttó 1,44 millió, Seszták Miklós pedig 1,15 millió forintot – tiszteletdíjuk felét kapnák meg, a másik felét pedig letéti számlán gyűjtenék a jogerős ítéletig. Ez a belföldi parlament működését érintő módosítás közvetlenül befolyásolja az érintett országgyűlési képviselők javadalmazását a letartóztatásuk ideje alatt. A hír másik fontos belföldi száka, hogy házkutatást tartottak az Orbán Viktor közösségi médiás megjelenéseiért Kaminski Fanny cégének fizetett, havi 86,5 millió forintos, négymilliárdos megbízás ügyében, valamint Rétvári Bence kampányának ügyében is. Ezen belföldi fejlemények közvetlen következménye, hogy hatósági nyomozások indultak a vitatott központi kifizetések és kampánytevékenységek hátterének feltárására."
+          },
+          "tolkien": {
+            "title": "A dóm dalai és a hatalom árnyai",
+            "body": "A törvényhozás csarnokában, hol a tél ünnepének éneke zendült, új rendelet árnyéka vetül a láncra vert tisztségviselőkre: februártól a fogság mélyén ülő Hankó Balázs havi bruttó 1,44 millió, Seszták Miklós pedig 1,15 millió forintnyi tiszteletdíjat kaphat, míg a maradék vagyon a jogerős ítélet napjáig titkos letéti kamrákban őriztetik. Ez a belföldi parlament falai között szőtt változás megpecsételi az érintett férfiak sorsát a börtön falai mögött. Eközben a birodalom szívében, a belföldi rögökön a hatóságok vasökle csapott le a hatalmas kincseket emésztő ügyletekre: Kaminski Fanny ötfős serege a vezér dicsőítéséért havi 86,5 millió dénárt kapott, míg Rétvári Bence portáján is nyomok után kutattak a fegyveresek. E sötét vizsgálatok nyomán valamennyi titkos szerződés és központi kifizetés fellebbentődik a napfényre, hogy megmérettessék a törvény mérlegén."
+          },
+          "reito": {
+            "title": "Zsoltár a börtönablak alatt és a milliók vándorlása",
+            "body": "A parlamentben karácsonyi zsoltárokkal indult a hétfői műsor, miközben a Tisza Párt olyat csavart a törvényeken, hogy februártól a hűvösön lévő Hankó Balázs havi bruttó 1,44 millió, Seszták Miklós pedig 1,15 millió forintot tehessen zsebre a tiszteletdíjuk feléből, a maradékot meg gyűjtögessék a letéti számlán a nagy napig. Ez a belföldi parlamentet érintő manőver pontosan megmutatja, hogyan marad pénz a zsebben még rács mögött is. Nem volt unalmasabb a belföldi valóság sem, ugyanis a nyomozók házkutatásokkal fűszerezték a napot az Orbán Viktor közösségi médiás videóiért Kaminski Fanny cégének átutalt havi 86,5 milliós, négymilliárdos buli és Rétvári Bence kampányának ügyében. Ennek a nyomozóságnak a tanulsága, hogy a bürokraták mostantól számolhatják a fényképeket és a perceket a hatóságok szigorú tekintete alatt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
