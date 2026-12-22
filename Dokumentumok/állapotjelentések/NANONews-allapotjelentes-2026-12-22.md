@@ -989,3 +989,70 @@ A reggeli megjelenés óta az összes figyelt forrásból rögzített 193 egyedi
 | Tőzsde | 0 |
 
 Összes egyedi besorolt cikk **79**. Egy cikk minden érintett rovatban egyszer szerepel.
+
+## 13:00
+
+Mérési időszak 2026-12-22 05:02:12–2026-12-22 13:00. Mentés indítása 2026-12-22 13:03:44. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/1d44f3beb28de18bf23a2a3a79080a4a877acd49) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/c89cdb8e49e1958860f6b8502d998d5bcf3a86d3/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 28 | 11 | 0 | 5 | 5 | 5 | 5 | 45,5% | 0 |
+| HVG | 49 | 14 | 0 | 6 | 6 | 6 | 6 | 42,9% | 0 |
+| Nemzeti Sport | 19 | 4 | 0 | 3 | 3 | 3 | 3 | 75,0% | 2 |
+| NBAnews.hu | 3 | 3 | 0 | 1 | 1 | 1 | 1 | 33,3% | 0 |
+| Fűzővel kifelé! | 11 | 11 | 0 | 6 | 6 | 6 | 6 | 54,5% | 1 |
+| 444.hu | 18 | 11 | 0 | 6 | 6 | 6 | 6 | 54,5% | 0 |
+| Portfolio.hu | 46 | 29 | 0 | 15 | 15 | 15 | 15 | 51,7% | 0 |
+| Origo.hu | 41 | 6 | 0 | 3 | 3 | 3 | 3 | 50,0% | 0 |
+| Összesen | 215 | 89 | 0 | 45 | 45 | 45 | 45 | 50,6% | 3 |
+
+A főtábla a nyolc megadott forrást összesíti. A további források közül A Hetedik Sor Közepe és a BringaSport egy-egy cikkét gyűjtötte be a rendszer. Közülük csak a BringaSport cikke illik rovatba. Ehhez még nincs mentett Commons-kép vagy kész változat. A következő kiadás adatai és a rovattáblázat ezt a cikket is tartalmazzák.
+
+Az 05:00-ra tervezett [hivatalos reggeli szám](https://github.com/ngynrbrt-prog/nanonews/blob/c89cdb8e49e1958860f6b8502d998d5bcf3a86d3/data/archive/2026-12-22-0500.json) [05:02:12-kor jelent meg](https://github.com/ngynrbrt-prog/nanonews/actions/runs/50968221558/job/157347285496). A [08:58:40-kor közzétett állapotban](https://github.com/ngynrbrt-prog/nanonews/actions/runs/51005378499/job/157468578144) a kapcsolódó cikkekkel együtt **60 egyedi cikkből 3** várt az Eredeti, Tolkien vagy Rejtő Jenő-változat pótlására vagy frissítésére.
+
+**Az éles szám egyedi cikkei forrásonként** (zárójelben a stílusra várók száma)
+
+Telex 10 (0), HVG 5 (0), Nemzeti Sport 11 (2), NBAnews.hu 3 (0), Fűzővel kifelé! 1 (1), 444.hu 7 (0), Portfolio.hu 16 (0), Origo.hu 6 (0), A Hetedik Sor Közepe 1 (0).
+
+### A következő kiadás adatállapota
+
+**Előzetes állapot a 2026-12-22 16:00-ra tervezett délutáni számhoz.** A kiadásig frissebb mentés érkezhet.
+
+- Utolsó rögzített RSS-gyűjtés (`lastRssCollection`) 2026-12-22 12:05:34,537
+- Az RSS-forráscommit ideje 2026-12-22 12:08:17
+- A gyűjtés kora 13:00-kor 54 perc 25 másodperc
+
+A reggeli megjelenés óta az összes figyelt forrásból rögzített 217 egyedi cikkből a [kiadási szabályok](https://github.com/ngynrbrt-prog/nanonews/blob/1d44f3beb28de18bf23a2a3a79080a4a877acd49/refresh_news.py) alapján **90 cikk** kerülhetne a délutáni számba. Elkészült 45 Eredeti, 45 Tolkien és 45 Rejtő Jenő-változat. **Mindhárom változat 45 cikknél áll rendelkezésre (50,0%).** A többi 45 cikknél még egyik változat sem készült el. Az alkalmas cikkek egyikéhez sem mentettek érvényes Commons-képet. A legutóbbi gyűjtés utáni hírekről a mentés nem ad információt.
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 0 |
+| Manchester City | 0 |
+| Bayern München | 0 |
+| Manchester United | 0 |
+| Como | 0 |
+| Premier League | 0 |
+| Bajnokok ligája | 1 |
+| F1 | 0 |
+| NBA | 5 |
+| NFL | 11 |
+| Seattle Seahawks | 1 |
+| Kerékpár | 1 |
+| Darts | 1 |
+| Sportgazdaság | 0 |
+| Téli sportok | 1 |
+| Környezetvédelem | 6 |
+| Filmek | 2 |
+| Ingatlan | 0 |
+| Technológia / Fejlesztések | 6 |
+| Tenisz | 0 |
+| Belföldi parlament | 10 |
+| Belföld | 36 |
+| Külföld | 30 |
+| Belföldi tőzsde | 0 |
+| Külföldi tőzsde | 1 |
+| Tőzsde | 0 |
+
+Összes egyedi besorolt cikk **90**. Egy cikk minden érintett rovatban egyszer szerepel.
