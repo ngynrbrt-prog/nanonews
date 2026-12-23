@@ -13,8 +13,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261223/1798034580-temp-n758tccta377ejjlipl_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "2d1b7c2d3ab07e8cf65cd15ade2d6290d9f41214aec1989c8b56119c14e5eec0",
       "relatedStories": [
         {
           "source": "Telex",
@@ -147,7 +147,20 @@
           },
           "archiveDate": "2026. 12. 05."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Görbicz Anita, a Győri ETO KC december elején lemondott sportigazgatója hosszú Facebook-bejegyzésben tisztázta a klub helyzetét, kijelentve, hogy saját döntéseiért és vállalt feladataiért kész számot adni. A Győri ETO Kft. működését és gazdálkodását az ügyvezetés irányította, míg Görbicznek sportigazgatóként kizárólag sportszakmai feladatai voltak, a pénzügyi döntések és a felnőttcsapat napi operatív irányítása az ügyvezetés hatáskörébe tartozott. Az egyesület elnökeként azért nem vállalt kezességet a Győri ETO Kft."
+        },
+        "tolkien": {
+          "title": "A győri vár útjai: Görbicz Anita számadása és a klub sorsa",
+          "body": "Görbicz Anita, a Győri ETO KC december elején lemondott sportigazgatója hosszú üzenetben adott számot a hazai sportélet viharairól és a klub körül felemelkedő árnyakról. Bár neve egybefonódott az erődítmény falait védő bajnokokéval, a felnőttcsapat kincstárának kulcsai nem az ő, hanem az ügyvezetés kezében pihentek. Az egyesület elnökeként a gyermekek sorsát óvva nem bocsátotta áruba a jövőt a Győri ETO Kft. 200 millió forintos hitelkeretéért cserébe."
+        },
+        "reito": {
+          "title": "A kerek labda, a szűkös kassza és Görbicz Anita tisztázó iratai",
+          "body": "Görbicz Anita, a Győri ETO KC december elején lemondott sportigazgatója egy hosszú Facebook-posztban tette limlomra a hazai sportélet kétségeit, jelezve, hogy a saját portáján mindenért felel. Amikor a Győri ETO Kft. 200 millió forintos hitelkeretéhez kezességet kértek, az elnök asszony határozottan nemet mondott, mert az utánpótlás aprópénzét nem áldozza fel a felnőttek adósságáért. A sportszakmai trónon ülő Görbicz mossa kezeit a pénzügyek dolgában, hiszen a kassza kulcsait eddig is az ügyvezetés őrizte."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -160,8 +173,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/b/u/l/bull-bear-medve-bika-tozsde-506851.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "48532710fc334b125584baa64495608280121b86753acdacff544e4c32ef2d1a",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -346,7 +359,20 @@
           },
           "archiveDate": "2026. 12. 04."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A novemberi amerikai inflációs adatok és gazdasági mutatók nyilvánosságra hozatala, valamint a kőolaj ára, az Nvidia chipjeinek kínai exportja, az amerikai részvényindexek mozgása és a Budapesti Értéktőzsde december 23-i zárása érintette a piacokat. Az Egyesült Államokban a novemberi éves infláció 3,8 százalékos volt a 3,7 százalékos várakozást meghaladóan, a PCE infláció szintén 3,8 százalékkal nőtt, a maginfláció 3,4 százalékra emelkedett, a lakossági jövedelem 0,3, a fogyasztás 0,4 százalékkal bővült, az új munkanélküli segélykérelmek száma 181 ezer maradt, a harmadik negyedéves GDP végleges becslése pedig 4,3 százalékos növekedést mutatott. Donald Trump nyilatkozata nyomán – mely szerint csak az Nvidia Blackwell és jövőbeli csúcskategóriás chipek kínai exportját kellene korlátozni – közel három százalékkal esett a kőolaj világpiaci ára. A gyakorlati következmény az, hogy a makroadatok és a politikai nyilatkozatok hatására a tőzsdéken mérsékelt elmozdulások, illetve szektorális áresések és emelkedések alakultak ki, míg a Budapesti Értéktőzsde december 24-én és 25-én zárva tart."
+        },
+        "tolkien": {
+          "title": "A Számok Végtelen Serege és a Drágakövek Piaca",
+          "body": "Az amerikai birodalom száműzött adatai, a novemberi 3,8 százalékos infláció terhei és a kőolaj drágaköveinek háromszázalékos zuhanása rengették meg a kereskedők csarnokait. Donald Trump királyi szózata nyomán kizárólag az Nvidia hősies Blackwell pengéinek és csúcskategóriás szerkezeteinek kínai földre jutását kívánják vaskézzel korlátozni, míg a Budapesti Értéktőzsde kapui december 23-át követően az ünnep sötétjén záródnak be. A harmadik negyedév 4,3 százalékos acélos növekedése és a 181 ezernyi munkanélküli segélykérelem állta a sarat e viharos időkben. A gyakorlati következményként e gazdasági viharok közepette a részvények várai megrendültek, a lángoló árfolyamok pedig új irányt szabtak a birodalom jövőjének."
+        },
+        "reito": {
+          "title": "Infláció, olajcsap és a kétnapos karácsonyi szünet",
+          "body": "Az Egyesült Államok inflációja továbbra is makacsul makacskodik a novemberi 3,8 százalékos év/év rátával, miközben Donald Trump vezér egy tollvonással küldte három százalékos zuhanásba a kőolaj hordóit azzal, hogy egyelőre nem tervez katonai akciót Irán ellen. Az Nvidia Blackwell nevű portékáit és jövőbeli csúcskategóriás chipjeit még a kínai határnál is megállítanák, míg a hazai tőzsdén utolsó rohamot intenek december 23-án, mert 24-én és 25-én bizony lakat kerül a Budapesti Értéktőzsde ajtajára. A 181 ezres munkanélküli segélykérelem-szám és a 4,3 százalékos GDP-növekedés közepette a befektetők szeme rezdülése nélkül számolgatják a 3,4 százalékos maginflációt. A gyakorlati következmény az, hogy míg a papírok árfolyama ugrál a hírekre, a kereskedők is becsomagolják a részvényeiket a kétnapos ünnepi pihenőre."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6071,8 +6097,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/l/a/p/laptop-befektetes-tozsde-befekteto-allampapir-adatok-digitalis-elemzes-grafikon-informatika-l-733645.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "a290b572c2969e79f0f094525a5f17f9a8ddeed65ef87732b83909719838aa82",
       "relatedStories": [
         {
           "source": "HVG",
@@ -6330,7 +6356,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Államadósság Kezelő Központ (ÁKK) belföldön 30 milliárd forint helyett összesen 60 milliárd forint értékben értékesített állampapírokat a 2029/C, 2037/A és 2033/C sorozatok aukcióin. A belföldi kibocsátás során a tervezett mennyiség duplája talált gazdára a papírok iránt mutatkozó erős kereslet miatt, miközben az aukciós átlaghozamok emelkedtek az előző kibocsátásokhoz képest. A 3 éves 2029/C sorozatból 20 milliárd, a 10 éves 2037/A sorozatból szintén 20 milliárd, az 5 éves 2033/C sorozatból pedig ugyancsak 20 milliárd forintnyi ajánlatot fogadott be a kibocsátó. Ez a belföldi adósságkezelési művelet azt eredményezte, hogy a befektetők a tervezettnél nagyobb összegben vásároltak az említett állampapírokból a magasabb hozamok mellett."
+        },
+        "tolkien": {
+          "title": "A hatvanmilliárdos kincs árnyéka a belföldi bércen",
+          "body": "Az Államadósság Kezelő Központ (ÁKK) belföldi kincstárának kapuinál a 2029/C, a 2037/A és a 2033/C jelű papírok aukcióján hatvanmilliárd aranyat érő belföldi adósságkötevény talált gazdára a tervezett harmincmilliárd helyett. A fémkopogtató kereslet tüze áthatotta a mélyet, így a lefedettség viharos hullámverése közepette az ÁKK minden lejáratból kétszeres bőséget, azaz egyenként húszmilliárd forintnyi ajánlatot nyelt el. E belföldi pénzverem mélyén a hozamok rúnái magasabbra szöktek, mint a korábbi idők homályos próbáin. A megújult terhek és a növekvő kamatok ösvényén a birodalom gazdasági krónikája újabb fejezettel gyarapodott."
+        },
+        "reito": {
+          "title": "Duplázott az ÁKK, miközben a belföldi pénztárcák csendben vastagodtak",
+          "body": "Az Államadósság Kezelő Központ (ÁKK) belföldi bázisán a harmincmilliárdosra tervezett parti helyett a hitelezők hatvanmilliárd forintnyi állampapírt szívtak fel a 2029/C, a 2037/A és a 2033/C sorozatokból. A kereslet úgy tombolt a belföldi porondon, hogy a lefedettség átlépte az ötszáz-hétszáz százalékot, mire az ÁKK kegyesen megduplázta a terített adagot, sorozatonként kerek huszadik milliárdokig tömve a kosarakat. Az apró szépséghiba csupán annyi, hogy a hozamok is feljebb kúsztak, mint a kedvenc macska a cseresznyefára. Így aztán a belföldi államkassza egy gyors ugrással megduplázta a tervezett hitelmennyiséget, miközben a befektetők emelt áron szedték össze a papírokat."
+        }
+      }
     },
     {
       "source": "NBAnews.hu",
@@ -6342,9 +6381,22 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "05e10b76de989b9adcb5e6a09dafbd5cfd03e85900a22a872a3288ed437f8c4b",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Magyar idő szerint szerda hajnalban a Washington Wizards 109–102-re legyőzte a Toronto Raptost az NBA-ben, miután a fővárosiak egy 16–2-es rohammal fordítottak a hétpontos hátrányból induló utolsó negyedben. A győzelemhez a tizenhat pontos első negyedbeli előny eltérzése után Kyshawn George 23 pontja – ebből 11 a záró játékrészben –, az újonc AJ Dybantsa 23 pontja, 6 lepattanója és 5 gólpassza, valamint Bilal Coulibaly fontos hárompontosa kellett, miközben Anthony Davis 15 pontot és 16 lepattanót, Trae Young pedig 12 pontot és 11 gólpasszt jegyzett. A siker alapját az 53,2 százalékos mezőnyhatékonyság és a festékből szerzett 56–38-as pontkülönbség adta a Scottie Barnes, Kawhi Leonard és Jakob Poeltl nélkül felálló kanadaiakkal szemben. A Toronto oldalán a karriercsúcsot beállító, 40 pontig jutó és mind a 16 büntetőjét értékesítő Immanuel Quickley, valamint Collin Murray-Boyles 22 pontja és 11 lepattanója sem volt elég a győzelemhez a 37 százalékos mezőnymutató és a kihagyott helyzetek miatt."
+        },
+        "tolkien": {
+          "title": "A főváros ifjainak diadala a Toronto ellen az észak-amerikai bajnokság csarnokában",
+          "body": "Magyar idő szerint szerda hajnalban az észak-amerikai bajnokság csatájában a Washington Wizards csapata 109–102 arányban felülkerekedett a Toronto Raptors harcosain, miután a fővárosiak ifjú bajnokai hétpontos veszteségből fordították meg a sorsot az utolsó negyed viharában. A dicsőség nem a két idős és hatalmas vezér, Anthony Davis és Trae Young túláradó pontjain, hanem a fiatal nemzedék – Kyshawn George, az újonc AJ Dybantsa és Bilal Coulibaly – acélos kezén és kardcsapásain múlott, akiket a 16–2-es roham segített trónra. A Toronto erődje a kidőlt oszlopok, Scottie Barnes, Kawhi Leonard és Jakob Poeltl hiánya miatt Immanuel Quickley magányos, negyvenpontos viharverésére és Collin Murray-Boyles fegyvereire támaszkodott, ám a törékeny pajzsok és a 37 százalékos találati arány kevésnek bizonyult a washingtoni festék hegyei ellen. Ez a diadal pecsételte meg a Wizards jövőjét az NBA-ben, bebizonyítva, hogy a tapasztalat és az ifjúság együttes ereje képes megnyerni a csatát a kosárlabda birodalmában."
+        },
+        "reito": {
+          "title": "Negyvenpontos extrák és ifjú titánok a Washington és a Toronto meccsén az NBA porondján",
+          "body": "Magyar idő szerint szerda hajnalban a Washington Wizards 109–102-re húzta be a Toronto Raptors elleni NBA-meccset azzal, hogy egy tizenhat pontos tavaszi szellő után alaposan befűtött az utolsó negyedben, amikor a hétpontos deficitet egy 16–2-es rohammal kárpótolták. A győzelmet nem a két sztár, Anthony Davis (15 pont, 16 lepattanó) és Trae Young (12 pont, 11 gólpassz) pontözönje hozta meg, hanem a fiatalság lendülete: Kyshawn George 23 pontból tizenegyet a végén termelt, az újonc AJ Dybantsa szintén 23 ponttal, 6 lepattanóval és 5 gólasszal vitézkedett, Coulibaly pedig egy kulcsfontosságú triplával tette fel a pontot az i-re az 53,2 százalékos pontossággal dobó Wizardsban. A Scottie Barnes, Kawhi Leonard és Jakob Poeltl nélkül maradt Toronto csupán Immanuel Quickley magányos hősiességére – egy karriercsúcsot érő, 40 pontos, 16-ból 16 büntetőt hozó estére – meg Collin Murray-Boyles 22 pontjára hagyatkozhatott, ám a 37 százalékos mezőnymutatóval és rengeteg kihagyott dobással nem lehetett megállítani a fővárosiak fiatal gárdáját. Ezzel a fordulatos játékkal a Wizards bebizonyította az észak-amerikai ligában, hogy a tapasztalt veteránok mellett a fiatal tehetségek is képesek eldönteni egy nehéz összecsapást."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -6356,8 +6408,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "a8632f95b91aaabe2ee812027442ffeea5f4f242bc4fbb8915af0d424949a73e",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -6768,7 +6820,20 @@
           "sourceHash": "883442c4e6a5e227251503133cc805b113a29ce2b29068461257965f470b276d",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "December 23-án az Európai Bizottság több mint 38 milliárd eurót folyósított hat tagállamnak – köztük Magyarországnak – a NextGenerationEU részét képező Helyreállítási és Rezilienciaépítési Eszköz (RRF) keretében. Magyarországnak ebből 10 milliárd euró járt volna, de a Bizottság az adószabályok hatékonyságáról szóló időközi jelentéshez kapcsolódó mérföldkő részleges teljesülése miatt visszatartott egy összeget, valamint levonta a korábban folyósított, el nem számolt előleget is, így a hazánknak jutó pontos összeg 9,08 milliárd euró lett. Ez a hazai belföldi gazdaságot közvetlenül érintő uniós forrás a nemzeti helyreállítási és rezilienciaépítési terv kulcsfontosságú beruházásait és reformjait támogatja. A pénz érkezését Magyar Péter miniszterelnök a Facebookon már kommentálta is."
+        },
+        "tolkien": {
+          "title": "A Hatalmas Kincsek Megérkezése a Magyar Vidékekre",
+          "body": "December huszonharmadik napján az Európai Bizottság kincstárából több mint harmincnyolc milliárd aranyat érő euró áradt szét hat birodalom – köztük a magyar föld – felé, hogy táplálja a nemzeti helyreállítási és rezilienciaépítési tervek beruházásait és reformjait. E bőséges adóból a magyar határokra tízmilliárd euró áramlott volna, ám a Bizottság ítélőszéke úgy határozott, hogy az adószabályok mérföldkövének tökéletlen teljesülése miatt visszatart egy részt, és a korábban el nem számolt előleget is levonva végül 9,08 milliárd eurót mérlegelt a hazai gazdaság alapjaihoz. E hatalmas pénzáramlás közvetlenül formálja és érinti a belföldi tájak sorsát, megidézve a világjárvány utáni talpra állás viharos küzdelmeit. A kincsek megérkezésének hírét Magyar Péter miniszterelnök a Facebook hálóján már nyomban világgá is kürtölte."
+        },
+        "reito": {
+          "title": "A Kilencmilliárdos Mikulás-csomag",
+          "body": "December 23-án az Európai Bizottság egy óriási, több mint 38 milliárd eurós csomagot kézbesített hat európai országnak, köztük Magyarországnak is, az RRF keretében lehívott hazai beruházások és reformok támogatására. A tízmilliárdos cetlivel érkező magyar ajándékból a Bizottság lefaragott az adószabályok hatékonyságáról szóló mérföldkő hiányosságai miatt, ráadásul a korábban el nem számolt előleget is behajtotta, így végül 9,08 milliárd euró landolt a hazai belföldi számlákon. Ez a tetemes összeg közvetlenül a magyar gazdaság motorját hivatott pörgetni a járvány utáni úton, feltérekkel és levonásokkal fűszerezve. A pénz megérkezését Magyar Péter miniszterelnök a Facebookon már le is reagálta."
+        }
+      }
     },
     {
       "source": "BringaSport",
@@ -8961,8 +9026,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/10/q67yo4Q0kZp7MYpWAeCjauRkU7zq-3YolbsEctwFWL4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMC8xNi8yNjU5OTZmZTc0YjBiMTkzM2JkOWFiZmM0NmEwNDk2YjE0ZDJmMmNmMmJlNDk2MjliYjk2ZDliYzA3ZTY2ZGMz.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "af9c07d1bf009b04e7fe998c530a88ce933a4c4334cc7e007d3dd99759d25d0f",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -9024,7 +9089,20 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A General Psychiatry folyóiratban megjelent tanulmány szerint a magzati korban és a kisgyermekkorban, azaz a fogantatástól nagyjából kétéves korig történő cukorfogyasztás évtizedekkel később is összefügg a mentális egészséggel, ami a technológiai fejlődés és a hatalmas adatbázisok elemzése terén új mérföldkövet jelent. A kutatók a UK Biobank adatbázisában szereplő 66 223 olyan ember egészségügyi adatait elemezték, akik Nagy-Britanniában az 1953 szeptemberében történt cukor-fejadagrendszer megszüntetése körüli időszakban születtek, ami a technológiai adatelemzés révén pontos statisztikai fejlesztéseket tett lehetővé. Azoknál, akik életük korai szakaszában érintettek voltak a cukoradagolásban, a szorongás kialakulásának relatív kockázata 17, a depresszióé pedig 14 százalékkal volt alacsonyabb, míg a fogantatástól nagyjából kétéves korig érintett résztvevőknél még nagyobb különbséget figyeltek meg. A vizsgálat során megállapították, hogy a korai táplálkozás szerepet játszhat az agy fejlődésében, a stresszreakciók és a gyulladásos folyamatok szabályozásában, bár ok-okozati összefüggést nem bizonyít, mivel a résztvevők tényleges cukorfogyasztását nem mérték, és más táplálkozási tényezők is befolyásolhatták az eredményeket."
+        },
+        "tolkien": {
+          "title": "A fehér kristályok árnyéka a mentális egészség birodalmában",
+          "body": "A General Psychiatry krónikáiból kiderül, hogy a magzati korban és a kisgyermekkorban történt cukorfogyasztás évtizedek sötétjéből nyúl vissza a mentális egészség mezőire, megpecsételve a technológia és az emberi test fejlődésének titokzatos ösvényeit. A UK Biobank kincstárából 66 223 ember egészségügyi tekercsét vizsgálták meg, kik Nagy-Britannia földjén, az 1953 szeptemberi fejadagok eltörlésének viharos korszakában születtek, s ez a technológiai adatelemzési fejlesztés új fényt vetett a múlt rejtélyeire. Azoknál a vándoroknál, akiket életük hajnalán elértek a cukoradagok, a szorongás árnyéka 17, a depresszió sötétje pedig 14 százalékkal törpült el, míg a fogantatástól nagyjából kétéves korig érintett lelkeknél még hatalmasabb szakadék tátongott. A bölcsek megfigyelése szerint a korai táplálkozás az agy belső várának építőköve, amely a stressz tüzes nyilait és a gyulladások viharait is zabolázza, ám a varázslat nem ad bizonyítékot az okok láncára, mert a tényleges fogyasztást nem mérték, és más étkek szele is kavarhatta a jövőt."
+        },
+        "reito": {
+          "title": "Mértékkel a puttonyból: hogyan alakítja át a brit cukorstop a mentális statisztikákat",
+          "body": "A General Psychiatry lapjain megjelent tanulmány szerint a magzati korban és a kisgyermekkorban beadagolt cukor évtizedek múltán is kísért a mentális egészség statisztikáiban, tökéletes mintát nyújtva a modern technológiai adatelemzési fejlesztésekhez. A kutatók a UK Biobank adatbázisának 66 223 lakóját világították át, akik Nagy-Britanniában pont az 1953 szeptemberi cukorfejadag-korszak lezárásakor születtek, ami technológiai bravúrként rántotta le a leplet a múltról. Akik a korai időkben kaptak az édes adagból, azoknál a szorongás kockázata 17, a depresszióé pedig 14 százalékkal esett vissza, a fogantatástól kétéves korig érintetteknél pedig még ennél is nagyobb differenciát mutattak ki a műszerek. Bár az agy fejlődését, a stresszt és a gyulladásokat a korai táplálkozás terelgetheti, ok-okozati pecsétet nem kaptunk a kezünkbe, mert a tényleges kanál cukrot senki sem mérte, és más falatok is kavarhatták az üstöt."
+        }
+      }
     },
     {
       "source": "HVG",
