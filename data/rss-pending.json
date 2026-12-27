@@ -2152,7 +2152,38 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Chicago Bulls – Detroit Pistons élő",
+        "url": "https://nbanews.hu/chicago-bulls-detroit-pistons-elo/",
+        "published": "Sun, 27 Dec 2026 00:42:21 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nbanews.hu/basketball/game/detroit-pistons-chicago-bulls-c7oospx3i5r/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d4b6786553381275f10672590b4e77aab2195f46b90d40ae19873a24209d41cd",
+        "variants": {
+          "original": {
+            "body": "A mesterséges intelligencia által, a mérkőzés adataiból automatikusan készült előzetes szerint a Chicago Bulls és a Detroit Pistons mérkőzését élő szöveges közvetítésben követik a chicagói United Centerben. A találkozó következményeként az érdeklődők az ANWP adataira támaszkodó, nem feltétlenül teljes korábbi egymás elleni eredményekkel is kiegészített élő közvetítésből tájékozódhatnak. Az automata rendszerű előzetes legutolsó frissítése magyar idő szerint 2026. december 27-én 01:42-kor történt meg."
+          },
+          "tolkien": {
+            "title": "A United Center csarnokának krónikája: Bulls és Pistons összecsapása",
+            "body": "A mesterséges intelligencia rejtelmes szálain futó automata előzetes hírül adja, hogy a Chicago Bulls csapata a Detroit Pistons ellen vonul csatába a chicagói United Center szentélyében. E feszült küzdelmet az élő szöveges közvetítés láncolatán keresztül kísérik figyelemmel, hogy a rajongók egy pillanatra se maradjanak le az események sodrásáról. A harcmező múltjának homályából az ANWP adatai idézik fel a korábbi ütközetek emlékét, bár e jegyzék nem teljes, és a legfrissebb viadalok hiányozhatnak belőle. Az idők könyvének utolsó, magyar idő szerinti 2026."
+          },
+          "reito": {
+            "title": "Kosárlabda a gép fogságában: Bulls kontra Pistons",
+            "body": "Egy szorgos mesterséges intelligencia által összekalapált, automatikus előzetesből kiderül, hogy a Chicago Bulls a Detroit Pistons ellen lép pályára a chicagói United Center parkettáján, élő szöveges közvetítés terhét róva a figyelőkre. A mérkőzés eseményeit az ANWP hiányos, de legalább létező korábbi statisztikáinak tükrében követik, biztosítva a szurkolók folyamatos tájékoztatását. Az adatok sűrűjében az utolsó frissítés pontban 2026. december 27-én 01:42-kor, magyar idő szerint villant fel a képernyőkön."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
