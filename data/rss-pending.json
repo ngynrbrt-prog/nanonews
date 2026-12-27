@@ -68,7 +68,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "793957fc14d07d58"
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -2174,7 +2179,38 @@
       "categories": [
         "world-market"
       ],
-      "image": "https://assets.telex.hu/images/20261227/1798399079-temp-ncdc1siu7abpdibmcon_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261227/1798399079-temp-ncdc1siu7abpdibmcon_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Irán azt ígéri, még intenzívebben folytatja a jövőben nukleáris tevékenységeit",
+        "url": "https://telex.hu/kulfold/2026/12/27/iran-mohammed-eszlami-nuklearis-tevekenyseg-folytatodik",
+        "published": "Sun, 27 Dec 2026 20:21:59 +0100",
+        "categories": [
+          "world-market"
+        ],
+        "image": "https://assets.telex.hu/images/20261227/1798399079-temp-ncdc1siu7abpdibmcon_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/pinter-luca",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "5b62d8ad67bea2a09a543d7ec5749b661555266a85908b6db9bf1ba2116b76b6",
+        "variants": {
+          "original": {
+            "body": "Mohammed Eszlami, az iráni atomenergia-ügynökség vezetője bejelentette, hogy Irán a jövőben minden korábbinál intenzívebben folytatja nukleáris tevékenységeit, miközben a külföldi tőzsdéket és a globális energiapiacokat is befolyásoló nemzetközi feszültségek közepette a 2025 júniusában elindult amerikai–izraeli légicsapások megsemmisítették vagy súlyosan megrongálták az ország mindhárom akkori urándúsító létesítményét. A gyakorlati következmény az, hogy a NAÜ becslése szerint korábban csaknem 441 kilogramm, 60 százalékosra dúsított uránnal rendelkező Teherán nem hozta nyilvánosságra a fegyverminőségűhöz közel álló megmaradt készletének hollétét, Eszlami pedig kizárta a dúsított urán külföldre szállítását, hozzátéve, hogy Oroszország korábbi átvételi ajánlata ellenére ezzel kapcsolatban senkivel sem tárgyalnak. Az Egyesült Államok külügyminisztériumának Rewards for Justice programja novemberben jelentette be, hogy akár 20 millió dolláros, vagyis több mint 6,5 milliárd forintos jutalmat fizet az iráni atomprogramról szóló érdemi információkért."
+          },
+          "tolkien": {
+            "title": "A dúsított érc árnyéka és az iráni atomkohók jövője",
+            "body": "Mohammed Eszlami, az iráni atomenergia-ügynökség ura kijelentette, hogy földjük minden korábbinál hatalmasabb és tüzesebb erővel folytatja nukleáris tevékenységeit, miközben a külföldi tőzsdék világát is megrengető viharban az amerikai és izraeli fegyverek csapásai porrá zúzták vagy súlyosan megsebesítették az ország mindhárom működő urándúsító szentélyét. Ennek nyomán a Nemzetközi Atomenergia-ügynökség által mért, egykor 441 kilogrammnyi, hatvanszázalékosra izzított urán holléte rejtve maradt, és Teherán megtagadta az érc idegen földre küldését, visszautasítva Oroszország felajánlását is. Az amerikai birodalom udvara eközben a Rewards for Justice nevű kincstári programján keresztül húszmillió dollár arannyal – több mint 6,5 milliárd magyar forinttal – jutalmazza azokat a krónikásokat, akik hírt hoznak e titkos kohók és tudósok sorsáról."
+          },
+          "reito": {
+            "title": "Urántánc a romokon: Teherán nem adja a port",
+            "body": "Mohammed Eszlami, az iráni atomüzem vezérkara úgy határozott, hogy a külföldi tőzsdei befektetők legnagyobb örömére még az eddiginél is vadabb tempóban folytatják nukleáris tevékenységeiket, bár az amerikai–izraeli légicsapások 2025 júniusában már sikeresen porrá zúzták vagy súlyosan megrongálták az ország mindhárom akkori urándúsító létesítményét. A gyakorlatban ez azt jelenti, hogy a NAÜ által korábban 441 kilogrammra becsült, 60 százalékosra dúsított, fegyverminőséghez közeli uráncsomag hirtelen köddé vált, Eszlami pedig mereven elzárkózott Oroszország paksi jellegű átvételi ajánlatától és minden külföldi tárgyalástól. Az Egyesült Államok külügyminisztériuma viszont nem aprózza el a nyomozást: a Rewards for Justice program keretében akár 20 millió dollárt, azaz több mint 6,5 milliárd forintot fizet annak, aki megsúgja, hová tűntek a zsetonok és a szakemberek."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2194,7 +2230,63 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1ca060b7-d137-48a9-b8fe-eaaa3ea86671.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1ca060b7-d137-48a9-b8fe-eaaa3ea86671.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Trump akár katonai beavatkozást is fontolgathat a kubai rezsim megdöntése érdekében",
+        "url": "https://hvg.hu/vilag/20261227_trump-akar-katonai-beavatkozast-is-fontolgathat-a-kubai-rezsim-megdontese-erdekeben",
+        "published": "Sun, 27 Dec 2026 20:50:18 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1ca060b7-d137-48a9-b8fe-eaaa3ea86671.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/vilag/20261226_amerikai-hadihajot-filmeztek-le-kuba-partjainal",
+          "https://hvg.hu/kultura/20261227_kulka-janos-betyar-magyar-film-forgatas-kulissza",
+          "https://hvg.hu/elet/20261227_megszolalt-a-bajcsy-zsilinszky-korhaz-surgossegi-osztalyan-meghalt-no-ferje",
+          "https://pulzus.hvg.hu/egeszseg/20261227_82-eves-maraton-futo-longevity",
+          "https://hvg.hu/elet/20261227_eszak-korea-vonatok-kim-dzsong-un-kim-ir-szen-kim-dzsong-il-diktator-luxusvonat",
+          "https://hvg.hu/elet/20261227_eszak-korea-sieles-kim-dzsong-un-dzsue",
+          "https://hvg.hu/vilag/20261227_titkos-kutatas-tarta-fel-sulyos-hibakat-vetett-amerika-az-irani-haboruban",
+          "https://hvg.hu/vilag/20261227_hatalmas-tobbseggel-nyerte-az-egyetemista-mozgalom-jelolte-radomir-szaicsics-a-szerbiai-elnokvalasztast",
+          "https://hvg.hu/vilag/20261227_radomir-szaicsics-megtartotta-gyozelmi-beszedet",
+          "https://hvg.hu/360/20261227_szubjektiv-gyenis-agnes",
+          "https://hvg.hu/vilag/20261227_zelenszkij-ukrajna-csapast-mert-egy-orosz-raketauzemre",
+          "https://hvg.hu/tudomany/20261227_ujabb-ursetat-kellett-tenni-a-nemzetkozi-urallomas-varatlan-meghibasodasa-miatt",
+          "https://hvg.hu/itthon/20261227_rendorseg-nyiregyhaza-tek-lovoldozes-elfogas",
+          "https://hvg.hu/kultura/20261227_tobb-fiatal-lanyt-agyontapostak-21-en-meghaltak-egy-rapper-koncertje-elott-kamerunban",
+          "https://hvg.hu/360/20261227_nemzetkozi-lapszemle-andy-burnham-ukrajna-afd",
+          "https://hvg.hu/360/20261227_karafiath-orsolya-visszavett-szavak-az-en-hetem",
+          "https://pulzus.hvg.hu/egeszseg/20261227_szolariumozas-veszelyei-borrak-melanoma-teli-fenyvedelem",
+          "https://hvg.hu/kultura/20261227_j-k-rowling-beszolt-a-harry-potter-filmek-szineszeinek-majd-ujabb-botranyt-kavart",
+          "https://hvg.hu/kultura/20261226_harry-potter-sorozat-kritika-hbo-jk-rowling-ebx",
+          "https://hvg.hu/elet/20261227_kihuztak-az-otos-lotto-szamait-tovabb-lehet-izgulni-a-kozel-2-milliardert",
+          "https://hvg.hu/vilag/20261227_trump-akar-katonai-beavatkozast-is-fontolgathat-a-kubai-rezsim-megdontese-erdekeben",
+          "https://hvg.hu/tudomany/20261227_hasznalt-telefon-felvasarlas-keszpenz-nomophone",
+          "https://hvg.hu/cegauto/20261227_rendorseg-ittas-vezetes-forgalommal-szemben-m6-autopalya",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/360/20261222_szabo-andrea-evvegi-publicisztika-az-en-2026om-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "6a8649d773ebff287c23cce3f8b716c7782514d60796afd876cd4644371e8dd5",
+        "variants": {
+          "original": {
+            "body": "A Trump-adminisztráció élesedő retorikája és a Karib-térségben megerősödött amerikai katonai jelenlét nyomán felerősödtek a találgatások a kubai rezsim megdöntésére irányuló esetleges katonai beavatkozásról, amely külföldi eseményként a térségbeli Washington–Havanna viszonyt és a nemzetközi biztonságpolitikát érinti. Donald Trump amerikai elnök a héten közölte, hogy megvizsgálja a katonai akció szükségességét, és néhány héten belül döntést hozhat a Floridától 145 kilométerre fekvő szigetországgal kapcsolatban, amelyet a washingtoni vezetés nemzetbiztonsági kockázatként tekint. A helyszínen a kubai partoktól 12 kilométerre észlelték a USS Hershel „Woody” Williams hadihajót, Floridába pedig több mint egy tucat légi utántöltő tanker-repülőgép érkezett, miközben az amerikai hadsereg katonai gyakorlatokat tartott, a szankciókkal és olajblokáddal sújtott Kuba pedig gazdasági válsággal, országos áramszünetekkel, valamint élelmiszer- és gyógyszerhiánnyal küzd. A tervezett lépés miatt kibontakozó belpolitikai vitában Bill Cassidy republikánus szenátor kongresszusi jóváhagyáshoz kötné a megelőző támadást, Abdul El-Sayed demokrata szenátor erkölcsileg és jogilag elfogadhatatlannak nevezte a katonai fellépést, Miguel Díaz-Canel kubai elnök pedig szombaton kijelentette, hogy országa felkészült az agresszió veszélyére és nem fog kapitulálni."
+          },
+          "tolkien": {
+            "title": "A Karib árnyai: Hadigépezet indul a sziget ellen",
+            "body": "A washingtoni trónról kiáltott kemény szavak nyomán felerősödtek a suttogások arról, hogy a Trump-adminisztráció fegyverrel próbálhatja megdönteni a kubai kormányt, ami a külföldi birodalmak hatalmi harcait és a tengerentúli erőtereket rázza meg. Az amerikai fegyveres erők vasmaroka szorul a Karib-térségre: a USS Hershel „Woody” Williams nevű vasuszály mindössze tizenkét kilométerre tünt fel a kubai partoktól, míg Floridába égi tüzet hozó tankerek serege érkezett a hétvégén. Donald Trump ura a héten méri meg a harc súlyát, és néhány holdtölte alatt döntést hoz a Floridától száznegyvenöt kilométerre fekvő, nemzetbiztonsági veszedelemnek nevezett földről. Míg Havanna falai mögé szorultan az éhezés, a gyógyszerek hiánya és a sötétség béklyója sújtja a népet, Miguel Díaz-Canel király hírnökei útján kijelentette, hogy nem kapitulálnak, sőt, a távoli birodalom tanácstermeiben is megosztott a harc sorsa, mert egyes főemberek kongresszusi pecsétet követelnek a kardcsörtetéshez."
+          },
+          "reito": {
+            "title": "A tizenkét kilométeres bűvésztrükk és a tankerek inváziója",
+            "body": "A Trump-adminisztráció hirtelen megerősödött harci kedve nyomán felélénkültek a pletykák arról, hogy Washington katonai pofonnal rendezné le a kubai rendszert, ami látványos külföldi bonyodalmat hozott a Karib-térségbe. Donald Trump elnök ugyanis a héten bejelentette, hogy alaposan átrágja a katonai akció szükségességét, és legkésőbb néhány héten belül eldönti a Floridától csupán 145 kilométerre lévő sziget sorsát. A terepmunka máris gőzerővel zajlik: a USS Hershel „Woody” Williams hadihajó olyan közel merészkedett a kubai parthoz, hogy szinte átlátni onnan, ráadásul egy tucat légi utántöltő repülőgép is befutott Floridába a hétvégén a nagy gyakorlatozás közepette. Miközben a január óta tomboló olajblokád és a venezuelai szállítmányok elapadása miatt Kuba sötétségbe borult és gyógyszerhiánnyal küzd, Miguel Díaz-Canel elnök közölte, hogy eszük ágában sincs kapitulálni, bár a washingtoni Szenátusban még az amerikai törvényhozók sem tudnak egyezségre jutni abban, hogy egyáltalán létezik-e ez a kubai veszély."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -2214,7 +2306,63 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/06158918-8a44-49d5-8371-48df350695f2.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/06158918-8a44-49d5-8371-48df350695f2.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Több fiatal lányt agyontapostak, 21-en meghaltak egy rapper koncertje előtt Kamerunban",
+        "url": "https://hvg.hu/kultura/20261227_tobb-fiatal-lanyt-agyontapostak-21-en-meghaltak-egy-rapper-koncertje-elott-kamerunban",
+        "published": "Sun, 27 Dec 2026 20:04:38 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/06158918-8a44-49d5-8371-48df350695f2.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://x.com/F_Desouche/status/2137193069812297797",
+          "https://hvg.hu/kultura/20261227_kulka-janos-betyar-magyar-film-forgatas-kulissza",
+          "https://hvg.hu/elet/20261227_megszolalt-a-bajcsy-zsilinszky-korhaz-surgossegi-osztalyan-meghalt-no-ferje",
+          "https://pulzus.hvg.hu/egeszseg/20261227_82-eves-maraton-futo-longevity",
+          "https://hvg.hu/elet/20261227_eszak-korea-vonatok-kim-dzsong-un-kim-ir-szen-kim-dzsong-il-diktator-luxusvonat",
+          "https://hvg.hu/elet/20261227_eszak-korea-sieles-kim-dzsong-un-dzsue",
+          "https://hvg.hu/vilag/20261227_titkos-kutatas-tarta-fel-sulyos-hibakat-vetett-amerika-az-irani-haboruban",
+          "https://hvg.hu/vilag/20261227_hatalmas-tobbseggel-nyerte-az-egyetemista-mozgalom-jelolte-radomir-szaicsics-a-szerbiai-elnokvalasztast",
+          "https://hvg.hu/vilag/20261227_radomir-szaicsics-megtartotta-gyozelmi-beszedet",
+          "https://hvg.hu/360/20261227_szubjektiv-gyenis-agnes",
+          "https://hvg.hu/vilag/20261227_zelenszkij-ukrajna-csapast-mert-egy-orosz-raketauzemre",
+          "https://hvg.hu/tudomany/20261227_ujabb-ursetat-kellett-tenni-a-nemzetkozi-urallomas-varatlan-meghibasodasa-miatt",
+          "https://hvg.hu/itthon/20261227_rendorseg-nyiregyhaza-tek-lovoldozes-elfogas",
+          "https://hvg.hu/kultura/20261227_tobb-fiatal-lanyt-agyontapostak-21-en-meghaltak-egy-rapper-koncertje-elott-kamerunban",
+          "https://hvg.hu/360/20261227_nemzetkozi-lapszemle-andy-burnham-ukrajna-afd",
+          "https://hvg.hu/360/20261227_karafiath-orsolya-visszavett-szavak-az-en-hetem",
+          "https://pulzus.hvg.hu/egeszseg/20261227_szolariumozas-veszelyei-borrak-melanoma-teli-fenyvedelem",
+          "https://hvg.hu/kultura/20261227_j-k-rowling-beszolt-a-harry-potter-filmek-szineszeinek-majd-ujabb-botranyt-kavart",
+          "https://hvg.hu/kultura/20261226_harry-potter-sorozat-kritika-hbo-jk-rowling-ebx",
+          "https://hvg.hu/elet/20261227_kihuztak-az-otos-lotto-szamait-tovabb-lehet-izgulni-a-kozel-2-milliardert",
+          "https://hvg.hu/vilag/20261227_trump-akar-katonai-beavatkozast-is-fontolgathat-a-kubai-rezsim-megdontese-erdekeben",
+          "https://hvg.hu/tudomany/20261227_hasznalt-telefon-felvasarlas-keszpenz-nomophone",
+          "https://hvg.hu/cegauto/20261227_rendorseg-ittas-vezetes-forgalommal-szemben-m6-autopalya",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/360/20261222_szabo-andrea-evvegi-publicisztika-az-en-2026om-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fb4e0186409dbcc547609cc269ed4c0c7462092fd7c9c6990c893fad4615242c",
+        "variants": {
+          "original": {
+            "body": "Kamerunban, Yaoundéban egy stadion bejáratánál, Tiakola francia rapper WpointM című albumát népszerűsítő afrikai turnéjának koncertje előtt tolongás alakult ki, ami 21 ember halálát és 31 sérültet okozott. A miniszterelnöki hivatal vasárnap délutáni bejelentése szerint a tragédia külföldi vonatkozású eseményként a nemzetközi hírek és a helyszíni külföldi turnéállomás körüli fejleményeket érinti, miközben a sérültek egyike sincs válságos állapotban. A yaoundéi központi kórházba tizenegy holttestet vittek be, és a halálos áldozatok között több fiatal lány is van. A helyszíni szervezők tájékoztatása szerint a koncertre mintegy 15 ezer embert vártak, de a létszám meghaladta a várakozásokat, amikor este hét óra körül a tömeg lökdösődni kezdett a bejutáshoz."
+          },
+          "tolkien": {
+            "title": "A yaoundéi kapuk árnyéka és a gyász vihara",
+            "body": "Kamerun földjén, Yaoundé kapujában Tiakola trubadúr afrikai körútjának állomásán, a WpointM krónikáját hirdető stadion sötét küszöbén végzetes tolongás törzsökös vihara ragadott el huszonegy életet és sebesített meg harmincegynéhány utazót. A külföldi dalnok ünnepi gyülekezetének színterén kitört harc súlyos áldozatai között ifjú leányok holttestei feküdtek, miközben a sebesültek testén enyhült a halál árnyéka. A tízezres sokaság sodrása megállíthatatlanul özönlött a kapuk felé, s a kormányzat szigorú hallgatásra és óvatosságra intett a téves hírverések viharában. E távoli földrészen felhangzó ének baljóslatú árnyat vetett a nemzetközi utak vándoraira, megismételve a múlt idők gyászeseményeit."
+          },
+          "reito": {
+            "title": "Tizenötezer ember akart bejutni, huszonegyen maradtak hátra a kapuban",
+            "body": "Kamerun fővárosában, Yaoundéban Tiakola francia rappesztár stadionkoncertje előtt a bejáratnál kialakult feketeöves tolongás pont huszonegy ember halálát és harmincegy sérülést hozott a konyhára. A külföldi turnéállomás nemzetközi porondján a szervezők által várt tizenötezer fős sereglet létszámtúllépése miatt a népek nem sorba álltak, hanem lökdösődve próbálták áttörni a stadion kapuit este hét óra körül. A yaoundéi központi kórházba beszállított holttestek és a helyszínre érkező miniszterek látványa mellett a kormányfői hivatal azonnal lefékezte a közösségi médiás álhíreket, míg a sérültek egyike sem maradt válságos állapotban."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2225,7 +2373,35 @@
       "categories": [
         "arsenal"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/E6-VA3S_rVoEXOxgVI4ZY6sQaZd24V1vUDhSFB3wjPc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjcvZGFhMTc2NzE0ZjRiZDIwMDgwOTdkMTBkNDg4MmQyMjE2ZDI1MTgxN2MwNmM3ZjgzYTY5NTY0NjU2NDI4NTYwYQ.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/E6-VA3S_rVoEXOxgVI4ZY6sQaZd24V1vUDhSFB3wjPc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjcvZGFhMTc2NzE0ZjRiZDIwMDgwOTdkMTBkNDg4MmQyMjE2ZDI1MTgxN2MwNmM3ZjgzYTY5NTY0NjU2NDI4NTYwYQ.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Disasi fejese döntött, a kiesőjelölt Palace egy pontot otthon tartott az Arsenal ellen",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2026/12/disasi-fejese-dontott-a-kiesojelolt-palace-egy-pontot-otthon-tartott-az-arsenal-ellen",
+        "published": "Sun, 27 Dec 2026 21:03:02 +0000",
+        "categories": [
+          "arsenal"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/E6-VA3S_rVoEXOxgVI4ZY6sQaZd24V1vUDhSFB3wjPc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjcvZGFhMTc2NzE0ZjRiZDIwMDgwOTdkMTBkNDg4MmQyMjE2ZDI1MTgxN2MwNmM3ZjgzYTY5NTY0NjU2NDI4NTYwYQ.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "e11344c0e0bdc8cb3ac9ee524375a005e9baa8d1207ba6c84eab4d6302739c28",
+        "variants": {
+          "original": {
+            "body": "Az Angol Premier League 17. fordulójában az Arsenal 1–1-es döntetlent játszott a kiesőjelölt Crystal Palace otthonában, miután Kai Havertz 71. percben szerzett vezető gólját Axel Disasi egyenlítette ki a 80. percben."
+          },
+          "tolkien": {
+            "title": "Az Ágyúsok hajója megfeneklett a sasok kőfalán",
+            "body": "Az Angol Premier League 17. fordulójának viadalában az Arsenal csapata 1–1-es döntetlent szenvedett el a kiesőjelölt Crystal Palace otthonának falai között, miután a 71. minutumban érkező kai havertzi villanás dacára Axel Disasi a 80. percben fejjel a hálóba juttatta a labdát."
+          },
+          "reito": {
+            "title": "Fejes a semmiből, pont a zsebben: így rabolta el a Palace az Arsenal békéjét",
+            "body": "Az Angol Premier League 17. fordulójában az Arsenal pontosztozkodásra kényszerült a kiesőjelölt Crystal Palace vendégeként, miután a 71. percben Kai Havertz által megszerezett vezetést Axel Disasi a 80. percben egyetlen határozott fejessel törölte el."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -2236,7 +2412,35 @@
       "categories": [
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/cUfPi1vJWgeX_Yzda6n3IkrCKzYg2ki4laMqPXZP_XY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjcvNmU4OWNmMjJkMWE4NzhmNjkyY2M1NGFlYTgxMDJhOTgyNGNlODVhM2VhNTI1MzI3ZDYzNDY1NTkyZTkyY2FjOQ.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/cUfPi1vJWgeX_Yzda6n3IkrCKzYg2ki4laMqPXZP_XY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjcvNmU4OWNmMjJkMWE4NzhmNjkyY2M1NGFlYTgxMDJhOTgyNGNlODVhM2VhNTI1MzI3ZDYzNDY1NTkyZTkyY2FjOQ.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Martin Schindler megdobta a darts-vb első kilencnyilasát – videó",
+        "url": "https://nemzetisport.hu/egyeb-egyeni/2026/12/martin-schindler-megdobta-a-darts-vb-elso-kilencnyilasat-video",
+        "published": "Sun, 27 Dec 2026 20:29:43 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/cUfPi1vJWgeX_Yzda6n3IkrCKzYg2ki4laMqPXZP_XY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjcvNmU4OWNmMjJkMWE4NzhmNjkyY2M1NGFlYTgxMDJhOTgyNGNlODVhM2VhNTI1MzI3ZDYzNDY1NTkyZTkyY2FjOQ.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "11c4a94c792eff6d40baa9799e72801d66e883eafc0551d93030b1b97f2d8356",
+        "variants": {
+          "original": {
+            "body": "A londoni PDC-világbajnokság 3. fordulójában, a legjobb 16 közé jutásért vívott mérkőzésen Martin Schindler megdobta a torna első kilencnyilasát a Krzysztof Ratajski elleni összecsapáson. A német dartsjátékos 2:2-es állásnál, az ötödik szett döntő legjében hajtotta végre a bravúrt, és végül 4:2-re megnyerte a meccset. Schindler 98.98-as átlaggal és 50 százalékos kiszállózással zárt, míg ellenfele, a lengyel Ratajski 101.96-os átlagot és 40 százalékos duplázást ért el."
+          },
+          "tolkien": {
+            "title": "A fekete tollú nyilak éneke a londoni csarnok felett",
+            "body": "A londoni PDC-világbajnokság szentélyében, a harmadik kör harcában Martin Schindler, a tizenkettedik rend nemes németje írta be nevét a krónikákba, mikor a darts-vb első kilencnyilas csodáját véghezvitte. Az ötödik szett sötét és sorsdöntő legjében, kettő-kettős döntetlennél villant a zseni, s a győzelem koszorúját hódította el a vitéz Krzysztof Ratajski ellenében négy-kettős arányban. A harc mezőjén Schindler kilencvennyolc egész kilencvennyolc századmérföldes pontossággal és ötven százalékos kiszállói kegyelemmel viaskodott, míg a lengyel ellenfél százegy egész kilencvenhat századmérföldes átlaggal és negyven százalékos találati aránnyal küzdött."
+          },
+          "reito": {
+            "title": "Kilenc nyíl, egy cél: amikor a németek pontosságra váltják a drámát",
+            "body": "A londoni PDC-világbajnokság 3. fordulójában Martin Schindler egy szempillantás alatt írt történetet, amikor megdobta a darts-vb első kilencnyilasát. A német fenegyerek a Krzysztof Ratajski elleni ütközet 2:2-es állásánál, az ötödik szett mindent eldöntő legjében mutatta meg, hogyan kell kilenc nyílból tökéleteset alkotni. Schindler végül 4:2-es győzelemmel húzta be a meccset, 98.98-as átlaggal és 50 százalékos kiszállózással sáfárkodva, miközben a vesztes oldalán Ratajski 101.96-os átlaga és 40 százalékos duplázása is kevésnek bizonyult a bravúr ellen."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -2247,7 +2451,35 @@
       "categories": [
         "darts"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Martin Schindler megdobta a 9 nyilast a darts-vb-n",
+        "url": "https://444.hu/2026/12/27/martin-schindler-megdobta-a-9-nyilast-a-darts-vb-n?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Sun, 27 Dec 2026 21:54:40 +0100",
+        "categories": [
+          "darts"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "cc591c55a65c197e0a1634f9c371786c67bfdf5d5d95e80db76786b4d3e0ad7b",
+        "variants": {
+          "original": {
+            "body": "A 2027-es PDC dartsvilágbajnokságon vasárnap este megszületett a torna első tökéletes legje, amit a német Martin Schindler dobott a lengyel Krzysztof Ratajski ellen hátsó pályáról. Ez a PDC darts-vb-k történetének tizenhetedik 9 nyilasa volt. Schindler a szoros küzdelemben végül 4-2-re megnyerte a mérkőzést, miután a 101,96-os átlagot hozó Ratajski ellen fordítani tudott, míg ő maga 98,98-cal zárt. A Darts rovat eseményeihez kapcsolódóan Schindler a következő körben az Archie Self–Andrew Guilding találkozó győztesével mérkőzik meg a legjobb nyolc közé jutásért a 2027-es darts-vb-n, ahol a tinédzser címvédő is sorozatban harmadik győzelmére hajt."
+          },
+          "tolkien": {
+            "title": "A dárda vetése és a tizenhetedik csoda",
+            "body": "A 2027-es PDC dartsvilágbajnokság szentélyében vasárnap este megszületett a torna első tökéletes legje, mikor a német Martin Schindler a lengyel Krzysztof Ratajski ellen, hátsó pályáról kilenc nyíllal ejtette sebbe a célt. E fenséges tett a darts-vb-k krónikájában a tizenhetedik feljegyzett kilencnyilas csodaként égett be. A küzdelem viharában Schindler 4-2 arányban ragadta magához a győzelmet, holott Ratajski 101,96-os dicső átlaggal küzdött, míg Schindler 98,98-as erőt mutatott. E Darts rovatba illő viadal után Schindler a következő körben az Archie Self és Andrew Guilding csatájának győztesével feszül majd nekivéve a legjobb nyolc közé vezető útnak a 2027-es darts-vb mezőnyében, ahol a tinédzser trónusőrző harmadik diadaláért élesedik."
+          },
+          "reito": {
+            "title": "Kilenc nyíl és egy lengyel fejtörő a tábla körül",
+            "body": "A 2027-es PDC dartsvilágbajnokságon vasárnap este megérkezett a torna első tökéletes legje, miután a német Martin Schindler hátsó pályáról bemutatta a kilencnyilast a lengyel Krzysztof Ratajski ellen. Ezzel a mozdulattal a darts-vb-k történetének tizenhetedik ilyen pillanata íródott be a krónikákba. A tábla mellett folyó ádáz csatában Schindler végül 4-2-re behúzta a meccset, miközben Ratajski 101,96-os átlaggal szántotta a mezőnyt, Schindler pedig 98,98-cal tartotta a lépést. A Darts rovat krónikája szerint Schindler a következő körben az Archie Self–Andrew Guilding összecsapás győztesével csap össze a legjobb nyolc közé jutásért a 2027-es darts-vb-n, ahol a tinédzser címvédő éppen a harmadik győzelmét veszi célba."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2258,7 +2490,76 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-815334-donald-trump-amerikai-elnok-amerikai-egyesult-allamok-politika-sajtotajeko-816524.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-815334-donald-trump-amerikai-elnok-amerikai-egyesult-allamok-politika-sajtotajeko-816524.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kiszivárgott Trump üzenete - Elkerülhetetlen a kínai támadás, kitörhet a harmadik világháború",
+        "url": "https://www.portfolio.hu/global/20261227/kiszivargott-trump-uzenete-elkerulhetetlen-a-kinai-tamadas-kitorhet-a-harmadik-vilaghaboru-885827",
+        "published": "Sun, 27 Dec 2026 21:57:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-815334-donald-trump-amerikai-elnok-amerikai-egyesult-allamok-politika-sajtotajeko-816524.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+          "https://www.portfolio.hu/gazdasag/20261224/trump-megis-alairja-a-sokat-biralt-torvenyt-fajdalmas-valaszlepesre-keszulhet-a-keleti-nagyhatalom-885595",
+          "https://www.portfolio.hu/global/20261223/trump-szerint-az-osszeomlas-szelen-a-kulcsfontossagu-piac-nagyszabasu-haboruval-fenyeget-a-szigoritas-885423",
+          "https://www.portfolio.hu/global/20261207/az-egyesult-allamok-tortenetenek-legnagyobb-kihivasa-ujabb-vilaghaboru-fenyeget-de-van-par-benito-gyengeseg-881254",
+          "https://www.portfolio.hu/cimke/kína",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/kereskedelmi háború",
+          "https://www.portfolio.hu/cimke/hszi csin-ping",
+          "https://www.portfolio.hu/cimke/tajvan",
+          "https://www.portfolio.hu/cimke/félvezető",
+          "https://www.portfolio.hu/cimke/amerikai egyesült államok",
+          "https://www.portfolio.hu/cimke/nvidia",
+          "https://www.portfolio.hu/cimke/exportkorlátozás",
+          "https://www.portfolio.hu/cimke/chipgyártás",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/bank/20261227/itt-az-uj-mobilbanki-rangsor-ezek-az-appok-a-magyar-ugyfelek-kedvencei-884034",
+          "https://www.portfolio.hu/global/20261227/pattanasig-feszult-a-helyzet-egy-apro-orosz-terulet-korul-ez-lesz-ami-vegul-egymasnak-ugrasztja-a-nato-t-es-moszkvat-882202",
+          "https://www.portfolio.hu/gazdasag/20261227/jovore-sokkal-jobb-kuzdelmeink-lesznek-evertekelo-interju-karacsony-gergellyel-885387",
+          "https://www.portfolio.hu/gazdasag/20261227/januarban-olyan-lancreakcio-indul-be-amely-evtizedekre-eldonti-magyarorszag-energetikai-jovojet-885509",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261227/kiszivargott-trump-uzenete-elkerulhetetlen-a-kinai-tamadas-kitorhet-a-harmadik-vilaghaboru-885827",
+          "https://www.portfolio.hu/gazdasag/20261227/foldindulasszeru-gyozelem-magyarorszag-szomszedjaban-megvan-ki-lephet-aleksandar-vucic-helyere-885825",
+          "https://www.portfolio.hu/global/20261227/az-energetikai-infrastruktura-mellett-teherhajot-is-tamadtak-az-oroszok-haborus-hireink-vasarnap-885771",
+          "https://www.portfolio.hu/gazdasag/20261227/tisza-kormany-a-tervezettnel-lassabban-halad-a-torvenyhozas-de-az-ev-vegen-sem-pihen-a-kormany-885761",
+          "https://www.portfolio.hu/gazdasag/20261227/nagy-fordulat-a-dunan-par-nap-alatt-egyhavi-eso-hullott-a-szomszedban-megindult-az-arhullam-885823",
+          "https://www.portfolio.hu/global/20261227/sikert-aratott-az-ellenzek-akcioja-teljes-erdektelensegbe-fulladt-az-elnokvalasztas-szerbiaban-885821",
+          "https://www.portfolio.hu/gazdasag/20261227/tamadas-erte-a-vodafone-t-az-adatok-sem-maradtak-biztonsagban-885819",
+          "https://www.portfolio.hu/global/20261227/robbanast-veltek-hallani-a-helyiek-magyarorszag-szomszedjaban-vadaszgepeket-kellett-riasztani-egy-gyanus-celpont-miatt-885817",
+          "https://www.portfolio.hu/ingatlan/20261227/kozel-fel-evszazada-nem-latott-helyzet-alakult-ki-az-amerikai-lakaspiacon-885811",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/podcast/20261224/azert-koltunk-el-nagyon-sok-penzt-hogy-keveset-termeljunk-ifj-szepsy-istvan-a-tokaji-csucsborokrol-884042",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "2d475e0d1fa16931b19d8d97644cbd68c1188256c8fcd81ce45a5ffe90a47e9a",
+        "variants": {
+          "original": {
+            "body": "Az amerikai elnök nevében kiküldött, kiszivárgott üzenetben szereplők szerint a harmadik világháborúhoz vezethet a kongresszus mindkét háza által egyhangúlag elfogadott törvényjavaslat, amely szigorítaná a fejlett AI-chipek és a gyártásukhoz szükséges berendezések Kínába irányuló exportját. A jogszabály nyomán az Egyesült Államok és Kína viszonya megromlott, a tajvani kínai támadás elkerülhetetlenné vált, Peking pedig pénteken határozott válaszlépéseket, köztük a ritkaföldfémek exportjának teljes betiltását helyezte kilátásba. Az amerikai elnöknek január 1-jéig van ideje dönteni a vétóról, így a kiszivárgott üzenet ismét kérdésessé tette, hogy végül aláírja-e a törvényt. A külföld rovat híre a nemzetközi nagyhatalmi konfliktusokat, az amerikai-kínai kereskedelmi korlátozásokat és a tajvani feszültségeket érinti."
+          },
+          "tolkien": {
+            "title": "A birodalmak sötét árnyéka és a harmadik harc harangja",
+            "body": "Az amerikai elnök nevében küldött, titkos üzenet kongatta meg a vészharangot, mert a kongresszus mindkét háza által egyhangúlag elfogadott törvényjavaslat a fejlett AI-chipek és a gyártásukhoz szükséges berendezések Kínába irányuló exportjának szigorításával a harmadik világháború sötét kapujába taszíthatja a világot. Az amerikai uralkodó szerint a törvényhozók romba döntötték a béke oszlopait, Tajvan megtámadása elkerülhetetlenné vált, Peking pedig pénteken mérlegre tette a ritkaföldfémek exportjának teljes betiltását. Az amerikai vezetőnek január 1-jéig adatszik az idő, hogy határozzon a vétóról a nemzetközi viharok közepette. E messze földeket érintő, külső tartományok sorsáról szóló krónika a birodalmak összecsapását és a tajvani határok viharait beszéli el."
+          },
+          "reito": {
+            "title": "A harmadik világháború kártyája és a félresikerült chip-biznisz",
+            "body": "Az amerikai elnök nevében kiküldött, kiszivárgott üzenet alaposan felkavarta az állóvizet, miután a kongresszus mindkét háza egyhangúlag elfogadott egy törvényjavaslatot a fejlett AI-chipek és a gyártásukhoz szükséges berendezések Kínába irányuló exportjának szigorításáról. A gyakorlatban ez azt jelenti, hogy az amerikai-kínai kapcsolatok romokban hevernek, Tajvan megtámadása elkerülhetetlenné vált, Peking pénteken pedig a ritkaföldfémek exportjának teljes betiltását helyezte kilátásba válaszul. Az amerikai elnöknek mindenesetre január 1-jéig van ideje dűlőre jutni a vétó ügyében, hacsak a kiszivárgott üzenet át nem írja a játékszabályokat a távoli nagyhatalmak színterén. Ez a határokon átívelő, külföldi portyákat és gazdasági csatározásokat firtató eset pont ott csíp fülön a világgazdaságot, ahol a legjobban fáj."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2270,7 +2571,79 @@
         "parliament",
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1473785500-belgrad-epiteszet-epulet-europa-fovaros-szerbia-tortenelem-turizmu-782774.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1473785500-belgrad-epiteszet-epulet-europa-fovaros-szerbia-tortenelem-turizmu-782774.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Földindulásszerű győzelem Magyarország szomszédjában - Megvan, ki léphet Aleksandar Vučić helyére",
+        "url": "https://www.portfolio.hu/gazdasag/20261227/foldindulasszeru-gyozelem-magyarorszag-szomszedjaban-megvan-ki-lephet-aleksandar-vucic-helyere-885825",
+        "published": "Sun, 27 Dec 2026 21:50:00 +0100",
+        "categories": [
+          "parliament",
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1473785500-belgrad-epiteszet-epulet-europa-fovaros-szerbia-tortenelem-turizmu-782774.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://crta.rs/radomir-saicic-izabran-za-predsednika-srbije/",
+          "https://www.portfolio.hu/gazdasag/20261227/megjottek-a-hivatalos-adatok-konganak-az-uressegtol-a-szavazokorok-deli-szomszedunknal-delig-a-valasztok-alig-tobb-mint-tizede-ment-el-885801",
+          "https://www.portfolio.hu/global/20261227/sikert-aratott-az-ellenzek-akcioja-teljes-erdektelensegbe-fulladt-az-elnokvalasztas-szerbiaban-885821",
+          "https://www.portfolio.hu/global/20261223/ket-honappal-a-valasztasok-utan-vegre-megvan-a-szerbiai-miniszterelnok-jelolt-885351",
+          "https://www.rts.rs/vesti/predsednicki-izbori-2026/6116114/saicic-zelimo-da-srbija-bude-zemlja-na-koju-ce-se-drugi-ugledati.html",
+          "https://www.rtv.rs/sr_lat/izbori-2026/predsednicki-izbori/vucic-cestitao-saicicu-gradjani-sami-treba-da-izvode-zakljucke_1769927.html",
+          "https://www.rik.parlament.gov.rs/vest/sr/317359/70-sednica-republicke-izborne-komisije.php",
+          "https://www.portfolio.hu/cimke/választás",
+          "https://www.portfolio.hu/cimke/szavazás",
+          "https://www.portfolio.hu/cimke/elnökválasztás",
+          "https://www.portfolio.hu/cimke/szerbia",
+          "https://www.portfolio.hu/cimke/választások",
+          "https://www.portfolio.hu/cimke/részvételi arány",
+          "https://www.portfolio.hu/cimke/bojkott",
+          "https://www.portfolio.hu/cimke/választási eredmény",
+          "https://www.portfolio.hu/cimke/szerb",
+          "https://www.portfolio.hu/cimke/államfőválasztás",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/podcast",
+          "https://www.portfolio.hu/bank/20261227/itt-az-uj-mobilbanki-rangsor-ezek-az-appok-a-magyar-ugyfelek-kedvencei-884034",
+          "https://www.portfolio.hu/global/20261227/pattanasig-feszult-a-helyzet-egy-apro-orosz-terulet-korul-ez-lesz-ami-vegul-egymasnak-ugrasztja-a-nato-t-es-moszkvat-882202",
+          "https://www.portfolio.hu/gazdasag/20261227/jovore-sokkal-jobb-kuzdelmeink-lesznek-evertekelo-interju-karacsony-gergellyel-885387",
+          "https://www.portfolio.hu/gazdasag/20261227/januarban-olyan-lancreakcio-indul-be-amely-evtizedekre-eldonti-magyarorszag-energetikai-jovojet-885509",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/global/20261227/kiszivargott-trump-uzenete-elkerulhetetlen-a-kinai-tamadas-kitorhet-a-harmadik-vilaghaboru-885827",
+          "https://www.portfolio.hu/gazdasag/20261227/foldindulasszeru-gyozelem-magyarorszag-szomszedjaban-megvan-ki-lephet-aleksandar-vucic-helyere-885825",
+          "https://www.portfolio.hu/global/20261227/az-energetikai-infrastruktura-mellett-teherhajot-is-tamadtak-az-oroszok-haborus-hireink-vasarnap-885771",
+          "https://www.portfolio.hu/gazdasag/20261227/tisza-kormany-a-tervezettnel-lassabban-halad-a-torvenyhozas-de-az-ev-vegen-sem-pihen-a-kormany-885761",
+          "https://www.portfolio.hu/gazdasag/20261227/nagy-fordulat-a-dunan-par-nap-alatt-egyhavi-eso-hullott-a-szomszedban-megindult-az-arhullam-885823",
+          "https://www.portfolio.hu/gazdasag/20261227/tamadas-erte-a-vodafone-t-az-adatok-sem-maradtak-biztonsagban-885819",
+          "https://www.portfolio.hu/global/20261227/robbanast-veltek-hallani-a-helyiek-magyarorszag-szomszedjaban-vadaszgepeket-kellett-riasztani-egy-gyanus-celpont-miatt-885817",
+          "https://www.portfolio.hu/ingatlan/20261227/kozel-fel-evszazada-nem-latott-helyzet-alakult-ki-az-amerikai-lakaspiacon-885811",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/podcast/20261224/azert-koltunk-el-nagyon-sok-penzt-hogy-keveset-termeljunk-ifj-szepsy-istvan-a-tokaji-csucsborokrol-884042"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "e614e1638117a666d7e627a7b519ba7da8082ef3dbd4bae042e4c48fc5b6125c",
+        "variants": {
+          "original": {
+            "body": "A CRTA választási megfigyelő szervezet előzetes becslése alapján a 65 éves kémiaprofesszor, Saičić a voksok 83,7 százalékát megszerezve már az első fordulóban megnyerte a választást Magyarország szomszédjában, Szerbiában, miután Aleksandar Vučić leköszönő kormányoldali pártja bojkottálta a szavazást. A két másik jelölt közül Ivica Dačić 9,2, Bogoljub Karić pedig 4,1 százalékot kapott, míg az urnákhoz a 6,45 millió választásra jogosultból a névjegyzékben szereplők 33,2 százaléka, több mint 2,1 millió ember járult. A rendkívüli belföldi parlamenthez kapcsolódó politikai átrendeződés részeként a győztes Saičić vasárnap esti beszédében üzent a szomszédos országoknak, kijelentve, hogy Szerbia a legnehezebb kérdésekről is kész tárgyalni velük. A bojkottot hirdető Szerb Haladó Párt vezére, Aleksandar Vučić gratulált Saičićnak, és összehasonlításként említette a 2022-es elnökválasztást, amelyen a szerb választási bizottság hivatalos adatai szerint 2 224 914-en szavazták meg őt."
+          },
+          "tolkien": {
+            "title": "A kémia professzorának diadala a Dunántúl és a déli végek szomszédságában",
+            "body": "A déli birodalom szomszédságában, a megfogyatkozott nép urnái előtt dőlt el a sors, midőn a 65 esztendős kémiaprofesszor, Saičić magáévá tette a voksok 83,7 százalékát, így az első forduló viharában porrá zúzva vetélytársait. A belföldi parlament és a politika bástsái mögül érkező hírek szerint Ivica Dačić a szavazatok 9,2, míg Bogoljub Karić csupán 4,1 százalékát bírhatta magáénak, miközben a birodalom 6,45 millió polgárából csupán 33,2 száznyian – több mint 2,1 millió lélek – járultak a szent helyekre. A leköszönő hatalmasok nagypártja harcias bojkottal sötét árnyékot vetett a szertartásra, ám a győzedelmes professzor vasárnap éjjel elhangzott szózatában arra intette a szomszédos népeket, hogy Szerbia kész a legnehezebb viták fonalát is felvenni velük. Végül maga az előző úr, Vučić is kénytelen volt meghajtani fejét, felidézve a 2022-es idők dicsőségét, mikor még 2 224 914 hűséges pecsételte meg a nevét."
+          },
+          "reito": {
+            "title": "A professzor, aki laboratóriumi pontossággal söprött végig a szerb választáson",
+            "body": "Magyarország déli szomszédjánál, a belföldi parlament és a politika porondján olyan villámgyors fordulat történt, hogy a 65 éves kémiaprofesszor, Saičić a szavazatok 83,7 százalékával már az első körben állva hagyta a mezőnyt. A két kihívó közül Ivica Dačić 9,2, Bogoljub Karić pedig 4,1 százalékot csípett meg, miközben a 6,45 millió jogosultból mindössze 33,2 százalék – azaz mintegy 2,1 millió ember – fáradt el az urnákhoz. A mutatványt csak fűszerezte, hogy a leköszönő kormányoldal legnagyobb pártja látványosan bojkottálta a bulit, de az újdonsült győztes vasárnap este rögtön békés hangot ütött meg, és bejelentette: Szerbia a legnehezebb kérdésekről is kész tárgyalni a szomszédokkal. A távozó nagyfőnök, Aleksandar Vučić nem sértődött meg halálra, hanem gratulált, majd az asztalra csapva megjegyezte, hogy 2022-ben, a hivatalos adatok szerint 2 224 914 hívével még ő maga is több voksot gyűjtött össze, mint most a trió együtt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -2317,7 +2690,37 @@
       "categories": [
         "films"
       ],
-      "image": "https://cdn.origo.hu/2026/12/mlVKVvViWo_KE-eWO4fhXKR6JTU3zTsTI-jlfFtBQBA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yNy8xNTdkZDkwZDU4YWFkOWIyNDU3YzNjNjExMjc4YjBmNGQ2NWQwOGVlMmJlNDYxZDU3M2JjMTA3MWFlNGYyMWJl.jpg"
+      "image": "https://cdn.origo.hu/2026/12/mlVKVvViWo_KE-eWO4fhXKR6JTU3zTsTI-jlfFtBQBA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yNy8xNTdkZDkwZDU4YWFkOWIyNDU3YzNjNjExMjc4YjBmNGQ2NWQwOGVlMmJlNDYxZDU3M2JjMTA3MWFlNGYyMWJl.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Hatalmas örömhírt jelentett be a Harry Potter-filmek sztárja, Emma Watson",
+        "url": "https://www.origo.hu/teve/2026/12/emma-watson-oxfordi-egyetem-mesterdiploma-kreativ-iras",
+        "published": "Sun, 27 Dec 2026 20:30:20 +0000",
+        "categories": [
+          "films"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/mlVKVvViWo_KE-eWO4fhXKR6JTU3zTsTI-jlfFtBQBA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yNy8xNTdkZDkwZDU4YWFkOWIyNDU3YzNjNjExMjc4YjBmNGQ2NWQwOGVlMmJlNDYxZDU3M2JjMTA3MWFlNGYyMWJl.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/emma-watson"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c15c6f074ab89ba5f6067e0fd1213bfa79912d6a52d768dc75296daf2de01871",
+        "variants": {
+          "original": {
+            "body": "A Harry Potter-filmekben Hermione Grangert alakító, 36 éves Emma Watson sikeresen elvégezte az Oxfordi Egyetem kétéves kreatív írás mesterképzését, amelyen mintegy harminc hallgató vett részt. A színésznő Instagram-oldalán osztotta meg az örömhírt egy diplomaosztós fényképpel, megköszönve a közösségnek, hogy híressége ellenére ugyanolyan egyetemi életet élhetett, mint bárki más. A filmvásznon utoljára a 2019-es Kisasszonyok című egész estés mozifilmben szereplő művész korábban, 2014-ben angol irodalom szakon szerzett első diplomát a Brown Egyetemen, mostani tanulmányai után pedig saját hírlevelet indított a Substack platformon versei megosztására. A Harry Potter-filmek egykori sztárja jelenleg nem szerepel filmekben, és egyelőre nem tudni, mikor láthatják újra a rajongók a filmvásznon, noha korábban beszélt a színészethez való visszatérés vágyáról."
+          },
+          "tolkien": {
+            "title": "A varázslat tollnokának új diadala az oxfordi tornyok alatt",
+            "body": "A Harry Potter-filmek egykori varázslónője, a harminchat esztendős Emma Watson most a szellem és az írás ligetében aratott győzelmet, mikor sikeresen befejezte az Oxfordi Egyetem kétéves kreatív írás mesterképzését a mintegy harminc kiválasztott hallgató társaságában. Az ünnepi fényképpel kísért, Instagramon megosztott örömhír nyomán a filmvászon egykori csillaga – aki a Kisasszonyok 2019-es bemutatója óta nem állt egész estés mozi kamerái elé – most az egyetemi padokból merített reményt, miközben háláját fejezte ki társainak és mestereinek a közös vándorútért. A 2014-ben a Brown Egyetemen angol irodalom szakon diplomázott művész a Substack hajóján új hírlevelet is indított verseinek szárnyára bocsátására, míg a filmvilág sötétjéből a színészethez való visszatérés óráját még homály fedi. Ez a mesterképzés nemcsak egy régi álom beteljesülése volt a filmek egykori sztárja számára, hanem egy tiszta, új fejezet is a toll és a papír birodalmában."
+          },
+          "reito": {
+            "title": "Hermione ezúttal nem pálcával, hanem diplomával hódított Oxfordban",
+            "body": "A Harry Potter-filmek egykori sztárja, a harminchat éves Emma Watson ezúttal nem varázsigékkel, hanem a kétéves oxfordi kreatív írás mesterképzés elvégzésével borzolta a kedélyeket a mintegy harminc fős évfolyam társaságában. Az Instagramra feltöltött diplomaosztós fotó után kiderült, hogy a színésznő – aki a 2019-es Kisasszonyok óta egyetlen egész estés mozifilmben sem tűnt fel – simán összehozta a rendes diákéletet a hírnevével, köszönhetően a bámuló társaknak és a megértő tanároknak. A Brown Egyetem 2014-es angol irodalom szakos veteránja a Substack nevű fedélzeten már saját hírlevelet is indított a verseinek, bár a filmvászonra való visszatérés időpontját még homály fedi, hiába vágyik a színészethez. Az oxfordi papír tehát zsebben van, a mozik közönsége pedig türelmetlenül lesi, mikor váltja fel a tintát újra a filmszerep."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
