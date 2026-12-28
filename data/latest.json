@@ -93,7 +93,12 @@
           },
           "archiveDate": "2026. 12. 22."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3095,9 +3100,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261228/1798462673-temp-seuud9gvqvl43kfnani_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "fd056e7be21bc60b54f1b08fb27074de1a42ecfde6ad58e2fd190b998def9627",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Hévíz Zöld Transzparencia Facebook-oldal karácsony másnapján tett bejelentése szerint idegen, olajosnak tűnő réteg látszott a sokak által kedvelt és ingyenes fürdésre is használt hévízi patak vizén, ami miatt a természetes vizek és a védett terület környezetvédelmi állapota került fókuszba. A Nyugat-dunántúli Vízügyi Igazgatóság vasárnapi helyszíni ellenőrzése során azonban természetes eredetű felszíni hártyát azonosított a Hévízi-tó kifolyójánál, amely a szerves anyagokban gazdag vizek biológiai és kémiai folyamatai miatt alakult ki, és megbolygatva apró lemezkékre töredezik az olajfilmmel ellentétben. Ezzel párhuzamosan a Keszthelyi Rendőrkapitányság lakossági bejelentés alapján környezetkárosítás miatt indított eljárást, és a területért felelős Természetvédelmi és Környezetvédelmi Stratégiai Koordinátorral felvéve a kapcsolatot további szakértői vizsgálatokat tart szükségesnek az elsődlegesen természetes kémiai folyamatoknak tulajdonított jelenség tisztázására."
+        },
+        "tolkien": {
+          "title": "A Hévízi-tó ezüstös hártyája és a törvény őreinek vizsgálata",
+          "body": "Karácsony másnapján a Hévíz Zöld Transzparencia lankadatlan őrszemei hírül adták, hogy idegen, olajra emlékeztető réteg csillog a sokat kedvelt és szabadonlátogatott hévízi patak hullámain, veszélyeztetve a védett táj épségét. A Nyugat-dunántúli Vízügyi Igazgatóság hírnökei hamarosan megnyugtatták a népet, ugyanis a helyszínen szemlét tartva megtalálták a Hévízi-tó kifolyójánál a szerves vizek mélyén születő, természetes eredetű felszíni hártyát, amely megérintve nem összefolyik, mint az olaj, hanem apró, szabálytalan lemezkékre törik szét. Mindeközben a Keszthelyi Rendőrkapitányság fegyveres népe lakossági szóra kiejtve környezetkárosítás gyanújával indított szigorú eljárást, s a Természetvédelmi és Környezetvédelmi Stratégiai Koordinátor szövetségét keresve újabb szakértői vizsgálatokat rendeltek el a titokzatos jelenség feltárására."
+        },
+        "reito": {
+          "title": "Olajnak hitt tükörképek: amikor a hévízi patak felszíne vizsgázik",
+          "body": "Karácsony másnapján a Hévíz Zöld Transzparencia csapata szúrta ki, hogy valamilyen idegen, olajosnak látszó anyag lepi el a sokak által kedvelt és ingyen túrázásra vagy fürdésre használt hévízi patak vizét, felkavarva a védett terület nyugalmát. Vasárnap aztán a Nyugat-dunántúli Vízügyi Igazgatóság szakemberei helyszíni szemlét tartottak a Hévízi-tó kifolyójánál, és kiderítették, hogy szó sincs szennyezésről, a szerves anyagok csupán egy teljesen természetes hártyát szőttek, amely az olajjal ellentétben nem folyik újra össze, ha az ember megpiszkálja, hanem illedelmesen apró lemezkékre törvén darabjaira hullik. Ezzel veszi ki a részét a buliból a Keszthelyi Rendőrkapitányság is, amely lakossági bejelentésre környezetkárosítás miatt nyomozást indított, és a Természetvédelmi és Környezetvédelmi Stratégiai Koordinátorral összeállva további szakértői vizsgálatokat hívott segítségül a békésen lebegő folt megzabolázására."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3110,8 +3128,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/d/_/m/d-mrc20261226005-879977.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "5a53d09dfb16ff6c8aba9186923af2701035749d0dd2ef68cd986f826ac5237d",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -5668,7 +5686,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Utólagos normakontrollt kezdeményezett az Alkotmánybíróságnál a Fidesz–KDNP frakciószövetség a december 31-én hatályba lépő vagyonadó miatt, míg a Tisza-kormány az új adónemtől évi 200 milliárd forintos bevételt vár. A belföldi parlament működését érintő további fejleményként Bóka János a Patriótának adott interjújában elárulta, hogy a Fideszen belül felmerült a parlamentből való teljes vagy részleges kivonulás lehetősége, és jövő tavaszig további személycserék jöhetnek a képviselőcsoportban. A vagyonadó elleni jogi lépések alapvetően befolyásolják a hazai kis- és középvállalkozások terheit, valamint a Tisza-kormány költségvetési bevételeit. A parlamenti frakció esetleges kivonulása és a belső személycserék átrendezhetik a politikai erőviszonyokat a törvényhozásban."
+        },
+        "tolkien": {
+          "title": "A Vagyonadó Árnyéka és a Fidesz Csarnokainak Forgása",
+          "body": "Az Alkotmánybíróság küszöbén utólagos normakontrollt kezdeményezett a Fidesz–KDNP frakciószövetség a december 31-én hatályba lépő vagyonadó ellen, amelynek terhétől a Tisza-kormány évi 200 milliárd forintos kincstári bevételt remél. A belföldi parlament falai között a hatalom viharai járnak, hiszen Bóka János krónikájából kiderült: a Fidesz tanácskozásain a törvényhozás csarnokaiból való teljes vagy részleges kivonulás gondolata is felvillant, és jövő tavaszig újabb arcok tűnhetnek fel a képviselők sorai között. E döntések szele megrengeti a magyar kis- és középvállalkozások hajóját, míg a politikai rend birodalmában bizonytalan idők közelednek. E szigorú rendeletek és belső viharok nyomán a birodalom sorsa új mederbe terelődik."
+        },
+        "reito": {
+          "title": "Frakciók a süllyedő hajón: vagyonadó és parlamenti rejtélyek",
+          "body": "A Fidesz–KDNP frakciószövetség az Alkotmánybíróságnál kezdeményezett utólagos normakontrollt a december 31-én hatályba lépő vagyonadó miatt, miközben a Tisza-kormány évi 200 milliárd forintos bevételt vizionál az új adónemből. A belföldi parlament porondján nem unatkoznak, mert Bóka János nyilatkozata szerint a Fideszen belül akár a törvényhozásból való teljes vagy részleges kivonulás is terítékre kerülhet, ráadásul jövő tavaszig újabb személycserék kavarhatják fel az állóvizet a képviselőcsoportban. Ez a kettős nyomás egyszerre hozza nehéz helyzetbe a magyar kis- és középvállalkozásokat és adja fel a leckét a politikai túléléshez. Az Alkotmánybíróság küszöbén zajló csatározások és a frakció esetleges füstbe ment tervei garantálják, hogy a következő hónapokban sem maradtunk látványos fordulatok nélkül."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -5680,9 +5711,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261228/1798462919-temp-32a2endmfg205cgllpi_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "d967e51352ee659ee698d7cac5fb0f1b55e5ca903739af0b21ff5a31a4f1d3d6",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Hétfőn délelőtt az Egyesült Államok katonai támadást mért Kuba ellen, és precíziós csapásban bombázott egy Havanna kikötőjében található katonai létesítményt valamint egy haditengerészeti hajógyárat. Donald Trump amerikai elnök bejelentése szerint a támadás célja a kubai támadódrón- és rakétaprogram felszámolása volt, mivel az ott tesztelt eszközök közvetlen fenyegetést jelenthettek az USA-ra. A kubai elnök közlése alapján a támadásban megrongálódott a létesítmény infrastruktúrája és egy ember sérült meg, a fővárosból származó videók pedig robbanásokat, tüzet és füstfelhőket mutató felvételekkel örökítették meg az eseményeket. Donald Trump kijelentette, hogy ha Kuba bármilyen támadó lépést tesz az Egyesült Államok ellen, sokkal erőteljesebb és súlyosabb támadás éri majd őket, ugyanakkor jelezte, hogy a kubai rezsim tárgyalni akar, és ők is nyitottak a megbeszélésre."
+        },
+        "tolkien": {
+          "title": "A Karibi Öböl Tüzének Árnyéka",
+          "body": "Hétfőn délelőtt az amerikai hatalom vasökle sújtott le Kubára, amikor bombákat szórtak Havanna kikötőjének katonai létesítményére és haditengerészeti hajógyárára az ott kovácsolt, fenyegető drónok és fegyverek miatt. Donald Trump parancsára a precíziós csapás hamuvá zúzta a célpontokat, míg a kubai elnök vallomása szerint a sebeket kapott infrastruktúra romjai között egyetlen ember testét érte baj, a főváros egét pedig füstfelhők borították be. Az amerikai uralkodó harcias szóval intett: ha újabb fegyver rázendül az USA ellen, még pusztítóbb vihar szele csap le rájuk, ám a rettegő ellenfél máris békét és tárgyalást kért. Díaz-Canel vezér ezzel szemben harcra kész sereggel őrzi a várat, és ígéri, hogy az önvédelem pajzsával verik vissza a jövő csapásait."
+        },
+        "reito": {
+          "title": "Bomba üzlet Havannában: Drónvita tűzön-vízen át",
+          "body": "Hétfőn délelőtt az Egyesült Államok szívélyesnek éppen nem mondható légicsapással lepte meg Kubát, miután bombáik egyenesen Havanna kikötőjébe és a hajógyárba csapódtak a vitatott drónok miatt. Donald Trump elnök büszkén jelentette be a precíziós rombolást, amely szerinte elintézte a helyi rakétaprogramot, míg a kubai elnök szerint mindössze egyetlen sérült és némi összetört vas maradt a robbanások után. Az X-en villámgyorsan terjedő videók tanúsága szerint füst és tűz lepte el a fővárost, de a keménykedésből gyorsan üzlet lett: Trump szerint a kubaiak máris tárgyalni akarnak a fenyegető amerikai üzenetek után. Díaz-Canel mindeközben harckészültségbe vágta a hadsereget, és az önvédelem szigorú jövőjével fenyegetőzve üzeni, hogy hárítani fogják a következő pofonokat."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -5694,8 +5738,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261228/1798462329-temp-j7camh0uh7cd0eacbii_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "bae27abd7b4bd3601096a9de4276d778103a5053ef863e7dacb29dc9a90cf034",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -5707,8 +5751,21 @@
           ],
           "image": "",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "e6473a93d5e65c098937f150081719e4e96d86b3f97a865f7a5d48687d1fe1ea",
+          "variants": {
+            "original": {
+              "body": "Az Egyesült Államok hétfőn helyi idő szerint hajnalban célzott csapásokat mért kubai katonai célpontokra, amit Miguel Díaz-Canel kubai államfő hamis ürüggyel végrehajtott támadásnak nevezett a külföldi kapcsolatok és a nemzetközi béke megőrzését érintő helyzetben. A korlátozott amerikai csapásban egy ember sebesült meg, és kár keletkezett egy katonai létesítmény infrastruktúrájában, de a kubai fegyveres erők készen állnak az agresszió elhárítására, miközben az elnök nyugalomra intette a lakosságot. Donald Trump közösségi oldalán úgy reagált, hogy ha Kuba bármilyen támadó lépést tesz az Egyesült Államok ellen, arra egy sokkal erőteljesebb és súlyosabb támadással fognak válaszolni. A Karib-térségi ország vezetői a szankciók és az olajblokád okozta gazdasági és társalsemi nehézségek közepette korábban nem hitték el az amerikai támadás lehetőségét, most pedig az ENSZ-hez és a nemzetközi közösséghez fordultak."
+            },
+            "tolkien": {
+              "title": "A Karib-tenger sziklái felett felizzó fegyverek árnyéka",
+              "body": "Hétfő hajnal idején az Egyesült Államok fegyveres erői célzott csapásokat mértek a távoli Kuba katonai célpontjaira a nagyhatalmi külföldi viharok sodrában, amit Miguel Díaz-Canel államfő hamis ürüggyel indított támadásnak bélyegzett. A fegyverek robbanása egyetlen halandó sebesülését hozta el, és megsebezte egy katonai létesítmény kőfalait, ám a szigetország seregei éber pajzzsal várják a további csapásokat. Az északi hatalom ura, Donald Trump immár nyíltan hirdeti, hogy bármely ellenlépésre sokkal súlyosabb vascsapással felelnek majd. A nehéz sorsú, olajblokádtól sújtott déli föld népe eddig nem hitte volna el ezt a csapást, most azonban az ENSZ csarnokaihoz és a nemzetközi népek közösségéhez kiáltanak segítségért."
+            },
+            "reito": {
+              "title": "Hajnali rakéták és kubai hétköznapok a Karib-tenger mentén",
+              "body": "Az Egyesült Államok hétfőn helyi idő szerint hajnalban egy évnyi sikertelen nyomásgyakorlás után célzott csapásokat mért kubai katonai célpontokra, amit a kubai külpolitikát és a nemzetközi békét is felkavaró Miguel Díaz-Canel hamis ürüggyel indított támadásnak nevezett. A precíz amerikai akció mérlege egy sebesült ember és egy katonai létesítmény füstölgő infrastruktúrája lett, ahol a kisebb tüzet már el is oltották, miközben az elnök arra intette a lakosságot, hogy a munka a megszokott mederben folyjon tovább. Donald Trump a közösségi oldalán gyorsan letette a garót, jelezve, hogy bármilyen kubai visszavágásra egy sokkal erőteljesebb és súlyosabb támadással fognak válaszolni. A gazdasági szankcióktól és olajblokádtól amúgy is sarokba szorított Karib-térségi vezetők decemberben még hitetlenkedve álltak a veszély előtt, most viszont már az ENSZ-től várják a felmentő sereget."
+            }
+          }
         },
         {
           "source": "Portfolio.hu",
@@ -7528,7 +7585,20 @@
           },
           "archiveDate": "2026. 11. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Donald Trump bejelentette, hogy az Egyesült Államok precíziós csapást mért Kubára a támadódrón- és rakétaprogramjának felszámolása érdekében, miközben a szigetország gazdasági összeomlás és súlyos energia-, valamint élelmiszerhiány szélére került. A gazdasági válságot a venezuelai olajszállítások megszűnése, az amerikai szankciók, valamint a turizmus és a főbb iparágak, így a cukor- és nikkelipar összeomlása okozta, miközben az amerikai cégeknek engedélyezték a kubai magánvállalkozásoknak történő üzemanyag-exportot. A helyzet miatt drasztikusan megugrak az árak és az infláció, ami miatt a lakosság mindennapi ellátása, az áram- és élelmiszerellátás is akadozik, miközben öt év alatt 1,3 millióval csökkent a munkaképes korú lakosság száma."
+        },
+        "tolkien": {
+          "title": "A sziget vára előtt megkondultak a fémharangok, és az óceán hullámain túl a birodalom tüzes keze nyúlt le",
+          "body": "Donald Trump jelentése szerint az Egyesült Államok villámcsapást mért Kubára a rejtekben épülő fegyverek és rakéták hajléka ellen, hogy megtörje a föld ezen elhagyatott szegletét. A birodalom fojtogató hálója és az éltető olaj forrásainak elapadása nyomán a gazdaság bástyái leomlottak, a szállodák lakat alá kerültek, a cukorgyárak kéményei pedig kihunytak. A lakosság sötét utcákon, hosszú sorokban kénytelen megvenni a mindennapi betevőt, miközben a gazdag vidékek ifjai örökre elhagyják ősi földjüket. Az amerikai kereskedők ugyanakkor utat találtak a magánkézben lévő portákhoz, ám a túlélés keserű kenyerét csak rengeteg verítékkel mérő sötét órák árán nyerhetik el."
+        },
+        "reito": {
+          "title": "Ahol a sertéshús luxus, a tojássorban állás pedig olimpiai sportág, ott az északi szomszéd pont nem a barátságát hozta",
+          "body": "Donald Trump hétfőn bejelentette, hogy az Egyesült Államok egy precíziós pofonnal – pardon, csapással – indult Kuba elleni akcióba a titkos rakétaprogram felszámolására, miközben a gazdaság már amúgy is a padlón feküdt. A venezuelai olajcsapok elzárása és a friss amerikai büntetővámok tökéletes ütemben küldték padlóra a turizmust, a nikkelbányákat és az ősi cukoripart is, így a havannaiak karácsonyra négy szem édesburgonyával vigasztalódhatnak. Az amerikai olajcégek ugyan átléphetik a küszöböt a magánvállalkozásokhoz benzinnel a táskájukban, de a lakosságnak éjszakákba nyúló sorokban kell küzdenie a tojásért. Az országban a fiatalok elvándorlása és a drasztikus áremelkedés mellett már a sorban állási helyekkel is feketepiacon kereskednek."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -7540,8 +7610,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-md/t/r/u/trump-public-domain-577464.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "3a28cca7e1242af95a0ade0b7c958e43da3b18d52422863b9bb2a1567e9b18b2",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -7553,8 +7623,21 @@
           ],
           "image": "",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "0ca574fd6c0dd2d0b2945df0db090ac9155096fa9e6e285d03b35053785a1b4c",
+          "variants": {
+            "original": {
+              "body": "A Külföld rovat hírei szerint Donald Trump amerikai elnök a Truth Socialön megjelent bejegyzésében Tajvant Kína részeként említette, miközben Kuba ellen rendelt el csapásokat, az USA jegybankját az ország legveszélyesebb ellenségének nevezte, és bejelentette, hogy nem írja alá a Kína mesterségesintelligencia-chiphez jutását megakadályozó törvényjavaslatot. A jogszabály elnöki aláírás nélkül is hatályba lép tíz nap elteltével, Trump szerint pedig a korlátozás súlyos károkat okozna a kínai–amerikai kapcsolatokban, és elkerülhetetlenné teheti Tajvan kínai lerohanását. A tajvani külügyminisztérium hétfői közleményében utasította vissza a téves megjegyzést, hangsúlyozva, hogy Tajvan és Kína nem tartozik egymás fennhatósága alá, míg a kínai külügyminisztérium szóvivője, Mao Ning az „egy Kína” elvre hivatkozva Kína belügyének nevezte a kérdést."
+            },
+            "tolkien": {
+              "title": "A digitális trónterem viharai: Tajvan sorsa a birodalmi üzenetek hálójában",
+              "body": "A Külföld rovat távoli vidékeiről szóló krónikák szerint Donald Trump amerikai elnök a Truth Social üzenőkövébe vésett szavaival Tajvant Kína részeként nevezte meg, miközben Kuba ellen harci parancsokat osztott, az Egyesült Államok jegybankját birodalma legfőbb ellenségének kiáltotta ki, és kijelentette, hogy nem pecsételi meg a mesterségesintelligencia-chipek áramlását tiltó törvényt. E meg nem erősített jogszabály az uralkodói kézjegy hiányában is életre kel tíz nap elteltével, a vezér intelmei szerint pedig súlyos sebeket ejtene a birodalmak viszonyán, és elkerülhetetlenné tenné Tajvan kínai lerohanását. A tajvani palota hétfőn felemelte szavát a téves igék ellen, hirdetve, hogy földjeik soha nem tartoztak Kína fennhatósága alá, míg Peking küldötte az „egy Kína” szent törvényére hivatkozva saját belső ügyként ölelte át a sziget sorsát."
+            },
+            "reito": {
+              "title": "A Truth Social vadnyugata: Csipek, Kuba és a térképen eltévedt Tajvan",
+              "body": "A Külföld rovat krónikája szerint Donald Trump amerikai elnök két posztolás között úgy emlegette Tajvant Kína részeként a Truth Socialön, hogy közben Kuba ellen is csapásokat rendelt el, az USA jegybankját tette meg az ország legveszélyesebb ellenségének, és megüzente: az ég adta világon sem írja alá a kínai mesterségesintelligencia-chipeket tiltó törvényjavaslatot. A jogszabály persze az elnöki firkálás hiányában is törvényerőre emelkedik tíz nap múlva, Trump szerint viszont a tiltás romba döntené a kínai–amerikai kapcsolatokat, sőt, elkerülhetetlenné tenné Tajvan kínai lerohanását. A tajvani külügy hétfőn gyorsan tisztázta a frontvonalakat, megjegyezve, hogy Kína még sosem uralkodott rajtuk, mire Mao Ning kínai külügyi szóvivő az „egy Kína” elv bűvös igéjével azonnal be is terelte a szigetet a pekingi háztájiba."
+            }
+          }
         },
         {
           "source": "HVG",
@@ -8364,7 +8447,20 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Donald Trump amerikai elnök vasárnap a Truth Social felületén bejelentette, hogy nem írja alá a fejlett mesterségesintelligencia-chipek Kínába irányuló exportját szigorító kétpárti törvényjavaslatot, mert az veszélyeztetné a Peking és Washington közötti enyhülést, ráadásul a bejegyzésben és a hónapban korábban a dél-koreai elnökkel tartott közös sajtótájékoztatón is Kínaként hivatkozott Tajvanra. A tajpeji külügyminisztérium hétfői közleményében visszautasította, hogy a sziget a Kínai Népköztársasághoz tartozna, és hangsúlyozta, hogy a két fél nincs alá-fölérendeltségi viszonyban, a világ legfejlettebb félvezetői pedig a demokratikus Tajvanról származnak. Az elutasított jogszabályt az Nvidia vezérigazgatóját, Jensen Huangot érintő botrány nyomán szavazták meg, és a kínai külügyi szóvivő, Mao Ning hétfőn határozott ellenlépéseket helyezett kilátásba a hatálybalépése esetére. A Tajvan és Kína közötti viszonyt tekintve a sziget hivatalos nevén Kínai Köztársaság nem kiáltotta ki sosem a függetlenségét a Kínai Népköztársaságtól, de 1949 óta de facto különálló államként működik, miközben Kína a saját területének tekinti."
+        },
+        "tolkien": {
+          "title": "A selyem és a szilícium birodalmának torzsalkodása",
+          "body": "Íme, a trónok uralkodója, Donald elnök hallatta hangját a digitális éteren túl, kijelentve, hogy nem pecsételi meg a törvényt, mely a csillogó mesterséges elme chipezjét gátolná a Kelet felé vezető utakon. Az elnök a szigetet, hol a világ legnemesebb szilíciuma terem, Kína tartományának nevezé, s ezzel vihart kavara a tajpeji paloták büszke falai között. A tajpeji hírnökök hétfőn azonnal pajzsot emeltek e szavak ellen, hirdetvén, hogy az ő földjük nem hódol senkinek, s a két birodalom között nincs ura és szolgája viszony. Miközben az Nvidia vezérétől eredő vihar árnyékában a kongresszus törvényt kovácsolt, a hatalmas Kína már fenyegető kardcsörgetéssel és ellenlépésekkel keseríti a horizontot, őrizvén a 1949 óta szakadatlanul lángoló, de jussát követelő birtokvágyat."
+        },
+        "reito": {
+          "title": "Ahol a csipsz nem zacskóban, hanem Tajvanon terem",
+          "body": "Donald elnök vasárnap olyat pötyögött a Truth Socialbe, hogy azonnal felugrott a szemöldök Tajpejben: nem írja alá a Kínába irányuló csúcs-MI-chipek szigorításáról szóló törvényt, mert szerinte az csak elrontaná a pekingi haverkodást. Ráadásul a mester egy hónapon belül már másodszor keverte össze a szezont a fazonnal, amikor egyszerűen Kínához csapta a szigetet. Tajvanban erre azonnal leforrt a kávé, és hétfőn közölték, hogy kösz szépen, de ők nem alaptartozékai a kínai birodalomnak, és különben is, a legdurvább félvezetők náluk készülnek. Eközben Pekingben Mao Ning szóvivő már fenyegetőzött egy jót a Jensen Huang-féle botrány után elfogadott törvény miatt, míg az 1949 óta önállóan bukdácsoló, de hivatalosan sosem függetlenedő Tajvan továbbra is makacsul védi a saját portáját."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -8376,9 +8472,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8a8a7600-0e61-43cd-b123-a78fdcbd78b4.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "b26c8eafdbd60c9676933da6cafacf8f032ff3a446e5706100728a4ed739da1f",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Egyesült Államok hétfő hajnalban precíziós csapásokat mért Kubára, megsemmisítve egy katonai létesítményt és egy haditengerészeti hajógyárat, míg a magyar Külügyminisztérium a biztonsági helyzet romlása miatt azt kérte, hogy a magyar állampolgárok további tájékoztatásig ne utazzanak az országba. A floridai Mar-a-Lagoban tartott sajtótájékoztatón Donald Trump amerikai elnök elmondta, hogy jelenleg nem terveznek további csapásokat, de az álláspontjuk megváltozhat, ha Havanna megtorló intézkedéseket tesz. A konfliktus nyomán Bruno Rodríguez Parrilla kubai külügyminiszter bejelentette a diplomáciai kapcsolatok megszakítását az Egyesült Államokkal, az amerikai Szövetségi Légügyi Hivatal (FAA) pedig hétfő estig 12 órás repülési tilalmat rendelt el a havannai légtérben. A legfontosabb gyakorlati következmény az, hogy a magyar állampolgároknak be kell szüntetniük a Kubába irányuló utazásaikat, az amerikai légitársaságoknak pedig ideiglenesen ki kellett kerülniük a szigetország légterét."
+        },
+        "tolkien": {
+          "title": "A Hadak Tüze Havanna Kapuinál",
+          "body": "Az Egyesült Államok hatalmas serege hétfő hajnalban tüzes dörrenéssel és harmincegy égi bombával sújtott le Havanna kikötőire, porig zúzva egy büszke katonai létesítményt és egy haditengerészeti hajógyárat. A bátor magyar utazók számára eközben fagyos parancs született: a Külügyminisztérium szigorú intése szerint senki se merészeljen többé a veszedelmes kubai földre lépni mindaddig, amíg a vihar fel nem oszlik. Az égi ösvények őrzője, az amerikai Szövetségi Légügyi Hivatal (FAA) pedig hatalmas pecséttel zárta le a havannai légteret hétfő estig, tizenkét órára tüntetve el a szárnyaló madarakat a lángoló égboltról. E sötét órákban a magyar utazók utjai elrekesztettek a veszélyes sziget felé, az égi utazók pedig kénytelenek voltak elkerülni a háború szagú vidéket."
+        },
+        "reito": {
+          "title": "Ahol a bombák potyognak, ott a magyarok maradnak otthon",
+          "body": "Az Egyesült Államok hétfő hajnalban egy adag precíziós bombával átrendezte Havanna kikötőjét, porrá zúzva egy katonai létesítményt és egy haditengerészeti hajógyárat. A magyar Külügyminisztérium erre azonnal reagált: amíg a füst el nem ül, kétszer is meg kell gondolni a pakolást, mert a tárca határozott kérése szerint a magyar állampolgárok további tájékoztatásig ne utazzanak Kubába. Nem maradtak munka nélkül a légügyesek sem, ugyanis az amerikai Szövetségi Légügyi Hivatal (FAA) hétfő estig érvényes, tizenkét órás repülési tilalommal zárta ki a légitársaságokat a havannai légtérből. A gyakorlatban ez azt jelenti, hogy a magyar turisták most egy darabig a kanapéról csodálhatják a kubai naplementét, a légitársaságoknak pedig kikerülőt kellett rajzolniuk a térképre."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -8390,9 +8499,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/sZLNELxJqDfC3zlzOBjDcPU7SksJwgVQraK6zilMOTA/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjgvMzBmNTdjNjFiYmVkMGZlODRhYjU0NmFmY2NkNDE1OWI4MDliZGQ2NDk5ZTdjM2RjNWU1NDY3NTk1NDIxNzUyNQ.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "c0d67572353cf4d100c25aaf9abfd824530d94621cf7962aae4744f7b2fe0334",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Hétfőn az alpesi sízők világkupa-sorozatában, a téli sportok eseményei közül a férfi lesiklásban a svájci Marco Odermatt, míg a női óriás-műlesiklásban a horvát Zrinka Ljutic győzött. Odermatt pályafutása 57. diadalát aratta 1:53.24 perces idővel az olaszországi Bormióban, míg Ljutic 2:14.31 perccel az ausztriai Gosauban érvényesítette az első futam utáni vezetését. Ezzel az eredménnyel a férfiaknál Cameron Alexander lett a második, Alexis Monney a harmadik, a nőknél pedig Alice Robinson végzett a második, Vanessa Kasper a harmadik helyen."
+        },
+        "tolkien": {
+          "title": "A havas lejtők fejedet eposza: Odermatt és Ljutic diadalmas napja",
+          "body": "A téli sportok fagyos birodalmában, Bormio jeges bércein a svájci Marco Odermatt hódította meg a férfi lesiklást 1:53.24 perces idővel, megszerezve pályafutása 57. aranyát. E diadal nyomán a harcmezőn Cameron Alexander lett a második, míg Alexis Monney a harmadik helyen végezve követte őt. Gosau havas mezőin, a női óriás-műlesiklás szentélyében a horvát Zrinka Ljutic ragyogott a legfényesebben, aki 2:14.31 perces eredménnyel, az első futam dicsőségét megőrizve aratta negyedik vk-győzelmét."
+        },
+        "reito": {
+          "title": "Stopperóra és hóviharművészet: így söpörték be az érmeket Bormióban és Gosauban",
+          "body": "A téli sportok svájci bástyája, Marco Odermatt óramű pontossággal száguldott végig Bormio lesiklópályáján, és 1:53.24 perccel bevágta a 57. győzelmét a dicsőséglistára. A dobogó többi fokán a kanadai Cameron Alexander és a honfitárs Alexis Monney rendezkedett be a második és harmadik helyen. Közben Gosau lankáin, a női óriás-műlesiklás porondján a 22 éves horvát Zrinka Ljutic már az első futam után ült a trónon, és 2:14.31-es összidővel élete első szakági diadalát hozta haza."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8404,9 +8526,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/s/t/a/starmer-stubb-zelenszkij-trump-macron-meloni-merz-rutte-793246.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "9444da90148982e405c8f1dd6a9c29ab3a60ce1b9cf8152a5ad5b70302fde1fb",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Egyesült Államok Kuba elleni katonai csapásai – köztük a havannai kikötő katonai létesítményei elleni hajnali légitámadás – miatt több európai ország, köztük Franciaország, Németország, Olaszország, Spanyolország és az Egyesült Királyság vezetői, valamint tisztségviselői is hangot adtak aggodalmuknak, miután Donald Trump elnök szövetségesi konzultáció és ENSZ-felhatalmazás nélkül vetett be fegyveres erőt. A hétfői nyilatkozatok és közlemények szerint a megmozdulás sérti a nemzetközi jogot és az ENSZ Alapokmányát, ami miatt az érintett európai kormányok a katonai műveletek leállítását, magyarázatot, valamint a diplomáciai párbeszéd és a nemzetközi normák tiszteletben tartását követelik. Ezzel a külföldi reakciókkal foglalkozó nemzetközi eseménnyel összefüggésben a külföldi szereplők – így a francia elnök, a német koalíciós politikusok, az olasz és a spanyol kormány tagjai, valamint brit parlamenti vezető – hivatalos állásfoglalásokban reagáltak az amerikai fegyveres akcióra. A gyakorlati következmény az, hogy az európai szövetségesek diplomáciai nyomást gyakorolnak Washingtonra a katonai műveletek leállítása és a nemzetközi jog betartása érdekében, míg a lengyel külügyminisztérium bejelentése szerint havannai képviseletük működik, és a helyi lengyel állampolgárok biztonságban vannak."
+        },
+        "tolkien": {
+          "title": "A Nagy Földrészek Törvényeinek Megtiprása és a Tengeren túli Hadak Felsejlése",
+          "body": "Íme, eljőve a gyászos hír, hogy az Egyesült Államok fegyveres hadai csapást mértek Kuba földjére és a havannai kikötő katonai bástzáira, miáltal a nemzetközi jog szent kötelékei megtörtek Donald Trump parancsára, szövetségesek tanácsa és az égiek jóváhagyása nélkül. E rovat éber krónikája feljegyzi, hogy a távoli nyugat fejedelmei és követei – Macron francia úr, Berlin és Madrid kormányzói, valamint a brit szigetek tisztviselői – mélységes aggodalommal és tiltakozással tekintenek e fegyveres vadulásra, melyet a törvény tiprásának neveznek. A fegyverek robaja miatt az európai nagyurak azonnali fegyvernyugvást, magyarázatot és a diplomácia szavának visszahelyezését követelik a washingtoni trónustól, míg a lengyel bástyák őrsége éberen figyeli a vihart, és honfiaik testi épségét rendben tudja. E külföldi viharban a népek sorsa és a szuverenitás szent lángja forog kockán, miközben a messze földeken zajló háborús események árnyéka Európa palotáira vetül."
+        },
+        "reito": {
+          "title": "Amikor az Óceán túloldaláról bombák esnek, és a britek nemzetközi gengsztereket emlegetnek",
+          "body": "Az Egyesült Államok hétfőn úgy döntött, hogy katonai csapásokkal és hajnali légitámadással látogatja meg a kubai kikötő katonai létesítményeit, mire egész Európa egy emberként kapkodott a fejéhez. A külföldi diplomácia porondján Emmanuel Macron, a spanyol kormány, valamint a német és olasz illetékesek azonnal számonkérték Washingtonon a nemzetközi jogot és az ENSZ-felhatalmazás hiányát, míg a brit liberálisok vezetője nemes egyszerűséggel nemzetközi gengszternek nevezte Donald Trumpot. A gyakorlati következmény annyi, hogy míg a lengyel külügy megnyugtatott mindenkit, hogy a helyi képviseletük sértetlen, a kontinentális szövetségesek hirtelen nagyon elkezdték hiányolni a diplomáciai párbeszédet meg a magyarázatokat. Így aztán a washingtoni főparancsnok akciója nyomán a külföld minisztériumai sorra követelik a fegyveres műveletek azonnali leállítását, biztos, ami biztos alapon."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -8418,9 +8553,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b33603df-4663-4d4f-b3fe-5bfca03becf3.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "1a280c2ef1d7f9a4d7c3b6ad947a09298818de4a321d895e95c508942a66d9f4",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Január és november között a Duna House hálózatában eladott ingatlanok közül egy 430 négyzetméteres csopaki villa kelt el a legdrágábban, 998 millió forintért, miközben az eredeti, 1,5 milliárd forintos árához képest ennél a háznál mutatkozott az év legnagyobb, csaknem 500 millió forintos árengedménye is. Ennek a jelentős áresésnek köszönhetően a vevő csaknem félmilliárd forinttal olcsóbban jutott hozzá a balatoni ingatlanhoz a kezdeti hirdetési árhoz képest. A Duna House idei adatai szerint az ingatlanpiaci adásvételek során a milliós nagyságrendű falusi házaktól kezdve a fővárosi luxuslakásokig rendkívül széles ársávban mozogtak a tranzakciók."
+        },
+        "tolkien": {
+          "title": "A csopaki kővár árnyéka és a félmilliárdos engedmény krónikája",
+          "body": "Január és november fagyos-forró napjai között a Duna House hálózatának birtokai közül egy csopaki kővilla emelkedett ki legdrágább kincsként, amelyért 998 millió forintot számláltak le. Az építményt eredetileg másfél milliárd aranyat érő áron mérték, ám a végső alku során csaknem félmilliárd forintnyi teher olvadt le róla, megteremtve az esztendő leghatalmasabb árengedményét. Ezen ingatlanpiaci vándorutak során a messzi vidékek váraitól a főváros tornyaiig omlottak le az árak, míg a legsötétebb hajléktalan tanyák csupán apró garasokért cseréltek gazdát. A birtokok sorsa így pecsételődött meg az év könyvében, hol a legfőbb portékák ára és mérete örök időkre egybefonódott."
+        },
+        "reito": {
+          "title": "Félmilliárdos árzuhanás a Balaton partján: így vették meg a csopaki luxust",
+          "body": "Január és november között egy csopaki villa vitte el a pálmát a Duna House hálózatában, amikor a 430 négyzetméteres házért 998 millió forintot kροκαντoltak le a vevők. A tulajdonos eredetileg 1,5 milliárd forintot vizionált a portékáért, de a végén csaknem 500 millió forinttal olcsóbban passzolta át, ami az év legnagyobb árengedményét hozta össze. Miközben a balatoni luxuscsodánál a vevő egy kisebb vagyont spórolt meg az alkuval, az ingatlanpiaci körhintán a Tolna megyei 900 ezres fészertől a pécsi óriáslakásokig mindenki megtalálta a számítását. Aki pedig bírta pénztárcával, az a II."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -8432,9 +8580,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0758ac43-caa8-4325-b919-451e9cd840b1.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "eedf7f1c99ff08903f509e6f6ec84b69baddb9d96c5f6e4ee27a613456168460",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A külföldi Németországban katasztrofálisan alakult a helyzet a polgári oldal számára, miután az AfD először adott tartományi miniszterelnököt, az uniópártok (CDU–CSU) bizonytalanná váltak, az FDP pedig eltűnőben van. A legfontosabb gyakorlati következmény, hogy a radikális jobb felzabálja a CDU–CSU-t, amelynek a népszerűtlen balközép kényszerszövetségen túl nincs más hatalmi opciója, ami Jan Roß értékelése szerint a vereség biztos receptje. A nemzetközi helyszínekhez kapcsolódó hírben szerepel még, hogy a felriadt havannaiak az otthonuk ablakaiból és erkélyeiről készítettek felvételeket, míg idén az ingatlanpiacon akadt 900 ezer forintos adásvétel is. A 2026-os évet Jan Roß a Németországon kívüli területeken vegyesként értékeli, míg a németországi folyamatok és az ingatlanpiaci, valamint kubai kitekintések mind a külföldi események rovatához kötik a beszámolót."
+        },
+        "tolkien": {
+          "title": "A birodalom alkonya és a polgári bérc omlása",
+          "body": "A távoli Németország földjén a polgári oldal számára sötét katasztrófa bontakozott ki a nemzetközi térben, miután az AfD seregteste először adott tartományi miniszterelnököt, az uniópártok (CDU–CSU) bizonytalanságba süllyedtek, az FDP zászlaja pedig eltűnőben van. A külső szemlélő, Jan Roß látomása szerint a radikális jobb tűzvészként emészti fel a CDU–CSU-t, amelynek a balközéppel kötött népszerűtlen kényszerszövetség láncain túl nincsenek hatalmi opciói, ez pedig a vereség megmásíthatatlan pecsétje. A messzi Havanna tornyainál a felriadt lakók otthonaik ablakaiból és erkélyeiről rögzítették a vészes eseményeket, míg az ingatlanok piacán egy 900 ezer forintos adásvétel ezüstje is megcsillant. E külföldi krónika lapjain a 2026-os esztendő a határokon túl még vegyes képet mutatott, ám a germán tartományokban a rend megrendült."
+        },
+        "reito": {
+          "title": "Veszélyben a polgári bástya: németországi viharok és kubai erkélyek",
+          "body": "A külföldi Németországban a polgári oldal olyan katasztrofális évet zárt, ahol az AfD először adhatott tartományi miniszterelnököt, az uniópártok (CDU–CSU) bizonytalankodnak, az FDP pedig felszívódni látszik. A gyakorlatban ez azt jelenti, hogy a radikális jobb egyszerűen felzabálja a CDU–CSU-t, amelynek a balközéppel kötött népszerűtlen kényszerszövetségen kívül semmi más hatalmi opciója nem maradt, ami Jan Roß szerint a biztos vereség receptje. A nemzetközi panorámát színesítve a felriadt havannaiak saját otthonaik ablakaiból és erkélyeiről videóztak, miközben idén az ingatlanpiacon még egy 900 ezer forintos adásvétel is köttetett. A 2026-os esztendő Jan Roß értékelése szerint a német határokon túl még vegyesnek számított, de a külhoni fejlemények és a német válság kéz a kézben járnak."
+        }
+      }
     },
     {
       "source": "444.hu",
@@ -8446,8 +8607,8 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "2495fbac701098e1bb521049a2e6ec9e69a8158af6e98b7513ae62a5019c67f0",
       "relatedStories": [
         {
           "source": "HVG",
@@ -8459,8 +8620,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/1ca060b7-d137-48a9-b8fe-eaaa3ea86671.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "70dccbc7083761a329cc8225abc28ee225393462032bb6a007eb3b14cc929a05",
+          "variants": {
+            "original": {
+              "body": "Hétfő hajnalban az Egyesült Államok elnökének parancsára a déli katonai parancsnokság F–35-ös vadászgépei precíziós csapást mértek a kubai főváros, Havanna kikötőjére, amit a külföldi események sorába illeszkedve a kubai államfő hamis ürüggyel végrehajtott támadásnak minősített. Donald Trump közlése szerint 32 bombát dobtak le, megsemmisítve egy katonai létesítményt és egy haditengerészeti hajógyárat a támadódrón- és rakétaprogram felszámolása érdekében. Miguel Díaz-Canel kijelentette, hogy Kuba nem fejlesztett és nem szerzett be támadó fegyvereket az Egyesült Államok ellen, miközben a korlátozott csapásban egy ember sebesült meg. Az amerikai elnök szerint a művelet elérte a célját, és csak akkor csapnak le újra, ha a kubai vezetés visszatámad, míg a kubai elnök az ENSZ-t és a nemzetközi közösséget szólította fel a béke megőrzésére és az ország védelmére."
+            },
+            "tolkien": {
+              "title": "Tűz özönlött a sziget kapujára, miközben fegyverek csörrentek a távoli földeken",
+              "body": "Hétfő hajnalának homályában az óceán túlpartjáról érkező hatalom urának parancsára F–35-ös szárnyas vasmadarak csaptak le Havanna ősi kikötőjére ebben a külföldi birodalmakat összekötő, sorsfordító ütközetben. A fentről zúduló harmincvalahány tüzes gömb porrá zúzta a katonák csarnokait és a hajók építőhelyeit, hogy megfékezzék a titkos fegyverek növekvő árnyékát. Miguel Díaz-Canel trónusáról szólva elátkozta a hamis ürüggyel indított ostromot, hirdetve, hogy népe nem forgatott fegyvert az északi nép ellen, mégis egyetlen ember sebesült meg a pusztító csapásban. Míg a támadó uralkodó győzelmet hirdetett és újabb csapásokkal fenyegetett, a sziget vezére az ENSZ és a világ nemzeteinek segítségéért kiáltott a békéért."
+            },
+            "reito": {
+              "title": "Harminckét bomba nyomja a kubai kikötő lelkét, de a washingtoni számla még nem zárult be",
+              "body": "Hétfő hajnalban az amerikai felső vezetés parancsára F–35-ös vadászgépek ugrottak neki a külföldi porondnak, és precíziós ajándékként harminckét bombát dobtak le Havanna kikötőjére. Donald Trump magyarázata szerint a drón- és rakétaprogramot kellett gyökeresen kiirtani, aminek eredményeként egy katonai létesítmény és egy hajógyár röppent a levegőbe, miközben csodával határos módon mindössze egyetlen ember sebesült meg. Miguel Díaz-Canel eközben az X-en hirdette meg a nagy igazságot, nevezetesen, hogy Kuba sosem készült amerikai kalandra, és felszólította az ENSZ-t meg a nemzetközi közösséget, hogy kapják el a fonalat. Az amerikai elnök bölcsen megüzente, hogy a művelet kész, és csak akkor lövnek megint, ha a kubaiak kezdenek visszalőni."
+            }
+          }
         },
         {
           "source": "Portfolio.hu",
@@ -8683,7 +8857,20 @@
           },
           "archiveDate": "2026. 12. 09."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Egyesült Államok hétfőn helyi idő szerint hajnalban célzott csapásokat mért kubai katonai célpontokra, ami miatt számos ország és nemzetközi szereplő kifejezte kritikáját vagy elítélését. A nemzetközi fejlemények nyomán a magyar külügyminisztérium közölte, hogy magyar állampolgár érintettségéről nincs tudomásuk, a havannai nagykövetség pedig zavartalanul működik. A biztonsági helyzet romlása miatt a tárca arra kért mindenkit, hogy további tájékoztatásig ne utazzanak Kubába, a már ott tartózkodó magyarokat pedig arra, hogy maradjanak biztonságos helyen, kerüljék a katonai létesítmények környékét és a tömegrendezvényeket, és csak indokolt esetben induljanak útnak. Donald Trump amerikai elnök közölte, hogy a katonai célkitűzés teljesült, de ha Kuba bármilyen támadó lépést tesz az Egyesült Államok ellen, arra sokkal erőteljesebb és súlyosabb támadással fognak válaszolni."
+        },
+        "tolkien": {
+          "title": "A Karib-tenger szigetének megsebzése és a nagyhatalmak haragja",
+          "body": "Az Egyesült Államok sötét órában, hétfőn helyi idő szerint hajnalban mért célzott csapásokat Kuba katonai célpontjaira egy évnyi hiábavaló nyomásgyakorlás után, mire a világ birodalmai és népei sorra emelték szavukat a fegyveres erőszak ellen. A messzi magyar föld küldöttei hírt adtak arról, hogy az ottani nagykövetség még áll, és honfitársról e viharban nem érkezett jelentés, ám a bizonytalanság árnyéka borult a vidékre. Ezért parancs született, hogy senki se merészeljen most az éneklő hullámok szigetére utazni, míg a már ott rekedtek keressék a béke sötét, rejtett hajlékait, távol a fegyverek zajától és a tornyok környékétől. A vihar atyja, Donald Trump pedig fennen hirdette, hogy a fegyverek dala elnémult a tűzben, de ha a sziget népe újra kardot ránt, még vadabb vihar zúdul majd rájuk."
+        },
+        "reito": {
+          "title": "Hajnali bombák Havannában, és a külügy szigorú intése",
+          "body": "Az Egyesült Államok hétfőn hajnalban, egy évnyi sikertelen bűvölködés után pontosan célzott csapásokat mért a kubai katonai célpontokra, mire a világ diplomáciai nagyszínpada azonnal teli torokból kezdett tiltakozni. A magyar külügy gyorsan körülnézett a téren, és megállapította, hogy magyar állampolgár ugyan nincs a tűzvonalban, a havannai nagykövetség pedig rendületlenül nyitva tart, de azért mindenkinek elment a kedve a turistáskodástól. Ennek jegyében szigorúan felszólították az utazni vágyókat, hogy egyelőre ne tegyék be a lábukat Kubába, a helyben lévők pedig húzzák össze magukat valamilyen biztonságos sarokban, messzire elkerülve a katonai bázisokat és a tömegrendezvényeket. Donald Trump eközben a közösségi oldalán megüzente, hogy a célját elérte, de ha Kuba bármivel is visszavág, akkor aztán olyan gigantikus válaszcsapást kap, hogy attól koldulnak."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -8697,8 +8884,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2300368764-szoftverfejleszto-szoftverfejlesztes-informatika-informacios-technologia-875146.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "1401a22d93e9eb56e04e2755185eb9158ded730e5133168c68a87bbe63ebd93c",
       "relatedStories": [
         {
           "source": "Telex",
@@ -8762,7 +8949,20 @@
           },
           "archiveDate": "2026. 12. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Kína átfogó törvényt készít a mesterséges intelligenciáról, amely Pekinget, valamint az Egyesült Államok technológiai szektorának szereplőit, köztük Elon Muskot, Sam Altmant, a Microsoftot, az Anthropicot, az OpenAI-t, a Metát, a Googlet és a Trump-kormányzatot érinti, miközben az online platformokra feltöltött MI-képeket és -videókat tavaly szeptember óta kötelező felcímkézni, kiskorúaknak pedig július óta nem kínálhatnak virtuális szerelmi partnert. A jogszabálytervezet eddigi részletei szerint külön előírások vonatkoznának a kulcsfontosságú mesterséges intelligenciára, ám a bírságok összege és a pontos hatály még nem ismert az első olvasatban lévő szövegben. A belföldi parlament szerepét betöltő kínai jogalkotás és a külföldi, amerikai technológiai versenyhelyzet metszetében a legfontosabb kérdés, hogy Peking meddig hajlandó korlátozni saját technológiai vállalatainak mozgásterét az Egyesült Államokkal folytatott MI-versenyben anélkül, hogy versenyhátrányba kerülne. A szabályozási dilemmát tovább árnyalja, hogy az amerikai oldalon már 2023-ban nyílt levélben szorgalmazták a legfejlettebb rendszerek betanításának legalább fél évre történő felfüggesztését, az OpenAI vezérigazgatója a szenátus előtt érvelt a szigorítás mellett, a Reuters beszámolója szerint pedig a Microsoft, az Anthropic, az OpenAI, a Meta és a Google is saját javaslatokkal állt elő, miközben a Trump-kormányza"
+        },
+        "tolkien": {
+          "title": "A Nagy Sárkány Törvénye és a Gépvölgyek Versenye",
+          "body": "Peking birodalma átfogó törvényt kovácsol a mesterséges intelligenciáról, amely a selyemút utódait, a távoli birodalmak hatalmas technológiai céheit, valamint Elon Muskot, Sam Altmant, a Microsoftot, az Anthropicot, az OpenAI-t, a Metát, a Googlet és a tengerentúli Trump-kormányzat urait érinti. A belföldi parlament falai között most születő első olvasatú rendeletek már gyökereket vertek: a hálózatokra vetített hamis látomásokat és videókat tavaly szeptember óta kötelező megjelölni pecséttel, míg a ifjak lelkét rabul ejtő virtuális szerelmi társak kapuját július óta lakat zárja. A külföldi hatalmak viadalában, ahol a gép-elme trónjáért folyik a harc, a legfőbb kérdés az, hogy a keleti sárkány meddig béklyózza meg saját kovácsainak kezeit anélkül, hogy elbukna a tengerentúli riválisokkal szemben. Az amerikai vének tanácsában már 2023 óta zúgolódnak a mesterséges isteni szikrák megfékezéséért, kötelező próbákat és veszélyes rúnák korlátozását követelve, miközben a trónus birtokosai attól remegnek, hogy a túl szoros bilincs elorozza tőlük a világ feletti uralmat."
+        },
+        "reito": {
+          "title": "Kínai kódfejtés és a mesterséges szerelem árai",
+          "body": "Peking átfogó törvényt kalapál össze a mesterséges intelligenciáról, ami közvetlenül érinti a kínai fejlesztőket, az Egyesült Államok technológiai óriásait, mint a Microsoft, az Anthropic, az OpenAI, a Meta és a Google, valamint olyan kulcsfigura-szereplőket, mint Elon Musk, Sam Altman és a Trump-kormányzat. A belföldi parlament íróasztalain átfutó első olvasatból még hiányoznak a bírságok összegei, de a részletszabályok már most szigorú mederbe terelik a mindennapokat: tavaly szeptember óta kötelező felcímkézni a netre dobott MI-képeket és videókat, július óta pedig a kiskorúaknak kínált virtuális szerelmi partnerek is tiltólistára kerültek. A külföldi piacon zajló vérre menő versenyben a fő fejtörést az okozza, hogy Peking hogyan tudja megzabolázni a kockázatos algoritmusokat anélkül, hogy hátrányba hozná saját cégeit az amerikai riválisokkal szemben. Az óceán túlpartján ráadásul már 2023 óta megy a levelezgetés és a szenátusi lobbizás a leállásokról meg a kötelező biztonsági tesztekről, míg a washingtoni kormányzat attól retteg, hogy a papírtologatás végül kiüti az amerikai cégeket a nyeregből."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -8774,9 +8974,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f140975b-aab7-4e2a-a937-9dc23d35f65d.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "3681cf4519b4e5c805949fbe1a13ad7d10ee2484d073c5a2a35eedd813d3dd99",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Epic Games módosította szolgáltatási feltételeit, amellyel 2027. január 21-i hatállyal megtiltja külső szervezeteknek, hogy a Fortnite-ból és más meghatározott termékeiből kinyert kódot vagy tartalmat generatív mesterséges intelligencia programok betanítására használják. A technológia és fejlesztések területét érintő szabályozás tiltja az Epic által készített bizonyos termékek visszafejtését, módosítását, dekompilálását vagy szétszedését is, miközben a cég saját fejlesztéseiben továbbra is alkalmazza az AI-t, és engedélyezi a mesterséges intelligencia tanítását a nyilvánosan hozzáférhető saját munkáin, például az Unreal Engine forráskódján vagy a Fab piactér Epic-tartalmain keresztül. Az új jogi keretrendszer emellett kiterjed a kiskorúak fiókhasználatára is, mivel a szülők, illetve a törvényes képviselők mostantól felelősek a kiskorúak viselkedéséért, valamint az általuk megvásárolt vagy beváltott tartalmakért."
+        },
+        "tolkien": {
+          "title": "A kódok bástyája és a mesterséges agyak árnyéka",
+          "body": "Az Epic Games birodalma új törvényeket vésett a szolgáltatási feltételek kőtábláira, amelyek 2027. január 21-én lépnek életbe, megtiltva minden idegen mesterséges intelligenciának és külső szervezetnek, hogy a Fortnite és más kijelölt termékek kódjából vagy tartalmaiból merítsen betanítási táplálékot. E technológiai és fejlesztési szigor lepecsételi a szent relikviák – a szoftverek és eszközök – visszafejtését, dekompilálását, míg maga a vezérkar, Tim Sweeney és Daniel Vogel urak, fennen hirdetik az AI-alapú teremtés igéjét egy GTA VI klón néhány hónap alatti felépítéséről. A szigorú záradék alól csupán a birodalom saját, szabadon bocsátott kincsei, az Unreal Engine forráskódja és a Fab piactér kapnak felmentést, míg a külső földekről érkező Fortnite-elemek szigorúan zárva maradnak."
+        },
+        "reito": {
+          "title": "Így építsünk GTA-klónt két hét alatt, miközben senkinek sem engedjük",
+          "body": "Az Epic Games csapata egy olyan jogi vasvillát dugott a szolgáltatási feltételek közé, amely 2027. január 21-i hatállyal megtiltja a külső mesterséges intelligenciáknak, hogy a Fortnite-ból és a cég specifikus termékeiből csipegessenek a fejlesztések során. Miközben a technológiai és fejlesztési frontharcban Tim Sweeney vezérigazgató és Daniel Vogel operatív igazgató attól zengenek, hogy az AI-ügynökök hamarabb összeraknak egy GTA VI klónt, mint ahogy a Rockstar kávéja kihűl, és maguk is vibe kódolással meg a Disney-játék AI-ra terelésével borzolják a kedélyeket, a külső népeknek még a dekompilálást is szigorúan betiltották. Az apró bibi csupán annyi, hogy a cég saját, nyílt kincseit, mint az Unreal Engine forráskódját vagy a Fab piactér elemeit továbbra is örömmel dobják az AI elé, a Fortnite viszont az idegen kezek és neuronhálók elől hermetikusan elzárva marad."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -10064,8 +10277,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/4e0c0ea8-a365-46f1-ac60-a030ff541f60.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "7e833ffd35eb85019aa1344198b5cb5f799d287841009cadf062bdd2f0899780",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -10136,7 +10349,20 @@
           },
           "archiveDate": "2026. 12. 28."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Donald Trump amerikai elnök a Truth Socialön közzétett bejegyzésében bírálta azt a jogszabályt, amely megakadályozná a fejlett mesterségesintelligencia-chipek Kínába jutását, Kína részének nevezve Tajvant, és a technológiai fejlesztésekhez kapcsolódó chiptörvény kapcsán a harmadik világháború veszélyére figyelmeztetett a külföldi diplomáciai kapcsolatok terén. A január 1-jétől hatályos és Kínával szemben ellenségesnek minősített jogszabályt az elnök nem kívánja aláírni vagy megvétózni, így az tíz napon belül elnöki aláírás nélkül is hatályba lép. Az Axios és a The Wall Street Journal beszámolója szerint a republikánus törvényhozóknak küldött figyelmeztetés mellett a tajvani külügyminisztérium is reagált a kijelentésekre. A világ legnagyobb szerződéses chipgyártójaként ismert tajvani TSMC vállalatot is érintő ügyben a Fehér Ház és az amerikai külügyminisztérium egyelőre nem válaszolt a megkeresésekre."
+        },
+        "tolkien": {
+          "title": "A szilícium birodalmak árnyéka és a harmadik háború jóslata",
+          "body": "Donald Trump amerikai elnök a Truth Social bércein hallatta hangját, midőn Kína részének nevezte Tajvant, miközben vihart kavart a fejlett mesterségesintelligencia-chipek áramlását megfékezni hivatott törvény körül a technológiai fejlesztések birodalmában és a külföldi birodalmak térképén. E döntés nyomán a január 1-jétől hatályos jogszabályt nem írja alá, de nem is vétózza meg az uralkodó, így az tíz nap múlva pecsét nélkül is életre kell, miközben a harmadik világháború lidércnyomásával riogatja a republikánusokat. A világ legnagyobb szerződéses kovácsműhelye, a tajvani TSMC szigetén túl a tajvani és a kínai udvar is szót emelt az egyensúlyért. A Fehér Ház és az amerikai külügyminisztérium csarnokai hallgatásba burkolóztak e sötét órában."
+        },
+        "reito": {
+          "title": "Chipek, csetepaték és a világégés kártyavára",
+          "body": "Donald Trump amerikai elnök a Truth Socialön osztotta meg gondolatait arról a törvényjavaslatról, amely elvágná Kínát a fejlett mesterségesintelligencia-chipektől, Kína részeként emlegetve Tajvant, miközben a külföldi nagypolitika porondján a harmadik világháborúval riogatott a technológiai fejlesztéseket érintő jogszabály miatt. A január 1-jétől hatályos, ellenségesnek minősített dokumentumot Trump nem írja alá, de nem is vétózza meg, így az tíz nap alatt elnöki kézjegy nélkül is hatályba lép. A republikánus törvényhozóknak küldött üzenetek nyomán a tajvani TSMC chipgyártó óriás otthonában is áll a bál, és a tajvani külügy is gyorsan billentyűzetet ragadott. A Fehér Ház és az amerikai külügyminisztérium addig is elegánsan néz a másik irányba."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
