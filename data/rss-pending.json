@@ -55,11 +55,70 @@
         "technology"
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/40c7a3d0-2f27-403c-8781-6bd2e99fd18c.jpg",
-      "commonsPhoto": {
-        "unavailable": true,
-        "version": 5,
-        "queryKey": "4f53cda18c2baa0c"
-      }
+      "prepared": {
+        "source": "HVG",
+        "title": "Új titkosítást kap a WhatsApp, az az ígéret, hogy kvantumszámítógéppel sem lehet feltörni",
+        "url": "https://hvg.hu/tudomany/20261228_meta-whatsapp-biztonsag-kvantumbiztos-titkositas-frissites",
+        "published": "Mon, 28 Dec 2026 16:03:00 Z",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/40c7a3d0-2f27-403c-8781-6bd2e99fd18c.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://wabetainfo.com/whatsapp-is-rolling-out-post-quantum-encryption-for-messages/",
+          "https://hvg.hu/tudomany/20261201_anthropic-mesterseges-intelligencia-titkositas-feltorese-biztonsag",
+          "https://hvg.hu/tudomany/20261209_whatsapp-scam-alert-atveres-figyelmeztetes",
+          "https://www.facebook.com/hvg.tech",
+          "https://hvg.hu/tudomany/20261228_cloudflare-kibertamadasok-veszely-mesterseges-intelligencia",
+          "https://hvg.hu/tudomany/20261228_nvidia-szamitasi-kapacitas-berlese",
+          "https://hvg.hu/tudomany/20261228_epic-games-ai-szolgaltatasi-feltetelek",
+          "https://hvg.hu/gazdasag/20261228_trump-kina-tajvan-ai-chip-export-korlatozas",
+          "https://hvg.hu/tudomany/20261228_europai-unio-ai-act-mesterseges-intelligencia-deepfake-visszaelesek-szigoritas-exc",
+          "https://hvg.hu/360/20261228_buhera-kadar-korszak-neprajzi-muzeum-kiallitas-teesz-parasztsag",
+          "https://hvg.hu/360/20261228_trump-lecsapott-kubara",
+          "https://hvg.hu/vilag/20261228_donald-trump-sajtotajekoztato-kuba-tamadas",
+          "https://hvg.hu/vilag/20261228_egyesult-allamok-kuba-tamadas-donald-trump-oroszorszag-kina",
+          "https://hvg.hu/vilag/20261228_kuba-diplomaciai-kapcsolatok-megszakitas-egyesult-allamok",
+          "https://hvg.hu/vilag/20261228_kuba-egyesult-allamok-amerikai-tamadas-videok",
+          "https://hvg.hu/itthon/20261228_magyar-orvosi-kamara-surgossegi-osztalyok-krizis-bajcsy-zsilinszky-korhaz",
+          "https://hvg.hu/itthon/20261228_hatvan-beteg-ket-nover-peterfy-sandor-utcai-korhaz-hegedus-zsolt",
+          "https://pulzus.hvg.hu/egeszseg/20261228_eletmodvaltas-mozgas-sport-kesely-ajna-erdei-zsolt-balizs-bence-pekler-zalan",
+          "https://hvg.hu/gazdasag/20261228_bdpst-irodahaz-svabhegy-mh6-offices",
+          "https://hvg.hu/itthon/20261228_osztrak-motorvonat-helyettesit-mav-megbizhatatlan-jarmu-gyor-becs-gysev",
+          "https://hvg.hu/itthon/20261228_hutofolyadek-busz-szekszard",
+          "https://hvg.hu/itthon/20261228_boka-janos-fidesz-vita-targy-ertelem-marad-parlamentben",
+          "https://hvg.hu/elet/20261228_rakos-lettem-kepes-andras-tv2-es-musor",
+          "https://hvg.hu/kultura/20261228_judi-itt-clint-eastwood",
+          "https://hvg.hu/vilag/20261228_putyin-stubb-telefon-legtersertes-robotrepulogep",
+          "https://pulzus.hvg.hu/pszichologia/20261228_transzgeneracios-trauma-gyogyulas",
+          "https://hvg.hu/gazdasag/20261228_ingatlanpiac-legek-hol-legdragabb-legolcsobb",
+          "https://hvg.hu/gazdasag/20261228_dancso-peter-gvh-birsag-zwack",
+          "https://hvg.hu/360/20261228_farkas-zoltan-egy-rovid-baratsag-kezdete-es-hosszu-vege-matolcsy-szubjektiv",
+          "https://hvg.hu/itthon/20261228_varkonyi-andrea-jog-lepesek-marki-zay-peter-karacsony-bejegyzes",
+          "https://hvg.hu/elet/20261228_brigitte-bardot-ozvegy-tamadas-alapitvany-vegrendelet",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/360/20261222_szabo-andrea-evvegi-publicisztika-az-en-2026om-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "eb4e15912381fa135c8e7642321fcad443ceb4d10868649011b71024470efcc4",
+        "variants": {
+          "original": {
+            "body": "A Meta bejelentette, hogy a WhatsApp privát beszélgetései iPhone-on, Androidon és weben is kvantumbiztos titkosítást kapnak a technológiai fejlesztések keretében. A fokozatosan bevezetésre kerülő frissítés révén az üzenetek akkor is titkosak maradnak, ha a jövőben kvantumszámítógéppel próbálnák feltörni azokat. Ez az újítás a meglévő végpontok közötti titkosítást egészíti ki, és a felhasználóknak nincs további teendőjük, mert a változtatás automatikusan megy végbe. A WABetaInfo beszámolója szerint a fejlesztések célja, hogy jövőállóvá tegyék a WhatsAppot."
+          },
+          "tolkien": {
+            "title": "A rejtett rúnák pajzsa: A WhatsApp örök titka",
+            "body": "A Meta mesterei új, áttörhetetlen védőhálót szőnek a WhatsApp hálóján, amint a privát beszélgetések iPhone-on, Androidon és weben is kvantumbiztos titkosítást öltenek magukra. E technológiai bástya megvédi a szavakat még a jövő hajnalán érkező kvantumszámítógépek ostromától is, érintetlenül őrizve a titkokat. A WABetaInfo krónikája szerint ez a rovástartó pajzs kiegészíti a végpontok közötti régi védelmet, a változás pedig hangtalanul, minden emberi kéz érintése nélkül, magától lép életbe a vándorok eszközein. Így készítik fel a suttogások útját a jövő viharaira."
+          },
+          "reito": {
+            "title": "Kvantum-ellentámadás a chaten: A WhatsApp bekeményít",
+            "body": "A Meta hirtelen jövőállóvá pofozta a WhatsAppot, amikor bejelentette: a privát beszélgetések iPhone-on, Androidon és weben is kvantumbiztos titkosítást kapnak a technológiai fejlesztések részeként. A WABetaInfo híradása szerint a frissítés után a jövő kvantumszámítógépei is csak a fogukat törhetik bele az üzenetekbe, miközben a felhasználók észre sem veszik a változást. A korábbi végpontok közötti titkosítást továbbfejlesztő rendszert már fokozatosan lökik ki, ráadásul ujjat sem kell mozdítani érte, mert a frissítés teljesen automatikusan fut le a háttérben."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -79,7 +138,65 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2cec8809-2978-43bd-a41a-04191d4ab9e6.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2cec8809-2978-43bd-a41a-04191d4ab9e6.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Kuba megszakítja a diplomáciai kapcsolatokat az Egyesült Államokkal",
+        "url": "https://hvg.hu/vilag/20261228_kuba-diplomaciai-kapcsolatok-megszakitas-egyesult-allamok",
+        "published": "Mon, 28 Dec 2026 15:53:48 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/2cec8809-2978-43bd-a41a-04191d4ab9e6.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/vilag/20261228_egyesult-allamok-kuba-tamadas-donald-trump-oroszorszag-kina",
+          "https://hvg.hu/vilag/20261228_kuba-egyesult-allamok-amerikai-tamadas-videok",
+          "https://hvg.hu/itthon/20261228_havannai-csapasok-magyar-erintett-kulugyminiszterium",
+          "https://hvg.hu/vilag/20261228_fico-szlovakia-kuba-usa-tamadas",
+          "https://hvg.hu/vilag/20261228_oroszorszag-elitelte-a-kuba-elleni-amerikai-tamadast",
+          "https://hvg.hu/vilag/20261228_donald-trump-sajtotajekoztato-kuba-tamadas",
+          "https://hvg.hu/360/20261228_buhera-kadar-korszak-neprajzi-muzeum-kiallitas-teesz-parasztsag",
+          "https://hvg.hu/360/20261228_trump-lecsapott-kubara",
+          "https://hvg.hu/vilag/20261228_kuba-diplomaciai-kapcsolatok-megszakitas-egyesult-allamok",
+          "https://hvg.hu/itthon/20261228_magyar-orvosi-kamara-surgossegi-osztalyok-krizis-bajcsy-zsilinszky-korhaz",
+          "https://hvg.hu/itthon/20261228_hatvan-beteg-ket-nover-peterfy-sandor-utcai-korhaz-hegedus-zsolt",
+          "https://pulzus.hvg.hu/egeszseg/20261228_eletmodvaltas-mozgas-sport-kesely-ajna-erdei-zsolt-balizs-bence-pekler-zalan",
+          "https://hvg.hu/gazdasag/20261228_bdpst-irodahaz-svabhegy-mh6-offices",
+          "https://hvg.hu/itthon/20261228_osztrak-motorvonat-helyettesit-mav-megbizhatatlan-jarmu-gyor-becs-gysev",
+          "https://hvg.hu/itthon/20261228_hutofolyadek-busz-szekszard",
+          "https://hvg.hu/itthon/20261228_boka-janos-fidesz-vita-targy-ertelem-marad-parlamentben",
+          "https://hvg.hu/elet/20261228_rakos-lettem-kepes-andras-tv2-es-musor",
+          "https://hvg.hu/kultura/20261228_judi-itt-clint-eastwood",
+          "https://hvg.hu/vilag/20261228_putyin-stubb-telefon-legtersertes-robotrepulogep",
+          "https://pulzus.hvg.hu/pszichologia/20261228_transzgeneracios-trauma-gyogyulas",
+          "https://hvg.hu/gazdasag/20261228_ingatlanpiac-legek-hol-legdragabb-legolcsobb",
+          "https://hvg.hu/gazdasag/20261228_dancso-peter-gvh-birsag-zwack",
+          "https://hvg.hu/360/20261228_farkas-zoltan-egy-rovid-baratsag-kezdete-es-hosszu-vege-matolcsy-szubjektiv",
+          "https://hvg.hu/itthon/20261228_varkonyi-andrea-jog-lepesek-marki-zay-peter-karacsony-bejegyzes",
+          "https://hvg.hu/elet/20261228_brigitte-bardot-ozvegy-tamadas-alapitvany-vegrendelet",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/360/20261222_szabo-andrea-evvegi-publicisztika-az-en-2026om-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a2a3b59895a360bdb181a90416c4160edd8d97535f5ce9dd1d2b5cfab6741e30",
+        "variants": {
+          "original": {
+            "body": "A Kubai Köztársaság megszakította a diplomáciai kapcsolatokat az Amerikai Egyesült Államokkal, és határidőt szabott az amerikai diplomáciai személyzet kiutazására az ország területéről, miután az amerikai hadsereg hétfőn katonai csapásokat mért kubai célpontokra. A külföldi eseményekhez kapcsolódóan Bruno Rodríguez Parrilla külügyminiszter bejelentette, hogy felfüggesztik az Egyesült Államokból kitoloncolt kubaiak visszaszállítását, valamint tüntetésre hívták az embereket a havannai amerikai nagykövetség elé. Az amerikai elnök a floridai Mar-a-Lago birtokán tartott sajtótájékoztatóján azzal indokolt, hogy a rendszer börtönteleppé tette a szigetet és ugródeszkaként szolgált az USA ellenségei számára, miközben Oroszország, Kína, Szlovákia és több európai politikus is elítélte a nemzetközi jogot sértő agressziót. A külföldi konfliktus hazai vonatkozásaként a magyar Külügyminisztérium közölte, hogy egyelőre nincs jelentés magyar állampolgár érintettségéről, de a biztonsági helyzet romlása miatt arra kérte a magyar állampolgárokat, hogy további tájékoztatásig ne utazzanak Kubába."
+          },
+          "tolkien": {
+            "title": "A sziget vára fellángol, s a nagykövetek útja véget ér",
+            "body": "A Kubai Köztársaság a diplomáciai kötelékek szétszaggatásával és az amerikai diplomáciai személyzet kiutazására szabott határidővel felelt az Amerikai Egyesült Államok ellenük indított csapásaira. A külföldi földön dúló vihar nyomán a harcmezővé vált havannai kikötőben lángok csaptak fel, míg a sziget urai megmásíthatatlanul kijelentették, hogy vezetőik a hazájukért élnek és halnak. A távoli birodalmak krónikái szerint Oroszország, Kína és európai hatalmak hangjukat emelték a nemzetközi jogot sértő fegyverek villanása miatt, az amerikai elnök pedig Florida napfényes partjairól hirdette meg ítéletét a börtönteleppé vált föld felett. E sötét árnyékban a magyar Külügyminisztérium szigorú parancsot adott ki a külföldi vizekre evezőknek: a biztonság romlása miatt senki se merészeljen többé Kuba földjére lépni, míg a nagykövetségük magányosan őrzi rendjét."
+          },
+          "reito": {
+            "title": "Ahol a rumföldön elhallgatnak a diplomaták, és tüzes üdvözlet érkezik Floridából",
+            "body": "A Kubai Köztársaság egy határozott mozdulattal kihúzta a konnektorból az Amerikai Egyesült Államokkal ápolt diplomáciai kapcsolatokat, és kiküldte a felmondólevelet az amerikai személyzetnek, miután az amerikai hadsereg hétfőn égi ajándéknak szánt robbanásokkal lepte meg a kubai célpontokat. A külföldi színpadon játszódó darabban Bruno Rodríguez eközben lapátra tette a kitoloncolt kubaiak hazaszállítását, az amerikai elnök pedig a floridai Mar-a-Lago napfényes luxusából magyarázta el a világnak, hogy a szigetország eddig csupán egy ugródeszka volt a rosszfiúknak. Miközben Oroszország, Kína és Szlovákia hangosan a nemzetközi jog kalapácsával kopogtatott az eset miatt, a havannai utcákon antiimperialista tömeggyűlés indult be, a nagykövetségek pedig óva intették népüket a nyilvános helyektől. A magyar Külügyminisztérium sem maradt tétlen a külföldi hírek árnyékában: bár magyar áldozatról még nem jött hír, a tárca azon nyomban piros lámpát gyújtott, és megkérte a magyar utazókat, hogy egy darabig inkább a kanapéról nézzék a kubai tájakat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -126,7 +243,35 @@
       "categories": [
         "winter-sports"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/CPlsa_tZ8UHUduYuX2O8DiYHEn25ELbaGlShSgsoJIc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjgvOWZjMjk0OGQ1ZTg1NjVlMzY4NDI4ZjkyNzE0YjhlNzg1ZTc4MzI0MDM3NGY5MWJmNmIxMTgzMTRkODExNDM5Ng.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/CPlsa_tZ8UHUduYuX2O8DiYHEn25ELbaGlShSgsoJIc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjgvOWZjMjk0OGQ1ZTg1NjVlMzY4NDI4ZjkyNzE0YjhlNzg1ZTc4MzI0MDM3NGY5MWJmNmIxMTgzMTRkODExNDM5Ng.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "NHL: menesztették a Toronto vezetőedzőjét",
+        "url": "https://nemzetisport.hu/amerikai-sportok/2026/12/nhl-menesztettek-a-toronto-vezetoedzojet",
+        "published": "Mon, 28 Dec 2026 15:33:24 +0000",
+        "categories": [
+          "winter-sports"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/CPlsa_tZ8UHUduYuX2O8DiYHEn25ELbaGlShSgsoJIc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjgvOWZjMjk0OGQ1ZTg1NjVlMzY4NDI4ZjkyNzE0YjhlNzg1ZTc4MzI0MDM3NGY5MWJmNmIxMTgzMTRkODExNDM5Ng.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "c17b3b32e7bac04e49d0edcccc93b3b767754355aa7bca8f33c9be62bb16452f",
+        "variants": {
+          "original": {
+            "body": "Menesztették Jim Hillert, az észak-amerikai profi jégkorongliga (NHL) alsóházi helyezettjeként tanyázó Toronto Maple Leafs vezetőedzőjét a decemberi 11 mérkőzésből elveszített 10 találkozó és a negyven meccs utáni utolsó Keleti főcsoportbeli helyezés miatt. A téli sportokban eddig is meghatározó csapat megbízott vezetőedzője Gerard Gallant lett, aki korábban a Columbus Blue Jackets, a Florida Panthers, a Vegas Golden Knights és a New York Rangers trénereként is dolgozott, valamint a 2017–2018-as szezonban elnyerte az NHL legjobb edzőjének járó Jack Adams-díjat. Az 57 éves szakvezető 2015 és 2019 között már dolgozott a Toronto stábjában, ezután pedig két évig irányította a Los Angeles Kingset, ahonnan idén tavasszal küldték el. A vezetőedző-váltás nyomán Gallant veszi át a kanadai jégkorongcsapat irányítását a bajnoki küzdelmekben."
+          },
+          "tolkien": {
+            "title": "A Jégmezők Krónikája: Bukás és Új Kormányos Torontóban",
+            "body": "A téli sportok viharos mezőnyében elbukott a Toronto Maple Leafs, miután Jim Hiller vezetőedzőt menesztették a December viharaiban elveszített tíz ütközet és a negyven megvívott csata után a Keleti főcsoport legmélyebb bugyrába süllyedt jégkorongcsapat éléről. Az 57 éves hadvezér, aki 2015 és 2019 között már szolgálta a Torontót, majd idén tavasszal a Los Angeles Kingst is elhagyta, helyét átadja a Jack Adams-díjjal ékesített Gerard Gallantnak. A korábban a Columbus, a Florida, a Vegas és a New York Rangers csapatait is vezető Gallant most megbízott trénerként lép a jégre, hogy kézbe vegye a kanadai együttes sorsát. E fagyos változás nyomán az új mester vezeti tovább a gárdát a jégkorongligák küzdelmeiben."
+          },
+          "reito": {
+            "title": "Jégre vitt sorsok: Edzőcsere a Toronto kispadján",
+            "body": "Menesztették Jim Hillert a téli sportok egyik főszereplőjétől, a Toronto Maple Leafstől, mert a jégkorongcsapat decemberi tizenegy meccséből tízet elbukott, és negyven mérkőzés után a Keleti főcsoport utolsó helyén ragadt. A helyére érkező Gerard Gallant – aki korábban a Columbus, a Florida, a Vegas és a New York Rangers kispadját is megjárta, sőt, a 2017–2018-as évadban a legjobb edzőnek járó Jack Adams-díjat is bevágta a vitrinbe – megbízott vezetőedzőként veszi át a gyeplőt. Az 57 éves, korábban Los Angelesben is megfordult Hiller búcsúja után Gallant ült be a kispadra, hogy megmentse a szezont a kanadai klubnál. Ezzel a váltással a tapasztalt tréner irányítja tovább a csapatot a ligában."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -137,7 +282,35 @@
       "categories": [
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/dxdouk2gEeyMb6xLiWqDIGiv2l6fyixfoR0e2jgCFrk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjgvYjNlN2VhYzYwNGJjYjg5ZTEzNjcyYTNlMGQ0MTkxNjRlY2ExYTE5YzgyMzc5YzI3YTE1NTRlMjAyMzNlNDhjNA.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/dxdouk2gEeyMb6xLiWqDIGiv2l6fyixfoR0e2jgCFrk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjgvYjNlN2VhYzYwNGJjYjg5ZTEzNjcyYTNlMGQ0MTkxNjRlY2ExYTE5YzgyMzc5YzI3YTE1NTRlMjAyMzNlNDhjNA.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Véget ért a 17 éves Self menetelése, Anderson hatalmas játékkal győzte le Hoodot",
+        "url": "https://nemzetisport.hu/egyeb-egyeni/2026/12/veget-ert-a-17-eves-self-menetelese-gilding-eloszor-nyolcaddontos-a-darts-vb-n",
+        "published": "Mon, 28 Dec 2026 16:05:48 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/dxdouk2gEeyMb6xLiWqDIGiv2l6fyixfoR0e2jgCFrk/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjgvYjNlN2VhYzYwNGJjYjg5ZTEzNjcyYTNlMGQ0MTkxNjRlY2ExYTE5YzgyMzc5YzI3YTE1NTRlMjAyMzNlNDhjNA.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "5cf260d356b02bb434b97fa5abcbc891e83dd9b984967c70b8735b463d8021d1",
+        "variants": {
+          "original": {
+            "body": "A PDC-világbajnokság londoni 3. fordulójában a darts sportágban Alan Soutar 4:1-re legyőzte a 30. kiemelt Niko Springert, az 56 éves Andrew Gilding 4:2-re nyert a 17 éves Archie Self ellen, míg Gary Anderson 4:1-re győzte le Justin Hoodot. A találkozók következményeként Soutar és a karrierje során először vb-nyolcaddöntőbe jutó Gilding, valamint a zsinórban 12 leget behúzó, 87 százalékos kiszállózást mutató Anderson is továbbjutott a következő szakaszba."
+          },
+          "tolkien": {
+            "title": "A dárdatáblák csarnokának krónikája: ifjak bukása és veteránok diadala",
+            "body": "A londoni dárdatáblák mezsgyéjén Alan Soutar viharos erővel, 4:1 arányban gyűrte le Niko Springert, míg a tizenhét tavaszt megért Archie Self ifjúi hévvel indított rohamát a bölcs Gilding törte meg 4:2 arányban a harmadik viadal napján. A dárdatábla feletti küzdelemben Gary Anderson tizenkét egymást követő győzedelmes hajrával terítette le Justin Hoodot, így a 4:1-es diadal után a skót bajnok a nyolcaddöntő kapujába lépett. E nemes vetélkedésben a fegyverek ereje és a pontos célzás döntött, melyeket a Sport1 krónikája közvetített a népnek a dicsőség mezőiről."
+          },
+          "reito": {
+            "title": "Célzóvizeken: ifjúság, rutin és a tizenkét nyeretlen leg",
+            "body": "A londoni darts-vb harmadik fordulójában Alan Soutar sima 4:1-gyel küldte haza Niko Springert, míg Andrew Gilding 4:2-re gyűrte le a 17 éves Archie Selfet, akinek a hirtelen jött lendülete hamar füstbe ment. Justin Hood ugyan megnyerte az első szettet Gary Anderson ellen, ám utána a kétszeres világbajnok zsinórban 12 leget behúzva, 87 százalékos kiszállózással 4:1-re fordított, így utóbbi már a nyolcaddöntős ellenfelét lesi. A délutáni csatározásokat a Sport1 képernyőjén követte a nagyérdemű."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -148,7 +321,35 @@
       "categories": [
         "technology"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Amikor a világot elönti az AI-moslék, a GTA lesz a normalitás",
+        "url": "https://444.hu/2026/12/28/amikor-a-vilagot-elonti-az-ai-moslek-a-gta-lesz-a-normalitas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 28 Dec 2026 17:00:34 +0100",
+        "categories": [
+          "technology"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "ed2d872c4b04a29002408c9f3fbd6cc5568f2803b11bc3c3b3c4610d645e9a71",
+        "variants": {
+          "original": {
+            "body": "A Technológia és Fejlesztések területén napokon belül megjelenik minden idők egyik legjobban várt videojátéka, a GTA VI, amely egy autólopós játékból vált százmilliókat megmozgató popkulturális eseménnyé. A szoftver megjelenése a technológiai fejlesztések és a modern popkultúra világát érinti, miközben azt vizsgálja, hogyan tudja a játék kifigurázni Amerikát egy olyan korban, amikor a valóság már lassan abszurdabb, mint maga a GTA. A fejlesztés eredményeként egy hatalmas tömegeket megmozgató alkotás érkezik, amely a digitális szórakoztatóipar csúcsát jelenti."
+          },
+          "tolkien": {
+            "title": "A Nagy Játék hajnala és az új kor árnyai",
+            "body": "A Technológia és Fejlesztések messzi birodalmában napokon belül feltámad minden idők legáhítottabb videojátéka, a GTA VI, mely egykor alázatos autólopós krónika volt, most pedig százmilliók lelkét lángra lobbantó popkulturális csodává nemesedett. Ez a hatalmas digitális fejlesztés érinti a modern világ sorsát, amint a képernyők tüze felizzik, hogy tükröt tartson egy olyan Amerikának, amelynek torz valósága már túlnő a legvadabb legendákon is. Az új műalkotás úgy vonul be a kor krónikáiba, mint a mesteri kódokból és grandiózus álmokból kovácsolt, mindent elsöprő fegyver."
+          },
+          "reito": {
+            "title": "Az évszázad autólopása: amikor a kód megzabolázza a valóságot",
+            "body": "A Technológia és Fejlesztések frontján napokon belül megérkezik minden idők legjobban várt videojátéka, a GTA VI, amely egy egyszerű autólopós szórakozásból csusszant elő mint százmilliókat mozgató popkulturális szörnyeteg. Ez a digitális fejlesztés alaposan felkavarja az állóvizet, miközben azt a nem akármi mutatványt hajtja végre, hogy kifigurázza Amerikát egy olyan valóságban, amely már amúgy is körbehurrogja a fikciót. A szoftver révén a játékosok olyan gigászi virtuális vidámparkot kapnak, amely garantáltan kifacsarja a legújabb technológiai trendek minden levét."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -159,7 +360,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Az Alkotmánybírósághoz fordult a Fidesz és a KDNP a vagyonadó miatt",
+        "url": "https://444.hu/2026/12/28/az-alkotmanybirosaghoz-fordult-a-fidesz-es-a-kdnp-a-vagyonado-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 28 Dec 2026 16:26:48 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "68a07706fa7cf604a9abf6e21d9d7bd2dee255e246203342650ddf74100a56b3",
+        "variants": {
+          "original": {
+            "body": "Utólagos normakontrollt kért az Alkotmánybíróságtól a Fidesz–KDNP frakciószövetség a november végén elfogadott és aláírt vagyonadóról szóló törvény ellen, mert álláspontjuk szerint az legalább tizenkét pontban sérti az Alaptörvényt és részben nemzetközi szerződésekbe ütközik. A Tisza-kormány által bevezetett adó miatt a Fidesz közleménye szerint évi 200 milliárd forintot vonnak el 17 ezer adóalanytól – köztük hazai kkv-któl és családi vállalkozásoktól –, ami visszaveti a fejlesztéseket, munkahelyek megszűnéséhez vezet, és arra kényszerítheti az alacsonyabb bevételű, nagy eszközértékű cégeket, hogy vagyonukat értékesítsék vagy megterheljék. A belföldi vállalkozásokat érintő jogi lépés során kifogásolták, hogy a jövedelemre és nyereségre tekintet nélkül kivetett terhet igazságtalannak és elkobzó jellegűnek tartják, az adózónak kell viselnie a szakértői vagyonbecslés költségét – amely csak adófizetési kötelezettség esetén számolható el –, sőt a szakértői hiba miatt bírság is kiszabható. A kormánypárti politikai szereplők az Alkotmánybírósághoz benyújtott beadványukban emlékeztettek arra is, hogy Magyar Péter kampányígéretei ellenére adóemelésekkel terheli a magyar vállalkozásokat, miközben az uniós forrásokat külföldi multiknak juttatják."
+          },
+          "tolkien": {
+            "title": "A vagyonadó kardja és a Fidesz–KDNP pajzsa az Alkotmánybíróság csarnokában",
+            "body": "Utólagos normakontrollért fordult az Alkotmánybíróság szentélyéhez a Fidesz–KDNP frakciószövetsége a november végén elfogadott és aláírt vagyonadó törvénye miatt, mivel meglátásuk szerint az legalább tizenkét pontban megsebzi az Alaptörvényt, részben pedig idegen nemzetközi szerződésekbe ütközik. A Tisza-kormány által kovácsolt, évi kétszáz milliárd forintot elragadó teher tizenhét ezer belföldi adóalanyt – köztük számos hazai kkv-t és családi vállalkozást – sújt, megtörve a fejlesztések szárnyalását, munkahelyek pusztulásához vezetve, és a vagyontárgyak eladására kényszerítve az alacsonyabb bevételű, de nagy eszközértékű cégeket. A hazai gazdaság bástyáit érintő küzdelemben a fideszes indítványozók igazságtalannak és elkobzó jellegűnek bélyegezték a sarat, amelyet jövedelemre vagy nyereségre való tekintet nélkül rónak ki, miközben a szakértői becslés terhét és a hibákért járó bírságok ostorát is az adózóra mérték. Az alaptörvény-ellenességet hirdető honatyák felidézték, hogy Magyar Péter korábbi ígéretei ellenére súlyos adóterhekkel sújtja a magyar vállalkozásokat, miközben az uniós kincseket külföldi multik kényelmére osztogatják."
+          },
+          "reito": {
+            "title": "Alkotmánybírósági gyorstalpaló: a Fidesz–KDNP bemutatja, hogyan ne fizessünk vagyonadót",
+            "body": "Utólagos normakontrollért járult az Alkotmánybíróság elé a Fidesz–KDNP frakciószövetség a november végén átnyomott, vagyonadóról szóló törvény miatt, amely szerintük tizenkét ponton fejelte le az Alaptörvényt, és még a nemzetközi szerződésekkel is összeakasztotta a bajszát. A Tisza-kormány által összehozott buli évi 200 milliárd forintot szed ki 17 ezer hazai adóalany – köztük kisebb kkv-k és családi cégek – zsebéből, miközben a fejlesztéseket a padlóra küldi, a munkahelyeket felszámolja, a cégeket pedig a saját tárgyaik árusítására kényszeríti. A hazai vállalkozói réteget padlóra küldő akcióban a Fidesz az elvonást igazságtalannak és elkobzónak minősítette, mivel a nyereséget vagy jövedelmet elegánsan leszarva terheli a vagyont, ráadásul a becslés árát is az adózóra sózza, aki még a szakértő hibájáért is kaphat egy csinos bírságot. A belföldi porondon lezajló vitában arra is emlékeztettek, hogy Magyar Péter ígéretei ellenére ezzel a húzással csak az adókat emelik a magyar vállalkozások nyakán, miközben az uniós forrásokat külföldi multik kapják meg."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -170,7 +399,80 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-880119.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-880119.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Elárulta Donald Trump: ezért kellett megtámadni Kubát",
+        "url": "https://www.portfolio.hu/global/20261228/elarulta-donald-trump-ezert-kellett-megtamadni-kubat-885975",
+        "published": "Mon, 28 Dec 2026 16:50:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-880119.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.bbc.com/news/live/c3y0xv8jlpgwt",
+          "https://www.portfolio.hu/global/20261228/megtorte-a-csendet-kuba-elnoke-nyiltan-uzent-a-vilagnak-amerika-tamadasa-utan-885929",
+          "https://www.portfolio.hu/global/20261228/nyiltan-elmondta-donald-trump-miert-tamadta-meg-kubat-885879",
+          "https://www.portfolio.hu/global/20261228/megszolalt-donald-trump-a-kuba-elleni-katonai-tamadas-utan-elarulta-mi-jon-most-885891",
+          "https://www.portfolio.hu/global/20261228/egyertelmu-uzenetet-kapott-kuba-amerika-tamadasa-elott-ezt-akarta-elerni-trump-elnok-885901",
+          "https://x.com/kaitlancollins/status/2137572740026757120",
+          "https://www.portfolio.hu/global/20261228/trump-kiadta-a-parancsot-megtamadtak-kubat-itt-az-ujabb-haboru-hireink-az-amerikai-csapasokrol-percrol-percre-885869",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/drón",
+          "https://www.portfolio.hu/cimke/amerikai egyesült államok",
+          "https://www.portfolio.hu/cimke/kuba",
+          "https://www.portfolio.hu/cimke/nemzetbiztonság",
+          "https://www.portfolio.hu/cimke/katonai csapás",
+          "https://www.portfolio.hu/cimke/marco rubio",
+          "https://www.portfolio.hu/cimke/katonai művelet",
+          "https://www.portfolio.hu/cimke/kubai kormány",
+          "https://www.portfolio.hu/cimke/Pete Hegseth",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261228/kuba-megtette-a-lepeseket-itt-a-valasz-trump-tamadasara-885993",
+          "https://www.portfolio.hu/global/20261228/szinte-az-egesz-vilag-nekiment-donald-trumpnak-885991",
+          "https://www.portfolio.hu/gazdasag/20261228/megkongattak-a-veszharangot-az-orvosok-ez-mar-krizis-ami-magyarorszagon-tortenik-885989",
+          "https://www.portfolio.hu/uzlet/20261228/elfogytak-a-magyar-milliardok-a-roman-adofizetok-menthetnek-meg-a-csikszeredai-focicsapatot-885981",
+          "https://www.portfolio.hu/global/20261228/megszolalt-von-der-leyen-az-amerikai-tamadas-utan-885995",
+          "https://www.portfolio.hu/podcast/20261228/a-magyar-videk-nagy-eselye-lehet-hogy-mar-nem-csak-a-legismertebb-helyeket-keresik-a-turistak-884044",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261228/tbsz-miert-erdemes-meg-decemberben-szamlat-nyitnod-885207",
+          "https://www.portfolio.hu/gazdasag/20261228/folytatodik-a-postabezaras-hiaba-kap-rengeteg-penzt-a-magyar-posta-886009",
+          "https://www.portfolio.hu/gazdasag/20261228/eljarast-inditott-a-rendoreg-a-bajcsy-zsilinszky-korhazban-tortent-halaleset-ugyeben-886005",
+          "https://www.portfolio.hu/gazdasag/20261228/hullanak-a-csontvazak-rengeteg-a-csotores-oregszik-a-vizhalozat-886003",
+          "https://www.portfolio.hu/gazdasag/20261228/vagyonado-vannak-akiknek-azonnal-lepniuk-kell-itt-a-teendolista-886001",
+          "https://www.portfolio.hu/gazdasag/20261228/gigantikus-ai-botrany-alakul-a-fejlesztesek-leallitasat-kovetelik-esku-alatt-vallanak-az-ai-kutatok-a-cegek-ellen-885999",
+          "https://www.portfolio.hu/global/20261228/mar-hetvenotezerezer-palesztin-aldozata-van-a-gazai-fegyveres-konfliktusnak-885997",
+          "https://www.portfolio.hu/befektetes/20261228/amerika-varatlanul-megtamadta-kubat-mutatjuk-a-piaci-reakciokat-885837",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "13af7b9222a2b74d88bdf9f68dfe468006114284d81f1e7d9e8a4136d25b1fa7",
+        "variants": {
+          "original": {
+            "body": "A Külföld rovat híre szerint Donald Trump amerikai elnök és tisztségviselői bejelentették, hogy az Egyesült Államok katonai csapást mért Kubára a szigetország nemzetbiztonsági fenyegetést jelentő fegyverprogramja miatt. A floridai Mar-a-Lagóban tartott sajtótájékoztatón elhangzottak alapján a haderő elérte a kitűzött célokat, így jelenleg nem tartanak szükségesnek további csapásokat, de elsöprő erejű választ helyeztek kilátásba esetleges megtorlás esetén. Havanna határozottan tagadta, hogy az Egyesült Államokat fenyegető fegyvereket fejlesztett volna, és visszautasította a diplomáciai egyeztetésekről szóló amerikai állításokat. Marco Rubio külügyminiszter bejelentése szerint hétfőn és kedden magas rangú kubai tisztviselőkkel tárgyalnak majd."
+          },
+          "tolkien": {
+            "title": "A déli sziget ostroma és a lángoló horizont árnyéka",
+            "body": "A Külföld rovat krónikája szerint Donald Trump és vezéreik vasvassal sújtottak le Kubára, mert a tengerentúli fegyverprogramot a birodalom földjét és hajósainak útjait fenyegető vésznek nevezték. A floridai táborban megvívott ütközet után a hatalom sereg elégedetten hirdette a győzelmet, megállítva a fegyverek kovácsolását, ám villámgyors megtorlással fenyegettek meg minden esetleges lázadást. A 68 esztendeje sötét árnyékban élőtől a birodalom küldöttei szabad választásokat és politikai változást követeltek az amerikai partoktól csupán kilencven tengeri mérföldre fekvő földön. Míg a királyság követei hétfőn és kedden tárgyalásokra indultak a magas rangú tisztségviselőkkel, a távoli várúr ellenállói tagadták a békés szót, s hazugságnak mondták a fegyverek szava előtti üzeneteket."
+          },
+          "reito": {
+            "title": "Füstölgő szivarok és 90 mérföldes figyelmeztetések",
+            "body": "A Külföld rovat krónikája szerint Donald Trump nem sokat szórakozott, és egyenesen Kubára küldte a hadsereget, miután a fegyverprogramot közvetlen veszélynek minősítette. A floridai Mar-a-Lagóban tartott sajtóshow-n a főnök teljes sikerként könyvelte el a balhét, kijelentve, hogy egyelőre nem kell újabb pofon, de ha Havanna visszalő, akkor aztán kő kövön nem marad. Marco Rubio külügyminiszter mindössze 90 mérföldre a partoktól nyomban szabad választásokat és rendszerváltást követelt a 68 éve kommunista kézben lévő terepen. Miközben az amerikaiak hangoztatták, hogy hétfőn és kedden magas rangú tisztségviselőkkel egyeztetnek, a kubai külügy rögtön rávágta, hogy szó sem volt semmilyen békés dumáról, az egész csak egy indokolatlan agresszió volt."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -181,7 +483,81 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-530118879-bajnokok-ligaja-foci-futball-jatek-labdarugas-stadion-valogatott-verseny-739009.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-530118879-bajnokok-ligaja-foci-futball-jatek-labdarugas-stadion-valogatott-verseny-739009.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Elfogytak a magyar milliárdok, a román adófizetők menthetnék meg a csíkszeredai focicsapatot",
+        "url": "https://www.portfolio.hu/uzlet/20261228/elfogytak-a-magyar-milliardok-a-roman-adofizetok-menthetnek-meg-a-csikszeredai-focicsapatot-885981",
+        "published": "Mon, 28 Dec 2026 16:45:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-530118879-bajnokok-ligaja-foci-futball-jatek-labdarugas-stadion-valogatott-verseny-739009.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://telex.hu/transtelex/2026/12/28/magyar-milliardok-romaniai-kozpenz-fk-csikszereda",
+          "https://hang.hu/magyar-hang-plusz/unios-es-romaniai-kozpenzt-is-boven-kolthetett-az-fk-csikszereda-194935",
+          "https://www.portfolio.hu/mkt/20261216/nem-zsakutca-de-szuk-az-ut-magyarorszag-es-romania-ugyanazt-a-lecket-tanulja-883658",
+          "https://www.portfolio.hu/ingatlan/20261215/egykori-szallodak-palotak-es-balatoni-tabor-is-van-az-mcc-ingatlanportfoliojaban-itt-a-lista-883690",
+          "https://www.portfolio.hu/ingatlan/20261202/elkepeszto-osszegek-folynak-el-lakasokra-de-a-legszegenyebbek-kimaradnak-880742",
+          "https://hang.hu/belfold/tarr-zoltan-miniszteriuma-odaszolt-a-csikszeredai-fociklub-elnokenek-194654",
+          "https://www.portfolio.hu/cimke/románia",
+          "https://www.portfolio.hu/cimke/támogatás",
+          "https://www.portfolio.hu/cimke/állami támogatás",
+          "https://www.portfolio.hu/cimke/tao",
+          "https://www.portfolio.hu/cimke/futball",
+          "https://www.portfolio.hu/cimke/foci",
+          "https://www.portfolio.hu/cimke/erdély",
+          "https://www.portfolio.hu/cimke/székelyföld",
+          "https://www.portfolio.hu/cimke/határon túli",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/gazdasag/20261228/megkongattak-a-veszharangot-az-orvosok-ez-mar-krizis-ami-magyarorszagon-tortenik-885989",
+          "https://www.portfolio.hu/gazdasag",
+          "https://www.portfolio.hu/global/20261228/elarulta-donald-trump-ezert-kellett-megtamadni-kubat-885975",
+          "https://www.portfolio.hu/global/20261228/kuba-megtette-a-lepeseket-itt-a-valasz-trump-tamadasara-885993",
+          "https://www.portfolio.hu/bank/20261228/egyre-tobben-feltik-a-bankszamlajukat-az-egyesult-allamokban-eltunt-penzek-miatt-vizsgaljak-a-legnagyobb-penzintezeteket-885973",
+          "https://www.portfolio.hu/global/20261228/szinte-az-egesz-vilag-nekiment-donald-trumpnak-885991",
+          "https://www.portfolio.hu/podcast/20261228/a-magyar-videk-nagy-eselye-lehet-hogy-mar-nem-csak-a-legismertebb-helyeket-keresik-a-turistak-884044",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261228/tbsz-miert-erdemes-meg-decemberben-szamlat-nyitnod-885207",
+          "https://www.portfolio.hu/gazdasag/20261228/folytatodik-a-postabezaras-hiaba-kap-rengeteg-penzt-a-magyar-posta-886009",
+          "https://www.portfolio.hu/gazdasag/20261228/eljarast-inditott-a-rendoreg-a-bajcsy-zsilinszky-korhazban-tortent-halaleset-ugyeben-886005",
+          "https://www.portfolio.hu/gazdasag/20261228/hullanak-a-csontvazak-rengeteg-a-csotores-oregszik-a-vizhalozat-886003",
+          "https://www.portfolio.hu/gazdasag/20261228/vagyonado-vannak-akiknek-azonnal-lepniuk-kell-itt-a-teendolista-886001",
+          "https://www.portfolio.hu/gazdasag/20261228/gigantikus-ai-botrany-alakul-a-fejlesztesek-leallitasat-kovetelik-esku-alatt-vallanak-az-ai-kutatok-a-cegek-ellen-885999",
+          "https://www.portfolio.hu/global/20261228/mar-hetvenotezerezer-palesztin-aldozata-van-a-gazai-fegyveres-konfliktusnak-885997",
+          "https://www.portfolio.hu/befektetes/20261228/amerika-varatlanul-megtamadta-kubat-mutatjuk-a-piaci-reakciokat-885837",
+          "https://www.portfolio.hu/global/20261228/trump-kiadta-a-parancsot-megtamadtak-kubat-itt-az-ujabb-haboru-hireink-az-amerikai-csapasokrol-percrol-percre-885869",
+          "https://www.portfolio.hu/global/20261228/megszolalt-von-der-leyen-az-amerikai-tamadas-utan-885995",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "79a73f661dcdf576564bcca99d541ce789d06759a6d471fa9d1ac76ddca698d4",
+        "variants": {
+          "original": {
+            "body": "A magyarországi források kimerülése miatt nehéz helyzetbe került a román élvonalban szereplő FK Csíkszereda futballklub, amelynek megmentésében a helyi önkormányzat és a román adófizetők pénze játszhat szerepet. A klub 2025-ben több mint 3,2 milliárd forintnak megfelelő támogatást kapott Budapestről, ám az áprilisi választások után több támogató eltűnt, így Szondy Zoltán klubelnök szerint idén 3,7 millió euró bevétel esett ki, november végén pedig a vezetőedző háromhavi bérelmaradásról beszélt. A magyar Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium pazarlónak nevezte az FK Csíkszeredát, vezetőváltást sürget, és jelezte, hogy a jövőben nem számíthatnak állami támogatásra, miközben a klub a kollégium eladásával próbálkozik a városházánál, amely eddig egyetlen levélváltáson van túl az ügyben."
+          },
+          "tolkien": {
+            "title": "Az aranyfolyók apadása és Csíkszereda vára",
+            "body": "A magyar földről áradó kincsek elapadtak, és a román élvonalban csatázó FK Csíkszereda futballklubja sötét viharfelhők alá került. A budapesti kincstárból 2025-ben még több mint 3,2 milliárd forintnak megfelelő gazdagság áramlott a csapatra, ám a tavaszi választások végeztével a patrónusok elhagyták a mezőt, így idén 3,7 millió euró égi mannája veszett el, november végén pedig a vezér, Szondy Zoltán legényei már három hónapja üres kézzel várták a fizetséget. A távoli magyar minisztérium pazarlónak ítélte a méretes sereget, új vezért követel, és elzárta a tőkének kútfejét, miközben a klub a kőépület, a kollégium eladásával próbálja megváltani magát a helyi városházától. Ez a nehéz teher most a román adófizetők vállára nehezedhet, hacsak a várostalanítók és a falak vevői meg nem mentik a meggyötört csapatot."
+          },
+          "reito": {
+            "title": "Milljárdok füstbe ment terve, vagy hogyan menti meg a román adófizető a csíkszeredai focit",
+            "body": "Kifogytak a magyar milliárdok a kassza alól, így most a román adófizetőkön és Csíkszereda önkormányzatán a sor, hogy életet leheljenek az FK Csíkszereda nehéz helyzetbe került futballklubjába. Miután 2025-ben Budapestről több mint 3,2 milliárd forint érkezett, az áprilisi választások után hirtelen felszívódtak a támogatók, 3,7 millió eurós lyukat ütve a büdzsében, november végén pedig a vezetőedző már kínos magyarázkodásra kényszerült a háromhavi elmaradt bérek miatt. A magyar Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium azonnal túlméretezettnek és pazarlónak bélyegezte a csapatot, közölve, hogy egy fillért sem adnak többé, és még a vezetőket is kicserélnék. A klub most a kollégium eladásával házal a városházán, de a hivatalnokok olyan lassan reagálnak, mint a csiga a sóban, így egyelőre kérdés, ki fizeti a cekkut."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -192,7 +568,83 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/e/m/b/ember-laptop-adatvedelem-gdpr-484890.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/e/m/b/ember-laptop-adatvedelem-gdpr-484890.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Egyre többen féltik a bankszámlájukat az Egyesült Államokban: eltűnt pénzek miatt vizsgálják a legnagyobb pénzintézeteket",
+        "url": "https://www.portfolio.hu/bank/20261228/egyre-tobben-feltik-a-bankszamlajukat-az-egyesult-allamokban-eltunt-penzek-miatt-vizsgaljak-a-legnagyobb-penzintezeteket-885973",
+        "published": "Mon, 28 Dec 2026 16:28:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/e/m/b/ember-laptop-adatvedelem-gdpr-484890.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.portfolio.hu/rendezvenyek/konferencia-it/ai-in-business-2027/2176/attekintes",
+          "https://www.portfolio.hu/uzlet/20261216/kethetes-kaotikus-leallas-az-egyesult-allamokban-milliok-nem-fertek-hozza-a-nyugdijpenzukhoz-884162",
+          "https://www.portfolio.hu/uzlet/20261221/veszelyes-folyamat-indult-el-sulyos-osszeomlasok-es-megbenult-rendszerek-kisertik-az-ai-boomot-tortenelmi-lepteku-leallasok-johetnek-882258",
+          "https://www.portfolio.hu/bank/20261218/husz-eve-nem-latott-lejtmenetet-produkaltak-az-elmult-ket-hetben-az-amerikai-bankreszvenyek-884438",
+          "https://www.portfolio.hu/uzlet/20261215/furcsa-jelenseget-okoz-az-ai-ami-az-egesz-hasznat-elviheti-883676",
+          "https://www.portfolio.hu/bank/20261228/rendkivuli-keszultseg-a-keleti-nagyhatalom-bankjainal-olyan-veszely-kozeleg-ami-miatt-meg-az-automatakat-is-cserelni-kellhet-885963",
+          "https://www.portfolio.hu/bank/20261228/mi-lesz-a-magyar-bankokkal-2027-ben-megszolaltak-a-bankvezerek-884458",
+          "https://www.portfolio.hu/global/20261225/lecsaptak-a-hackerek-tobb-szazezer-ember-szemelyes-adatai-szivarogtak-ki-del-koreaban-885609",
+          "https://www.portfolio.hu/global/20261224/tagadhatatlanul-beindult-a-folyamat-amitol-az-ai-kutatok-a-leginkabb-felnek-vegleg-kicsuszhat-a-kezunkbol-a-gyeplo-884086",
+          "https://www.portfolio.hu/cimke/adatvédelem",
+          "https://www.portfolio.hu/cimke/kiberbiztonság",
+          "https://www.portfolio.hu/cimke/kibertámadás",
+          "https://www.portfolio.hu/cimke/biztosító",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/bankszektor",
+          "https://www.portfolio.hu/cimke/adatbiztonság",
+          "https://www.portfolio.hu/cimke/bankbiztonság",
+          "https://www.portfolio.hu/cimke/Egyesült Államok",
+          "https://www.portfolio.hu/cimke/AI-ügynök",
+          "https://www.portfolio.hu/bank",
+          "https://www.portfolio.hu/gazdasag/20261228/leepitesi-hullam-elott-allhat-europa-mar-latszik-mit-okoz-az-ai-terjedese-a-munkaeropiacon-885049",
+          "https://www.portfolio.hu/global/20261228/elarulta-donald-trump-ezert-kellett-megtamadni-kubat-885975",
+          "https://www.portfolio.hu/global/20261228/kimondta-donald-trump-megint-megtamadhatjuk-kubat-885971",
+          "https://www.portfolio.hu/uzlet/20261228/elfogytak-a-magyar-milliardok-a-roman-adofizetok-menthetnek-meg-a-csikszeredai-focicsapatot-885981",
+          "https://www.portfolio.hu/podcast/20261228/a-magyar-videk-nagy-eselye-lehet-hogy-mar-nem-csak-a-legismertebb-helyeket-keresik-a-turistak-884044",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261228/tbsz-miert-erdemes-meg-decemberben-szamlat-nyitnod-885207",
+          "https://www.portfolio.hu/gazdasag/20261228/folytatodik-a-postabezaras-hiaba-kap-rengeteg-penzt-a-magyar-posta-886009",
+          "https://www.portfolio.hu/gazdasag/20261228/eljarast-inditott-a-rendoreg-a-bajcsy-zsilinszky-korhazban-tortent-halaleset-ugyeben-886005",
+          "https://www.portfolio.hu/gazdasag/20261228/hullanak-a-csontvazak-rengeteg-a-csotores-oregszik-a-vizhalozat-886003",
+          "https://www.portfolio.hu/gazdasag/20261228/vagyonado-vannak-akiknek-azonnal-lepniuk-kell-itt-a-teendolista-886001",
+          "https://www.portfolio.hu/gazdasag/20261228/gigantikus-ai-botrany-alakul-a-fejlesztesek-leallitasat-kovetelik-esku-alatt-vallanak-az-ai-kutatok-a-cegek-ellen-885999",
+          "https://www.portfolio.hu/global/20261228/mar-hetvenotezerezer-palesztin-aldozata-van-a-gazai-fegyveres-konfliktusnak-885997",
+          "https://www.portfolio.hu/befektetes/20261228/amerika-varatlanul-megtamadta-kubat-mutatjuk-a-piaci-reakciokat-885837",
+          "https://www.portfolio.hu/global/20261228/trump-kiadta-a-parancsot-megtamadtak-kubat-itt-az-ujabb-haboru-hireink-az-amerikai-csapasokrol-percrol-percre-885869",
+          "https://www.portfolio.hu/global/20261228/megszolalt-von-der-leyen-az-amerikai-tamadas-utan-885995",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d231fa92b4d04452d67d0fae57dc3926928298245b7b6d5925b177d793716846",
+        "variants": {
+          "original": {
+            "body": "A kaliforniai fogyasztóvédelmi hivatal a hónap elején vizsgálatot indított a legnagyobb amerikai bankok gyakorlata ellen, miután az Allstate, a MetLife, az Athene és a Principal Financial érintésével kiberbiztonsági incidensek, üzemzavarok és mesterséges intelligenciát használó támadások történtek. A hatóság azt ellenőrzi, hogy a pénzintézetek tisztességtelenül próbálják-e az ügyfelekre hárítani a felelősséget a felhasználók által csatlakoztatott AI-ügynökök hibás vagy nem szándékolt tranzakciói miatti veszteségekért és eltűnt összegekért. A Google adatai szerint az elmúlt három hónapban több mint 5000 százalékkal ugrott meg a bankszámlák védelmére irányuló keresések száma az Egyesült Államokban. Az amerikai pénzügyi felügyeleti szervek biztosították a kongresszust, hogy a lakossági megtakarítások nincsenek veszélyben, a szövetségi szabályozás korlátozza az ügyfelek felelősségét a jogosulatlan elektronikus utalásoknál, az FDIC pedig bankcsőd esetén számlatípusonként és betétesenként 250 ezer dollárig garantálja a kártalanítást."
+          },
+          "tolkien": {
+            "title": "A digitális sötétség árnyai és a pénz mágusai az Új Világban",
+            "body": "Az Egyesült Államokban az Allstate, a MetLife, az Athene és a Principal Financial kapuinál bősz kiberbiztonsági fellegek tornyosultak, midőn mesterséges intelligenciát zúdító támadók dúlták fel a rendet, és közel két hétre fagyasztották be az American Express és a McCormick szolgálóinak számláit. E sötét időkben a lakosság szívét fojtogató félelem járta át, s a Google feljegyzései szerint a bankszámlák védelmét kereső lelkek száma több mint ötezerszeresére szökkent e földön. Míg a felügyelet őrei arra esküdtek, hogy a kincstárak mélye érintetlen marad és a Szövetségi Betétbiztosítási Társaság kétszázötvenezer dollárig paizsként óvja a betéteket, a kaliforniai hatóságok éles vizsgálatot indítottak a legnagyobb bankok urai ellen. A vizsgálat azt kutatja, vajon a hatalmasok a népre akarják-e hárítani a tévelygő AI-ügynökök által okozott veszteségeket, miközben maguk a hitelintézetek is rettegve fékezik saját belső, öntörvényű gépezeteiket."
+          },
+          "reito": {
+            "title": "A mesterséges intelligencia bütyköli a bankárok széfjeit",
+            "body": "Az Egyesült Államokban az Allstate, a MetLife, az Athene és a Principal Financial nyakába szakadt a kiberkatasztrófa, amikor a támadók mesterséges intelligenciával fűtött rohamai miatt még az American Express és a McCormick alkalmazottai is kiszorultak a nyugdíjszámláikról. A pánik persze ragadós: a Google adatai szerint az elmúlt három hónapban a jámbor nép több mint ötezerszeresére növelte a bankszámlák védelmére buzdító kereséseit. Miközben a felügyelet azzal vigasztalta a kongresszust, hogy a pénz biztonságban van, és az FDIC 250 ezer dollárig úgyis fizet, mint a katonatiszt, a kaliforniai fogyasztóvédelmi hivatal jól irányzott vizsgálatot indított a legnagyobb bankok ellen. A hatóság azt tűzte zászlajára, hogy megvizsgálja, vajon a pénzintézetek próbálják-e az ügyfelek nyakába varrni az önfejűen bóklászó AI-ügynökök által eltüntetett dollárokat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -203,7 +655,83 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/k/i/b/kiberbiztonsag-kibertamadas-mesterseges-intelligencia-kina-bankszektor-titkositas-kvantumsza-880089.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/k/i/b/kiberbiztonsag-kibertamadas-mesterseges-intelligencia-kina-bankszektor-titkositas-kvantumsza-880089.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Rendkívüli készültség a keleti nagyhatalom bankjainál: olyan veszély közeleg, ami miatt még az automatákat is cserélni kellhet",
+        "url": "https://www.portfolio.hu/bank/20261228/rendkivuli-keszultseg-a-keleti-nagyhatalom-bankjainal-olyan-veszely-kozeleg-ami-miatt-meg-az-automatakat-is-cserelni-kellhet-885963",
+        "published": "Mon, 28 Dec 2026 16:12:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/k/i/b/kiberbiztonsag-kibertamadas-mesterseges-intelligencia-kina-bankszektor-titkositas-kvantumsza-880089.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
+          "https://www.portfolio.hu/rendezvenyek/konferencia-it/ai-in-business-2027/2176/attekintes",
+          "https://www.portfolio.hu/uzlet/20261221/veszelyes-folyamat-indult-el-sulyos-osszeomlasok-es-megbenult-rendszerek-kisertik-az-ai-boomot-tortenelmi-lepteku-leallasok-johetnek-882258",
+          "https://www.portfolio.hu/bank/20261205/gyorstalpalo-a-jovo-penzugyi-innovacioirol-uj-fogalmakkal-ismerkednek-europa-bankjai-881244",
+          "https://www.portfolio.hu/gazdasag/20261128/olyan-attorest-erhetett-el-a-mesterseges-intelligencia-ami-miatt-a-teljes-penzugyi-rendszer-veszelybe-kerulhet-879868",
+          "https://www.portfolio.hu/uzlet/20261218/kiberbiztonsagi-incidens-erte-az-azsiai-penzugyi-kozpontot-megszolalt-az-uzemelteto-884432",
+          "https://www.portfolio.hu/bank/20261218/amerika-legnagyobb-bankja-bejelentette-fel-ev-alatt-bevezetik-a-posztkvantum-titkositast-884434",
+          "https://www.portfolio.hu/uzlet/20261215/a-kvantumszamitogepek-tamadasainak-is-ellenall-majd-az-uj-europai-fizetesi-rendszer-883768",
+          "https://www.portfolio.hu/cimke/kína",
+          "https://www.portfolio.hu/cimke/kiberbiztonság",
+          "https://www.portfolio.hu/cimke/kibertámadás",
+          "https://www.portfolio.hu/cimke/mesterséges intelligencia",
+          "https://www.portfolio.hu/cimke/bankszektor",
+          "https://www.portfolio.hu/cimke/openai",
+          "https://www.portfolio.hu/cimke/titkosítás",
+          "https://www.portfolio.hu/cimke/kriptográfia",
+          "https://www.portfolio.hu/cimke/kvantumszámítógép",
+          "https://www.portfolio.hu/cimke/DeepSeek",
+          "https://www.portfolio.hu/bank/20261228/egyre-tobben-feltik-a-bankszamlajukat-az-egyesult-allamokban-eltunt-penzek-miatt-vizsgaljak-a-legnagyobb-penzintezeteket-885973",
+          "https://www.portfolio.hu/bank",
+          "https://www.portfolio.hu/bank/20261228/all-a-bal-az-epp-felvasarlas-alatt-allo-hatalmas-penzintezet-korul-majdnem-a-teljes-felugyelobizottsagot-elkuldenek-885965",
+          "https://www.portfolio.hu/global/20261228/kimondta-donald-trump-megint-megtamadhatjuk-kubat-885971",
+          "https://www.portfolio.hu/gazdasag/20261228/leepitesi-hullam-elott-allhat-europa-mar-latszik-mit-okoz-az-ai-terjedese-a-munkaeropiacon-885049",
+          "https://www.portfolio.hu/global/20261228/azonnal-megbuktatnak-donald-trumpot-amiert-megtamadta-kubat-asztalra-csapott-az-ambiciozus-demokrata-885961",
+          "https://www.portfolio.hu/podcast/20261228/a-magyar-videk-nagy-eselye-lehet-hogy-mar-nem-csak-a-legismertebb-helyeket-keresik-a-turistak-884044",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261228/tbsz-miert-erdemes-meg-decemberben-szamlat-nyitnod-885207",
+          "https://www.portfolio.hu/gazdasag/20261228/folytatodik-a-postabezaras-hiaba-kap-rengeteg-penzt-a-magyar-posta-886009",
+          "https://www.portfolio.hu/gazdasag/20261228/eljarast-inditott-a-rendoreg-a-bajcsy-zsilinszky-korhazban-tortent-halaleset-ugyeben-886005",
+          "https://www.portfolio.hu/gazdasag/20261228/hullanak-a-csontvazak-rengeteg-a-csotores-oregszik-a-vizhalozat-886003",
+          "https://www.portfolio.hu/gazdasag/20261228/vagyonado-vannak-akiknek-azonnal-lepniuk-kell-itt-a-teendolista-886001",
+          "https://www.portfolio.hu/gazdasag/20261228/gigantikus-ai-botrany-alakul-a-fejlesztesek-leallitasat-kovetelik-esku-alatt-vallanak-az-ai-kutatok-a-cegek-ellen-885999",
+          "https://www.portfolio.hu/global/20261228/mar-hetvenotezerezer-palesztin-aldozata-van-a-gazai-fegyveres-konfliktusnak-885997",
+          "https://www.portfolio.hu/befektetes/20261228/amerika-varatlanul-megtamadta-kubat-mutatjuk-a-piaci-reakciokat-885837",
+          "https://www.portfolio.hu/global/20261228/trump-kiadta-a-parancsot-megtamadtak-kubat-itt-az-ujabb-haboru-hireink-az-amerikai-csapasokrol-percrol-percre-885869",
+          "https://www.portfolio.hu/global/20261228/megszolalt-von-der-leyen-az-amerikai-tamadas-utan-885995",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "38f57b670aef1aee86fa115b8cb3a138459b476157aa942fd48e38805be19c7a",
+        "variants": {
+          "original": {
+            "body": "A keleti nagyhatalom pénzintézetei, beleértve az állami nagybankokat és több mint ötven fizetési szolgáltatót, egyaránt 10-15 százalékkal tervezik emelni kiberbiztonsági költségvetésüket jövőre a kibertámadások miatt. Az intézkedések részeként a bankok betiltották dolgozóiknak a külföldi AI-modellek használatát, zárt hálózatokra tértek át, valamint megkezdték a posztkvantum-kriptográfia (PQC) bevezetését, amely 2027 és 2028 között a szerverek és a bankautomaták cseréjét is megkövetelheti. Ennek következtében a kiberbiztonsági beszállítókhoz tömegével érkeznek a banki megkeresések a szoftverfrissítések, terminálok és berendezések miatt. Az érintett szereplők körét a kínai bankok, fizetési szolgáltatók és technológiai cégek jelentik, a folyamatok pedig szorosan kapcsolódnak a külföldi és hazai AI-megoldások szabályozásához, valamint a pénzügyi szektor kiberbiztonsági felkészüléséhez."
+          },
+          "tolkien": {
+            "title": "A keleti birodalom bástyái: Fekete fellegek és a kriptográfia titkos láncai",
+            "body": "Ím, a keleti birodalom nagy bankjai és fizetési szolgáltatói arra készülnek, hogy kiberbiztonsági kincstárukat tíz-tizenöt százalékkal megnöveljék a hálózatokat fenyegető sötét viharok ellen. A titkosírások palotájában elvetették a külföldi varázslók mesterséges intelligenciáit, helyettük saját földjük szülötteinek rúnáit róják a zárt szerverek falaira, hogy megvédjék tranzakcióikat. Már készítik a jövő kvantumviharainak is ellenálló, évenként rengeteg jüant emésztő posztkvantum-pajzsokat, amelyek miatt még az ércből kovácsolt pénzautomaták és a fizetési terminálok is cserére ítéltethetnek. A kiberbiztonság mesterei és a banki őrök így szövik újjá a hálókat, hogy dacoljanak a külső portyázók csapásaival, miközben az első nagy próbák 2027-re nyitják meg kapuikat."
+          },
+          "reito": {
+            "title": "Kódolt páncélban: Amikor a bankautomaták is kvantum-leckét kapnak",
+            "body": "A keleti nagyhatalom pénzintézeti csetepatéi nyomán a bankok tíz-tizenöt százalékkal dobják meg a kiberbiztonsági büdzséjüket, miközben az egyik kereskedelmi bank az AI-védelmet ötven százalékkal fejeli meg. Miután egy decemberi hackerkaland legalább tízmillió jüanba kóstált egy állami banknak, és ötven fizetési szolgáltatót is megsoroztak az AI-zsiványok, a dolgozók azonnal búcsút inthettek a külföldi modelleknek. Helyette saját fejlesztésű szoftverekkel, zárt hálózatokkal és kvantumbiztos titkosítással védekeznek, ami miatt 2027-től a szervereket és a fizetési terminálokat, sőt az automatákat is ki kell majd hajigálni. Nem csoda, hogy a biztonsági beszállítók telefonjai izzanak, a bankok pedig már most a zsebükbe nyúlnak a milliós számlákért."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -214,7 +742,79 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-amerikai-elnok-venezuela-pengagon-invazio-787716.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-amerikai-elnok-venezuela-pengagon-invazio-787716.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Kimondta Donald Trump: megint megtámadhatjuk Kubát",
+        "url": "https://www.portfolio.hu/global/20261228/kimondta-donald-trump-megint-megtamadhatjuk-kubat-885971",
+        "published": "Mon, 28 Dec 2026 16:10:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-amerikai-elnok-venezuela-pengagon-invazio-787716.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.nbcnews.com/politics/donald-trump/trump-says-us-strikes-cuba-rcna616731",
+          "https://www.portfolio.hu/global/20261228/megszolalt-donald-trump-a-kuba-elleni-katonai-tamadas-utan-elarulta-mi-jon-most-885891",
+          "https://www.portfolio.hu/global/20261228/nyiltan-elmondta-donald-trump-miert-tamadta-meg-kubat-885879",
+          "https://www.portfolio.hu/global/20261225/bejelentette-trump-heteken-belul-eldol-meginditja-e-a-tamadast-egy-ujabb-orszag-ellen-885615",
+          "https://www.portfolio.hu/global/20261228/trump-kiadta-a-parancsot-megtamadtak-kubat-itt-az-ujabb-haboru-hireink-az-amerikai-csapasokrol-percrol-percre-885869",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/kuba",
+          "https://www.portfolio.hu/cimke/amerikai elnök",
+          "https://www.portfolio.hu/cimke/légicsapás",
+          "https://www.portfolio.hu/cimke/amerikai",
+          "https://www.portfolio.hu/cimke/katonai akció",
+          "https://www.portfolio.hu/cimke/amerikai légierő",
+          "https://www.portfolio.hu/cimke/havanna",
+          "https://www.portfolio.hu/cimke/kubai kormány",
+          "https://www.portfolio.hu/cimke/Egyesült Államok",
+          "https://www.portfolio.hu/global/20261228/dontott-kuba-ez-lesz-a-megtorlas-amerikaval-szemben-885957",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261228/azonnal-megbuktatnak-donald-trumpot-amiert-megtamadta-kubat-asztalra-csapott-az-ambiciozus-demokrata-885961",
+          "https://www.portfolio.hu/bank/20261228/rendkivuli-keszultseg-a-keleti-nagyhatalom-bankjainal-olyan-veszely-kozeleg-ami-miatt-meg-az-automatakat-is-cserelni-kellhet-885963",
+          "https://www.portfolio.hu/global/20261228/elarulta-donald-trump-ezert-kellett-megtamadni-kubat-885975",
+          "https://www.portfolio.hu/bank/20261228/egyre-tobben-feltik-a-bankszamlajukat-az-egyesult-allamokban-eltunt-penzek-miatt-vizsgaljak-a-legnagyobb-penzintezeteket-885973",
+          "https://www.portfolio.hu/podcast/20261228/a-magyar-videk-nagy-eselye-lehet-hogy-mar-nem-csak-a-legismertebb-helyeket-keresik-a-turistak-884044",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261228/tbsz-miert-erdemes-meg-decemberben-szamlat-nyitnod-885207",
+          "https://www.portfolio.hu/gazdasag/20261228/folytatodik-a-postabezaras-hiaba-kap-rengeteg-penzt-a-magyar-posta-886009",
+          "https://www.portfolio.hu/gazdasag/20261228/eljarast-inditott-a-rendoreg-a-bajcsy-zsilinszky-korhazban-tortent-halaleset-ugyeben-886005",
+          "https://www.portfolio.hu/gazdasag/20261228/hullanak-a-csontvazak-rengeteg-a-csotores-oregszik-a-vizhalozat-886003",
+          "https://www.portfolio.hu/gazdasag/20261228/vagyonado-vannak-akiknek-azonnal-lepniuk-kell-itt-a-teendolista-886001",
+          "https://www.portfolio.hu/gazdasag/20261228/gigantikus-ai-botrany-alakul-a-fejlesztesek-leallitasat-kovetelik-esku-alatt-vallanak-az-ai-kutatok-a-cegek-ellen-885999",
+          "https://www.portfolio.hu/global/20261228/mar-hetvenotezerezer-palesztin-aldozata-van-a-gazai-fegyveres-konfliktusnak-885997",
+          "https://www.portfolio.hu/befektetes/20261228/amerika-varatlanul-megtamadta-kubat-mutatjuk-a-piaci-reakciokat-885837",
+          "https://www.portfolio.hu/global/20261228/megszolalt-von-der-leyen-az-amerikai-tamadas-utan-885995",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "a3bb8ff2233fe58299447cefdc7670f63a829bafb4bfbb96669ec0970c7a8947",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök megerősítette, hogy az Egyesült Államok a jövőben ismét megtámadhatja Kubát, miután egy korábbi, régóta tervezett katonai akció során amerikai légicsapás érte a karibi szigetországot. Az akció következtében megsemmisült egy sor rossz fegyver, és Trump szerint a katonai csapás pozitív változásokat hozhat a külföldi országban, ráadásul nagyszerű lenne, ha a kubai nép fellázadna a rendszer ellen. A szigetország nem mond le az önvédelemhez fűződő jogáról. A külföldi eseményeket érintő katonai akciót az amerikai vezetők már régóta tervezték, és a végrehajtásra most adódott nagyszerű lehetőség."
+          },
+          "tolkien": {
+            "title": "A Karibi Sziget Viharasztója és az Újabb Hadjárat Árnyéka",
+            "body": "Donald Trump amerikai uralkodó nyíltan kijelentette, hogy a távoli, pokoli sziget, Kuba ellen újabb fegyveres vihar zúdulhat, miután egy régóta koholt, hatalmas csapás már letarolta a földjüket. A fegyverek vasmagjai megsemmisültek ezen a déli vidéken, s a lángoló égbolt alatti külföldi tájon az elnök most a nép lázadását várja a sötét rendszer ellen. A szigetország mélyéről mégis felhangzik a tiltakozás, mert e hazák népe nem adja fel a kardforgatás és az önvédelem jogát. Az amerikai fővezér szerint a csapás kapuja nyitva maradt, mert a szomszédos Miami tornyaihoz túl közel terül el ez a veszélyes vidék."
+          },
+          "reito": {
+            "title": "Miami közelsége és a kubai fegyverek gyors leejtése",
+            "body": "Donald Trump amerikai elnök hűvös eleganciával jelentette be, hogy a karibi szigetország ellen valószínűleg nem ez volt az utolsó amerikai légicsapás, ha a helyzet úgy kívánja. A külföldi akció során a Yankee-k alaposan kinyírták a helyi fegyverarzenált, megszabadítva a kubaiakat egy csomó olyan sokkoló vaskészlettől, amit a washingtoni stratégák már régóta készítettek bevetésre. Mivel Miami csupán egy ugrásra van, az elnök szerint a szomszédos erőszakos csoport fegyverei tökéletesen elérhető közelségben álltak, a kubaiak pedig makacsul ragaszkodnak az önvédelemhez. Trump most csupán abban bízik, hogy ez a kis füstös beavatkozás elég lesz ahhoz, hogy a nép fellázadjon a rendszer ellen ebben a pokoli helyen."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -234,7 +834,40 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://cdn.origo.hu/2026/12/seUJ75JM53Ml3tJw-H5ORQyIdhbiBAW_r4-enig2S_k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC81NDNhNjQ2MTQ3ZGU5NmYzODU2ZWViZTdjMGY4YjFhZGVjYzYxN2UwZmRkN2MzZTNhYmFiOTJmMGZkYWIyNGE2.jpg"
+      "image": "https://cdn.origo.hu/2026/12/seUJ75JM53Ml3tJw-H5ORQyIdhbiBAW_r4-enig2S_k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC81NDNhNjQ2MTQ3ZGU5NmYzODU2ZWViZTdjMGY4YjFhZGVjYzYxN2UwZmRkN2MzZTNhYmFiOTJmMGZkYWIyNGE2.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Trump elmondta, mi várhat a kubai elnökre: semmi sincs kizárva",
+        "url": "https://www.origo.hu/kulpol/2026/12/kuba-trump-diaz-canel-tavozas",
+        "published": "Mon, 28 Dec 2026 15:57:38 +0000",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/seUJ75JM53Ml3tJw-H5ORQyIdhbiBAW_r4-enig2S_k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC81NDNhNjQ2MTQ3ZGU5NmYzODU2ZWViZTdjMGY4YjFhZGVjYzYxN2UwZmRkN2MzZTNhYmFiOTJmMGZkYWIyNGE2.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/trump",
+          "https://www.origo.hu/teve/2026/12/gombos-edina-velemeny-kuba-elleni-amerikai-tamadas",
+          "https://www.origo.hu/kulpol/2026/12/kuba-elleni-tamadas-egyesult-allamok-trump-rubio",
+          "https://www.origo.hu/kulpol/2026/12/trump-felelossegre-vonasat-koveteli-demokrata-kepviselo-kuba-miatt"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "311c21e26f5e2e00555a441b610a82824ba7a415ec41c7d20bc3ebbae78d3a84",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök egy Mar-a-Lagóban tartott sajtótájékoztatón nem zárta ki, hogy Miguel Díaz-Canel kubai elnöknek távoznia kell a tisztségéből, miután Washington célja egy szabad Kuba megteremtése. A gyakorlati következmény az, hogy a december 22-i nyilatkozatot követően a konfliktus éleződött, és az amerikai hadsereg december 28-án katonai csapást hajtott végre Havannában egy katonai létesítmény és egy haditengerészeti hajógyár ellen, míg Marco Rubio külügyminiszter fontos telefonbeszélgetéseket folytat a kubai vezetés magas rangú képviselőivel. Trump közlése szerint az Egyesült Államok módszeresen jár el, mint Venezuela és Irán esetében, és nem tekinti lezártnak az ügyet, ha Havanna nem ad megfelelő válaszokat. A helyzetet súlyosbítja, hogy a venezuelai elnök, Nicolás Maduro elfogása után Venezuela olaj- és pénzügyi támogatása visszaesett, ami Kuba gazdaságában súlyos energiahiányt és rendszeres áramszüneteket okozott."
+          },
+          "tolkien": {
+            "title": "A Karibi Szikla Árnyéka és a Washingtoni Trónus Súlya",
+            "body": "Ím, a tengeren túli hatalom ura, Donald Trump a Mar-a-Lago palotájában emelte szavát, kijelentve, hogy Miguel Díaz-Canel kubai elnök uralma talán nem tart örökké, és a sötét sors szelén semmi sincs kizárva. E napok viharában a washingtoni udvarzat mélyről jövő terveket sző egy szabad szigetország megteremtésére, miközben Marco Rubio küldött hírnökként fontos üzeneteket vált a kubai vezetőkkel. Az események fojtogató sodrában, miután Venezuela trónusa meggyengült és Nicolás Maduro bilincsbe veretett, Kuba gazdaságának ősi tüzei kihunytak, s a mindennapokat súlyos sötétség és fagyos energiahiány borítja. E feszült órákban a decemberi téli napon, december 28-án az amerikai hadak fegyverei dörrentek Havanna felett, katonai létesítményt és hajógyárat érve el, s az elnök további harcot helyezett kilátásba, ha a havannai urak nem hódolnak meg a birodalmi akaratnak."
+          },
+          "reito": {
+            "title": "Füstölgő szivarok és navarrai számítások a Karib-tengeren",
+            "body": "Donald Trump egy Mar-a-Lagó-i sajtórengés közepette egyszerűen csak annyit felelt arra a kérdésre, hogy Miguel Díaz-Canel kubai elnök maradhat-e a fotelében: „Majd meglátjuk”, nyitva hagyva a távozás kényes kérdését. Ennek azonnali gyakorlati hozadéka, hogy miután Nicolás Maduro venezuelai elnököt amerikai kézre kerítették, a Kubát eddig fűtő olaj- és pénzcsapok elzáródtak, s a szigetországban a rendszeres áramszünetek mellett most már a diplomáciai és katonai feszültség is forr. Míg Marco Rubio külügyminiszter telefonon próbálja megértetni a kubai vezetőkkel a washingtoni szándékokat, a naptár december 28-ára fordult, amikor az amerikai hadsereg egy havannai katonai létesítményt és egy haditengerészeti hajógyárat is meglátogatott egy csapás keretében. Trump pedig máris jelezte, hogy ha Havanna rosszul felel, az Egyesült Államok módszeresen folytatja a menüt, akárcsak Irán vagy Venezuela esetében."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -263,7 +896,40 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://cdn.origo.hu/2026/12/Pw_-w1kzEhgj3ZAwfyeMEjvp99cm6VqAhmB2JaXoEJI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC8zZmQ4OGJhN2Y0NTkzZjRlMzI4OGIxMmU3ODk2ZWY0NzJjYjFlMWIyOWUwM2MwMWZmYzhlMDk1YjE3NDk4YzI2.jpg"
+      "image": "https://cdn.origo.hu/2026/12/Pw_-w1kzEhgj3ZAwfyeMEjvp99cm6VqAhmB2JaXoEJI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC8zZmQ4OGJhN2Y0NTkzZjRlMzI4OGIxMmU3ODk2ZWY0NzJjYjFlMWIyOWUwM2MwMWZmYzhlMDk1YjE3NDk4YzI2.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Politikai krízis jöhet az Egyesült Államokban, a demokraták Trump fejét követelik",
+        "url": "https://www.origo.hu/kulpol/2026/12/trump-felelossegre-vonasat-koveteli-demokrata-kepviselo-kuba-miatt",
+        "published": "Mon, 28 Dec 2026 15:40:14 +0000",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/Pw_-w1kzEhgj3ZAwfyeMEjvp99cm6VqAhmB2JaXoEJI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC8zZmQ4OGJhN2Y0NTkzZjRlMzI4OGIxMmU3ODk2ZWY0NzJjYjFlMWIyOWUwM2MwMWZmYzhlMDk1YjE3NDk4YzI2.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/donald-trump-3",
+          "https://www.origo.hu/teve/2026/12/gombos-edina-velemeny-kuba-elleni-amerikai-tamadas",
+          "https://www.origo.hu/kulpol/2026/12/kuba-elleni-tamadas-egyesult-allamok-trump-rubio",
+          "https://www.origo.hu/kulpol/2026/12/kuba-trump-diaz-canel-tavozas"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "0ac15ea17d1f19b5116b65f1258a4b651fead4da28ee28eb1c2be1a0cc0b6e4a",
+        "variants": {
+          "original": {
+            "body": "Ro Khanna kaliforniai demokrata képviselő a Kongresszusban január 3-án hivatalba lépő demokraták számára Donald Trump felelősségre vonási (impeachment) eljárásának megindítását követelte az amerikai elnök Kuba elleni katonai akcióját követően. A gyakorlatban ez azt jelenti, hogy a Képviselőház vádat emelhet az elnök ellen, a szenátus pedig tárgyalást tartva kétharmados többséggel dönthet a hivatalából való elmozdításáról, bár a demokrata párt vezetői egyelőre nem hajlandóak harmadszor is ilyen eljárást kezdeményezni. A külföldi eseményekhez kapcsolódóan az Egyesült Államok elnökének utasítására hétfőn az amerikai hadsereg katonai csapást mért Kubára a szigetország támadódrón- és rakétaprogramjára hivatkozva, mire válaszul Bruno Rodríguez Parrilla kubai külügyminiszter bejelentése szerint Kuba hétfőn megszakította diplomáciai kapcsolatait az Egyesült Államokkal. A lehetséges jövőbeli elnökjelöltek között számon tartott Khanna szerint a világnak látnia kell az amerikai nép elutasítását a törvénytelen és erkölcstelen csapások miatt, míg Trump minden korábbinál keményebb válaszlépést helyezett kilátásba esetleges havannai megtorlás esetére."
+          },
+          "tolkien": {
+            "title": "A hatalom árnyéka és a Kongresszus harsonái",
+            "body": "Ro Khanna kaliforniai demokrata képviselő az amerikai elnök Kuba elleni katonai akciója után arra szólította fel a január 3-án a Kongresszusban hatalomra lépő demokratákat, hogy Donald Trump ellen azonnal indítsanak alkotmányos felelősségre vonási (impeachment) eljárást. Ennek nyomán a Képviselőház vádat emelhet, a szenátus pedig tárgyalást tartva, kétharmados többséggel dönthet a hivatalából való elmozdításáról, bár a párt vezetői jelenleg még nem mutatnak hajlandóságot a harmadik ilyen eljárásra. Az Egyesült Államok és a külföldi szigetország viharos színterén az elnök parancsára hétfőn az amerikai hadsereg csapást mért Kubára a rakéta- és drónprogram miatt, mire válaszul Bruno Rodríguez Parrilla külügyminiszter bejelentése nyomán Kuba még aznap megszakította a diplomáciai kapcsolatokat az Egyesült Államokkal. A lehetséges elnökjelöltként is emlegetett politikus kijelentette, hogy a világnak látnia kell a felelőtlen vezető elutasítását, míg Trump minden eddiginél keményebb válaszcsapást ígért arra az esetre, ha Havanna megtorlással próbálkozna."
+          },
+          "reito": {
+            "title": "Washingtoni vihar: drónok, pofonok és egy újabb impeachment-kísérlet",
+            "body": "Ro Khanna kaliforniai demokrata képviselő azt követelte, hogy a Kongresszusban január 3-án átvevő demokraták első dolga Donald Trump felelősségre vonása legyen az amerikai elnök Kuba elleni katonai akciója után. A gyakorlati következmény az, hogy a Képviselőház emelhet vádat, a szenátus pedig kétharmaddal elmozdíthatja az elnököt, ha a pártvezetők is úgy akarják, bár ők egyelőre kivárnak a harmadik körrel. A külföldi ügyek sorában az amerikai hadsereg hétfőn csapást mért Kubára a szigetország drón- és rakétaprogramja miatt, mire válaszul Bruno Rodríguez Parrilla bejelentette, hogy Kuba hétfőn megszakította a diplomáciai kapcsolatokat az Egyesült Államokkal. A lehetséges elnökjelöltek közt emlegetett Khanna szerint a világnak látnia kell az elutasítást, míg Trump minden korábbinál keményebb válaszlépéssel fenyegetőzött havannai megtorlás esetére."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -328,7 +994,72 @@
       "categories": [
         "technology"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0feb356d-934a-4e58-89b4-0936a653508b.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0feb356d-934a-4e58-89b4-0936a653508b.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Ijesztő bejelentés egy szakembertől: veszélyeztetheti a repülést az AI",
+        "url": "https://hvg.hu/tudomany/20261228_repules-legiforgalmi-iranyitas-faa-smart-ai",
+        "published": "Mon, 28 Dec 2026 17:03:00 Z",
+        "categories": [
+          "technology"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0feb356d-934a-4e58-89b4-0936a653508b.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20261003_hvg-smart-legiforgalmi-iranyitas-mesterseges-intelligencia-faa",
+          "https://hvg.hu/tudomany/20261113_foldre-parancsoltak-az-osszes-repulojaratot-az-egyesult-allamokban",
+          "https://hvg.hu/360/20241028_ai4-repules-mesterseges-intelligencia-automatafelszallas-repter-wizz-air-klm-budapest-airport-hungarocontrol-iranyitas-kesesek",
+          "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+          "https://www.facebook.com/hvg.tech",
+          "https://hvg.hu/tudomany/20261228_cloudflare-kibertamadasok-veszely-mesterseges-intelligencia",
+          "https://hvg.hu/tudomany/20261228_nvidia-szamitasi-kapacitas-berlese",
+          "https://hvg.hu/tudomany/20261228_epic-games-ai-szolgaltatasi-feltetelek",
+          "https://hvg.hu/gazdasag/20261228_trump-kina-tajvan-ai-chip-export-korlatozas",
+          "https://hvg.hu/tudomany/20261228_europai-unio-ai-act-mesterseges-intelligencia-deepfake-visszaelesek-szigoritas-exc",
+          "https://hvg.hu/360/20261228_buhera-kadar-korszak-neprajzi-muzeum-kiallitas-teesz-parasztsag",
+          "https://hvg.hu/360/20261228_trump-lecsapott-kubara",
+          "https://hvg.hu/vilag/20261228_donald-trump-sajtotajekoztato-kuba-tamadas",
+          "https://hvg.hu/vilag/20261228_egyesult-allamok-kuba-tamadas-donald-trump-oroszorszag-kina",
+          "https://hvg.hu/vilag/20261228_kuba-diplomaciai-kapcsolatok-megszakitas-egyesult-allamok",
+          "https://hvg.hu/vilag/20261228_kuba-egyesult-allamok-amerikai-tamadas-videok",
+          "https://hvg.hu/itthon/20261228_magyar-orvosi-kamara-surgossegi-osztalyok-krizis-bajcsy-zsilinszky-korhaz",
+          "https://hvg.hu/itthon/20261228_hatvan-beteg-ket-nover-peterfy-sandor-utcai-korhaz-hegedus-zsolt",
+          "https://pulzus.hvg.hu/egeszseg/20261228_eletmodvaltas-mozgas-sport-kesely-ajna-erdei-zsolt-balizs-bence-pekler-zalan",
+          "https://hvg.hu/gazdasag/20261228_bdpst-irodahaz-svabhegy-mh6-offices",
+          "https://hvg.hu/itthon/20261228_osztrak-motorvonat-helyettesit-mav-megbizhatatlan-jarmu-gyor-becs-gysev",
+          "https://hvg.hu/itthon/20261228_hutofolyadek-busz-szekszard",
+          "https://hvg.hu/itthon/20261228_boka-janos-fidesz-vita-targy-ertelem-marad-parlamentben",
+          "https://hvg.hu/elet/20261228_rakos-lettem-kepes-andras-tv2-es-musor",
+          "https://hvg.hu/kultura/20261228_judi-itt-clint-eastwood",
+          "https://hvg.hu/vilag/20261228_putyin-stubb-telefon-legtersertes-robotrepulogep",
+          "https://pulzus.hvg.hu/pszichologia/20261228_transzgeneracios-trauma-gyogyulas",
+          "https://hvg.hu/gazdasag/20261228_ingatlanpiac-legek-hol-legdragabb-legolcsobb",
+          "https://hvg.hu/gazdasag/20261228_dancso-peter-gvh-birsag-zwack",
+          "https://hvg.hu/360/20261228_farkas-zoltan-egy-rovid-baratsag-kezdete-es-hosszu-vege-matolcsy-szubjektiv",
+          "https://hvg.hu/itthon/20261228_varkonyi-andrea-jog-lepesek-marki-zay-peter-karacsony-bejegyzes",
+          "https://hvg.hu/elet/20261228_brigitte-bardot-ozvegy-tamadas-alapitvany-vegrendelet",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/360/20261222_szabo-andrea-evvegi-publicisztika-az-en-2026om-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "34bdc61793c14a9a5192a7272a4df003b20f4beebb7253e6e218664fa5d68da7",
+        "variants": {
+          "original": {
+            "body": "Az amerikai Szövetségi Légügyi Hivatal (FAA) országszerte bevezette a 875 millió dolláros SMART (Strategic Management of Airspace, Routes, and Trajectories) nevű mesterséges intelligencia alapú rendszert, amely a technológiai fejlesztések részeként több mint 200 adatpont elemzésével határozza meg a repülési útvonalakat. A gyakorlatban a rendszer – mint azt Michael Rejent szakember belső bejelentése feltárta – hibás útvonalakat is javasolhat, például 2026. november 29-én időjárási figyelmeztetéssel érintett területen keresztül, ami emeli a kockázatokat és további munkát ad az irányítóknak. A technológiai fejlesztésekre épülő, országszerte alkalmazott SMART jelenlegi működése miatt a bejelentő képviselői szerint a nemzeti légtér jelentősen kevésbé biztonságos, miközben az FAA vizsgálatot indított az ügyben."
+          },
+          "tolkien": {
+            "title": "A Magasba Vetett Látomás Árnyéka",
+            "body": "Az amerikai Szövetségi Légügyi Hivatal (FAA) országszerte szabadjára engedte a nyolcszázhetvenöt millió dolláron kovácsolt, SMART névre hallgató mesterséges intelligenciáját, mely a technológiai fejlesztések csarnokából kiindulva kétszáznál is több adatfonalat sző egybe a légtér útjain. E rovat korlátai közé tartozó fejlesztés azonban sötét vermet ásott: 2026. november 29-én a kőbe vésett szabályok ellenére viharos, tiltott vidékekre terelte a Fort Lauderdale-i szárnyasokat. A technológiai fejlesztések ezen mérgező gyümölcse nem könnyíti, hanem láncra veri az irányítók karját, veszélybe sodorva az utasok életét."
+          },
+          "reito": {
+            "title": "Milliós Okoskütyü a Vihar Közepén",
+            "body": "Az amerikai Szövetségi Légügyi Hivatal (FAA) országos turnéra indította a 875 millió dolláros SMART nevű mesterséges intelligenciáját, amely a technológiai fejlesztések égisze alatt kétszáz adatpontból próbálja megjósolni a levegő útjait. A technológia ezen csodája rögtön bebizonyította éleslátását, amikor 2026. november 29-én a Fort Lauderdale-i gépeket egyenesen egy időjárási riasztással sújtott zónába akarta navigálni. A technológiai fejlesztések listáját gazdagító program így tehermentesítés helyett extra fejtörést okoz az irányítóknak, akik most javíthatják az MI tévedéseit."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -402,7 +1133,44 @@
       "categories": [
         "nba"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "NBAnews.hu",
+        "title": "Egy NBA-csapat a semmiből: hogyan épülhet fel Las Vegas első játékoskerete?",
+        "url": "https://nbanews.hu/las-vegas-nba-csapat-bovitesi-draft/",
+        "published": "Mon, 28 Dec 2026 16:10:08 +0000",
+        "categories": [
+          "nba"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.facebook.com/profile.php",
+          "https://x.com/nbanews_hu",
+          "https://nbanews.hu/las-vegas-nba-31-csapat/",
+          "https://www.nba.com/hornets/news/expansion_selection_062204.html",
+          "https://www.nbcsports.com/nba/news/nba-considering-allowing-teams-to-avoid-expansion-draft-with-three-second-round-picks",
+          "https://nbanews.hu/nikola-topic-mccain-thunder-rockets/",
+          "https://nbanews.hu/szerzo/takacs-marcell/",
+          "https://www.google.com/preferences/source"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "b82178beaf7eb1b943e1cfdd00068ce4a8071e2cdff5eda5a0f9b77976d9a7ac",
+        "variants": {
+          "original": {
+            "body": "Az NBA tulajdonosai december 22-én hivatalosan jóváhagyták Las Vegas csatlakozását a ligához a 31. franchise-ként, amely a 2029–30-as idényben mutatkozhat be, játékoskeretét pedig a bővítési draft szabályain keresztül kell felépítenie. A leendő csapatnak olyan NBA-tapasztalattal rendelkező kosárlabdázókat kell kiválasztania a meglévő kluboktól, mint ahogyan azt a Charlotte Bobcats tette 2004. június 22-én tizenkilenc játékos kiválasztásával."
+          },
+          "tolkien": {
+            "title": "A sivatagi trónterem várakozása és a ligák hálója",
+            "body": "Íme, a hatalmas NBA birodalmában Las Vegas népe ércből és szikrából formál új sereget, miután a tulajdonosok tanácsa december huszonkettedikén pecsétjével hitelesíté a ligába lépést a 2029–30-as idény dicsőséges hajnalára. Mint ősi időkben a Charlotte népe tizenkilenc vitézt választott ki a holtából a bővítési draft szent mezsgyéjén, úgy kell most a sivatag királyainak is megtalálniuk a rejtett kincseket a mások által megvetett ifjak és bajnokok között. Ám a horizonton új törvény árnyéka lebeg, melyet Shams Charania hírnöke hirdetett december delén: három jövőbeli második körös drágakő árán a régi birodalmak akár teljes seregeiket is megóvhatják a fosztogatástól. E zálogok fémjelezik majd, válik-e új hőssé a kispadok mélyéről előtörő lángelme, vagy üres kézzel kell megkezdeniük a menetelést az ismeretlen jövő felé."
+          },
+          "reito": {
+            "title": "Ahol a kosarak teremnek: Las Vegas vadonatúj fejtörője",
+            "body": "Las Vegas csatlakozott az NBA-hez a ligák asztalánál december huszonkettedikén, mint a harmincegyedik jövevény, mindössze azzal a kis apró szépséghibával, hogy a 2029–30-as idény rajtjáig még egyetlen árva kosarasa sincs a keretben. A megoldást a bővítési draft hozza el, ahol a klub a meglévő csapatok maradékából mazsolázhat, pont úgy, ahogy a Charlotte Bobcats tette tizenkilenc fős válogatásával 2004. június huszonkettedikén. A történetet csak fűszerezi Shams Charania december közepi hitele, miszerint egy friss tervezet szerint a régi csapatok három darab második körös cetlivel akár a teljes keretüket is páncélba zárhatják a fosztogatók elől."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -440,7 +1208,77 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/5/5/4/55485014251-02154fc54e-o-850842.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/5/5/4/55485014251-02154fc54e-o-850842.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Szinte az egész világ nekiment Donald Trumpnak",
+        "url": "https://www.portfolio.hu/global/20261228/szinte-az-egesz-vilag-nekiment-donald-trumpnak-885991",
+        "published": "Mon, 28 Dec 2026 17:26:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/5/5/4/55485014251-02154fc54e-o-850842.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.portfolio.hu/global/20261228/trump-kiadta-a-parancsot-megtamadtak-kubat-itt-az-ujabb-haboru-hireink-az-amerikai-csapasokrol-percrol-percre-885869",
+          "https://www.portfolio.hu/global/20261228/onfeledt-utcabal-es-mely-felhaborodas-trump-duhos-kritikusai-haborus-uszitasrol-es-felelotlen-torvenysertesrol-beszelnek-885949",
+          "https://www.portfolio.hu/global/20261228/forrong-europa-trump-katonai-tamadasa-lattan-latszik-miert-jon-ki-olyan-jol-putyinnal-885937",
+          "https://www.portfolio.hu/global/20261228/felforgatta-a-vilagot-trump-akcioja-de-van-aki-orul-a-fidesz-radikalis-szovetsegese-is-udvozli-a-tamadast-885955",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/diplomácia",
+          "https://www.portfolio.hu/cimke/recep tayyip erdogan",
+          "https://www.portfolio.hu/cimke/ensz",
+          "https://www.portfolio.hu/cimke/amerikai egyesült államok",
+          "https://www.portfolio.hu/cimke/kuba",
+          "https://www.portfolio.hu/cimke/antónio guterres",
+          "https://www.portfolio.hu/cimke/katonai csapás",
+          "https://www.portfolio.hu/cimke/chuck schumer",
+          "https://www.portfolio.hu/cimke/nemzetközi jog",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/global/20261228/kuba-megtette-a-lepeseket-itt-a-valasz-trump-tamadasara-885993",
+          "https://www.portfolio.hu/global/20261228/megszolalt-von-der-leyen-az-amerikai-tamadas-utan-885995",
+          "https://www.portfolio.hu/gazdasag/20261228/megkongattak-a-veszharangot-az-orvosok-ez-mar-krizis-ami-magyarorszagon-tortenik-885989",
+          "https://www.portfolio.hu/global/20261228/elarulta-donald-trump-ezert-kellett-megtamadni-kubat-885975",
+          "https://www.portfolio.hu/global/20261228/azonnal-megbuktatnak-donald-trumpot-amiert-megtamadta-kubat-asztalra-csapott-az-ambiciozus-demokrata-885961",
+          "https://www.portfolio.hu/podcast/20261228/a-magyar-videk-nagy-eselye-lehet-hogy-mar-nem-csak-a-legismertebb-helyeket-keresik-a-turistak-884044",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261228/tbsz-miert-erdemes-meg-decemberben-szamlat-nyitnod-885207",
+          "https://www.portfolio.hu/gazdasag/20261228/folytatodik-a-postabezaras-hiaba-kap-rengeteg-penzt-a-magyar-posta-886009",
+          "https://www.portfolio.hu/gazdasag/20261228/eljarast-inditott-a-rendoreg-a-bajcsy-zsilinszky-korhazban-tortent-halaleset-ugyeben-886005",
+          "https://www.portfolio.hu/gazdasag/20261228/hullanak-a-csontvazak-rengeteg-a-csotores-oregszik-a-vizhalozat-886003",
+          "https://www.portfolio.hu/gazdasag/20261228/vagyonado-vannak-akiknek-azonnal-lepniuk-kell-itt-a-teendolista-886001",
+          "https://www.portfolio.hu/gazdasag/20261228/gigantikus-ai-botrany-alakul-a-fejlesztesek-leallitasat-kovetelik-esku-alatt-vallanak-az-ai-kutatok-a-cegek-ellen-885999",
+          "https://www.portfolio.hu/global/20261228/mar-hetvenotezerezer-palesztin-aldozata-van-a-gazai-fegyveres-konfliktusnak-885997",
+          "https://www.portfolio.hu/befektetes/20261228/amerika-varatlanul-megtamadta-kubat-mutatjuk-a-piaci-reakciokat-885837",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "744114fbf310b50ea6978863e780574276a894a9cb9e579d5a930a48f6dab76e",
+        "variants": {
+          "original": {
+            "body": "António Guterres ENSZ-főtitkár és több nemzetközi vezető, köztük Chuck Schumer amerikai szenátusbeli demokrata párti vezető, Recep Tayyip Erdogan török elnök pártjának szóvivője, valamint a spanyol miniszterelnöki tisztség várományosa, Alberto Núnez Feijóo bírálta Donald Trump amerikai elnök hétfői, Kuba elleni katonai és légicsapásait, amelyek a nemzetközi jog megsértését jelentik. A kritikusok szerint a minimális igazoló bizonyíték nélkül, előzetes konzultáció nélkül végrehajtott támadások további instabilitáshoz, bizonytalansághoz és a konfliktus kiszélesedéséhez vezethetnek. Ezzel szemben Abelardo de la Espriella kolumbiai elnök az X-en kijelentette, hogy kormánya határozottan támogatja Trump döntését a kommunista diktatúra elleni lépésben. Vietnám szintén a katonai lépések azonnali beszüntetését szorgalmazta a szuverenitást sértő erő alkalmazása miatt."
+          },
+          "tolkien": {
+            "title": "A Nagy Óceán Túlsó Partjának Vihara és a Föld Árnyai",
+            "body": "António Guterres főpap emelte szavát a nemzetközi törvények nyílt megerőszakolása ellen, miközben Donald Trump parancsára fegyverek dörrentek a kubai sziget ellen irányuló hirtelen csapásokban. A Fehér Ház ura által elszabadított vihar és a Kongresszus megkerülésével indított hadakozás sötét árnyat vetett a világra, mert a bölcsek arra intenek, hogy a fegyverek csörgése újabb veszedelmet hoz. Chuck Schumer és a távoli földrészek fejedékei, így a törökök szószólója és a spanyol várományos is óvatosságra kért, míg a kolumbiai trónus birtokosa harcra hívott a diktatúra ellen. A fegyverek robaja nem hozott békét, csupán a bizonytalanság mérgező ködét terjesztette szét az országok határain túl."
+          },
+          "reito": {
+            "title": "Légicsapás Karib-módra: amikor a Nagy Testvér előbb lő, és utána sem kérdez",
+            "body": "António Guterres ENSZ-főtitkár azonnal a nemzetközi jog megsértésének nevezte, amikor Donald Trump hétfőn katonai támadást indított Kuba ellen, és mindkét felet azonnali fékezésre intette. Chuck Schumer amerikai szenátor az X-en morogva tette szóvá, hogy a Fehér Házban valaki elfelejtett szólni a kongresszusnak a szomszédos ország elleni kiszabott kalandor akcióról. Miközben Törökország, Vietnám és a spanyol miniszterelnöki posrt várományosa a fegyverek leállítását követelte a területi épség sértése miatt, addig Abelardo de la Espriella kolumbiai elnök ugyancsak az X-en lelkendezett a kommunista diktatúra elleni csapás hírére. Az eredmény egy olyan globális adok-kapok lett, ahol a diplomácia helyett egyelőre csak a közösségi médiás posztok izzanak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
