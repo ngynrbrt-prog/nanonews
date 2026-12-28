@@ -40,7 +40,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "c8bba396bb142365"
+      }
     },
     {
       "source": "Telex",
@@ -110,7 +115,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Az_Orsz%C3%A1ggy%C5%B1l%C3%A9s_megalakul%C3%A1sa_-_2026.05_09_%283%29.jpg/960px-Az_Orsz%C3%A1ggy%C5%B1l%C3%A9s_megalakul%C3%A1sa_-_2026.05_09_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Az_Orsz%C3%A1ggy%C5%B1l%C3%A9s_megalakul%C3%A1sa_-_2026.05_09_(3).jpg",
+        "author": "Elekes Andor",
+        "credit": "Own work",
+        "title": "Az Országgyűlés megalakulása - 2026.05 09 (3).jpg",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "version": 5,
+        "queryKey": "e917656fb4655c66"
+      }
     },
     {
       "source": "Origo.hu",
@@ -578,7 +594,64 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8e3d6bcf-2df4-44e7-822b-cc099e951fdc.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8e3d6bcf-2df4-44e7-822b-cc099e951fdc.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Szijjártó Péter minisztériuma több mint 16 millió forintot költött Szöllősi György külföldi útjaira",
+        "url": "https://hvg.hu/itthon/20261228_szijjarto-peter-miniszterium-16-millio-forint-szollosi-gyorgy-kulfold-ut",
+        "published": "Mon, 28 Dec 2026 06:55:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8e3d6bcf-2df4-44e7-822b-cc099e951fdc.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/belfold/2026/12/28/szollosi-gyorgy-kulfoldi-utjai",
+          "https://hvg.hu/360/20260717_japan-vietnam-katar-ennyibe-kerul-sulyok-tamas-kulfold-uatazas-koltseg",
+          "https://hvg.hu/itthon/20260706_szollosi-gyorgy-mtva-horvath-p-andras-nemzeti-sport-foszerkeszto",
+          "https://hvg.hu/itthon/20260927_veget-ert-az-orban-korszak-a-sportujsagirok-szovetsegenel",
+          "https://hvg.hu/itthon/20260706_felcsut-szollosi-gyorgy",
+          "https://hvg.hu/360/20261228_hvg-tisza-civilek-eletminoseg-tarsadalmi-kiegyezes-l-ritok-nora-kovach-imre-bass-laszlo",
+          "https://hvg.hu/gazdasag/20261228_ruszin-szendi-villa-hm-ei-belso-vizsgalat-uzleti-terv",
+          "https://hvg.hu/elet/20261227_megszolalt-a-bajcsy-zsilinszky-korhaz-surgossegi-osztalyan-meghalt-no-ferje",
+          "https://hvg.hu/kultura/20261227_kulka-janos-betyar-magyar-film-forgatas-kulissza",
+          "https://hvg.hu/elet/20261227_eszak-korea-vonatok-kim-dzsong-un-kim-ir-szen-kim-dzsong-il-diktator-luxusvonat",
+          "https://hvg.hu/vilag/20261227_hatalmas-tobbseggel-nyerte-az-egyetemista-mozgalom-jelolte-radomir-szaicsics-a-szerbiai-elnokvalasztast",
+          "https://hvg.hu/360/20261227_szubjektiv-gyenis-agnes",
+          "https://hvg.hu/vilag/20261228_oroszorszag-ukrajna-haboru-tartos-tuzszunet-szergej-lavrov",
+          "https://hvg.hu/vilag/20261228_finnorszag-oroszorszag-legtersertes-lelott-robotrepulogep",
+          "https://hvg.hu/gazdasag/20261228_egyesult-allamok-donald-trump-federal-reserve-amerikai-alapkamat",
+          "https://hvg.hu/gazdasag/20261228_egyesult-allamok-mesterseges-intelligencia-ai-chip-kina-donald-trump",
+          "https://hvg.hu/vilag/20261227_titkos-kutatas-tarta-fel-sulyos-hibakat-vetett-amerika-az-irani-haboruban",
+          "https://hvg.hu/360/20261227_karafiath-orsolya-visszavett-szavak-az-en-hetem",
+          "https://pulzus.hvg.hu/egeszseg/20261227_82-eves-maraton-futo-longevity",
+          "https://pulzus.hvg.hu/egeszseg/20261228_egeszseg-gyogyszer-lobbi-gyogyszergyarto-cegek-receptfeliras-opioidok",
+          "https://hvg.hu/kultura/20261227_j-k-rowling-beszolt-a-harry-potter-filmek-szineszeinek-majd-ujabb-botranyt-kavart",
+          "https://hvg.hu/kultura/20261227_tobb-fiatal-lanyt-agyontapostak-21-en-meghaltak-egy-rapper-koncertje-elott-kamerunban",
+          "https://hvg.hu/cegauto/20261227_rendorseg-ittas-vezetes-forgalommal-szemben-m6-autopalya",
+          "https://hvg.hu/itthon/20261227_rendorseg-nyiregyhaza-tek-lovoldozes-elfogas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/360/20261222_szabo-andrea-evvegi-publicisztika-az-en-2026om-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f5a7e388ade0b2d653f66a858b5ecfc712a2872aebaa3ac1516f576b4098d7ec",
+        "variants": {
+          "original": {
+            "body": "A Szijjártó Péter vezette Külgazdasági és Külügyminisztérium 8 év alatt 56 alkalommal állta Szöllősi György külföldi utazásának költségeit, amelyből 51 esetben kifejezetten a Szőllősire eső összeg mintegy 16,2 millió forintot tett ki a belföldi közéletet is érintő adatok szerint. Ennek gyakorlati következménye, hogy a tárca által közölt adatok alapján a magyar futball és a Puskás-ügyek volt rendkívüli és meghatalmazott nagykövetének utazásait finanszírozták, miközben a volt nagykövet kijelentése szerint hivatalos útjaira minden alkalommal írásbeli miniszteri engedéllyel vagy felkéréssel, turistaosztályon utazott, és sem fizetést, sem napidíjat nem kapott. A belföldi nyilvánosságot érintő folyamat részeként a diplomata-útlevelét – amelyet idén november 30-ig terveztek érvényesnek – az Orbán Anita vezette tárca a külügyminisztériumi átvilágításig tartó időszakban visszavonta. Szöllősi György emellett 2016-tól idén júliusig volt a Nemzeti Sport főszerkesztője, és a Magyar Sportújságírók Szövetségének elnöki posztján Borsány-Gyenes András követte."
+          },
+          "tolkien": {
+            "title": "A nagykövet köpönyege és a kincstári ezüstök útja",
+            "body": "A Szijjártó Péter uralkodása alatt álló Külgazdasági és Külügyminisztérium nyolc esztendőn át ötvenhat alkalommal teremtette elő a belföldi hatóságok nyilvánosságra hozott iratai szerint Szöllősi György küldetéseinek aranyát, melyből ötvenegy út önálló terhe mintegy tizenhatmillió-kétszázezer forintot emésztett fel. E birodalmi számok nyomán a vándorútját járó, Puskás ügyeit képviselő nagykövet mindvégig írásos fejedelmi pecséttel vagy parancsra, a nép soraival egyező turistaosztályon hajózott, miközben sem bért, sem napidíjat nem kért a szolgálataiért. Az idő forgatagában azonban a kincstári őrségváltás és az Orbán Anita kezén lévő tárca átvilágítása elragadta tőle a november harmincadikára szóló szent diplomata-útlevelet. A belföldi krónikák feljegyzései szerint a Nemzeti Sport egykori vezére ezentúl új utak felé néz, miközben a sportszövetség trónján Borsány-Gyenes András váltotta fel őt."
+          },
+          "reito": {
+            "title": "Tizenhat millió lépés a turistaosztályon és a visszavont bűvös igazolvány",
+            "body": "A Szijjártó Péter vezette Külgazdasági és Külügyminisztérium nyolc esztendő alatt ötvenhat alkalommal fizette ki a magyar futball és a Puskás-ügyek rendkívüli nagyköveteként utazgató Szöllősi György számláit, amelyek közül ötvenegy esetben pontosan 16,2 millió forint áramlott a belföldi számlákra. Ez a gyakorlatban azt jelentette, hogy az utazások ára a közösből ment, miközben az érintett büszkén állította: mindenre volt miniszteri engedélye, turistaosztályon ült, és még egy fillér napidíjat sem fogadott el a fáradozásaiért. A pimasz fordulatot az hozta, amikor az Orbán Anita vezette tárca egy átvilágítás alkalmával egyszerűen visszavette a november 30-ig érvényes diplomata-útlevelét. A belföldi sportélet színterén pedig a Nemzeti Sport volt főszerkesztője átadta a Magyar Sportújságírók Szövetsége elnöki székét Borsány-Gyenes Andrásnak."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -589,7 +662,62 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f6fb12d1-0dbb-4027-9324-290f979317d0.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f6fb12d1-0dbb-4027-9324-290f979317d0.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Ruszin-Szendi 650 millió forintos szolgálativilla-felújítása nem ért belső vizsgálatot",
+        "url": "https://hvg.hu/gazdasag/20261228_ruszin-szendi-villa-hm-ei-belso-vizsgalat-uzleti-terv",
+        "published": "Mon, 28 Dec 2026 06:40:00 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/f6fb12d1-0dbb-4027-9324-290f979317d0.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://nszo.hu/2026/12/28/gazdasag/ruszin-szendi-romulusz-hm-ei-epitkezes-szerzodesek-jovahagyas-nelkul-dunakeszi-szolgalati-villa/",
+          "https://hvg.hu/itthon/20261026_ruszin-szendi-romulusz-szolgalati-villa-hm-ei-zrt-640-millio",
+          "https://hvg.hu/ingatlan/20250716_Volt-miniszter-A-luxus-szolgalati-villaval-akartak-megvenni-Ruszin-Szendi-huseget",
+          "https://hvg.hu/360/20261228_hvg-tisza-civilek-eletminoseg-tarsadalmi-kiegyezes-l-ritok-nora-kovach-imre-bass-laszlo",
+          "https://hvg.hu/gazdasag/20261228_ruszin-szendi-villa-hm-ei-belso-vizsgalat-uzleti-terv",
+          "https://hvg.hu/elet/20261227_megszolalt-a-bajcsy-zsilinszky-korhaz-surgossegi-osztalyan-meghalt-no-ferje",
+          "https://hvg.hu/kultura/20261227_kulka-janos-betyar-magyar-film-forgatas-kulissza",
+          "https://hvg.hu/elet/20261227_eszak-korea-vonatok-kim-dzsong-un-kim-ir-szen-kim-dzsong-il-diktator-luxusvonat",
+          "https://hvg.hu/vilag/20261227_hatalmas-tobbseggel-nyerte-az-egyetemista-mozgalom-jelolte-radomir-szaicsics-a-szerbiai-elnokvalasztast",
+          "https://hvg.hu/360/20261227_szubjektiv-gyenis-agnes",
+          "https://hvg.hu/vilag/20261228_oroszorszag-ukrajna-haboru-tartos-tuzszunet-szergej-lavrov",
+          "https://hvg.hu/vilag/20261228_finnorszag-oroszorszag-legtersertes-lelott-robotrepulogep",
+          "https://hvg.hu/gazdasag/20261228_egyesult-allamok-donald-trump-federal-reserve-amerikai-alapkamat",
+          "https://hvg.hu/gazdasag/20261228_egyesult-allamok-mesterseges-intelligencia-ai-chip-kina-donald-trump",
+          "https://hvg.hu/vilag/20261227_titkos-kutatas-tarta-fel-sulyos-hibakat-vetett-amerika-az-irani-haboruban",
+          "https://hvg.hu/360/20261227_karafiath-orsolya-visszavett-szavak-az-en-hetem",
+          "https://pulzus.hvg.hu/egeszseg/20261227_82-eves-maraton-futo-longevity",
+          "https://pulzus.hvg.hu/egeszseg/20261228_egeszseg-gyogyszer-lobbi-gyogyszergyarto-cegek-receptfeliras-opioidok",
+          "https://hvg.hu/kultura/20261227_j-k-rowling-beszolt-a-harry-potter-filmek-szineszeinek-majd-ujabb-botranyt-kavart",
+          "https://hvg.hu/kultura/20261227_tobb-fiatal-lanyt-agyontapostak-21-en-meghaltak-egy-rapper-koncertje-elott-kamerunban",
+          "https://hvg.hu/cegauto/20261227_rendorseg-ittas-vezetes-forgalommal-szemben-m6-autopalya",
+          "https://hvg.hu/itthon/20261227_rendorseg-nyiregyhaza-tek-lovoldozes-elfogas",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/360/20261222_szabo-andrea-evvegi-publicisztika-az-en-2026om-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4d70f9211b22a3e5c62849f8e7425b557d0ddbabd0523d118f96cc83576f164c",
+        "variants": {
+          "original": {
+            "body": "Nem indult belső vizsgálat Ruszin-Szendi Romulusz volt vezérkari főnök szolgálati villájának 652,5 millió forintos felújításával és hasznosításával kapcsolatban, miután a HM EI Zrt. vezérigazgatója a Kormányzati Ellenőrzési Hivatal (Kehi) vizsgálatára hivatkozott. A Kehi 2025-ben nyilvánosságra hozott tanácsadói véleménye az építési munkák részletes árelemzését ugyan nem tartalmazza, de rögzíti, hogy a HM EI Zrt. 2022 márciusában 235 millió forintért vásárolta meg az ingatlant, amelyre saját forrásból nettó 652,5 millió forintos beruházást, továbbá bruttó 132,2 millió forint értékű ingóság- és közel 40 millió forintos növénybeszerzést hajtottak végre."
+          },
+          "tolkien": {
+            "title": "A milliárdos falak titka és a vizsgálat elmaradásának árnyéka",
+            "body": "Nem emelték fel a belső vizsgálat kardját Ruszin-Szendi Romulusz volt vezérkari főnök szolgálati villájának ügyében, mivel a Honvédség háttércégének vezetője a Kehi ítéletére bízta a sorsot. A messziről jött iratok megerősítik, hogy az erődítményt 2022 márciusában 235 millió forintért váltották meg, majd a falak közt nettó 652,5 millió forintos saját forrású beruházás, 132,2 millió forintos ingóságvásárlás és közel 40 millió forintnyi kertszépítés éledt újjá. A belföldi katonai közigazgatás tengerében ez azt jelenti, hogy az építkezés sorsáról nem készült belső számvetés, holott a huszonhárom sötét adatszolgáltatási lapból huszonkettőn rajta feküdt a bélyeg: az ügyletek nem szerepeltek a társaság üzleti tervében. A hatalmas palota titkos ösvényein a kiadásokat legfelsőbb kezeknek – a honvédelmi miniszternek vagy az államtitkárnak – kellett jóváhagyniuk."
+          },
+          "reito": {
+            "title": "Hatmillió virág és egy eltűnt belső vizsgálat esete a villával",
+            "body": "Nem akadt egyetlen belső detektív sem, aki vizsgálatot indított volna Ruszin-Szendi Romulusz volt vezérkari főnök szolgálati villája ügyében, mert a HM EI Zrt. vezérigazgatója inkább a Kehi papírjaira mutogatott. A történet ott kezdődött, hogy a cég 2022 márciusában megvette a kuckót 235 millióért, majd ráköltött nettó 652,5 millió forintot építkezésre, bruttó 132,2 milliót ingóságokra, és még közel 40 milliót belföldi növényekre is a kertben. A gyakorlati eredmény az, hogy miközben a pénz szétfolyt, a huszonhárom kikért adatlapból huszonkettőn az a meglepő tény szerepelt, hogy az egész üzletet nem hagyták jóvá a cég üzleti tervében."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -618,7 +746,35 @@
       "categories": [
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/RazUj122gRb1Au7apFSodMEpyGeS0ymfY7PA0g6FgCc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjcvZWFhYzY0YjQwZmNjMjY1NDI3NWJjNTFhOWQzNDRjOGJlZDY0ZDVhNGU3YTQxOWJlNTY5YTMwMDE0NjQxMTZlYg.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/RazUj122gRb1Au7apFSodMEpyGeS0ymfY7PA0g6FgCc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjcvZWFhYzY0YjQwZmNjMjY1NDI3NWJjNTFhOWQzNDRjOGJlZDY0ZDVhNGU3YTQxOWJlNTY5YTMwMDE0NjQxMTZlYg.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Heti program: ügetőszilveszter, döntő a darts-vb-n, elitligák",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2026/12/heti-program-ugetoszilveszter-donto-a-darts-vb-n-elitligak",
+        "published": "Mon, 28 Dec 2026 06:00:01 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/RazUj122gRb1Au7apFSodMEpyGeS0ymfY7PA0g6FgCc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjcvZWFhYzY0YjQwZmNjMjY1NDI3NWJjNTFhOWQzNDRjOGJlZDY0ZDVhNGU3YTQxOWJlNTY5YTMwMDE0NjQxMTZlYg.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "c98137866383f95cca0f209d1ee8fe9725c347ed970efc0128f73a93b4bceddf",
+        "variants": {
+          "original": {
+            "body": "A Nemzeti Sport által közölt heti programban szerepel a londoni PDC-világbajnokság, amelynek eseményei közvetlenül érintik a darts kedvelőit a tornán zajló mérkőzések révén. A program alapján a világbajnokság különböző szakaszai, így a harmadik forduló, a nyolcaddöntők, a negyeddöntők, az elődöntők és a 21.00 órakor kezdődő döntő is követhetők a Sport1 csatornán és az NSO-n. A sorozat menetrendje határozza meg a pontos napokat és időpontokat a londoni eseményekre vonatkozóan."
+          },
+          "tolkien": {
+            "title": "A távoli torony céltáblái – Darts viadalok és sorsdöntő nyílvesszők London bástyái között",
+            "body": "Íme a krónika napja, midőn a darts bajnokai fegyvert ragadnak London termében, hogy a világbajnokság dicsőségéért harcba szálljanak. A harmadik forduló tüzes csatái után a nyolcaddöntők, negyeddöntők és az elődöntők láncolata vezet el a fenséges döntőhöz. A Sport1 lángoló csatornája és az NSO hírnökei hűen hirdetik e próbatételek minden rezdülését a bajnokok gyülekezetének."
+          },
+          "reito": {
+            "title": "A fémhegyű nyílvesszők zarándoklata – Darts-vb Londonban, ahol a bullseye sem ad kegyelmet",
+            "body": "Londonban elszabadulnak a fémhegyű lövedékek, hiszen a PDC-világbajnokság forgataga tartja lázban a darts világát. A harmadik forduló, a nyolcaddöntők és a negyeddöntők szigorú rostája után az elődöntők és a 21.00 órás döntő teszi fel a pontot az i-re. Aki marδι tiszta fejszével akar átjutni ezen, a Sport1 adásait és az NSO sorait bújva követheti nyomon, hol áll meg a nyíl."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -629,7 +785,113 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "A Steelers tovább szenved, végre nyert a Ravens, a Dolphins behúzta az 1/1-et",
+        "url": "https://fuzovelkifele.com/2026/12/a-steelers-tovabb-szenved-vegre-nyert-a-ravens-a-dolphins-behuzta-az-1-1-et/?utm_source=rss&utm_medium=rss&utm_campaign=a-steelers-tovabb-szenved-vegre-nyert-a-ravens-a-dolphins-behuzta-az-1-1-et",
+        "published": "Mon, 28 Dec 2026 06:46:27 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/NFLPlus",
+          "https://t.co/u3ctK4K6Ls",
+          "https://x.com/NFL/status/2137248987375906908",
+          "https://t.co/zps1EE6vHz",
+          "https://x.com/NFL/status/2137249901914562891",
+          "https://t.co/9bcWg1yLk7",
+          "https://x.com/NFL/status/2137255551784653302",
+          "https://t.co/0E0MtRWl3y",
+          "https://x.com/NFL/status/2137262091467895070",
+          "https://t.co/pzbNrk6EPo",
+          "https://x.com/NFL/status/2137281417889648970",
+          "https://t.co/sCplBWnM71",
+          "https://x.com/NFL/status/2137281856999718967",
+          "https://t.co/Xt520OECDN",
+          "https://x.com/NFL/status/2137282463714132416",
+          "https://t.co/x9G1vo2N8y",
+          "https://x.com/NFL/status/2137286583569305919",
+          "https://t.co/Vj6nIleelZ",
+          "https://x.com/NFL/status/2137288151345627509",
+          "https://t.co/pGfVTIt5Dm",
+          "https://x.com/NFL/status/2137289983572762879",
+          "https://t.co/JhvaQVEyQr",
+          "https://x.com/NFL/status/2137249780476899660",
+          "https://x.com/Ravens",
+          "https://t.co/P7ejHGoKDB",
+          "https://x.com/NFL/status/2137250733473005745",
+          "https://t.co/ltXnTLXRPC",
+          "https://x.com/NFL/status/2137277062595658162",
+          "https://t.co/NfUsQmU85k",
+          "https://x.com/NFL/status/2137289589882798349",
+          "https://t.co/OTXtHEfDWF",
+          "https://x.com/NFL/status/2137291530364924185",
+          "https://t.co/zUZkdQ9Bkw",
+          "https://x.com/NFL/status/2137259938854629677",
+          "https://t.co/7MbGiUiMmB",
+          "https://x.com/NFL/status/2137255295365845381",
+          "https://t.co/CYJT7qsMFX",
+          "https://x.com/NFL/status/2137263778429616498",
+          "https://t.co/xXiyMQ37dO",
+          "https://x.com/NFL/status/2137275130866995506",
+          "https://t.co/lx7EQyOLPq",
+          "https://x.com/NFL/status/2137280766388408567",
+          "https://t.co/0TyDR48DEh",
+          "https://x.com/NFL/status/2137287426129404038",
+          "https://t.co/VbjNx3UZmi",
+          "https://x.com/NFL/status/2137291042156347558",
+          "https://t.co/Qug5Jc1QiN",
+          "https://x.com/NFL/status/2137268866921509362",
+          "https://t.co/RISAZFnJRc",
+          "https://x.com/NFL/status/2137289558144504041",
+          "https://t.co/PPvLYYAtf1",
+          "https://x.com/AZCardinals/status/2137265619858809193",
+          "https://x.com/hashtag/TBvsATL",
+          "https://t.co/io5pxGjbP0",
+          "https://x.com/Buccaneers/status/2137250810358542668",
+          "https://t.co/QKnaOHbBVQ",
+          "https://x.com/NFL/status/2137265704001003597",
+          "https://t.co/JqQMCvv9SW",
+          "https://x.com/Buccaneers/status/2137284344574079226",
+          "https://t.co/JdnejlFGya",
+          "https://x.com/Buccaneers/status/2137292578278048122",
+          "https://fuzovelkifele.com/tag/atlanta-falcons/",
+          "https://fuzovelkifele.com/tag/baltimore-ravens/",
+          "https://fuzovelkifele.com/tag/carolina-panthers/",
+          "https://fuzovelkifele.com/tag/cleveland-browns/",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://fuzovelkifele.com/tag/los-angeles-chargers/",
+          "https://fuzovelkifele.com/tag/miami-dolphins/",
+          "https://fuzovelkifele.com/tag/pittsburgh-steelers/",
+          "https://fuzovelkifele.com/tag/tampa-bay-buccaneers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "387f885281fb490740c215382ea2ff958e3ce85958be9611498b4f1ea7f8f2be",
+        "variants": {
+          "original": {
+            "body": "Az NFL-ben a Pittsburgh Steelers az idei első hazai vereségét szenvedte el a Carolina Panthers ellen a gyenge támadójáték miatt, míg a Baltimore Ravens hosszabbításban győzte le a Cleveland Brownst, megszakítva kilencmeccses nyeretlenségi sorozatát. A Miami Dolphins a Los Angeles Chargers elleni vereséggel gyakorlatilag biztosította az 1/1-es draftjogot, a New Orleans Saints magabiztosan győzte le az Arizonát, a Tampa Bay Buccaneers pedig 26-9-re nyert az Atlanta Falcons ellen. A mérkőzések során többek között Will Howard négy interceptiont dobott a Panthers ellen, a Browns 7 sacket engedett a Ravensnek, Daniel Carlson pedig a kapufára lőtte a győzelmet érhetőnek hitt mezőnygólt a meccs végén a Dolphins színeiben."
+          },
+          "tolkien": {
+            "title": "A holt idők viharai és a kerekek futása az NFL mezején",
+            "body": "Íme a viharvert Steelers hada, mely otthonának szent kapuin belül elesett a Panthers seregétől, miközben a Ravens hosszas sötétség után a hosszabbítás homokján törte meg kilencholdas vereségének láncát. A Dolphins hajója a zátonynak futva nyerte el az első válogatás áhított kövét, míg a Saints csapata fényes diadalt aratott az Arizona földjén, a Buccaneers pedig 26-9 arányban gyűrte le az atlantiakat. A harc mezején Howard négy lélekvesztő labdát ajándékozott az ellenségnek, hét vitéz sújtotta le a Browns irányítóját a porba, és Carlson utolsó nyila a kapufa vasán csattant."
+          },
+          "reito": {
+            "title": "Hajrá, vas- és golyófogók: az NFL-hétvége ténybeli csodái",
+            "body": "A Pittsburgh Steelers saját pályáján adta le a meccset a Panthers ellen a megszokott gyatra támadójátékával, míg a Ravens kilenc meccsnyi böjt után hosszas szenvedés végén hosszabbításban húzta be a győzelmet a Browns ellen. A Dolphins a Chargers elleni vereséggel és egy kapufás mezőnygóllal hozta össze az 1/1-es főnyereményt, a Saints pedig sorozatban harmadszor is túllépte a harminc pontot a Cardinals kárára, miközben a Buccaneers simán, 26-9-re verte az Atlantát. A statisztikák sűrűjében Will Howard négy interceptionnel gazdagodott, a Browns és a Ravens falai pedig hét-hét sacket osztottak ki."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -640,7 +902,100 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "A Chiefs megállította a 49erst, a Jets lenullázta a Patriotsot, nyert a Jaguars és a Raiders is",
+        "url": "https://fuzovelkifele.com/2026/12/a-chiefs-megallitotta-a-49erst-a-jets-lenullazta-a-patriotsot-nyert-a-jaguars-es-a-raiders-is/?utm_source=rss&utm_medium=rss&utm_campaign=a-chiefs-megallitotta-a-49erst-a-jets-lenullazta-a-patriotsot-nyert-a-jaguars-es-a-raiders-is",
+        "published": "Mon, 28 Dec 2026 06:17:05 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/NFLPlus",
+          "https://t.co/J5kqJCknXh",
+          "https://x.com/NFL/status/2137322957794091367",
+          "https://t.co/RncTossw7x",
+          "https://x.com/NFL/status/2137326592636686406",
+          "https://t.co/CCxR53zAMf",
+          "https://x.com/NFL/status/2137335311332237695",
+          "https://t.co/ZgfiboNXSW",
+          "https://x.com/NFL/status/2137361551678230830",
+          "https://t.co/dysKQZA9Ve",
+          "https://x.com/NFL/status/2137362685503348911",
+          "https://t.co/mVFzFfqHyb",
+          "https://x.com/SharpFootball/status/2137381353343660448",
+          "https://t.co/VSYINKyf2V",
+          "https://x.com/NFL/status/2137394535533834662",
+          "https://t.co/birEfhqVz4",
+          "https://x.com/NFL/status/2137403375071420669",
+          "https://t.co/M3cgbFLDkE",
+          "https://x.com/NFL/status/2137407111265161548",
+          "https://x.com/hashtag/NEvsNYJ",
+          "https://x.com/NFLonCBS",
+          "https://x.com/paramountplus",
+          "https://t.co/kSRLxegY47",
+          "https://x.com/nyjets/status/2137251529018966317",
+          "https://t.co/OsM1gS24MO",
+          "https://x.com/Patriots/status/2137259196823359995",
+          "https://t.co/8zoTvOGOBS",
+          "https://x.com/nyjets/status/2137263637022552170",
+          "https://t.co/8Inp1q5f2O",
+          "https://x.com/nyjets/status/2137268105629847790",
+          "https://t.co/oHrMOYWmMe",
+          "https://x.com/NFL/status/2137275150412530030",
+          "https://t.co/vqgcW7hidd",
+          "https://x.com/nyjets/status/2137280933371744409",
+          "https://t.co/7akTfBMwnF",
+          "https://x.com/NFL/status/2137304789293961325",
+          "https://x.com/NFLonFOX",
+          "https://t.co/T2piimF8R2",
+          "https://x.com/Titans/status/2137324785277526322",
+          "https://x.com/hashtag/TENvsLV",
+          "https://t.co/DON6RKfPgI",
+          "https://x.com/Raiders/status/2137330035287847271",
+          "https://t.co/HJIuOSuURu",
+          "https://x.com/Titans/status/2137332844267544732",
+          "https://t.co/r8HblVycDU",
+          "https://x.com/Titans/status/2137334528267976881",
+          "https://t.co/n1bY6VD9VY",
+          "https://x.com/NFL/status/2137336811936772301",
+          "https://fuzovelkifele.com/tag/dallas-cowboys/",
+          "https://fuzovelkifele.com/tag/jacksonville-jaguars/",
+          "https://fuzovelkifele.com/tag/kansas-city-chiefs/",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://fuzovelkifele.com/tag/las-vegas-raiders/",
+          "https://fuzovelkifele.com/tag/new-england-patriots/",
+          "https://fuzovelkifele.com/tag/new-york-jets/",
+          "https://fuzovelkifele.com/tag/san-francisco-49ers/",
+          "https://fuzovelkifele.com/tag/tennessee-titans/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4a3e4a4a24e018e17fbc8e862b99ff67ab7d7bdedfdca20ae2bb80ea20f20d54",
+        "variants": {
+          "original": {
+            "body": "Az NFL-ben a Chiefs 20-9-re legyőzte a 49erst, a Jets 34-0-ra lenullázta a Patriotsot, a Jaguars 17-14-re nyert a Cowboys ellen, a Raiders pedig 16-10-re győzte le a Titanst. A győzelmekkel a Chiefs növelte esélyét a csoportgyőzelemre, a Patriots megtartotta az AFC hetedik kiemelését, a Jets pedig 1993 óta először tartott shutoutot riválisa ellen. A mérkőzéseken több kulcsjátékos, köztük a 49ers hiányzói és a Jetsnél megsérülő Geno Smith is meghatározó szerepet kapott."
+          },
+          "tolkien": {
+            "title": "A holtak völgyétől a csillagokig: Az NFL harcai",
+            "body": "A birodalmak összecsapásában a Chiefs serege legyűrte a 49ers viharvert hadát, míg a Jets fiai ezeréves csendbe taszították a Patriots otthonát. A Jaguars vadászai megállították a Cowboys büszke lovasait a végső percek sötét árnyai között, a Raiders pedig megőrizte szent ligáját a Titans ostromától. E harcokban eldőlt a sors, és a győztesek dicsősége fényt gyújtott a téli éjszakában."
+          },
+          "reito": {
+            "title": "Nincs kegyelem a gyepn: Kifejelve a semmiből",
+            "body": "A Chiefs jól időzített futásokkal simán elintézte a tartalékos 49erst, miközben a Jets olyan verést mért a Patriotsra, hogy azóta is a labdát keresik. A Jaguars egy elrontott dallasi rúgásból kovácsolt győzelmet, a Raiders pedig Fernando Mendoza vezetésével végre hazai pályán is megtalálta a kaput. Végül mindenki elszámolta a lépéseit, csak a győztesek vitték haza a pontokat."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -651,7 +1006,35 @@
       "categories": [
         "belfold"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Csónakok, templomok és pszichológiai fogalmak",
+        "url": "https://444.hu/2026/12/28/csonakok-templomok-es-pszichologiai-fogalmak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 28 Dec 2026 07:57:54 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "614286d7fcb472b43e961c13194dcf5d6e99213cf7d1bb0e421b1220031b4a14",
+        "variants": {
+          "original": {
+            "body": "A 444 hírlevele számolt be a hétvége és a hétfő reggel legfontosabb közéleti és kulturális eseményeiről a belföldi rovat keretében. Hadházy Ákos tájékoztatása szerint az OLAF lezárta a volt mádi polgármester telkén, luxusvillára emlékeztető módon épült borfeldolgozó ügyében indított vizsgálatát, ahol egy korábbi ellenőrzésen még azt sem tudták megmondani, mit kezdenek a beérkező szőlővel. Hegedűs Zsolt egészségügyi miniszter közlése szerint a Bajcsy-Zsilinszky Kórházban történt tragédia miatt indított vizsgálatok első eredményei súlyos szabálytalanságokra utalnak, míg a Mentődolgozók Szövetsége szerint a mentők soraiban is vannak alkalmatlan személyek. Az összefoglalóban említést tettek Urfi Péter egy nap alatt írt drámájáról és Regős Simon rendezéséről, valamint a budapesti Dunán kigyulladt hajóról és az európai templomok jövőjét érintő kérdésekről is."
+          },
+          "tolkien": {
+            "title": "A mádi csarnokok árnyai és a gyógyítók háza",
+            "body": "A belföldi krónikák feljegyzései szerint lezárult a vizsgálat a mádi földeken emelt, titokzatos borfeldolgozó ügyében, amelynek építői egykor még a szőlő sorsát sem tudták megnevezni. Hegedűs Zsolt egészségügyi miniszter szavai nyomán súlyos törvényszegések sötét árnyai vetülnek a Bajcsy-Zsilinszky Kórház falai közé, míg a Mentődolgozók Szövetsége a szolgálatra alkalmatlan lelkek jelenlétéről beszél a mentők sorai között. E sötét napok krónikájához tartozik a Dunán fellobbanó lángok tüze és a szent helyek jövőjének bizonytalansága is. Így őrzi a belföldi emlékezet ezen eseményeket, miközben a hatalom csarnokaiban és a mélyből feltörő drámák színpadán is dőlnek a kockák."
+          },
+          "reito": {
+            "title": "Luxusborászat mádon, füst a Dunán és bajok a mentőknél",
+            "body": "A belföldi hírek frontján Hadházy Ákos jóvoltából kiderült, hogy az OLAF megelégelte a volt mádi polgármester luxusborfeldolgozójának ügyét, ahol anno a szőlő létezéséről is csak mély hallgatás volt a válasz. Hegedűs Zsolt egészségügyi miniszter bejelentése szerint a Bajcsy-Zsilinszky Kórház tragédiája körüli vizsgálatok már az elején csúnya szabálytalanságokat mutattak, a Mentődolgozók Szövetsége pedig kereken kijelentette, hogy a mentők között is szolgálnak alkalmatlan arcok. A hab a tortán, hogy a Dunán egy hajó is kigyulladt, az egyházak pedig kezdhetnek aggódni a templomaik sorsáért. Így pörög a belföldi valóság, ahol a drámák és a vizsgálatok sosem maradnak el."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -671,7 +1054,35 @@
       "categories": [
         "technology"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Trump nem írja alá az AI-chipek exportkorlátozását kimondó törvényt, de nem is vétózza meg",
+        "url": "https://444.hu/2026/12/28/trump-nem-irja-ala-az-ai-chipek-exportkorlatozasat-kimondo-torvenyt-de-nem-is-vetozza-meg?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Mon, 28 Dec 2026 07:32:26 +0100",
+        "categories": [
+          "technology"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "c4a4d136c3fede5fd03bb34f7c0644bd8049a0f9da2acb47c2c07b9a67948ab2",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök úgy döntött, hogy nem írja alá a Kínába irányuló fejlett AI-chipek exportját korlátozó törvénycsomagot, de vétóval sem akadályozza meg annak hatálybalépését, így a kongresszus által egyhangúlag elfogadott jogszabály január 1-jén életbe léphet. A Technológia rovatba tartozó fejlesztések terén a jogszabály célja, hogy megnehezítse Kína hozzáférését a legfejlettebb amerikai mesterségesintelligencia-chipekhez és a félvezetőgyártáshoz szükséges berendezésekhez, különösen az Nvidia termékeit érintve. A legfontosabb gyakorlati következmény az, hogy a korlátozások hatályba lépésével az amerikai technológiai export megnehezül, miközben Peking ellenintézkedéseket, például a ritkaföldfémek exportjának további korlátozását helyezte kilátásba. Az elnök szerint a törvény szükségtelen, károsítja a Kínával fenntartott kapcsolatokat, veszélybe sodorja a mezőgazdasági exportot, és az Egyesült Államok nemzetbiztonságára is veszélyes, bár a meglévő jogszabályok szerinte már elegendő felhatalmazást adnak az érzékeny technológiák védelmére."
+          },
+          "tolkien": {
+            "title": "A tiltott érc árnyéka a császárok alkuján",
+            "body": "Donald Trump amerikai elnök határozott, mikor elutasította a Kínába irányuló fejlett AI-chipek exportját korlátozó törvénycsomag kézjegyével való ellátását, ám vétó kardjával sem sújtott le rá, hagyva, hogy a kongresszus által egységben kovácsolt jogszabály január 1-jén érvényre jusson. E Technológia rovatot formáló fejlesztések viharában a törvény vaspántként zárja el az utat a legfejlettebb amerikai mesterségesintelligencia-chipek és a félvezetőgyártás szent eszközei elől, különös kegyetlenséggel sújtva az Nvidia portékáit. A sorsfordító következmény az, hogy a korlátok fémjelezte új rend jogerőre emelkedik, míg Peking udvara már feni bosszújának fegyverét a ritkaföldfémek visszatartásával. Az uralkodó intése szerint a döntés megsebzi a birodalmak békéjét, gabonát és húst ítél pusztulásra a távol-keleti piacon, és magát a hazát is veszélybe sodorja, jóllehet a régi törvények pajzsa eddig is védte a féltve őrzött titkokat."
+          },
+          "reito": {
+            "title": "A hiányzó kézjegy és a csúcstechnológia büfékocsija",
+            "body": "Donald Trump amerikai elnök elegáns mozdulattal kihagyta a tollforgatást a Kínába irányuló fejlett AI-chipek exportját korlátozó törvénycsomag alól, de azért a vétógombot sem nyomta meg, így a kongresszus egyhangú ajándéka pontosan január 1-jén élesedik. A Technológia rovat gazdag pultján ez a fejlesztés azt jelenti, hogy a legfejlettebb amerikai mesterségesintelligencia-chipek és a félvezetőgyártáshoz kötelező vashalom – különösen az Nvidia műhelyéből – nehezebben jut át a határon, mint egy teve a tű fokán. A kézzelfogható következmény az, hogy a papír hivatalos lett, mire Peking azonnal be is lengette a ritkaföldfémekből szabott ellencsapást. Az elnök szerint ez az egész cirkusz teljesen felesleges, tönkreteszi a gabona- és sertésüzleteket, ráadásul nemzetbiztonsági katasztrófa is, bár a meglévő jogszabályok eddig is bőven elég lakatot tettek a kényes kincsekre."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -709,7 +1120,76 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/h/a/n/hanko-balazs-allamtitkar-interju-586882.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/h/a/n/hanko-balazs-allamtitkar-interju-586882.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Magyar politikusok, akik gyanúsítottak lettek 2026-ban",
+        "url": "https://www.portfolio.hu/gazdasag/20261228/magyar-politikusok-akik-gyanusitottak-lettek-2026-ban-885835",
+        "published": "Mon, 28 Dec 2026 07:27:00 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/h/a/n/hanko-balazs-allamtitkar-interju-586882.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.portfolio.hu/unios-forrasok/20261216/durva-karacsonyi-ajandekot-kapott-a-magyar-kormany-brusszelbol-indulnak-az-uj-eljarasok-884112",
+          "https://www.portfolio.hu/gazdasag/20261211/reagalt-a-vagyonvisszaszerzesi-hivatal-vezetoje-rogan-antal-luxusutjaira-hatarozott-uzenetet-kuldott-883032",
+          "https://www.portfolio.hu/gazdasag/20261205/the-economist-igeretesen-inditott-a-magyar-kormany-881558",
+          "https://www.portfolio.hu/cimke/nyomozás",
+          "https://www.portfolio.hu/cimke/Magyar Péter",
+          "https://www.portfolio.hu/cimke/matolcsy györgy",
+          "https://www.portfolio.hu/cimke/letartóztatás",
+          "https://www.portfolio.hu/cimke/hűtlen kezelés",
+          "https://www.portfolio.hu/cimke/ügyészség",
+          "https://www.portfolio.hu/cimke/jellinek dániel",
+          "https://www.portfolio.hu/cimke/hankó balázs",
+          "https://www.portfolio.hu/cimke/tisza-kormány",
+          "https://www.portfolio.hu/cimke/orbán áron",
+          "https://www.portfolio.hu/gazdasag/20261228/lesz-ido-megemeszteni-a-karacsonyi-bejglit-nagyitoval-kell-keresni-a-fontos-adatokat-a-heten-885785",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/global/20261228/langba-boritotta-trump-a-kozel-keletet-es-nem-latni-a-veget-885271",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/bank/20261227/itt-az-uj-mobilbanki-rangsor-ezek-az-appok-a-magyar-ugyfelek-kedvencei-884034",
+          "https://www.portfolio.hu/global/20261227/pattanasig-feszult-a-helyzet-egy-apro-orosz-terulet-korul-ez-lesz-ami-vegul-egymasnak-ugrasztja-a-nato-t-es-moszkvat-882202",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261228/tbsz-miert-erdemes-meg-decemberben-szamlat-nyitnod-885207",
+          "https://www.portfolio.hu/gazdasag/20261228/mennyit-er-egy-nehezen-arazhato-vagyon-ezekre-a-kerdesekre-keszulhet-a-nav-is-885349",
+          "https://www.portfolio.hu/gazdasag/20261228/magyar-politikusok-akik-gyanusitottak-lettek-2026-ban-885835",
+          "https://www.portfolio.hu/gazdasag/20261228/trump-megnevezte-az-egyesult-allamok-legveszelyesebb-ellenseget-885833",
+          "https://www.portfolio.hu/gazdasag/20261228/trump-nem-irt-ala-de-nem-is-vetozott-885831",
+          "https://www.portfolio.hu/gazdasag/20261228/kisebb-csoda-erkezett-a-nemet-gazdasagbol-885829",
+          "https://www.portfolio.hu/global/20261227/kiszivargott-trump-uzenete-elkerulhetetlen-a-kinai-tamadas-kitorhet-a-harmadik-vilaghaboru-885827",
+          "https://www.portfolio.hu/gazdasag/20261227/foldindulasszeru-gyozelem-magyarorszag-szomszedjaban-megvan-ki-lephet-aleksandar-vucic-helyere-885825",
+          "https://www.portfolio.hu/global/20261227/az-energetikai-infrastruktura-mellett-teherhajot-is-tamadtak-az-oroszok-haborus-hireink-vasarnap-885771",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/podcast/20261224/azert-koltunk-el-nagyon-sok-penzt-hogy-keveset-termeljunk-ifj-szepsy-istvan-a-tokaji-csucsborokrol-884042"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "f6f91686c4eb290bf3ff486b7bdf171580146091753dbe53bc594589b07d22f0",
+        "variants": {
+          "original": {
+            "body": "A 2026 áprilisi választások után kirobbant NKA-botrányban, valamint több más kiemelt hazai ügyben politikusok, volt miniszterek, állami vezetők és üzletemberek ellen indult büntetőeljárás, illetve letartóztatás. A Nemzeti Kulturális Alap esetében 17 milliárd forintot meghaladó vagyoni hátrányt okozó hűtlen kezelés gyanúja miatt vették őrizetbe és gyanúsították meg többek között Bús Balázst, Ughy Attilát, Krucsainé Herter Anikót, valamint később Hankó Balázs volt minisztert és Varga-Bajusz Veronika államtitkárt. A Volánbusz-ügyben Seszták Miklós volt miniszter és Szivek Norbert került letartóztatásba 11 milliárd forintnyi jogtalan előny elfogadása miatt, míg Matolcsy György volt jegybankelnököt hivatali vesztegetéssel, valamint gazdasági csalással és hamis magánokirattal gyanúsítják. Ezen kívül Orbán Áront bűnszövetségben elkövetett embercsempészet miatt tartóztatták le, Hajdu János volt TEK-főigazgatót pedig az aranykonvojügyben, jogellenes fogvatartás bűntette miatt hallgatták ki gyanúsítottként."
+          },
+          "tolkien": {
+            "title": "A hatalom várai és a mélység árnyai",
+            "body": "A belföldi hatalom bércein felzúgott a vészkorszak harsonája, mikor az áprilisi viharok nyomán megrendültek a Nemzeti Kulturális Alap és a kincstár bástyái. Bús Balázs, Ughy Attila, Krucsainé Herter Anikó, valamint Hankó Balázs és Varga-Bajusz Veronika sorsát bilincsek pecsételték meg a tizenhétmilliárdos vagyonvesztés sötét vádjai közepette. A Volánbusz kapuinál Seszták Miklós és Szivek Norbert bukott el a tizenegymilliárdos jogtalan prémiumok hálójában, míg Matolcsy György trónusáról letaszítva néz szembe a vesztegetés és gazdasági csalás viharaival. Orbán Áront az embercsempészet titkos ösvényein érték utol a törvény fegyveresei, Hajdu Jánosra pedig az aranykonvoj fogvatartottjainak ügye nehezedik."
+          },
+          "reito": {
+            "title": "Bilincs, milliók és miniszteri bújócska",
+            "body": "A belföldi politikai palettán a 2026-os tavaszi választás után alaposan átrendezték a sorokat, miután az ügyészség lecsapott az NKA-ra, és tizenhétmilliárdos hűtlen kezelés miatt letartóztatta Bús Balázst, Ughy Attilát meg a többi érintett döntéshozót, köztük később Hankó Balázs volt minisztert. A Volánbusz-ügyben Seszták Miklós és Szivek Norbert gyűjtött be letartóztatást bő tizenegymilliárd forintnyi jogtalan előnyért cserébe, míg Matolcsy György volt jegybankelnök egyszerre hivatali vesztegetéssel és gazdasági csalással vigyázza a napjait az őrizetben. Orbán Áront embercsempészet gyanújával húzták be a körbe, Hajdu János volt TEK-vezért pedig az aranykonvoj körüli vendégszereplésért hallgatták ki jogellenes fogvatartás miatt. A gyanúsítottak sorsa változatosan alakult: van, aki bűnügyi felügyeletben koptatja a mindennapokat, másoké 2027 elejéig szóló letartóztatási hosszabbítást kapott, sőt, a hatóságok még az Elios-ügyet is előrásták a kalapból."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -720,7 +1200,78 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/f/e/d/federal-reserve-629787.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/f/e/d/federal-reserve-629787.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Trump megnevezte az Egyesült Államok legveszélyesebb ellenségét",
+        "url": "https://www.portfolio.hu/gazdasag/20261228/trump-megnevezte-az-egyesult-allamok-legveszelyesebb-ellenseget-885833",
+        "published": "Mon, 28 Dec 2026 07:16:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/f/e/d/federal-reserve-629787.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.portfolio.hu/gazdasag/20261213/krugman-trumpnak-kivetelesen-igaza-van-de-rossz-helyen-keresi-a-felelost-882916",
+          "https://www.portfolio.hu/deviza/20261211/barry-eichengreen-egy-halott-emberhez-hasonlit-az-euro-882556",
+          "https://www.portfolio.hu/gazdasag/20261126/figyelmeztet-a-szakerto-komoly-veszelybe-kerulhet-europa-legnagyobb-gazdasaga-879488",
+          "https://www.portfolio.hu/gazdasag/20261212/hiaba-probalt-nyomast-gyakorolni-trump-azonnal-toroltek-az-uzenetet-az-amerikai-jegybankban-883206",
+          "https://www.portfolio.hu/befektetes/20261209/elszakadt-a-cerna-trumpnal-szerinte-a-fed-szandekosan-teszi-tonkre-az-amerikai-gazdasagot-882644",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/infláció",
+          "https://www.portfolio.hu/cimke/Fed",
+          "https://www.portfolio.hu/cimke/amerikai jegybank",
+          "https://www.portfolio.hu/cimke/federal reserve",
+          "https://www.portfolio.hu/cimke/kamatpolitika",
+          "https://www.portfolio.hu/cimke/amerikai gazdaság",
+          "https://www.portfolio.hu/cimke/jegybanki függetlenség",
+          "https://www.portfolio.hu/cimke/Truth Social",
+          "https://www.portfolio.hu/cimke/kevin warsh",
+          "https://www.portfolio.hu/gazdasag/20261228/lesz-ido-megemeszteni-a-karacsonyi-bejglit-nagyitoval-kell-keresni-a-fontos-adatokat-a-heten-885785",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/global/20261228/langba-boritotta-trump-a-kozel-keletet-es-nem-latni-a-veget-885271",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/bank/20261227/itt-az-uj-mobilbanki-rangsor-ezek-az-appok-a-magyar-ugyfelek-kedvencei-884034",
+          "https://www.portfolio.hu/global/20261227/pattanasig-feszult-a-helyzet-egy-apro-orosz-terulet-korul-ez-lesz-ami-vegul-egymasnak-ugrasztja-a-nato-t-es-moszkvat-882202",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261228/tbsz-miert-erdemes-meg-decemberben-szamlat-nyitnod-885207",
+          "https://www.portfolio.hu/gazdasag/20261228/mennyit-er-egy-nehezen-arazhato-vagyon-ezekre-a-kerdesekre-keszulhet-a-nav-is-885349",
+          "https://www.portfolio.hu/gazdasag/20261228/magyar-politikusok-akik-gyanusitottak-lettek-2026-ban-885835",
+          "https://www.portfolio.hu/gazdasag/20261228/trump-megnevezte-az-egyesult-allamok-legveszelyesebb-ellenseget-885833",
+          "https://www.portfolio.hu/gazdasag/20261228/trump-nem-irt-ala-de-nem-is-vetozott-885831",
+          "https://www.portfolio.hu/gazdasag/20261228/kisebb-csoda-erkezett-a-nemet-gazdasagbol-885829",
+          "https://www.portfolio.hu/global/20261227/kiszivargott-trump-uzenete-elkerulhetetlen-a-kinai-tamadas-kitorhet-a-harmadik-vilaghaboru-885827",
+          "https://www.portfolio.hu/gazdasag/20261227/foldindulasszeru-gyozelem-magyarorszag-szomszedjaban-megvan-ki-lephet-aleksandar-vucic-helyere-885825",
+          "https://www.portfolio.hu/global/20261227/az-energetikai-infrastruktura-mellett-teherhajot-is-tamadtak-az-oroszok-haborus-hireink-vasarnap-885771",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/podcast/20261224/azert-koltunk-el-nagyon-sok-penzt-hogy-keveset-termeljunk-ifj-szepsy-istvan-a-tokaji-csucsborokrol-884042"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9ea4a34a04fb29ce2146ca0be140b50a4f33ffaaf981d444c6d7dde81935637f",
+        "variants": {
+          "original": {
+            "body": "Az Egyesült Államok elnöke vasárnap a Truth Social közösségi platformon kijelentette, hogy nem Kína, nem Oroszország és nem bárki más, hanem a Federal Reserve az ország legnagyobb és legveszélyesebb ellensége, mivel ez az amerikai jegybank az Egyesült Államokat és a gazdasági jólétet érinti. Trump szerint ha a Fed tönkreteszi a jólétet és nem engedi kibontakozni a gazdasági növekedést, nagyon rossz dolgok történhetnek hamar, miközben ő a világ legalacsonyabb kamatszintjét követeli az országnak. A nemzetközi Külföld rovat híreként szereplő konfliktusban a Fed december elején az idén második alkalommal, 25 bázisponttal emelte irányadó kamatát a 4,00-4,25 százalékos sávba, Kevin Warsh elnök pedig a túl magas inflációval indokolta a döntést. A fogyasztói árak emelkedése meghaladja a 2 százalékos inflációs célt a Trump-féle vámintézkedések és az iráni háború miatt, így a második ciklusban állandósult vitában az elnök megkérdőjelezi a jegybank politikai függetlenségét."
+          },
+          "tolkien": {
+            "title": "A Jegybank Árnyéka a Gazdaság Trónján",
+            "body": "Az Egyesült Államok ura vasárnap a Truth Social üzenőkövén kijelentette, hogy nem a távoli keleti birodalmak vagy északi hatalmak, hanem a Federal Reserve nevű bástya az ország legnagyobb és legveszélyesebb ellensége, amely a birodalom jövőjét és jólétét fenyegeti. E sötét hatalom döntései megfojthatják a gazdasági növekedés aranyló korát, és ha a bástya romba dönti a jólétet, hirtelen és könyörtelen vész szakad a földre. A távoli Külföld krónikái szerint a jegybank trónján ülő Kevin Warsh 25 bázisponttal emelte az irányadó kamatot a 4,00-4,25 százalékos sávba, mert a fogyasztói árak tüze továbbra is túl magasan égett a vámok és az iráni háború viharaiban. Az uralkodó a második ciklus viharos hajnalától kezdve követeli a kamatok letörését, ostrom alá véve a szentély politikai függetlenségét."
+          },
+          "reito": {
+            "title": "A kamatemelés visszavág, avagy Trump frontot nyit a jegybank ellen",
+            "body": "Az amerikai elnök vasárnap a Truth Social felületén kerek perec kijelentette, hogy Kína és Oroszország helyett a Federal Reserve az Egyesült Államok legveszélyesebb ellensége, amely közvetlenül az ország jólétét veszélyezteti. Ha a jegybank továbbra is keresztbe fekszik a gazdasági növekedésnek, az elnök szerint hamarosan nagyon rossz dolgok sülhetnek ki a pénzügyi manőverekből, miközben ő maga a világ legalacsonyabb kamatait követelné a kincstárnak. A Külföld rovat frontvonalán a Fed december elején egy huszárvágással, 25 bázisponttal máris a 4,00-4,25 százalékos sávba lökte az irányadó kamatot, Kevin Warsh elnök pedig a tűzben égő inflációval – a vámok és az iráni háború áldásaival – igazolta a lépést. Az elnök a második ciklus kezdetétől lankadatlanul osztja a jegybankot a kamatok miatt, egyúttal látványosan kifüstölve a pénzintézet szent és sérthetetlennek hitt függetlenségét."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -733,7 +1284,83 @@
         "belfold",
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/k/i/n/kina-amerikai-egyesult-allamok-chip-felvezeto-kereskedelmi-haboru-technologia-geopolitika-in-855174.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/k/i/n/kina-amerikai-egyesult-allamok-chip-felvezeto-kereskedelmi-haboru-technologia-geopolitika-in-855174.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Trump nem írt alá, de nem is vétózott",
+        "url": "https://www.portfolio.hu/gazdasag/20261228/trump-nem-irt-ala-de-nem-is-vetozott-885831",
+        "published": "Mon, 28 Dec 2026 07:09:00 +0100",
+        "categories": [
+          "parliament",
+          "belfold",
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/k/i/n/kina-amerikai-egyesult-allamok-chip-felvezeto-kereskedelmi-haboru-technologia-geopolitika-in-855174.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.portfolio.hu/gazdasag/20261224/trump-megis-alairja-a-sokat-biralt-torvenyt-fajdalmas-valaszlepesre-keszulhet-a-keleti-nagyhatalom-885595",
+          "https://www.portfolio.hu/gazdasag/20261222/ellenszavazat-nelkul-ment-at-a-kongresszuson-az-uj-amerikai-exportkorlatozas-885129",
+          "https://www.portfolio.hu/gazdasag/20261221/kina-nekiment-az-usa-nak-a-legujabb-exportkorlatozasok-miatt-884945",
+          "https://www.portfolio.hu/global/20261227/kiszivargott-trump-uzenete-elkerulhetetlen-a-kinai-tamadas-kitorhet-a-harmadik-vilaghaboru-885827",
+          "https://www.portfolio.hu/global/20261223/trump-szerint-az-osszeomlas-szelen-a-kulcsfontossagu-piac-nagyszabasu-haboruval-fenyeget-a-szigoritas-885423",
+          "https://www.portfolio.hu/befektetes/20261222/ketmillio-chipet-vennenek-a-kinai-technologiai-oriasok-az-inteltol-885255",
+          "https://www.portfolio.hu/uzlet/20261221/jelentosen-szigoritja-az-ai-chipekre-vonatkozo-exportkorlatozasokat-az-egyesult-allamok-884979",
+          "https://www.portfolio.hu/gazdasag/20261218/itt-a-dontes-47-vallalatot-rakott-feketelistara-az-egyesult-allamok-884702",
+          "https://www.portfolio.hu/uzlet/20261216/200-millio-dollarnyi-lopott-nvidia-chipet-foglaltak-le-a-hatosagok-884134",
+          "https://www.portfolio.hu/cimke/kína",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/tajvan",
+          "https://www.portfolio.hu/cimke/nvidia",
+          "https://www.portfolio.hu/cimke/amerikai elnök",
+          "https://www.portfolio.hu/cimke/tsmc",
+          "https://www.portfolio.hu/cimke/chipek",
+          "https://www.portfolio.hu/cimke/Truth Social",
+          "https://www.portfolio.hu/cimke/Howard Lutnick",
+          "https://www.portfolio.hu/cimke/jensen huang",
+          "https://www.portfolio.hu/gazdasag/20261228/lesz-ido-megemeszteni-a-karacsonyi-bejglit-nagyitoval-kell-keresni-a-fontos-adatokat-a-heten-885785",
+          "https://www.portfolio.hu/portfolio-signature",
+          "https://www.portfolio.hu/global/20261228/langba-boritotta-trump-a-kozel-keletet-es-nem-latni-a-veget-885271",
+          "https://www.portfolio.hu/podcast/20261227/amerika-mar-a-poszt-trump-korszakra-keszul-usa-2026-evertekelo-884052",
+          "https://www.portfolio.hu/bank/20261227/itt-az-uj-mobilbanki-rangsor-ezek-az-appok-a-magyar-ugyfelek-kedvencei-884034",
+          "https://www.portfolio.hu/global/20261227/pattanasig-feszult-a-helyzet-egy-apro-orosz-terulet-korul-ez-lesz-ami-vegul-egymasnak-ugrasztja-a-nato-t-es-moszkvat-882202",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/premium/20261228/tbsz-miert-erdemes-meg-decemberben-szamlat-nyitnod-885207",
+          "https://www.portfolio.hu/gazdasag/20261228/mennyit-er-egy-nehezen-arazhato-vagyon-ezekre-a-kerdesekre-keszulhet-a-nav-is-885349",
+          "https://www.portfolio.hu/gazdasag/20261228/magyar-politikusok-akik-gyanusitottak-lettek-2026-ban-885835",
+          "https://www.portfolio.hu/gazdasag/20261228/trump-megnevezte-az-egyesult-allamok-legveszelyesebb-ellenseget-885833",
+          "https://www.portfolio.hu/gazdasag/20261228/trump-nem-irt-ala-de-nem-is-vetozott-885831",
+          "https://www.portfolio.hu/gazdasag/20261228/kisebb-csoda-erkezett-a-nemet-gazdasagbol-885829",
+          "https://www.portfolio.hu/gazdasag/20261227/foldindulasszeru-gyozelem-magyarorszag-szomszedjaban-megvan-ki-lephet-aleksandar-vucic-helyere-885825",
+          "https://www.portfolio.hu/global/20261227/az-energetikai-infrastruktura-mellett-teherhajot-is-tamadtak-az-oroszok-haborus-hireink-vasarnap-885771",
+          "https://www.portfolio.hu/befektetes/20261221/megszolalt-az-adohatosag-kozel-300-ezer-forint-landolhat-azok-szamlajan-akik-meg-az-ev-vege-elott-meglepik-ezt-884991",
+          "https://www.portfolio.hu/gazdasag/20261223/karacsony-elott-az-utolso-pillanatban-meg-felvett-60-milliardnyi-hitelt-magyarorszag-885427",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/gazdasag/20261221/nagy-valtozas-jon-a-buszjaratokon-januar-1-tol-885079",
+          "https://www.portfolio.hu/gazdasag/20261223/baka-andras-alairta-nagy-valtozasok-jonnek-magyarorszagon-885519",
+          "https://www.portfolio.hu/podcast/20261225/uzlet-minden-mennyisegben-ezert-tokelyre-fejlesztett-penzgyar-az-amerikai-futball-805508",
+          "https://www.portfolio.hu/podcast/20261224/azert-koltunk-el-nagyon-sok-penzt-hogy-keveset-termeljunk-ifj-szepsy-istvan-a-tokaji-csucsborokrol-884042",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9b474592ad690cc3d9f537bcf330451ed869f5c35d77f942d2c1b5d6dc4d89af",
+        "variants": {
+          "original": {
+            "body": "Az Egyesült Államok elnöke nem írta alá, de nem is vétózta meg a kongresszus által ellenszavazat nélkül elfogadott, csempészet visszaszorítását célzó új chiptörvényt, amely a vasárnapokat nem számítva tíz nap elteltével elnöki aláírás nélkül is törvényerőre emelkedik. Az amerikai törvényhozási szabályok és a Truth Social felületén megjelent elnöki nyilatkozat alapján a jogszabály kötelezi a gyártókat a chipek nyomon követésére, és szigorúbb feltételekhez köti az amerikai szövetségesek – köztük Hollandia és Japán – Kínába irányuló exportját. Az elnök bírálta a szabályozást, mondván, az rontja a Pekinggel fenntartott kapcsolatokat, csökkenti Kína függőségét az amerikai technológiától, és meghiúsíthatja a mezőgazdasági termények és sertéshús értékesítéséről szóló alkut. A törvény végrehajtásáért a Howard Lutnick vezette kereskedelmi minisztérium felel majd, miközben a tajvani külügyminisztérium hétfőn visszautasította az elnök azon szavait, amelyekben a TSMC otthonaként szolgáló szigetet Kína részeként említette."
+          },
+          "tolkien": {
+            "title": "A Hatalom Csendje és a Félvezetők Árnyéka",
+            "body": "Az amerikai uralkodó nem pecsételte meg a törvényhozás kőtábláit, de nem is vetette azt a feledés homályába vétójának kardjával, így a vasárnapok számításán túl, tíz nap múlva maga az idő emeli azt törvény erejére. A Truth Social magasságából suhanó szavak szerint a chipek nyomon követésére és az északi meg déli szövetségesek – Hollandia és Japán – kereskedelmének megkötésére született rendelet feleslegesen bőszíti fel a pekingi birodalmat. Az elnök intése elhangzott a republikánus tanácsnokok zárt kapui mögött is: ha elvágják a fekete sziklák népét a ragyogó chipektől, az elkerülhetetlen háborút és Tajvan földjének elestét hozza el. Eközben Tajpej tornyai felett harag fénylik, mert a vezér szavai Kína részének nevezték a szigetet, amit a hely tartományurai azonnal visszautasítottak."
+          },
+          "reito": {
+            "title": "Ahol a Csipsz és a Kémsztori Összeér",
+            "body": "Az amerikai elnök bámulatos eleganciával se nem írta alá, se nem vétózta meg a kongresszus által egyhangúlag megszavazott, chipek nyomon követéséről szóló törvényt, amely így tíz nap alatt – a vasárnapokat kihagyva – magától lesz hivatalos. A Truth Social képernyőjéről izzó elnöki vélemény szerint ez a gigászi szigorítás csak arra jó, hogy összetörje a pekingi barátságot, megkurtítsa a sertéseladási üzleteket, és magára vonja a ritkaföldfémekből gyúrt kínai ellenlépéseket. A kulisszák mögött ráadásul az Nvidia vezérigazgatójának magánélete és a szilícium-völgyi szálak is felkavarták a port, miközben Howard Lutnick kereskedelmi minisztériuma kapja a nyakába az új szabályok végrehajtásának nem csekély örömét. A hab a tortán, hogy Tajpej azonnal helyre tette az elnököt, amiért az a TSMC-nek otthont adó szigetet egyszerűen Kínához csapta egy tollvonással."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -799,7 +1426,38 @@
         "technology",
         "foreign"
       ],
-      "image": "https://cdn.origo.hu/2026/12/seUJ75JM53Ml3tJw-H5ORQyIdhbiBAW_r4-enig2S_k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC81NDNhNjQ2MTQ3ZGU5NmYzODU2ZWViZTdjMGY4YjFhZGVjYzYxN2UwZmRkN2MzZTNhYmFiOTJmMGZkYWIyNGE2.jpg"
+      "image": "https://cdn.origo.hu/2026/12/seUJ75JM53Ml3tJw-H5ORQyIdhbiBAW_r4-enig2S_k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC81NDNhNjQ2MTQ3ZGU5NmYzODU2ZWViZTdjMGY4YjFhZGVjYzYxN2UwZmRkN2MzZTNhYmFiOTJmMGZkYWIyNGE2.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Váratlan fordulat az amerikai–kínai chipháborúban: Donald Trump nem írja alá a törvényt",
+        "url": "https://www.origo.hu/kulpol/2026/12/donald-trump-kinai-chip",
+        "published": "Mon, 28 Dec 2026 06:06:55 +0000",
+        "categories": [
+          "technology",
+          "foreign"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/seUJ75JM53Ml3tJw-H5ORQyIdhbiBAW_r4-enig2S_k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOC81NDNhNjQ2MTQ3ZGU5NmYzODU2ZWViZTdjMGY4YjFhZGVjYzYxN2UwZmRkN2MzZTNhYmFiOTJmMGZkYWIyNGE2.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/donald-trump-3"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "401b4cbef01a39956594a97f61f10ddb0395162c828256b4a11f60cedb11661b",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök a Truth Social oldalon bejelentette, hogy nem írja alá az amerikai kongresszus által december 21-én elfogadott, a mesterséges intelligenciához szükséges technológia exportját korlátozó törvénycsomagot, amely az Nvidiát is érintheti. A jogszabály elnök aláírás nélküli törvényerőre emelkedhet az amerikai alkotmányos szabályok értelmében, ami ronthatja Washington és Peking kapcsolatát, és az amerikai vállalatok, valamint munkavállalók mellett az európai technológiai vállalatokat is nehéz helyzetbe hozhatja. Az Egyesült Államok és Kína újabb fél évvel meghosszabbított kereskedelmi tűzszünete után a technológia exportja körüli feszültség tovább élezi a mesterséges intelligencia fejlesztéséért folyó globális versenyt. A republikánusok és demokraták által támogatott törvénycsomag megakadályozná, hogy a legfejlettebb amerikai félvezetők és chipgyártási technológiák eljussanak Kínába, miközben Peking ellenintézkedéseket helyezett kilátásba."
+          },
+          "tolkien": {
+            "title": "A mesterséges intelligencia csarnokain túl: Az aláíratlan parancs krónikája",
+            "body": "Donald Trump uralkodó a Truth Social üzenőkövén bejelentette, hogy megköti kezét a hallgatással, és nem pecsételi meg az amerikai kongresszus által december 21-én napvilágra hozott exportkorlátozási törvénycsomagot, amely a hatalmas Nvidia birodalmát is sújthatja. E döntés árnyékában az amerikai alkotmányos törvények rituáléja szerint a pecsét hiányában is érvényre emelkedhet a jogszabály, amely Washington és Peking határain túl az európai céhek műhelyeit is súlyos próbák elé állítja. Az Egyesült Államok és Kína birodalmai közt megkötött, fél évre szóló fű alatti fegyvernyugvás után a mesterséges intelligencia titkos tudásáért és fémjeleiért folyó globális viadal újabb viharokat kavar a nemzetközi ellátási láncok tengerén. A törvénycsomag, melyet a két nagy párt tanácsa egyaránt szentesített, arra hivatott, hogy elzárja a legfényesebb amerikai félvezetőket a keleti birodalomtól, ám Peking már most harci kürtöket fúj és ellencsapásokat ígér."
+          },
+          "reito": {
+            "title": "A chipháború csattanója: Trump kihagyja a ceremóniát",
+            "body": "Donald Trump amerikai elnök a Truth Social felületén közzétett bejelentésében kinyilvánította, hogy esze ágában sincs aláírni a kongresszus által december 21-én elfogadott exportkorlátozási törvénycsomagot, amely közvetlenül célba veszi a chipgyártás óriását, az Nvidiát. Az elnöki kéznyomás elmaradása ellenére az amerikai alkotmányos szabályok bűvészmutatványának köszönhetően a jogszabály így is simán törvényerőre emelkedhet, miközben Washington és Peking gazdasági kötéltánca az európai technológiai cégeket is a mélybe ránthatja. Az Egyesült Államok és Kína frissen meghosszabbított, fél évre szóló kereskedelmi tűzszünete után a mesterséges intelligencia világméretű versenye még izgalmasabbá válik, ahogy a félvezetők áramlását korlátozó szabályok életbe lépnek. A republikánusok és demokraták által egyaránt megszavazott csomag az amerikai technológia kínai útját hivatott elvágni, Peking pedig máris bejelentette a saját, szigorú ellenintézkedéseit."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
