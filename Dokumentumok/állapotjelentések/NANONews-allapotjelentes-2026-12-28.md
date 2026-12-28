@@ -243,3 +243,64 @@ A mérési időszakban az összes figyelt forrásból **45 egyedi cikk** lenne a
 | Tőzsde | 0 |
 
 Összes egyedi besorolt cikk **45**. Egy cikk minden érintett rovatban egyszer szerepel.
+
+## 04:00
+
+Mérési időszak 2026-12-27 16:02:26–2026-12-28 04:00. Mentés indítása 2026-12-28 04:06:32. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/589abe2a6357b8a396fbfba323d8d6f9b54ca414) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/589abe2a6357b8a396fbfba323d8d6f9b54ca414/data/latest.json)
+
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 18 | 7 | 0 | 7 | 7 | 7 | 7 | 100,0% | 0 |
+| HVG | 18 | 7 | 0 | 7 | 7 | 7 | 7 | 100,0% | 0 |
+| Nemzeti Sport | 22 | 9 | 0 | 9 | 9 | 9 | 9 | 100,0% | 1 |
+| NBAnews.hu | 5 | 5 | 0 | 5 | 5 | 5 | 5 | 100,0% | 0 |
+| Fűzővel kifelé! | 3 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| 444.hu | 10 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 0 |
+| Portfolio.hu | 11 | 7 | 0 | 7 | 7 | 7 | 7 | 100,0% | 0 |
+| Origo.hu | 44 | 5 | 0 | 5 | 5 | 5 | 5 | 100,0% | 1 |
+| Összesen | 131 | 46 | 0 | 46 | 46 | 46 | 46 | 100,0% | 2 |
+
+A [délutáni szám](https://github.com/ngynrbrt-prog/nanonews/actions/runs/52126837197/job/161184545949) 16:02:26-kor jelent meg. A [határidőig közzétett állapotban](https://github.com/ngynrbrt-prog/nanonews/actions/runs/52206674875/job/161440963014) (2026-12-28 03:05:01) a kapcsolódó cikkekkel együtt 49 egyedi cikkből 2 várt az Eredeti, Tolkien vagy Rejtő Jenő változat pótlására vagy frissítésére. 
+
+**Az éles szám egyedi cikkei forrásonként** (zárójelben a stílusra várók száma)
+
+Telex 5 (0), HVG 1 (0), Nemzeti Sport 5 (1), NBAnews.hu 3 (0), Fűzővel kifelé! 7 (0), 444.hu 7 (0), Portfolio.hu 14 (0), Origo.hu 7 (1).
+
+### A következő kiadás adatállapota
+
+Tervezett kiadás **2026-12-28 05:00**. Az utolsó RSS-gyűjtés (`lastRssCollection`) ideje 2026-12-28 03:03:32 (másodpercre kerekítve), a gyűjtés kora a méréskor 56 perc 28 másodperc. Az RSS-forráscommit ideje 2026-12-28 03:03:55.
+
+A mérési időszakban az összes figyelt forrásból **46 egyedi cikk** lenne alkalmas a kiadásra. Ebből 46 Eredeti, 46 Tolkien tollából és 46 Rejtő Jenő-változat készült el. Mindhárom változat 46 cikknél áll rendelkezésre. A mentésben nincs érvényes Commons-kép. Az egyetlen rögzített keresési eredmény `unavailable` jelölésű. A 04:01:40-kor mentett gyűjtés már a mérési határ után érkezett, ezért nem része a kimutatásnak. Ez előzetes adatállapot, a kiadásig frissebb mentés érkezhet.
+
+### Rovatok a következő kiadáshoz
+
+| Rovat | Besorolt cikkek |
+|---|---:|
+| Arsenal | 1 |
+| Manchester City | 0 |
+| Bayern München | 0 |
+| Manchester United | 1 |
+| Como | 0 |
+| Premier League | 0 |
+| Bajnokok ligája | 0 |
+| F1 | 0 |
+| NBA | 5 |
+| NFL | 4 |
+| Seattle Seahawks | 0 |
+| Kerékpár | 0 |
+| Darts | 5 |
+| Sportgazdaság | 0 |
+| Téli sportok | 1 |
+| Környezetvédelem | 4 |
+| Filmek | 4 |
+| Ingatlan | 1 |
+| Technológia / Fejlesztések | 3 |
+| Tenisz | 1 |
+| Belföldi parlament | 3 |
+| Belföld | 5 |
+| Külföld | 11 |
+| Belföldi tőzsde | 0 |
+| Külföldi tőzsde | 2 |
+| Tőzsde | 0 |
+
+Összes egyedi besorolt cikk **46**. Egy cikk minden érintett rovatban egyszer szerepel.
