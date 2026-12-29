@@ -4771,9 +4771,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/0965ec99-3c26-4f3a-942a-1115a4ec48db.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "26b3fe5353108262569eb7e0558f42397e962d58e6f91ef4bcded021ab710fdb",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A kínai Geespace nevű vállalat pályára állította az utolsó 12 műholdat is a Csielung-3 rakétával, amellyel lezárult a Geesatcom konstellációs terv első fázisa és a 72 egységből álló hálózat a sarkvidékek kivételével a világ minden pontján elérhetővé vált. A december 27-én a korábbi 60 műholdhoz csatlakozott rendszerhez egyidejűleg akár 20 millió IoT okoseszköz és jármű navigációs rendszere csatlakozhat, hogy a földi mobilhálózatok sugarán kívül is biztosítsa a kis adatmennyiségű továbbítást, a járműkövetést, az infrastruktúra-felügyeletet és a helymeghatározást. A SpaceX Starlinkjéhez hasonlító, de alacsony energiaigényű szolgáltatást a Geespace anyavállalata, a Geely hálózatba kapcsolt járműtechnológiája, valamint a One már teszteli is a térerő nélküli területeken. A jövőben a cég a második fázis keretében további 264 egységet tervez pályára állítani a hálózati kapacitás bővítése és a szélesebb körű kereskedelmi alkalmazás érdekében."
+        },
+        "tolkien": {
+          "title": "A Mennyei Boltív Ezüsthálójának Ébredése",
+          "body": "A távoli Kína földjéről felröppenő Csielung-3 szárnyán a Geespace utolsó tizenkét égi őre is elérte a magasságot, hogy a Geesatcom konstelláció első fázisának lezárusaként hetvenkét műhold egyesüljön a fenséges rendszerré. December huszonhetedikén ez a glória a sarkvidékek jégmezőit kivéve a teljes földi világ fölött kibontakozott, hogy egyszerre húszmillió okos vándor és jármű tüzes szekerének nyújtson fonalat a hálózathoz. Miként a Starlink csillagútja, ez a magasságokból sugárzó áramlás is átkarolja a földi hálózatok árnyékán túl rejtőző vidékelemeket, terhet ugyan kevésbé hordozva, de a járművek járását és a helyek titkát hűen őrizve. A Geely acélparipái és a One nevű hírnök már próbára is teszik e láthatatlan fonalakat a térerő nélküli pusztákon."
+        },
+        "reito": {
+          "title": "Műholdas expedíció: mikor a térerő meghal, a Geespace égre száll",
+          "body": "Kína nem aprózta el a dolgot, ugyanis a Geespace a Csielung-3 rakétával felküldte az utolsó tizenkét darab vasat is, amivel le is zárta a Geesatcom első körét, és beborította a Földet – a sarkvidékek jeges kivételével – a műholdas netjével. December 27 óta a 72 fősre hízott flotta már várja is a sorát, hogy egyszerre húszmillió IoT eszköz és jármű navigáció lógjon a nyakán ott, ahol a hagyományos mobilhálózatok már rég feladták a harcot. Nem egy Starlink-féle adatözönről van szó, de a kis étvágyú, alacsony energiaigényű rendszer tökéletesen alkalmas a járműkövetésre és a helymeghatározásra, amit a Geely autói és a One nevű tesztelő már élesben nyúz a puszták közepén. A történetnek persze messze nincs vége, hiszen a cég a második menetben még 264 újabb műholdat akar fellőni, hogy aztán tényleg semmi se maradjon le a hálózatról."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -4785,8 +4798,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/e/l/i/eli-lilly-fogyasztoszer-880053.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "cd047f31d2594f9575523f97e6aa85e2a32750fe9d5dc3f0238fcb26531d3f11",
       "relatedStories": [
         {
           "source": "Fűzővel kifelé!",
@@ -4840,7 +4853,20 @@
           },
           "archiveDate": "2026. 12. 02."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A fogyasztószerek külföldi piacán az amerikai Eli Lilly lett a piacvezető, megelőzve az elsőként lépő dán Novo Nordisket az elhízás elleni készítmények versenyében. A gyakorlatban ez azt jelenti, hogy az Eli Lilly tirzepatid hatóanyagú Mounjaro és Zepbound készítményei vették át a vezetést a piacon, miközben a Novo Nordisk korábban az Ozempic, majd a Wegovy nevű szerekkel indította el a GLP-1 alapú készítmények forradalmát. A Portfolio Signature előfizetés keretében a PRO szolgáltatás havi díja 2 990 forint, az egyéves hozzáférés díja pedig 29 845 forint, amellyel 10 havi díjért cserébe 12 havi szolgáltatás kapható. Ezt a külföldi gyógyszerpiaci fordulópontot a Portfolio.hu cikke mutatja be, amely Signature előfizetéssel olvasható tovább."
+        },
+        "tolkien": {
+          "title": "A hatóanyagok vihara a gyógyító birodalmak határain túl",
+          "body": "A távoli külföldi földek gyógyszerpiacán ádáz küzdelem dúl, ahol az amerikai Eli Lilly ifjú hatalma ragadta magához a korona ékkövét, letaszítva a rúnákkal rajzolt utat először taposó Novo Nordisket. Ez a mérföldkő azt jelenti, hogy a tirzepatid kettős erejű varázslata és a GIP hormon ösvényeit is járó Mounjaro meg Zepbound diadalmaskodik, miután a GLP-1 szerek első hajnalán az Ozempic és a Wegovy hódított. A krónika e fejezete a Portfolio.hu lapjain folytatódik, ahol a gyógyítók titkaihoz Signature előfizetés kulcsa nyit ajtót: a PRO szolgáltatás havi díja 2 990 ezüstpénz, míg az egyéves vándorlás 29 845 forintba kerül, tíz hónap áráért kínálva tizenkét hónapos bölcsességet."
+        },
+        "reito": {
+          "title": "Hajrá, zsírpusztítók! Amikor az amerikai kihívó lehagyja a dán úttörőt",
+          "body": "A nemzetközi fogyasztószer-piacon valóságos adok-kapok zajlott le, amellyel kapcsolatban a külföldi frontvonalon az amerikai Eli Lilly ellopta a show-t az elsőként induló Novo Nordisk elől. Ez a gyakorlatban azt eredményezi, hogy az Eli Lilly kétkulacsos, GLP-1 és GIP receptorokra is ható Mounjaro és Zepbound szerursa vitte a pálmát, miközben a Novo Nordisk régóta íródó sztorija az Ozempiccel és a Wegovyval indult be. A Portfolio.hu cikke szerint a történet ezen a ponton még nem ér véget, hiszen Signature előfizetéssel folytatódik a buli: a PRO szolgáltatás havi ára 2 990 forint, az éves csomag pedig 29 845 forintba fáj, amivel tíz havi árért cserébe tizenkét hónapnyi olvasmányt kap az ember."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -4852,9 +4878,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b5f298dc-5d0d-4bcd-836d-dbd66564dfdf.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "3cb756c73ca5e84976f3fc54242584e356abf87680ce4c28a75f6dc25bf0e616",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Megjelent a 28 milliárd forint értékű közbeszerzési kiírás, amely az országos közúthálózat kritikus állapotú hídjainak felújítását, megerősítését vagy teljes átépítését érinti. A több évre ütemezett felújítási program első szakaszában jövőre 14 megyében 27 országos közúti híd újul meg, amelyekre külön lehet pályázni. A hazai közlekedési infrastruktúra fejlesztését szolgáló program keretében egyebek mellett az újirázi Sebes-Körös-hidat, a perei Hernád-hidat, a kiskőrösi csatornahidat, valamint mezőberényi, körösladányi, kunszentmártoni, szolnoki, tatabányai és lenti hídhelyszíneket is érint a munkálatsorozat. Az autópálya-koncesszió megszűnésével felszabaduló költségvetési forrásokból finanszírozott beruházás azért is fontos, mert számos érintett hídon már évek óta súly- vagy sebességkorlátozás, sávlezárás, illetve ideiglenes műszaki beavatkozás volt érvényben."
+        },
+        "tolkien": {
+          "title": "A holt vizek felett átívelő kőtestvérek sorsa megpecsételődött",
+          "body": "Megjelent a huszonnyolc milliárd aranyat – forintot – érő közbeszerzési kiírás, amely az országos úthálózat kilencvenhárom roskadozó építménye közül huszonhét sebesült kőhíd megmentését hirdeti meg. A több esztendőn át gyűrűző program első virradataként tizennégy tartományban jövőre huszonhét hazai utat hordozó hidat fognak megerősíteni vagy újjászületésre ítélni, a cégek pedig külön-külön ösvényen haladva pályázhatnak a munkákra. Az újirázi Sebes-Körös-híd, a perei Hernád-híd, a kiskőrösi csatornahíd, valamint a mezőberényi, körösladányi, kunszentmártoni, szolnoki, tatabányai és lenti átkelők mind e hatalmas ívű vándorlás részeseivé válnak. Mivel e szentélyeken túl sokáig csak súlyoktól roskadozó korlátozások, fojtogató sávlezárások és törékeny ideiglenes támaszok őrizték a járók lépteit, az autópálya-koncesszió láncainak lehullásával felszabadult kincstári kútból most új erő árad a megfáradt pillérekbe."
+        },
+        "reito": {
+          "title": "Hídavatás huszonnyolc milliárdból: amikor a rozsda is megremeg",
+          "body": "Megjelent a huszonnyolc milliárdos közbeszerzési kiírás, amely az országos közúthálózat huszonhét kritikus állapotú hídját veszi célkeresztbe. A többévesre tervezett művelet első köre jövőre tizennégy megyében indítja be a betontörőket, ráadásul hídonként külön-külön lehet majd pályázni, ami nem kis versenyt ígér a kisebb cégeknek is. Az újirázi Sebes-Körös-híd, a perei Hernád-híd, a kiskőrösi csatornahíd, valamint a mezőberényi, körösladányi, kunszentmártoni, szolnoki, tatabányai és lenti átkelők végre maga mögött hagyhatják az évek óta bevezetett sávlezárásokat, sebességkorlátozásokat és a drótokkal összetákolt ideiglenes csodákat. Az autópálya-koncesszió megszüntetésével megcsappant a bürokratikus köd, a felszabadult kassza pedig zöld utat ad a régóta halogatott, életveszélyesnek tűnő betonműtárgyak rendbetételéhez."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -4866,8 +4905,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/11/1Pw2GWfRgyhxwerlDb8-RrBohywAlkVEhNg79R80V7k/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMS8xMS8wMjJjZmJjZmU1ZTdkMjNhMjJiZWE3NjAwNDBkOGM4YWI1Mjg2ZTkyMzI5YTM0OTExMTJjOTNkN2JjYjM1NjJh.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "ab8bec0c0fb7d3f8cc3fc49168e91b5b997bd50db8e2413fe6a09a39b718ab3d",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -5008,7 +5047,20 @@
           },
           "archiveDate": "2026. 11. 30."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az elmúlt hónapokban milliárdos magyarországi megbízásokat szereztek a belföldi fejlesztésekben a külföldön korábban kartellezésért és versenyjogi visszaélésekért megbírságolt osztrák cégek, a Strabag és a Swietelsky. Emiatt a Strabag a Magyar Közút idei útfelújítási programjában ötven helyszínen dolgozhat, és az állami közútkezelő húszrészes aszfaltbeszerzési tenderéből tizenhármat a két vállalat közösen nyert el. A Magyar Nemzet által szemlézett adatok szerint Ausztriában a Strabagra 146 millió, a Swietelskyre 27,15 millió eurós bírságot szabtak ki, miközben a Strabag Szlovákiában és Németországban, a Swietelsky pedig egy romániai vesztegetési ügyben is érintett volt. Magyar Péter miniszterelnök októberi parlamenti felszólalásában a korrupciós kiskapuk bezárásáról beszélt, és a magyar vállalkozásoknak munkát biztosító beruházásokat ígért."
+        },
+        "tolkien": {
+          "title": "A vaspántos árnyékok bevonulása a hazai mezőkre",
+          "body": "Idegen tájak bűnéért megbélyegzett, hatalmas osztrák vállalatok, a Strabag és a Swietelsky vetették meg lábukat a magyarországi földek útjain az elmúlt hónapok során. Ennek következtében a belföldi fejlesztések és a Magyar Közút tizenhárom aszfaltbeszerzési, valamint ötven útfelújítási helyszíne ezen külföldi óriások kezére jutott. A múlt viharaiban Ausztria földjén a Strabagra 146 millió, a Swietelskyre 27,15 millió eurós büntetést mértek kartellezés miatt, míg Szlovákiában, Németországban és romániai vesztegetési ügyekben is súlyos vádak árnyéka vetült rájuk. Magyar Péter miniszterelnök októberi parlamenti szavai pedig a korrupciós kapuk bezárásáról és a hazai nép vállalkozásainak szánt munkáról harsogtak e birodalmi ügyletek közepette."
+        },
+        "reito": {
+          "title": "Aszfaltmágusok büntetéstől izzó pénztárcával a magyar utakon",
+          "body": "A külföldön kartellezésért jól megpörkölődött osztrák cégek, a Strabag és a Swietelsky az elmúlt hónapokban simán behúzták a milliárdos magyarországi megbízásokat a belföldi fejlesztések piacán. Ennek az lett a pikáns eredménye, hogy a Magyar Közút idei útfelújítási programjában a Strabag ötven, a Swietelsky pedig tizenhat helyszínen lapátolhat, sőt a húszrészes aszfaltbeszerzési tenderből tizenhármat vihetnek ketten. A cédulákon persze ott a múlt: Ausztriában a Strabag 146 millió, a Swietelsky 27,15 millió eurós büntetést kapott, nem beszélve a szlovákiai, németországi botrányokról és a román tisztségviselőknek fizetett húszmillió eurós kenőpénzes buliról. Mindezt ráadásul úgy, hogy Magyar Péter miniszterelnök októberi parlamenti felszólalásában még a korrupciós kiskapuk bezárásáról és hazai vállalkozások támogatásáról osztott ígéreteket."
+        }
+      }
     },
     {
       "source": "Nemzeti Sport",
@@ -5020,9 +5072,22 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/x7gSgQo7ncWdKWn0QeDk4LwNgRqWA_s2GSkFPSoQo_c/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvOWRlMWY2MDhmODA1ZDExYTc4Yjk0NWFkMGRjMGQ1MjhhZWQzYjAyNDFiNzU0Y2FkZjNkZmFlNGFjNzA0NjcwNA.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "6dd87434ca7c99b4db03e8c908e3b834b2a4182185d597802a56e8aa1c5d3810",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Skribek Alen, a ZTE FC korábbi házi gólkirálya augusztus közepén kilencszázezer euróért az azeri Neftcihez szerződött, ahol kettő plusz egy évre szóló megállapodást kötött, hogy a belföldi sportéletben is figyelemmel kísért bajnoki címért és kupagyőzelemért harcoljon. A magyar támadó az őszi szezon tizenhat mérkőzésén 843 percet játszva három gólt és egy gólpasszt jegyzett, csapata pedig a címvédő Sabahhal azonos pontszámmal, a második helyen telelve a negyeddöntőre készül a kupában. A 25 éves futballista célja, hogy megismételje zalaegerszegi teljesítményét legalább tíz góllal és öt gólpasszal, míg az 1937-ben alapított klub a jubileumi, kilencvenedik évfordulóját aranyéremmel ünnepelné. Az ukrán Jurij Vernidub vezetőedző együttese a nyári, 2.21 millió eurós mínusszal zárult átigazolási időszak után csupán egy vereséget szenvedett el az őszi szezonban."
+        },
+        "tolkien": {
+          "title": "A bazaltbércek ligájának vándora és a kilenc évtized aranyló vágya",
+          "body": "Skribek Alen, a ZTE FC egykori dicső gólkirálya augusztus derengésében kilencszázezer ezüstpénzért Azerbajdzsán földjére lépett, és kettő plusz egy esztendőre kötött szövetséget az azeri Neftci csapatával a belföldi futballcsatározások mezején. A hős harcos az őszi évszak tizenhat viadalán 843 percen át küzdve három találatot és egy döntő átadást aratott, míg Jurij Vernidub vezér serege a bajnoki trónusért és a kupagyőzelemért viaskodva, a címvédő Sabah lovasaival holtversenyben, a dicsőséges második helyen telel. A 25 esztendős csatár arra vágyik, hogy megismételje zalaegerszegi tetteit tíz gól és öt gólpassz szövésével, míg az 1937-ben alapított, kilencvenedik évfordulóját számláló klub aranykoszorúval ékesítené fennállását. A nyári hadműveletek során 2.21 millió eurós veszteséggel kovácsolt, csupán egyetlen vereséget számláló tábor arra tör, hogy az európai csaták mezőjére lépjen."
+        },
+        "reito": {
+          "title": "Kilencszázezer eurós átszállás: Baku zöld mezőin rohan a magyar csatár",
+          "body": "Skribek Alen, a ZTE FC egykori házi gólkirálya augusztus közepén pont kilencszázezer euróért pakolt át Azerbajdzsánba, ahol a Neftcivel egy kettő plusz egy éves papírt aláírva vetette bele magát a belföldi bajnoki és kupaküzdelmekbe. A huszonöt éves támadó az őszi szezon tizenhat meccsén összesen 843 percet futballozott össze, három góllal és egy gólpasszal gazdagodva, míg Jurij Vernidub mester csapata a címvédő Sabahhal holtversenyben, a tabella második helyén telel és a kupanegyeddöntőre hangol. A magyar játékos arra hajt, hogy megismételje a zalaegerszegi mérlegét legalább tíz góllal és öt gólpasszal, miközben az 1937-es alapítású klub a kilencvenedik évfordulóját egy fényes aranyéremmel dobná fel. A nyáron 2.21 millió eurós mínusszal átalakított, az ősszel mindössze egyszer bukdácsoló gárda most ott tart, hogy ha így folytatják, még európai kupaporondra is kifutnak."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5036,8 +5101,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1870727314-brusszel-eu-csatlakozas-eu-tagsag-europai-europai-bizottsag-europai-pa-730597.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "2bf4e01d6a8365c9bf8f8620416bec16dc3870ed6417735fca747c5980d3cc65",
       "relatedStories": [
         {
           "source": "Telex",
@@ -5319,7 +5384,20 @@
           },
           "archiveDate": "2026. 12. 19."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Egyesült Államok váratlan támadása nyomán az Európai Unió brüsszeli nyilatkozatot adott ki, amelyet a szlovák külügyminisztérium kivételével minden tagállam aláírt. Kallas hangsúlyozta, hogy a nemzetközi jogot és az ENSZ Alapokmányának elveit minden körülmények között tiszteletben kell tartani, és az EU kész támogatni a diplomáciai erőfeszítéseket a béke és stabilitás megőrzése érdekében. A szlovák külügyminisztérium közlése szerint azért nem írták alá a dokumentumot, mert az nem nevezte meg konkrétan az Egyesült Államokat a nemzetközi jog megsértőjeként, miközben a BME kollégiumi felvételi eljárását is elmarasztalta a NAIH. A belföldi parlament és a külföldi diplomáciai fejlemények keresztszabályozási kérdései így egyszerre érintik a hazai egyetemi adatkezelést és a nemzetközi uniós állásfoglalást."
+        },
+        "tolkien": {
+          "title": "A birodalmi csapás és az el nem harsogott szó pecsétje",
+          "body": "Az Egyesült Államok váratlan támadása dörrent fel a világ egén, mire az Európai Unió brüsszeli csarnokaiban Kallas emelte szavát a nemzetközi jog és az ENSZ Alapokmányának szent elvei mellett a békéért. Az Unió seregei készen álltak a diplomáciai ösvények egyengetésére, ám Szlovákia méltóságteljes külügyminisztériuma visszatartotta pecsétjét, mert a nyilatkozat nem bélyegezte meg név szerint az Egyesült Államokat. E sötét árnyék mellett a BME kőfalaiban a NAIH szigora ítélkezett a kollégiumi felvételi iratok sorsa felett, míg a belföldi törvények és a külföldi csataterek szele egyszerre rázta meg a birodalom határait. A szövetség egessége így csorbát szenvedett a meg nem nevezett vétkes miatt, miközben az ősi törvények szövetszövedéke újabb próbák elé nézett."
+        },
+        "reito": {
+          "title": "Ahol az USA támad, Brüsszel nyilatkozik, Szlovákia pedig tartja a tollát",
+          "body": "Az Egyesült Államok hirtelen jött támadása után az Európai Unió brüsszeli irodáiban gyorsan összehoztak egy nyilatkozatot, ahol Kallas az ENSZ Alapokmányáról és a diplomáciáról tartott szép beszédet. A szlovák külügyminisztérium azonban elegánsan kihátrált a buliból, mondván: ha már lúd, legyen kövér, és nevezzék már nevén az Egyesült Államokat mint jogsértőt. Közben odahaza a NAIH is kiosztott egy pofont a BME-nek a kollégiumi felvételi adatkezelési zűrzavarai miatt, bizonyítva, hogy bürokratikus fronton sem ismernek kegyelmet. Így esett, hogy a belföldi egyetemi balhéktól a nagyhatalmi nyilatkozatokig mindenki a saját papírjait bújja."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -5331,9 +5409,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/61dc8cf0-8e88-49f5-a6dc-7e13c2e22685.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "cc31643916a53b02a3b2181eda0a18bca2a3c5e10e7e7a7017b72a79d88b0051",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A szilveszteri tűzijátékozás miatt átlagosan évente ötvenszer riasztják a tűzoltókat, ami Mosonmagyaróváron tavaly másfél milliárdos kárt okozott egy raktárban, míg máskor panellakások égtek ki az erkélyre tévedő töltetek miatt. A gyakorlati következmény az, hogy a károkozót teljes anyagi felelősség terheli, a biztosító a kifizetett összeget peres úton behajthatja a vagyonán és jövedelmén keresztül, ráadásul az ittas vagy lakott területen végzett tűzijátékozás súlyosan gondatlan magatartásnak minősül, amellyel a biztosító mentesül a fizetés alól. Az elkövető helyzetét tovább rontja, ha elmenekül a helyszínről ahelyett, hogy tűzoltót hívna, kiskorú elkövető esetén pedig a szülő vagy gondozó felelősségét is vizsgálni kell. Az Insura közleménye szerint a külföldi és hazai gyakorlatot idéző esetek rávilágítanak arra, hogy a felelőtlen pirotechnikai eszközök használata ingatlanokat és milliárdos tételeket veszélyeztet."
+        },
+        "tolkien": {
+          "title": "A robbanó szikrák árnyéka és a pusztulás örök adóssága",
+          "body": "Évente ötvenszer hívják harcba a lángok eltipróit a szilveszteri éjszakában, míg Mosonmagyaróvár földjén egyetlen eltévedt tűzijáték másfél milliárdos romlást hozott a raktárakra, és máskor is porladás küldött panellakásokat. A szörnyű következmény az, hogy a károkozóra örökös adósság nehezedik, mert a biztosító peres úton elragadja minden ingó és ingatlan vagyonát, valamint jövedelmét, a lakott területen vagy ittasan végzett tűzijátékozás pedig súlyos bűnként mentesíti a biztosítót a segítség alól. Aki a helyszínről megfutamodik ahelyett, hogy a lángok ellen hívná a mentőket, az a büntetés súlyosabb vasláncát húzza magára, kiskorú elkövetőknél pedig a szülők vállára hárul a vizsgálat sötét terhe. Az Insura krónikája szerint e külföldöt és hazát érintő veszedelmek azt hirdetik, hogy a vakmerő szikrák pusztulást mérnek a magatehetetlen otthonokra."
+        },
+        "reito": {
+          "title": "A milliárdos petárda és a végtelenített csekk esete",
+          "body": "Az Insura közleménye szerint a tűzijátékozás évente átlagosan ötven alkalommal mozgósítja a tűzoltókat szilveszterkor, aminek eredményeként Mosonmagyaróváron tavaly egy eltévedt töltet másfél milliárdos kárt csinált egy raktárban, de az erkélyre hulló rakéták panellakásokat is hamuvá égettek. A poén az, hogy a számlát a tűzijátékozó állja, méghozzá évtizedekig, mivel a biztosító kifizeti ugyan a kárt, de aztán peres úton behajtja a károkozó minden ingóságán, ingatlanán és jövedelmén, ráadásul az ittas vagy lakott téri lövöldözés súlyosan gondatlan magatartásként azonnal kihúzza a biztosítót a pácból. Aki ráadásul elmenekül ahelyett, hogy tűzoltót hívna, az a súlyosabb büntetés biztos receptjét választja, kiskorú elkövetőnél pedig a szülők vagy gondozók örülhetnek a vizsgálatnak. Ez a külföldön is ismert felelőtlen szórakozás így nemcsak a zajérzékenyeket és a környezetet, hanem a bankszámlákat is alaposan átrendezi."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5345,9 +5436,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1407802605-technikai-elemzes-tozsde-grafikon-arfolyam-reszvenypiac-kereskedes-res-874732.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "692d3a2be40e9f75b57e6a6491f8f2269b9aee02e8357a6bced69d26c7008d89",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "December 16-án záráskor 1000 dollár értékben vásárolt részvények értéke a hétfői záró árfolyammal számolva 3218 dollárra emelkedett, ami a Portfolio Signature előfizetéshez és a külföldi tőkepiacok mozgásaihoz kapcsolódó pénzügyi hírek között jelent meg. A megváltozott árfolyamok következtében a befektetők vagyonának értéke rövid idő alatt háromszorosára nőtt. A cikk további része Portfolio Signature előfizetéssel olvasható tovább. A Signature PRO szolgáltatás havi díja 2 990 forint, míg az egyéves hozzáférés díja 29 845 forint, ami 10 havi díjért cserébe 12 havi szolgáltatást biztosít az olvasóknak."
+        },
+        "tolkien": {
+          "title": "A harmadfokon virradó kincs krónikája",
+          "body": "December tizenhatodikának alkonyi óráiban ezer aranyat érő dollárokért cserébe vett részvények a hétfői nap zárásakor már háromezer-kétszáztizennyolc dolláros kincsként tündököltek a külföldi piacok messzeségében. Ez a gyors gyarapodás a Portfolio Signature kapuin belül őrzött tudás és a vagyonok sorsát terelgető hírek birodalmához kapcsolja a történetet. A homályosabb ösvények elkerülése végett a cikk teljes titka csak a Signature PRO pecsétjével és előfizetésével tárul fel a vándorok előtt. A belépő ára havonta 2 990 ezüstpénznek felel meg forintban mérve, míg az egyéves vándorút díja 29 845 forintba kerül, így tíz hónap áráért tizenkét hónapnyi tudást kapnak az olvasók."
+        },
+        "reito": {
+          "title": "Hogyan csináljunk ezer dollárból hármat egy hétvége alatt?",
+          "body": "December 16-án záráskor pontosan 1000 dollárnyi részvényt vett valaki, és a hétfői zárásnál máris 3218 dollárt markolhatott fel, ami a Portfolio Signature tőzsdei és gazdasági körhintájának ékes példája. Ez a gyors pénzgyár azonban nem fut ingyen, hiszen a cikk további része csak a Signature PRO fizetős klubtagjainak érhető el. A belépőhöz havi 2 990 forintot kell leszurkolni, vagy ha valaki hosszabb távra tervez, az éves előfizetés 29 845 forintba kerül, amivel lényegében tíz hónap áráért kap tizenkét hónapnyi szolgáltatást."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5779,9 +5883,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/68b0ef74-a520-42f4-9303-669bd8970b6f.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "d21683a0055f730e18706296d806eb86bc005d5788aa227be4a78c8bedf5f82a",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az OpenAI új képességekkel bővítette a Codex Cloudot, amely a ChatGPT iPhone-alkalmazásán keresztül lehetővé teszi a felhasználók számára, hogy saját iOS-alkalmazásokat készítsenek és előnézetben megjelenítsenek. A gyakorlatban a szóban vagy szövegesen leírt ötlet alapján az AI pár pillanat alatt elkészíti az appot, amely a Codex Cloud számítási kapacitását használva egy böngészőben futó, az Apple-féle SwiftUI-ra épülő előnézetként indul el, így a technológiai fejlesztés révén nincs szükség Xcode beállításra sem a kezdéshez. Az újdonság – amely nem natív iPhone-appként fut, és a tényleges mobilra történő telepítéshez egy Xcode-ot futtató Macre van szükség – kizárólag a Plus-, Pro-, valamint vállalati előfizetők számára érhető el. A fejlesztés a mobilos alkalmazáskészítés terén hoz újítást azzal, hogy a ChatGPT integrációjával a programozási tudás hiányában is bárki létrehozhat és tesztelhet saját appokat."
+        },
+        "tolkien": {
+          "title": "A kódok birodalmának kapuja megnyílt a vándorok előtt",
+          "body": "Az OpenAI új varázslattal ruházta fel a Codex Cloudot, így a ChatGPT iPhone-alkalmazását forgató halandók mostantól saját kezeik között formálhatják meg a vágyott iOS-alkalmazásokat. E technológiai csoda belső műhelyében a kimondott vagy leírt szavak erejéből szinte villámgyorsan életre kel a megálmodott mű, amelynek élő előnézete a felhő mérhetetlen számítási kapacitásán ringatózik. Ez a SwiftUI szálaira szőtt, böngészőben ébredő látomás még nem a kőbe vésett, natív formája a tárgynak, hiszen a végleges eszközre való telepítéshez a Mac és az Xcode szentélye szükséges, és e hatalom ereje is csak a Plus-, Pro-, valamint vállalati előfizetők pecsétjével bírók számára adatott meg. A fejlesztések ezen csarnokában a jövő építői immár anélkül hívhatnak életre új formákat, hogy ismernék a kódok ősi rítusait."
+        },
+        "reito": {
+          "title": "A zsebében hordott appgyár esete a felhőkkel",
+          "body": "Az OpenAI alaposan felkavarta a békésnek hitt állóvizet azzal, hogy a Codex Cloud frissítésével a ChatGPT iPhone-appján keresztül már programozói tudás nélkül is sorozatban gyárthatók az iOS-alkalmazások. Elég csupán leírni vagy elhadarni a vágyott appot, és a Codex Cloud háttérben duruzsoló számítási kapacitása máris elővarázsol egy böngészőben futó, SwiftUI-ra épülő élő előnézetet, megkímélve a népet az Xcode fáradtságos beállításától. Mielőtt azonban bárki diadalittasan a zsebébe süllyesztené a kész művet, nem árt tudni, hogy ez egyelőre csak egy böngészős tesztváltozat, és a szigorú valóságban a mobilra telepítéshez továbbra is egy Xcode-ot futtató Mac mutatja az utat. Ez a technológiai bravúr ráadásul kizárólag a Plus-, Pro-, illetve vállalati előfizetők elit klubjának asztala, ahol a fejlesztések világában immár szóban is szinte bármi elintézhető."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -6045,9 +6162,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/73c19914-18a1-40d8-a10e-4496ae088195.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "4af09072aa5b604d3d9c9a89ea6342b032e79ee4449406482570faa5fd12e580",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Tisza Pártot a teljes szavazókorú népesség több mint fele, a pártot választani tudók és a biztos szavazók kétharmada támogatja, miközben a Medián adatai szerint a Fidesz 16 százalékon áll a teljes felnőtt népességben. Ez a hazai politikai erőviszonyokat érintő helyzet határozza meg a Tisza Párt előtt álló időszakot, amelynek nehézségeit és a 2027-es terveket a belföldi közhangulat és a pártok támogatottsági adatai kereteznek. A volt kormányfő, Orbán Viktor december 24-i Facebook-bejegyzésében áttekinthető és hadra fogható rendről, valamint a 2027-es tervek elérésére való felkészülésről írt, míg a többség háromnegyed évvel a választások után is úgy látja, hogy jó irányba mennek a dolgok az országban. A Fidesz elnöke a támogatottságukat saját mérés alapján szűk 30 százalékra tette, a stratégiájuk alapjaként pedig abban bízik, hogy a 3,4 millió Tisza-szavazó egyszer szembesül a valósággal, és 2027-ben egy magasabb rendű ítélet nyomán készen állnak majd a visszatérésre."
+        },
+        "tolkien": {
+          "title": "A mélyből fakadó esztendők árnyai és a Visszatérés ígérete",
+          "body": "A teljes szavazókorú népesség több mint fele, valamint a pártot választani tudók és a biztos szavazók kétharmada sorakozik fel a Tisza Párt zászlaja mögött, míg a Medián hírnökei a Fidesznek csupán 16 százalékot mérnek a teljes felnőtt népesség tengerében. E belföldi erőterek viharai közepette a volt kormányfő, Orbán Viktor december 24-i üzenetében németes precizitásról és hadra fogható, tiszta rendről értekezett a 2027-es esztendő céljainak elérésére készülve. Miközben a nép többsége háromnegyed év elteltével is úgy ítéli meg, hogy a birodalom útjai jó irányba kanyarodnak, a Fidesz vezére saját mérései fénylő mezőin szűk 30 százalékra becsüli híveit. A magányos stratégia arra épül, hogy a valóság vakító fénye egyszer még utoléri a hárommillió-négyszázezer Tisza-szavazót, s 2027-ben egy magasabb rendű ítélet napján a fideszes seregek készen állnak majd a dicsőséges visszatérésre."
+        },
+        "reito": {
+          "title": "A hárommillió-négyszázezer szemfényvesztése – Így fest a 2027-es futam",
+          "body": "A Tisza Párt hátvédjeként a teljes szavazókorú népesség több mint fele, valamint a pártot választani tudók és a biztos szavazók kétharmada sorakozik, míg a Medián számsorai szerint a Fidesz szerény 16 százalékon poroszkál a teljes felnőtt népesség mezőnyében. Ez a belföldi politikai terep adja a hátteret ahhoz, hogy Orbán Viktor december 24-én bejelentse: németes precizitással és hadra fogható renddel hangolták át a pártot a 2027-es tervekre. Miközben az ország lakosságának többsve háromnegyed év után is azt hiszi, hogy a szekér jó irányba gurul, a volt kormányfő saját mérésére hivatkozva szűk 30 százalékra lövi be a saját táborát. A mesteri terv csupán arra vár, hogy a valóság pofon vágja azt a hárommillió-négyszázezer Tisza-szavazót, akik nem akarnak hinni a szemüknek, hogy aztán 2027-ben egy magasabb rendű ítélet megmentse a bukott sereget."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -6749,8 +6879,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8081d096-db64-4c17-b1cf-2c9bd8fb28d9.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "308a4067570f8e731530317074358fb69b9e0b09428f69a8667ea77ac607b011",
       "relatedStories": [
         {
           "source": "Telex",
@@ -7527,7 +7657,20 @@
           "sourceHash": "3942348f29584b0942dc968d64e6b7b7623734e6c46db0938decf6a1d0422b56",
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Fidesz-KDNP európai parlamenti képviselőcsoportja írásbeli kérdéssel fordul az Európai Bizottsághoz a magyarországi belföldi közéletet érintő ügyben, miután a sajtóban olyan értesülések jelentek meg, hogy a bizottság még a választások és a kormányváltás előtt egyeztetett a Tisza Párt képviselőivel. A kormánypártok álláspontja szerint az eset a magyarországi választásokba történő, példátlanul durva külföldi beavatkozás gyanúját veti fel, és a magyar választóknak joguk van tudni a színfalak mögötti történésekről. Az ausztriai sípályáról reagáló Magyar Péter a közösségi oldalon úgy kommentálta a fejleményeket, hogy a Fidesz „úgy csúsznak le 10% alá, mint én a sípályán. Megállás nélkül”, mindezt az uniós ezermilliárdok megérkezésével összefüggésben."
+        },
+        "tolkien": {
+          "title": "A havas csúcsoktól Brüsszel kapuinak árnyékáig",
+          "body": "A Fidesz-KDNP európai parlamenti küldöttsége írásbeli kérdések szálait fonva fordul az Európai Bizottság hatalmas csarnokai felé a magyarországi belföldi politikát megrendítő ügyben, mivel a krónikák szerint a testület még a birodalmi választások és a trónfosztás előtt egyeztetéseket folytatott a Tisza Párt követeivel. A volt kormánypártok szózata úgy hirdeti, hogy e sötétben szőtt egyezcsoport a magyarországi választásokba történő, példátlanul durva külföldi beavatkozás árnyékát vetíti előre, és a népnek joga van megismerni a titkos tanácskozások rejtekét. Az osztrák hófödte bércek lejtőin száguldó Magyar Péter a hírre úgy felelt a távolból, hogy ellenfelei „úgy csúsznak le 10% alá, mint én a sípályán. Megállás nélkül”, miközben a birodalom útjain megérkeztek a hazának ígért ezermilliárdok."
+        },
+        "reito": {
+          "title": "Brüsszeli csavarok és sílécen suhanó válaszok a belföldi porondon",
+          "body": "A Fidesz-KDNP európai parlamenti különítménye hivatalos írásbeli kérdéssel rohamozza meg az Európai Bizottságot a magyarországi belföldi ügyek mezején, miután kiderült: a brüsszeli urak még a választások és a kormányváltás pezsgőzése előtt egyeztettek a Tisza Párt embereivel. A kormánypárti osztag szerint ez a titkos paktum a magyarországi választásokba történő, példátlanul durva külföldi beavatkozás gyanúját vetíti előre, és a választóknak most azonnal joguk van tisztán látni a színfalak mögötti kártyapartit. A hírt Ausztria hófödte sípályáiról elkapó Magyar Péter pimaszul csak annyit üzent a közösségi hálón, hogy a Fidesz „úgy csúsznak le 10% alá, mint én a sípályán. Megállás nélkül”, miközben az uniós ezermilliárdok is megérkeztek a kasszába."
+        }
+      }
     },
     {
       "source": "NBAnews.hu",
