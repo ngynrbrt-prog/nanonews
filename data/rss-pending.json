@@ -207,7 +207,18 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Max_Steiner_Film_Music_Achievement_Award.jpg/960px-Max_Steiner_Film_Music_Achievement_Award.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Max_Steiner_Film_Music_Achievement_Award.jpg",
+        "author": "Mbalgavy",
+        "credit": "Own work",
+        "title": "Max Steiner Film Music Achievement Award.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "2c41988192f1706a"
+      }
     },
     {
       "source": "HVG",
@@ -3518,7 +3529,39 @@
       "categories": [
         "cycling"
       ],
-      "image": "https://assets.telex.hu/images/20261228/1798467233-temp-62e171j1ujjsdifhlnb_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261228/1798467233-temp-62e171j1ujjsdifhlnb_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "A bicikli megmentette a szegénységtől, aztán a látnoka lett",
+        "url": "https://telex.hu/sport/2026/12/29/meghalt-ernesto-colnago-kerekparepito",
+        "published": "Tue, 29 Dec 2026 21:27:49 +0100",
+        "categories": [
+          "cycling"
+        ],
+        "image": "https://assets.telex.hu/images/20261228/1798467233-temp-62e171j1ujjsdifhlnb_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/feher-janos",
+          "https://telex.hu/szerzo/merenyi-daniel",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "9b9ea1f563b798d0e1ad778879d9de4e7cb4f054addf66226b874161c2c02648",
+        "variants": {
+          "original": {
+            "body": "Szombaton, 94 éves korában elhunyt Ernesto Colnago olasz kerékpárépítő és cégtulajdonos, akinek a biciklijével olyan bajnokok értek el sikereket, mint Eddy Merckx és Tadej Pogačar. Az általa alapított márka 220 csapatnak és több mint 2000 versenyzőnek szállított be kerékpárokat, amelyekkel közel 70 világbajnokságot, 18 olimpiát és több ezer egyéb versenyt nyertek. A kerékpársport legendás újítója olyan technológiai újításokat vezetett be, mint a hidegen hajlított villa, az alumínium, a scandium, valamint a karbonvázak és a tárcsafékek alkalmazása. Életútja és vállalkozása alapvetően határozta meg az országúti kerékpározás mai technológiai megoldásait."
+          },
+          "tolkien": {
+            "title": "A cambigiói mester, ki acélból és szénből kovácsolt örökkévalóságot",
+            "body": "Kilencvennégy esztendős korában elhunyt az olasz földről származó kovácsmester, Ernesto Colnago, akinek keze nyomán csodás parazsak születtek a kerékpársport hajnalán és dicső korában. Az ő műhelyéből kiáradó acélparipák segítették a legnagyobb bajnokokat, így Eddy Merckxet és Tadej Pogačart is a legfenségesebb csaták megvívásában. Nem félt a viharvert ösvényektől sem, hiszen a Párizs-Roubaix rettegett macskaköveire is karbonvázakat küldött, diadalra vezetve híveit. Emléke és a nevével fémjelzett örökség tovább él a kerékpározás végtelen mezőin."
+          },
+          "reito": {
+            "title": "A tej és a polenta hőse, aki inkább steakekre és karboncsövekre váltott",
+            "body": "Kilencvennégy éves korában elhunyt Ernesto Colnago, aki a milánói Gloria gyár alkatrészeit csövekre cserélve indította el birodalmát Cambiagóban. Az olasz kerékpárépítő nemcsak a szegénységből tekerte ki magát, de a Ferrari mérnökeivel közösen a karbonvázakat és a tárcsafékeket is rászabadította a biciklis világra. Vállalkozása végül 220 csapatnak szállított járműveket, amikkel közel 70 világbajnokságot és 18 olimpiát húztak be a nevével fémjelzett bajnokok. Még a Mapei tulajdonosát is kinyilatkoztatott lakásokkal fenyegette meg tétre menő fogadásban, de a történelem igazolta a makacs mágust."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -3589,7 +3632,35 @@
       "categories": [
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/qzaAGHwOTOzNjUlUKQR93zZwDu0u_AW44BjlXZF3k7w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvN2E4ZmM2ODJhM2UxY2Y1MTdiMmVmMmI5Mjc1MTJlYWUxZWIyZDk4YWMzNDcyYWIyMTYwNzI1OGE5YTFlYzRlOQ.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/qzaAGHwOTOzNjUlUKQR93zZwDu0u_AW44BjlXZF3k7w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvN2E4ZmM2ODJhM2UxY2Y1MTdiMmVmMmI5Mjc1MTJlYWUxZWIyZDk4YWMzNDcyYWIyMTYwNzI1OGE5YTFlYzRlOQ.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Cross nagy játékkal győzte le Greavest, Joyce meglepetésre kiejtette Van Gerwent",
+        "url": "https://nemzetisport.hu/egyeb-egyeni/2026/12/joyce-nagy-meccsen-ejtette-ki-van-gerwent-a-darts-vb-n",
+        "published": "Tue, 29 Dec 2026 21:48:50 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/qzaAGHwOTOzNjUlUKQR93zZwDu0u_AW44BjlXZF3k7w/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvN2E4ZmM2ODJhM2UxY2Y1MTdiMmVmMmI5Mjc1MTJlYWUxZWIyZDk4YWMzNDcyYWIyMTYwNzI1OGE5YTFlYzRlOQ.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "7500ed5701f590d320266ddb358490dbc6d46dad6f1e5c3c5455a33c71106f5a",
+        "variants": {
+          "original": {
+            "body": "A PDC-világbajnokság dartsküzdelmei során Ryan Joyce 4:2-re legyőzte Michael van Gerwent, míg Rob Cross ugyancsak 4:2-es eredménnyel múlta felül Beau Greaveset. A londoni tornán bemutatott összecsapások következtében Rob Cross lett az első játékos, aki bejutott a negyeddöntőbe. A harmadik fordulóban Van Gerwen és Joyce meccsén a holland 89.99-es, az angol 92.29-es átlagot ért el, míg a nyolcaddöntőben Greaves 90.96-os, Cross pedig 103.48-as körátlaggal zárt."
+          },
+          "tolkien": {
+            "title": "A célzóvasak szentélye: midőn Joyce és Cross vihara elsöpörte a bástkákat",
+            "body": "A darts mezején, a londoni tornyok árnyékában hatalmas küzdelem dúlt, mikor Ryan Joyce 4:2 arányban térdre kényszerítette a zöldfokúak és bajnokok rettegett mesterét, Michael van Gerwent. Ugyanezen a szent helyen Rob Cross is diadalmaskodott Beau Greaves felett szintén 4:2-es végeredménnyel, s dicsőségtől övezve elsőként lépett át a negyeddöntő kapuján. A harc hevületében Van Gerwen 89.99-es, míg Joyce 92.29-es szárnyalással hajított, Greaves pedig 90.96-os erővel tartotta a frontot Cross 103.48-as viharos átlaga ellenében. E nemes vetélkedésben a fém nyílvesszők csilingelése ércből kovácsolt törvényként pecsételte meg a viadal sorsát."
+          },
+          "reito": {
+            "title": "A nyolcvanas és százas körök cirkusza: amikor a dartstábla elnyelte a papírformát",
+            "body": "A londoni darts-vb porondján Ryan Joyce 4:2-es vereséggel küldte haza Michael van Gerwent, míg Rob Cross ugyanezzel a 4:2-es eredménnyel állította meg a nők legjobbját, Beau Greaveset. A tábla melletti matek végén Cross hirdethette ki elsőként a negyeddöntős üdvösséget, miután 103.48-as átlaggal szántotta fel a terepet. A vesztes oldalon Van Gerwen 89.99-cel, Joyce 92.29-cel, Greaves pedig 90.96-os átlaggal zárta a délutánt, amiből a nézők azt a gyakorlati tanulságot szűrhették le, hogy a duplák megaszkodása csúnya számlát hoz a meccs végén."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "NBAnews.hu",
@@ -4143,7 +4214,66 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/5459e60e-f29b-446b-81c1-d739013709d1.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/5459e60e-f29b-446b-81c1-d739013709d1.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Többé nem segít a romániai magyarok állampolgárságának megszerzésében az Eurotrans Alapítvány",
+        "url": "https://hvg.hu/itthon/20261229_rmdsz-eurotrans-honositasi-ugyintezes-magyar-roman-allampolgar",
+        "published": "Tue, 29 Dec 2026 21:11:57 Z",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/5459e60e-f29b-446b-81c1-d739013709d1.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://transtelex.ro/kozelet/2026/12/29/eurotrans-alapitvany-honositas-felfuggesztes-hivatalos",
+          "https://hvg.hu/360/20260428_ket-kezzel-szortak-a-valasztasok-elott-a-szerencsejatek-zrt-szponzorpenzeit-a-hataron-tulra-doltek-a-milliardok-de-jutott-a-csokosoknak-is",
+          "https://hvg.hu/itthon/20261209_otvenmillios-anyaorszagi-tamogatast-kapott-a-fidesznek-kampanyolo-rmdsz-es-politikus-alapitvanya",
+          "https://atlatszo.ro/nerdely/iskola-eurotrans-bethlen-gabor-alap-tamogatasok/",
+          "https://hvg.hu/itthon/20260430_tiz-evre-visszamenoleg-fogja-vizsgalni-a-tisza-kormany-a-kulhoni-tamogatasok-felhasznalasat",
+          "https://hvg.hu/360/20261229_szilveszter-etelek-receptek-retro",
+          "https://hvg.hu/360/20261229_jellinek-daniel-tiborcz-istvan-belgradi-irodahazak-vesztesegek-allami-toke",
+          "https://hvg.hu/itthon/20261229_bajcsy-zsilinszky-korhaz-elhunyt-no-bakterium-fertozes",
+          "https://hvg.hu/itthon/20261229_bajcsy-zsilinszky-korhaz-tragedia-halal-kihallgatas-nyomozas-rendorseg-gyanusitott",
+          "https://hvg.hu/itthon/20261229_szabadlabra-helyeztek-orosz-mihaly-zoltant",
+          "https://hvg.hu/gazdasag/20261229_opus-global-nyrt-meszaros-lorinc-tozsdei-ceg-bet-leanyvallalatok-egyesites",
+          "https://hvg.hu/kultura/20261229_gauguin-nyomaban-cezanne-arnyekaban-szazezren-lattak-a-szepmuveszeti-kiallitasat",
+          "https://hvg.hu/szerzok/hamvay-peter",
+          "https://hvg.hu/vilag/20261229_egyesult-allamok-kuba-tamadas-fidel-castro-lanya-alina-fernandez",
+          "https://hvg.hu/vilag/20261229_vlagyimir-putyin-telefon-targyalas-kuba-elnok-miguel-diaz-canel-amerikai-tamadas",
+          "https://hvg.hu/gazdasag/20261229_kobanya-kispest-lajosmizse-kecskemet-vasutvonal-kiemelt-beruhazas",
+          "https://hvg.hu/gazdasag/20261229_herendi-gabor-karacsonyra-megjovok-film-egymilliard-forint-feletti-bevetel",
+          "https://hvg.hu/itthon/20261229_renyi-balazs-egeszsegugyi-miniszterium-kommunikacios-vezeto-tavozas",
+          "https://hvg.hu/cegauto/20261229_debrecen-ittas-vezetes-jogositvany-nelkul-baleset-elo-kozvetites-video",
+          "https://hvg.hu/360/20261229_ev-vegi-szubjektiv-talalkozas-gisele-pelicot",
+          "https://hvg.hu/itthon/20261229_iden-nincs-tobb-veto-a-koztarsasagi-elnok-kihirdetett-minden-uj-torvenyt",
+          "https://hvg.hu/itthon/20261229_rmdsz-eurotrans-honositasi-ugyintezes-magyar-roman-allampolgar",
+          "https://hvg.hu/itthon/20261229_stofa-gyorgy-moszkva-oroszorszag-letartoztatas-orosz-borton",
+          "https://hvg.hu/vilag/20261229_11-eves-fiu-lett-a-tibeti-buddhizmus-spiritualis-vezetoje-mongoliaban",
+          "https://pulzus.hvg.hu/cimke/egeszseg",
+          "https://pulzus.hvg.hu/egeszseg/20261229_kollagen-pro-kontra-ervek-hatekonysag-por-ital-gel-tipusok",
+          "https://hvg.hu/360/20261216_magyar-peter-miniszterelnok-interju-elszamoltatas-politika-karacsony-alkotmanyozas",
+          "https://hvg.hu/360/20261217_keri-laszlo-portre-interju-magyar-peter-tisza-szigetek-orban-rendszer",
+          "https://hvg.hu/360/20261218_tota-w-arpad-hvg-evvegi-publicisztika-az-ige-testte-lett",
+          "https://hvg.hu/360/20261222_szabo-andrea-evvegi-publicisztika-az-en-2026om-hvg"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4e21ea717a72538ae952d5a041fdd635f7ef328393306e2ed3f934667e8f624e",
+        "variants": {
+          "original": {
+            "body": "Januártól az RMDSZ által létrehozott Eurotrans Alapítvány nem fogad új honosítási ügyeket, így a romániai magyarok a jövőben nem kapnak tőle segítséget az egyszerűsített magyar állampolgárság megszerzéséhez. Az érintettek számára a folyamatban lévő ügyekkel még foglalkoznak, miközben az októberben felmerült tervek szerint a honosítást a jövőben a külképviseletekre bízhatják. Az alapítvány 2015 óta nyújtott ingyenes adminisztratív segítséget a honosítási ügyekben, és 2010 és 2025 vége között összesen 18 milliárd forint támogatást kapott az Orbán-kormányoktól a Bethlen Gábor Alapon keresztül. Az Átlátszó Erdély áprilisi adatai szerint az alapítvány 2025-ig 125 ezer honosítási kérelemnél működött közre, támogatva a kettős állampolgárság intézményét, amelynek felvételét az erdélyi magyar érdekvédelmi szervezetek is szorgalmazták."
+          },
+          "tolkien": {
+            "title": "Az Eurotrans kapuinak záródása és a honosítás ösvényeinek változása",
+            "body": "Január havától kezdődően az RMDSZ által életre hívott Eurotrans Alapítvány beszünteti az új honosítási kérelmek befogadását, örökre átalakítva a romániai magyarok magyar állampolgárságért vezető útját. A már elindult és úton lévő ügyek sorsát még viselik, míg a távol jövőben a külképviseleti hivatalok falai közé költözhet e feladat. E szervezet 2015 óta nyújtott ingyenes segítséget a kérelmezőknek, miközben 2010 és 2025 vége között az Orbán-kormányok kincstárából, a Bethlen Gábor Alapon keresztül összesen 18 milliárd ezüstpénzzel felérő forrást kapott. Az Átlátszó Erdély feljegyzései szerint ezen utakon 2025-ig 125 ezer honosítási kérelem talált segítő kézre, pecsétet adva a nemzet egységének megélésére."
+          },
+          "reito": {
+            "title": "Pecsét a papírokon: lezárul az Eurotrans honosítási korszaka",
+            "body": "Januártól az RMDSZ által alapított Eurotrans Alapítvány hivatalosan bezárja a kapuit az új honosítási ügyek előtt, így a romániai magyaroknak új útvonalakat kell keresniük a magyar állampolgárság megszerzéséhez. A már folyamatban lévő papírmunkákat még végigvigyzik, mielőtt a kormányzati tervek szerint a külképviseletek veszik át a stafétát. Az alapítvány büféasztal helyett ingyenes ügyintézéssel várta a népet 2015 óta, ami nem csoda, hiszen 2010 és 2025 vége között az Orbán-kormányoktól a Bethlen Gábor Alapon keresztül összesen 18 milliárd forint gurult a számlájukra. Az Átlátszó Erdély adatai szerint ezzel a tőkével a hátuk mögött 2025-ig összesen 125 ezer honosítási kérelemnél segédkeztek, lefedve a hazai bürokrácia legmélyebb erdélyi bugyrait is."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -4190,7 +4320,38 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://assets.telex.hu/images/20261228/1798464456-temp-tdngujd4sq260ejblpk_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261228/1798464456-temp-tdngujd4sq260ejblpk_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Ráengedték a mesterséges intelligenciát az orosz hidegháborús világvége-rádió adására, meglepő dolgok derültek ki",
+        "url": "https://telex.hu/techtud/2026/12/29/vilagvege-radio-mesterseges-intelligencia-uvb-76-feltores",
+        "published": "Tue, 29 Dec 2026 23:00:36 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://assets.telex.hu/images/20261228/1798464456-temp-tdngujd4sq260ejblpk_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/nagy-nikoletta",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fb19456be1887b18e03a7f41c3d1e5a6cd85edd910fdc5b030b9d66386018be1",
+        "variants": {
+          "original": {
+            "body": "Egy észt haditechnikai és MI-szakértő, Erik Markus Kannike mesterséges intelligencia, közel négyezer üzenet, egy régi szovjet katonai kézikönyv és egy 2005-ös napló segítségével megfejtette az orosz hidegháborús világvége-rádió, a Buzzer (UVB–76) üzeneteinek logikáját. Az eredmények szerint a rendszer alapvető működése követei a szovjet szabályokat, az adások pedig hívójelekből, számokból és kódószavakból állnak, miközben nukleáris rendszerekhez való kötődésre utaló bizonyítékot nem találtak. Kannike algoritmusa 63 százalékos pontossággal megjósolta a 2026. december 9-i gyakorlat üzeneteit, a következő hasonló rádióforgalmi megélénkülést pedig 2027."
+          },
+          "tolkien": {
+            "title": "A zümmögő árnyak krónikája: Érintés a rejtélyes éteren",
+            "body": "Az éter végtelen óceárán, hol fél évszázada kísért a zümmögő Buzzer hangja, Erik Markus Kannike észt tudós mesterséges intelligencia és ódon, sötét szovjet iratok segítségével leplezte le a titkos rúnák logikáját. A dermesztő rejtély mögött nem a világvégét hozó tűz, hanem szigorú parancsok és évezredesnek tűnő katonai szertartások rendje rejtőzik, melyet az algoritmusok fénylő hálója fosztott meg félelmetes mágiájától. Az óriási adathalmazból kikovácsolt számítások révén a szakértő előre megjósolta a jövő rejtélyes üzeneteinek érkezését, új fejezetet nyitva a hidegháború titgainak könyvében. A sors következő jele 2027."
+          },
+          "reito": {
+            "title": "A világvége-rádió esete a mesterséges intelligenciával: Nincs atom, csak egy jó kis kézikönyv",
+            "body": "Míg a népek a hidegháborús Buzzer atomrakétákat indító apokalipszisétől rettegtek, egy észt szakértő, Erik Markus Kannike mesterséges intelligenciával és egy porlepte 1986-os szovjet kézikönyvvel egyszerűen kibogozta az orosz katonai rádió adásainak logikáját. A titokzatos zümmögés mögött nem a világ vége, hanem egy precíz névsorolvasás és egy rutinellenőrző rendszer rejtőzik, ahol a valódi parancsokat eddig is papíron, lepecsételt borítékokban őrizték. Az MI annyira beletrafált a rendszer ritmusába, hogy egy 2026 decemberi gyakorlat üzeneteit már előre, percre pontosan megjósolta a korábbi adatok alapján. Aki pedig ellenőrizni akarja az észt szakértő számításait, az 2027."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Telex",
@@ -4201,7 +4362,38 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://assets.telex.hu/images/20261229/1798578151-temp-k0tc2jg3m2e0chgfjpi_cimlap-normal.jpg"
+      "image": "https://assets.telex.hu/images/20261229/1798578151-temp-k0tc2jg3m2e0chgfjpi_cimlap-normal.jpg",
+      "prepared": {
+        "source": "Telex",
+        "title": "Kiemelt beruházás lett a a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztése",
+        "url": "https://telex.hu/belfold/2026/12/29/kobanya-kispest-lajosmizse-kecskemet-vasutvonal-vitezy-david-kiemelt-beruhazas",
+        "published": "Tue, 29 Dec 2026 22:33:48 +0100",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://assets.telex.hu/images/20261229/1798578151-temp-k0tc2jg3m2e0chgfjpi_cimlap-normal.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://telex.hu/szerzo/nador-andras",
+          "https://telex.hu/kedvenceink"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "73e5e358da3d1f7a8c094b80cb9572c34c2eb8c2346510e34b0cab61371ef1eb",
+        "variants": {
+          "original": {
+            "body": "A kormány a keddi Magyar Közlönyben megjelent kormányrendeletével kiemelt beruházássá nyilvánította a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztésének előkészítését és megvalósítását, amelynek koordinációs feladataira a Pest Megyei Kormányhivatalt vezető kormánymegbízottat, hatóságként pedig a Pest Megyei Kormányhivatalt jelölte ki. Ez a döntés biztosítja, hogy a beruházásnál az Országos Építészeti Tervtanács járjon el, míg külön településképi szakmai konzultációnak nincs helye. Vitézy Dávid korábbi bejelentése szerint a kormány ehhez a vonalhoz 240 milliárd forintot különített el uniós forrásból. A budapesti agglomeráció ezen utolsó teljes egészében egyvágányú, villamosítatlan fővárosi elővárosi vasútvonalán, amelynek fejlesztését már novemberben társadalmi egyeztetésre bocsátották, a lassú és elavult infrastruktúra ellenére jelentős az utasforgalom."
+          },
+          "tolkien": {
+            "title": "A vasút árnyékos ösvénye, hol az acél új hajnalt vár",
+            "body": "A keddi Magyar Közlöny szent tekercseiből hír jوة; a kormány kiemelt beruházássá nyilvánította a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztésének előkészítését és megvalósítását. E nemes feladat koordinálására a Pest Megyei Kormányhivatalt vezető kormánymegbízott lépett elő, míg közigazgatási hatóságként maga a Pest Megyei Kormányhivatal őrködik a folyamat felett, az Országos Építészeti Tervtanács szigorú szeme alatt, elkerülve a helyi településképi konzultációk rögös ösvényeit. Vitézy Dávid korábbi szavai szerint kétszáznegyven milliárd ezüstpénz – uniós források aranya – tétetett félre e szárnyaló vaspálya megújítására. Így ébredhet fel a főváros legelhanyagoltabb, egyvágányú, villamosítatlan elővárosiútja, hol a lassú, ősi kerekek alatt még ma is népek sokasága zakatol."
+          },
+          "reito": {
+            "title": "Sínek a ködben: milliárdos ráncfelvarrás a Lajosmizsei vonalon",
+            "body": "A keddi Magyar Közlöny pecsétes papírja rántotta le a leplet arról, hogy a kormány kiemelt beruházássá nyilvánította a Kőbánya-Kispest-Lajosmizse-Kecskemét vasútvonal fejlesztésének előkészítését és megvalósítását. A bürokrácia gépezetében a koordinációt a Pest Megyei Kormányhivatalt vezető kormánymegbízott kapta, míg hatósági ügyekben a Pest Megyei Kormányhivatal intézkedik, az Országos Építészeti Tervtanács árgus szemeivel és a településképi konzultációk teljes kihagyásával. Vitézy Dávid korábbi büdzsé-húzása nyomán 240 milliárd forint uniós pénz gurul bele ebbe a gödörbe, hogy felrázza a főváros utolsó egyvágányú, villamosítatlan, elavult elővárosi vonalát. Az utasok persze eddig is kitartóan rótták a kilométereket ezen a lassú pályán, de most legalább papíron már egy kiemelt projekt kerekei zakatolnak alattuk."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -4212,7 +4404,35 @@
       "categories": [
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/ovj8uuNs1TGGYJza6SFW_dcck9dJC0Ggz0IGT_Fo1_0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvM2Y5Yzg1Y2M0N2YwMGRjZDcwYmJiNTljOWY5MmVlM2JmMTQ3MjQ2YzlkZWMyYmFjMjEyOTFjOGRmOGZkNmYyZg.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/ovj8uuNs1TGGYJza6SFW_dcck9dJC0Ggz0IGT_Fo1_0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvM2Y5Yzg1Y2M0N2YwMGRjZDcwYmJiNTljOWY5MmVlM2JmMTQ3MjQ2YzlkZWMyYmFjMjEyOTFjOGRmOGZkNmYyZg.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Szerdai sportműsor: a Vác ellen játszik a Győri Audi ETO, pályán a Liverpool is",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2026/12/szerdai-sportmusor-a-vac-ellen-jatszik-a-gyori-audi-eto-palyan-a-liverpool-is",
+        "published": "Tue, 29 Dec 2026 22:22:25 +0000",
+        "categories": [
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/ovj8uuNs1TGGYJza6SFW_dcck9dJC0Ggz0IGT_Fo1_0/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvM2Y5Yzg1Y2M0N2YwMGRjZDcwYmJiNTljOWY5MmVlM2JmMTQ3MjQ2YzlkZWMyYmFjMjEyOTFjOGRmOGZkNmYyZg.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "3795569a01df690b4671dc39d9d46ac0571be9e6fbd6acfdbdd72e6c045b2790",
+        "variants": {
+          "original": {
+            "body": "A szerdai sportműsor keretében a londoni PDC-világbajnokság darts nyolcaddöntőjében a délutáni és az esti szakaszban összesen hat mérkőzést rendeznek meg a Sport1 közvetítésében. 13.30-kor a délutáni programban az Alan Soutar–Cam Crabtree, az Andrew Gilding–Martin Schindler és a Daryl Gurney–Gary Anderson összecsapásokra kerül sor. 20.00-kor az esti szakaszban a Luke Humphries–Jermaine Wattimena, a Ross Smith–Stephen Bunting és a Ryan Joyce–Dave Chisnall párosok lépnek táblához. Ez a sportesemény-sorozat a szerdai nap folyamán pontosan ezekkel a PDC-világbajnoki nyolcaddöntőkkel képviselteti magát a darts rovatban."
+          },
+          "tolkien": {
+            "title": "A tábla mesterei: Nyolcaddöntők viadala",
+            "body": "A londoni PDC-világbajnokság darts nyolcaddöntőjének szentelt szerdai napon a délutáni és az esti szakasz osztatlan harcában hat ütközet dől el a Sport1 krónikája szerint. A délutáni küszöbön, 13.30 órakor Alan Soutar és Cam Crabtree, Andrew Gilding és Martin Schindler, valamint Daryl Gurney és Gary Anderson feszül egymásnak a céltábla tüzes mezsgyéjén. Az est leszálltával, 20.00 órakor Luke Humphries és Jermaine Wattimena, Ross Smith és Stephen Bunting, végül pedig Ryan Joyce és Dave Chisnall vívja meg nemes küzdelmét. E fenséges próbatételek sora pecsételi meg a darts rovat ezen napjának sorsát."
+          },
+          "reito": {
+            "title": "Nyolcaddöntős céltábla-párbajok Londonban",
+            "body": "A szerdai sportkínálat darts rovatában a londoni PDC-világbajnokság nyolcaddöntői pörgetik fel az eseményeket, amelyeket a Sport1 közvetít délutáni és esti műszakban. 13.30-kor a délutáni felvonásban Alan Soutar csap össze Cam Crabtree-vel, Andrew Gilding Martin Schindlerrel, míg Daryl Gurney Gary Andersonnal keresi a tripla huszast. 20.00-kor az esti etapban Luke Humphries és Jermaine Wattimena, Ross Smith és Stephen Bunting, valamint Ryan Joyce és Dave Chisnall párosai veszik célba a táblát. Ezek a nyolcaddöntős összecsapások adják ki pontról pontra a szerdai nap darts felhozatalát."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -4241,7 +4461,35 @@
       "categories": [
         "man-city"
       ],
-      "image": "https://cdn.nemzetisport.hu/2026/12/hsOBrfvNz_nk0vMb38ZOHfiCegvtZwFZb5z5L7ubM64/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvMjM1ZmMwZDMxYTE0YjFlNmEzYmEwMTI0NjdjMWFmYzBhNmRiOWEwNTFjMmNmYzkzMTNlZTNiZDg3YTg0NmU1Yg.jpg"
+      "image": "https://cdn.nemzetisport.hu/2026/12/hsOBrfvNz_nk0vMb38ZOHfiCegvtZwFZb5z5L7ubM64/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvMjM1ZmMwZDMxYTE0YjFlNmEzYmEwMTI0NjdjMWFmYzBhNmRiOWEwNTFjMmNmYzkzMTNlZTNiZDg3YTg0NmU1Yg.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "A Manchester City örülhetett a döntetlennek az Everton ellen",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2026/12/a-manchester-city-orulhetett-a-dontetlennek-az-everton-ellen",
+        "published": "Tue, 29 Dec 2026 22:11:58 +0000",
+        "categories": [
+          "man-city"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2026/12/hsOBrfvNz_nk0vMb38ZOHfiCegvtZwFZb5z5L7ubM64/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvMjM1ZmMwZDMxYTE0YjFlNmEzYmEwMTI0NjdjMWFmYzBhNmRiOWEwNTFjMmNmYzkzMTNlZTNiZDg3YTg0NmU1Yg.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "2d1ab4a5b4536cd67255a837b02f8b0fb52f51889e2de7def7c6da5bff6b70b2",
+        "variants": {
+          "original": {
+            "body": "Az angol Premier League 18. fordulójának keddi mérkőzésén a Manchester City gól nélküli, 0–0-s döntetlent játszott az Everton ellen, így a manchesteriek kifejezetten örülhettek az eredménynek az első félidőben mutatott játékuk alapján. A gyakorlati következmény az, hogy a mérkőzés végén egyik együttes sem maradt maradtéktalanul elégedett az egy ponttal. Az első játékrészben az Everton eltalálta a kapufát, és a City legjobbja a kapus, Gerónimo Rulli volt, míg a második félidőben Enzo Maresca vezetőedző cseréi sem hozták meg a várt áttörést."
+          },
+          "tolkien": {
+            "title": "Az égszínkékek küzdelme a kapufák árnyékában",
+            "body": "Az angol Premier League tizennyolcadik csatájának napján a Manchester City csapata gól nélküli döntetlent vívott ki az Everton otthonában, így a manchesteriek hálát adhattak a sorsnak, amiért megúszták kapott gól nélkül a vihart. Ez a pontos egyezség azt az eredményt szülte, hogy a harc végén egyik tábor sem ünnepelhetett teljes elégedettséggel. A viadal első felében a hazaiak ostromolták a kaput, és a vendégek hálóját Gerónimo Rulli őrizte vasmarokkal, miközben Enzo Maresca vezéregyéniség próbái és a cserék sora sem hozott áttörést a harcmezőn. A nap alkonyán, a nyolcvanhetedik percben Antoine Semenyo lángoló labdáját James Tarkowski vette el a gólvonal küszöbén az érkező Erling Haaland elől, pecsételve meg a békés, de gólmentes végeredményt."
+          },
+          "reito": {
+            "title": "Nulla-nullás pókerjátszás a manchesteri védelem terhére",
+            "body": "Az angol Premier League 18. fordulójában a Manchester City gól nélküli, 0–0-s döntetlent hozott össze az Everton ellen, aminek a manchesteri alakulat kifejezetten örülhetett az első játékrész eseményei után. Ennek a döntetlennek az lett a gyakorlati következménye, hogy a lefújás után egyik csapat sem dőlhetett hátra maradéktalan elégedettséggel. Az első félidőben az Everton eltalálta a kapufát, a Cityt pedig leginkább a kapusa, Gerónimo Rulli mentette meg, Enzo Maresca vezetőedző cseréi pedig hiába próbáltak frissíteni a gárdán."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
@@ -4252,7 +4500,37 @@
       "categories": [
         "belfold"
       ],
-      "image": "https://cdn.origo.hu/2026/12/FvjqF3CFrNY_F4QwFThuXjCsj8FVXAiA538DZVutG9E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOS8xMTNhZTU1YjBmNGM4YTU4MTg2MDRhMWE5MDc1ZTlkM2EyYzI4MTc1MjE1OTQ4YTMzOTBjM2Y3YjM1YjFkYzFl.jpg"
+      "image": "https://cdn.origo.hu/2026/12/FvjqF3CFrNY_F4QwFThuXjCsj8FVXAiA538DZVutG9E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOS8xMTNhZTU1YjBmNGM4YTU4MTg2MDRhMWE5MDc1ZTlkM2EyYzI4MTc1MjE1OTQ4YTMzOTBjM2Y3YjM1YjFkYzFl.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Berobbant az iCAUR Magyarországra",
+        "url": "https://www.origo.hu/auto-hirdetes/2026/12/berobbant-az-icaur-magyarorszagra",
+        "published": "Tue, 29 Dec 2026 22:59:00 +0000",
+        "categories": [
+          "belfold"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/FvjqF3CFrNY_F4QwFThuXjCsj8FVXAiA538DZVutG9E/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOS8xMTNhZTU1YjBmNGM4YTU4MTg2MDRhMWE5MDc1ZTlkM2EyYzI4MTc1MjE1OTQ4YTMzOTBjM2Y3YjM1YjFkYzFl.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/pr"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "d6ff84b04cf3703065d4a7bf89fd8c7b99191817c336a8471055d05e52dee3c3",
+        "variants": {
+          "original": {
+            "body": "Az iCAUR márka és az iCAUR V27 nevű modellje bemutatkozott több kiemelt hazai rendezvényen – így november 28–29-én a GLAMOUR Beautyfesztiválon, december 2-án a Lozar Fashion Show-n, december 5-én a Padel Mikulás Kupán, valamint december 12-én a GLAMOUR AstroFesten –, ami a hazai belföldi piacon készíti elő a terepet. A gyakorlati következmény az, hogy a március és a hivatalos értékesítés 2027-es megkezdése előtt a divat, a szépség, a sport és az életstílus iránt érdeklődő hazai közönség már most megismerhette a járművet. Az eseménysorozat visszajelzései alapján jelentős érdeklődés övezi az iCAUR megjelenését, miközben a hazai nagykövet személyét egy későbbi időpontban jelentik be. A belföldi terjeszkedés következő fontos mérföldköveként az érdeklődők a márka megismerését követően hamarosan vásárlóként is közelebb kerülhetnek az iCAUR modelljeihez."
+          },
+          "tolkien": {
+            "title": "Az iCAUR árnyéka a magyar földön",
+            "body": "Az iCAUR nevezetű hatalmas vendég és annak dicső V27 nevű ékköve lépett a magyar hazai föld belföldi tájaira, hogy megkezdje hódító útját a rendezvények csarnokaiban. A november 28–29-i GLAMOUR Beautyfesztivál, a december 2-i Lozar Fashion Show, a december 5-i Padel Mikulás Kupa, valamint a december 12-i GLAMOUR AstroFest soraiban megmutatkozott csoda nyomán a vitézek és polgárok máris vásárlóként közeledhetnek a jövő kincseihez. Ez a robusztus, karakteres égitestként ragyogó márka 2027-ben nyitja meg a hivatalos értékesítés kapuit ezen a földön, miközben titokzatos nagykövetének kiléte még a jövő ködbe burkolt fátyla mögött rejtőzik. A látnokok és nézelődők ámulata jelzi, hogy e lény nem csupán egyszerű utazóként, hanem új törvényeket hozó uralkodóként érkezett a hazai vidékekre."
+          },
+          "reito": {
+            "title": "V27-es cirkáló invázió: aszfalthuszárok celebek közt",
+            "body": "Az iCAUR márka és az iCAUR V27 nevű négykerekű szépsége begurult a magyar belföld legfényesebb rendezvényeire, hogy kiforgassa a megszokott kerékvágásból a divat, a sport és a szépségipar világát. November 28–29-én a GLAMOUR Beautyfesztiválon, december 2-án a Lozar Fashion Show-n, december 5-én a Padel Mikulás Kupán, végül december 12-én a GLAMOUR AstroFesten is szemlézte a nép a robusztus csodát. Ennek köszönhetően a rajongók már most ámulhatnak a karosszérián, mielőtt 2027-ben hivatalosan is megindulna a kasszáknál a forgalom. A hazai nagykövet neve még lakat alatt rejtőzik, de az biztos, hogy a jármű már most kitúrta magának a helyet a divatos portékák falkájában."
+          }
+        }
+      },
+      "preparedVividStyles": true
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
