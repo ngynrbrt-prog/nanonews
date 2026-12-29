@@ -103,8 +103,8 @@
       ],
       "image": "https://assets.telex.hu/images/20261229/1798552175-temp-fqu7q4t58er46kjljkl_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "4223f04f0fc6bb1952ea7c37ebe9d2ddc670816aa5306d9f3adaed12eb899941",
       "relatedStories": [
         {
           "source": "444.hu",
@@ -165,7 +165,20 @@
           },
           "archiveDate": "2026. 12. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Donald Tusk lengyel miniszterelnök és a lengyel hadsereg szerint az a pilóta nélküli légi jármű, amely szombaton hatolt be a lengyel légtérbe és a délkelet-lengyelországi Hrubieszów környékén zuhant le, orosz gyártmányú volt, míg Vlagyimir Putyin orosz elnök hétfőn tagadta ezt. A lengyel hadsereg tájékoztatása alapján a drón valószínűleg ukrán jelzavarás miatt tévedt Lengyelország egére, Tusk pedig kedden fotókkal alátámasztott bizonyítékokat mutatott be a származásáról, valamint bejelentette, hogy bizonyítékokat küld a Kremlnek és tájékoztatja a NATO-tagállamok vezetőit a megosztási kísérletekről. A külföldi események kapcsán a miniszterelnök rámutatott: míg Putyin a december 23-án a finn légtérbe belépő és a finn légierő által lelőtt orosz robotrepülőgép ügyében – amelynél a finn kormány szerint műszaki hiba állt fenn – bocsánatot kért és elismerte a felelősséget egy telefonhívásban, addig a lengyelországi incidenst tagadta, és hazugsággal vádolta a lengyel hatóságokat."
+        },
+        "tolkien": {
+          "title": "A keleti határ árnyéka és a megosztott birodalmak bélyege",
+          "body": "Szombat sötét órájában egy orosz pilóta nélküli légi jármű hatolt be a lengyel légtérbe, majd Hrubieszów földjére zuhant, miután a lengyel hadsereg jelentése szerint ukrán jelzavarás térítette el útjáról. Vlagyimir Putyin orosz elnök hétfőn elutasította e fegyver származását, ám Donald Tusk lengyel miniszterelnök kedden kézzelfogható fényképekkel és a biztonsági szolgálatok bizonyítékaival lépett elő, amelyek megerősítették a harci drón orosz mivoltát a külföldi hírek fókuszában. E viharos napokban a lengyel vezető a Kreml felé küldi a bizonyság pecsétjét, és a NATO tanácsába viszi a szövetség megosztására irányuló kísérletek hírét. E sötét játszmában a moszkvai uralkodó máshogy mért: míg a finn égbolton december 23-án átkelő, majd lelőtt robotrepülőgép ügyében – melynek hátterében műszaki hiba állt – telefonon bocsánatot kért és elismerte felelősségét, addig Lengyelország felett hazugsággal vádolta a hatóságokat, kettős árnyékot vetve a szomszédos népekre."
+        },
+        "reito": {
+          "title": "Drón a határ felett: Moszkva az egyik ajtón bocsánatért esedezik, a másikon meg ajtóstul ront be",
+          "body": "Szombaton egy orosz drón látogatott el a délkelet-lengyelországi Hrubieszów környékére, ahol le is zuhant a lengyel légtér megsértése után, a hadsereg szerint ukrán jelzavarás miatt eltévedve. Vlagyimir Putyin hétfőn kerek perec tagadta, hogy köze lenne a dologhoz, mire Donald Tusk kedden előrántotta a fotókat a brancs igazolványáról, és bejelentette, hogy a bizonyítékokat még a Kremlbe is postázza. A nemzetközi vizeken evező ügy pikantériája, hogy míg a finn elnöknek december 23-án lekapcsolt orosz robotrepülőgép miatt Putyin telefonon bocsánatot kért és elismerte a műszaki hibás behatolást, addig a lengyeleknél ugyanezért hazugsággal vádolta a hatóságokat. Tusk szerint ez a felemás ügymenet éppen arra szolgál, hogy a NATO-tagállamokat próbálják megosztani, miközben a lengyel titkosszolgálatok kétséget kizáróan igazolták a lezuhant harci eszköz orosz származását."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -177,8 +190,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/k/u/b/kuba-tamadas-trump-usa-880131.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c122f29cce9bf27ef02d96f5251ebfb5542575325d7171fac59e7d61d7deb8c0",
       "relatedStories": [
         {
           "source": "HVG",
@@ -190,8 +203,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/480ab9b5-d01c-43bd-b6eb-a257c3fa16f4.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "41a8d2b727340f07c1600e9072e8e7473ae9a60bedf9efe9be6d519fea14f3a0",
+          "variants": {
+            "original": {
+              "body": "Az amerikai hadsereg hétfő hajnalban, Donald Trump elnök parancsára precíziós csapást mért a kubai főváros, Havanna kikötőire a karibi szigetország drón- és rakétaprogramjának felszámolására hivatkozva, ami miatt Kuba bejelentette a diplomáciai kapcsolatok megszakítását az Egyesült Államokkal. A Kreml keddi moszkvai bejelentése szerint Dmitrij Peszkov sérelmezte, hogy Trump nem tájékoztatta előre Vlagyimir Putyint a Kuba elleni támadásokról, amelyeket Oroszország, Kína, európai politikusok és a nemzetközi jogot sértő agressziónak minősítő Kuba is elítélt. A gyakorlati következmény az, hogy a nemzetközi tiltakozás, az orosz elnöknél hétfőn vendégeskedő Robert Fico szlovák kormányfő elítélő nyilatkozata és a diplomáciai kapcsolatok megszakítása ellenére a Kreml a feszültségek és az incidens ellenére továbbra is fenntartja a párbeszédet a Trump-kormányzattal. Az amerikai katonai akcióban, amely a szigetország évtizedek óta tartó gazdasági szankciókkal sújtott kommunista vezetése ellen irányult, megsemmisült egy katonai létesítmény és egy haditengerészeti hajógyár is."
+            },
+            "tolkien": {
+              "title": "A birodalmak árnyéka és Havanna tüzes hajnala",
+              "body": "Az északi hatalmasúr ura, Trump parancsára az amerikai seregek hétfő hajnalban tüzes, precíziós csapást mértek a karibi szigetország, Kuba földjén fekvő Havanna kikötőire, hamuvá zúzva egy katonai létesítményt és egy haditengerészeti hajógyárat. A Kreml trónusának szószólója, Dmitrij Peszkov kedden Moszkvában megkeseredve vallotta meg, hogy a Fehér Ház ura méltatlan módon nem küldött szótárt vagy hírnököt Vlagyimir Putyinnak a birodalmi fegyverek megindulása előtt. E sötét csapás nyomán Kuba népe elszakította a béke szálait és megszakította diplomáciai kötelékeit az Egyesült Államokkal, míg a távoli földek urai – Oroszország, Kína és európai fejedelmek – a nemzetközi jogot sárba tipró agressziónak bélyegezték a tettet. Ám a vihar közepette, miközben Putyin a Kreml palotájában fogadta a szlovákok vezérét, Robert Ficót, a moszkvai udvar kijelentette, hogy a nehéz idők viharában is megőrzik a párbeszéd fonalát az amerikai partnerekkel."
+            },
+            "reito": {
+              "title": "Elmaradt üzenet Havannából és Moszkvai kávézás a vasfüggöny árnyékában",
+              "body": "Az amerikai hadsereg hétfő hajnalban Donald Trump elnök parancsára precíziós csapással rendezte át Havanna kikötőit és gyomlálta ki a kubai drón- és rakétaprogramot, aminek eredményeként egy katonai létesítmény és egy haditengerészeti hajógyár is a múlté lett. A Kreml szóvivője, Dmitrij Peszkov kedden moszkvai eligazításán sérelmezte, hogy Trump elfelejtett szólni Putyinnak a kubai kiruccanásról, de azért gyorsan megnyugtatott mindenkit, hogy a sértődések ellenére továbbra is telefonközelben maradnak az amerikai partnerekkel. Kuba a történtek után nem sokat cicózott, és azonnal megszakította a diplomáciai kapcsolatokat az Egyesült Államokkal, míg Oroszország, Kína és a Putyinnál hétfőn vizitáló Robert Fico szlovák kormányfő egy emberként bélyegezte meg a nemzetközi jogot sértő akciót. Peszkov ráadásul nagyra értékelte, hogy Fico a Brüsszel és Moszkva közötti vasfüggöny ötletét elutasítva inkább elzarándokolt Putyinhoz, aki hálásan köpte hátra a nácizmus alóli felszabadítás emlékét egy kis baráti csevegésért."
+            }
+          }
         },
         {
           "source": "HVG",
@@ -843,7 +869,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Egyesült Államok által Kuba ellen végrehajtott katonai csapások érintik a 15, az országban tartózkodó magyar állampolgárt, akikkel a havannai nagykövetség folyamatos kapcsolatban áll. Az eseményeket a Külügyminisztérium, valamint az Egyesült Államok és a nemzetközi szervezetek is figyelemmel kísérik, míg a helyszínen őrizetbe vették a kubai ellenzék egyik vezetőjét, Manuel Cuesta Morúát. A külügyi tárca támogatást nyújt a magyar állampolgároknak, az érintett országok és vezetőik pedig diplomáciai lépéseket tesznek a feszültség enyhítésére. Ezzel egyidejűleg a washingtoni kormányzat döntései nemzetközi politikai vitákat váltottak ki a jogszerűségről és a következményekről."
+        },
+        "tolkien": {
+          "title": "A Karib-tenger vihara és a nagykövetek árnyéka",
+          "body": "Az Egyesült Államok fegyveres harsonái szólaltak meg Kuba földjén, miközben tizenöt magyar utazó sorsa fonódott egybe a távoli sziget viharaival, akiket a havannai követség óvó tekintete kísér. Az égzengés nyomán Manuel Cuesta Morúát, a kubai ellenzék vezérét bilincsek verték láncra a fegyveres csapások árnyékában. António Guterres ENSZ-főtitkár és a világ hatalmasai felemelték szavukat a nemzetközi rend megsértése miatt, miközben a birodalmak játszmái új ösvényeket nyitottak a távol-keleti birodalom számára. A fegyverek füstje alatt a hírnökesküdtek és a népek urai még a washingtoni trónus előtti idők rendjét kérik számon a megfontolatlan hadműveletért."
+        },
+        "reito": {
+          "title": "Füstbe ment béke a rum és a szivar szigetén",
+          "body": "Az Egyesült Államok egy precíziós légi csapással rámutatott arra, hogy Kubában a hétfő reggel nem a kávézással indult, ami közvetlenül érinti a helyszínen ragadt 15 magyar állampolgárt is, akik most a havannai követség segélyhívóin lógnak. A füst elültével a helyi hatóságok gyorsan lekapcsolták Manuel Cuesta Morúát, a kubai ellenzék vezérét, hogy ne legyen túl unalmas a kedd délelőtt. Donald Trump akciója olyan nemzetközi kórusművet indított be, ahol az ENSZ-főtitkár és a brit külügyminiszter a nemzetközi jog kottáját keresi, míg az amerikai felnőttek közel 60 százaléka inkább a fejét fogja a Washington Post közvélemény-kutatása szerint. Végül Szlovákia volt az egyetlen bátor, aki kihagyta az uniós kórusgyakorlatot, míg a Kremlben Peszkov elfelejtett szólni Putyinnak, hogy a távcsöveket éppen Kuba felé kell fordítani."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -886,8 +925,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-849309392-880141.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "31d204d2fae4f5937f8daa2494eaf7eb43df3ac493eb52f1bcb2493728f65f33",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -1226,7 +1265,20 @@
           },
           "archiveDate": "2026. 11. 28."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A végrehajtási visszaéléseket feltáró parlamenti vizsgálóbizottság kedden elutasította a Toroczkai László által készített jelentéstervezetet, mivel a Tisza a politikai felelősség egyértelmű megnevezését hiányolta, a KDNP pedig politikai vádiratnak minősítette a dokumentumot. A testület mandátuma december 31-én megszűnik, így elfogadott jelentés helyett a tervezetet és az írásos észrevételeket teszik közzé. A belföldi parlament ezen testületének működése ezzel véget ér, a tiszás tagok különvéleménye szerint pedig a bíróságok alá rendelt, nonprofit alapokra helyezett rendszerben szüntetnék meg a végrehajtói kart, valamint vezetnének be bérplafont és adósteher-mérséklést. A belföldi események keretében a jelentés elutasítása zárja le a parlamenti vizsgálatot."
+        },
+        "tolkien": {
+          "title": "A Parlamenti Írnokok Végzete és a Végrehajtás Árnyai",
+          "body": "A belföldi parlament kőcsarnokában a végrehajtási visszaéléseket feltáró vizsgálóbizottság kedden elvetéltnek ítélte és elutasította a Toroczkai László által szőtt jelentéstervezetet, mert a Tisza serege a felelősség tiszta arcát hiányolta, a KDNP pedig sötét vádiratként bélyegezte meg a tekercset. E belföldi testület mandátuma december utolsó napján, december 31-én hamvad el végleg, s a törvényhozás szentélyében megpecsételtetett, hogy elfogadott krónika híján csak a puszta tervezet és az írott észrevételek maradnak fenn az utókornak. A nép képviselői e döntéssel lezárják e korszak viharos perbeit, míg a tiszás küldöttek különvéleményükben a végrehajtói céh eltiprását, bérplafon bilincsét és az adósok válláról leszakadó terheket követelik a bíróságok trónja alatt."
+        },
+        "reito": {
+          "title": "Jelentés elutasítva: amikor a parlamenti bizottság lehúzza a rolót",
+          "body": "A belföldi parlament legizgágább szegletében, a végrehajtási visszaéléseket feltáró parlamenti vizsgálóbizottság kedden csont nélkül elutasította Toroczkai László jelentéstervezetét, mert a Tisza a politikai felelősség tűzijátékát hiányolta belőle, míg a KDNP rögtön egy komplett politikai vádiratként könyvelte el a papírhalmazt. A belföldi politikai színház ezen felvonása december 31-én éjfélkor le is húzza a rolót, ugyanis a testület mandátumának lejártával hivatalos jelentés helyett csak a meg nem énekelt tervezet és a sértett észrevételek maradnak az utókornak. A tiszás különvélemény persze nem aprózza el a dolgot: bíróság alá gyűrnék és nonprofit alapokra tennék az egész végrehajtási cirkuszt, eltörölve a végrehajtói kart, bevezetve a bérplafont és megkímélve az adósokat."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -1238,8 +1290,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/k/o/m/kommondor-gamma-honvedseg-880193.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "c16a7f0f14294866ad13074feff018901d13970304ba84cf9fee168017da4660",
       "relatedStories": [
         {
           "source": "HVG",
@@ -1394,7 +1446,20 @@
           },
           "archiveDate": "2026. 12. 04."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Magyar Honvédség és a Gamma Műszaki Zrt. belföldi kapcsolatában áttörés történt, miután a honvédség vásárolt egy Komondor páncélozott katonai járművet a hazai vállalkozástól. A több mint 15 éve fejlesztett, eddig a Katasztrófavédelem és a Paksi Atomerőmű által használt járműcsaládból rendelt példány céljáról, a pontos változatáról és az ügylet részleteiről egyik fél sem árult el semmit. A török eredetű Gidrán és Nomád platformok mellett a Komondor is elfér a honvédségnél, és a Gamma kínálatában szereplő atom-, biológiai és vegyi felderítésre kialakított változat elvileg kiegészítheti a flottát."
+        },
+        "tolkien": {
+          "title": "A Komondor éneke: Magyarország páncélosa a Honvédség kapujánál",
+          "body": "A honvédség és a Gamma Műszaki Zrt. belföldi frigyében megtört a sokéves jég, miután a magyar fegyveres erők hivatalosan megvásárolták a hazai mérnökök által több mint tizenöt esztendeje formált Komondor páncélozott katonai járművet. E fémből font vadász, melyet egykor csupán a Katasztrófavédelem és a Paksi Atomerőmű lángoló óvóhelyei fogadtak maguk közé, most utat talált a hazai védelmi hatalom sasbércére. Bár a török földről származó Gidrán és Nomád harci szekerek mellett békésen megférhet a különleges, atom-, biológiai és vegyi felderítésre szánt acéltest, az ügylet titkos homálya fedi a pontos célokat és a megrendelt változat kilétét."
+        },
+        "reito": {
+          "title": "Komondor a laktanyában: végre vett egyet a Honvédség",
+          "body": "A honvédség és a Gamma Műszaki Zrt. belföldi udvarlása végre komolyra fordult, miután a magyar katonák hivatalosan is bevásároltak a hazai mérnökök által több mint tizenöt éve csiszolgatott Komondor páncélosból. A jármű eddig be Stopposként csak a Katasztrófavédelem és a Paksi Atomerőmű udvarán koptatta az aszfaltot, miközben a döntéshozók a 2010-es évek derekán inkább a török Nurol Makina gépeire szavaztak. Az üzlet részleteiről persze mélyen hallgat mindkét fél, így rejtély marad, pontosan milyen feladatra riasztják majd a magyar acélszörnyet, és melyik kivitelt csomagolták be a katonáknak."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3111,8 +3176,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1828271108-dron-fegyver-hadsereg-innovacio-legiero-repules-repulo-repulogep-723513.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "75ab232a013c08b07d16423fabcbce60bc84d909b2bab39e5430d89c56d7e000",
       "relatedStories": [
         {
           "source": "Telex",
@@ -3145,7 +3210,20 @@
           },
           "archiveDate": "2026. 12. 27."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Donald Tusk lengyel miniszterelnök a keddi kormányülés előtt bejelentette, hogy a biztonsági szolgálatok kétséget kizáróan megerősítették: a december 24-én Lengyelország területére lezuhant, a NATO határait sértő eszköz egy orosz gyártmányú, Gerány-5-ös sugárhajtású nagy hatótávolságú drón volt. A külföldi biztonsági incidenst követően Lengyelország bizonyítékokat küld a Kremlnek, hogy ne lehessenek kétségek az ügyben. A vizsgálat lezárása és a bizonyítékok megküldése közvetlenül érinti a két ország diplomáciai viszonyát a határokon átnyúló katonai események terén. Az eset alapvetően veti fel a NATO keleti szárnyának légtérvédelmi kérdéseit."
+        },
+        "tolkien": {
+          "title": "A keleti határárnyék: orosz acélmadár zuhant a nyugati béke földjére",
+          "body": "Lengyelország földjén, a messzi észak békés mezőin december 24-én sötét árnyék zuhant a mélybe, amikor egy orosz földet ért fémtest megsebesítette a NATO szent határait. Donald Tusk, a lengyel nép vezére a keddi tanácskozás előtt fennen hirdette, hogy a birodalmi szolgálatok látnokai kétséget kizáróan feltárták: a roncs egy fenséges, mégis baljós Gerány-5-ös sugárhajtású, nagy hatótávolságú küldött volt. E külföldi veszedelem nyomán a lengyel udvar azon nyomban megmásíthatatlan bizonyítékokat küld a Kreml trónusára, hogy a messzi uralkodó ne hophasson a kétely homályában. E vakmerő égi látogató megzavarta a nyugati szövetség határvidékeinek békéjét, éberségre intve a birodalom őrzőit."
+        },
+        "reito": {
+          "title": "Gerány-5-ös landolás karácsonykor: Moszkva postája megérkezett a NATO-hoz",
+          "body": "December 24-én egy orosz gyártmányú, Gerány-5-ös sugárhajtású nagy hatótávolságú drón tiszteletét tette a lengyel határok mögött, sikeresen berepülve a NATO területére. Donald Tusk a keddi kormányülés előtt nem köntörfalazott: a biztonsági szolgálatok lekövették a röptét, és feketén-fehéren bebizonyították, hogy a gép Moszkvából származik. A külföldi vendégtámadás után a lengyel kormány most csomagol, és a bizonyítékokat átküldi a Kremlnek, hogy ott se vakarózzanak a tudatlanságtól. Ezzel a lendülettel a karácsonyi csomagküldési szezon hivatalosan is átváltott nemzetközi diplomáciai üzengetésbe."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -3976,9 +4054,22 @@
       ],
       "image": "https://assets.telex.hu/images/20261203/1796308087-temp-3ciarh9dr9t34cnmdjm_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "3cd342c53203262d1c3247a426d0a35c81590d08bac5617bf9e59bb6ea0eeb72",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Mindent láthattok című film érinti Elizabeth Holmest, párját, Billy Fieldert, valamint Nathan Fielder és Lance Oppenheim rendezőket, és január 7-től látható a mozikban. A film a valóság, a fikció és a manipuláció határaival játszik, miközben a nézők a streaming-monopóliumok dokumentumfilmjeinek sablonjaitól eltérő, bizonytalansággal teli alkotással szembesülnek. A műfaj határait feszegető alkotásban semmi sem az, aminek látszik, és a szereplők valódi indítékai rejtve maradnak a nézők előtt. A bemutató dátumától kezdve a közönség saját magán tapasztalhatja meg a film által keltett médiaolvasati nihilizmust és a teljes körű megtévesztést."
+        },
+        "tolkien": {
+          "title": "A Téveszme Krónikája: Hol a Látás Nem Elég",
+          "body": "A Mindent láthattok című film lépett a mozik küszöbére január 7-én, magával sodorva Elizabeth Holmest, Billy Evanset, valamint Nathan Fielder és Lance Oppenheim rendezőket az illúziók viharos tengerén. E celluloidból szőtt labirintusban a szem csupán árnyakat lát, mert a hazugság és a valóság határvidékén minden kő visszhangtalanul zuhan a mélybe. A néző arra kényszerül, hogy vakon bolyongjon e fojtogató ködben, ahol a manipuláció hálójából nincs menekvés a kivetített képek elől. Mint éjfekete kút vizébe hulló kő, a film nem ad választ, csupán a saját tükörképünket mutatja meg a hamisság tükrén."
+        },
+        "reito": {
+          "title": "Ahol a szélhámos is ámul: Így dől össze a valóság a mozivásznon",
+          "body": "A Mindent láthattok című film – főszerepben Elizabeth Holmesszal, Billy Evansszel, valamint a rendező Nathan Fielderrel és Lance Oppenheimmel – január 7 óta igyekszik alaposan átverni a nagyérdeműt a mozikban. A vásznon aztán olyan őrületes átverés-show veszi kezdetét, ahol még a dokumentumfilm műfaja is kétségbeesve dobja be a törölközőt, miközben a szereplők a börtönbe vonulásuk árnyékában is a hírnevük megmentésén mesterkednek. A néző persze gyanútlanul ül a sötétben, és mire észbe kapná, hogy a képernyőn semmi sem igaz, már rég nyakig csücsül a rendezők által ácsolt, kérdőjelekkel kikövezett csapdában. A végén pedig az ember ott maradt a popcornja mellett, bambán bámulva, hogy a szemkápráztató valóságshow-ból épp most csináltak egy monumentális viccet."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -4005,8 +4096,21 @@
           ],
           "image": "https://pcdn.hu/articles/images-xl/d/_/n/d-noe20261229002-880171.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "11b526eea8c4b78ff23327f85d3b3e581541c33872e69d497e587138d88bbb37",
+          "variants": {
+            "original": {
+              "body": "A végrehajtási visszaéléseket feltáró parlamenti vizsgálóbizottság egy igen, négy nem és egy tartózkodás mellett nem fogadta el a munkáját lezáró, Toroczkai László elnök által benyújtott 70 oldalas jelentéstervezetet és a hozzá tartozó 74 oldalas, az új nonprofit végrehajtási rendszer részletszabályairól szóló mellékletet. A döntés következtében elfogadott jelentés hiányában a javasolt szöveget és a tagok által december 31-ig megtehető írásos észrevételeket kell nyilvánosságra hozni, a jelentéstételi határidő eredménytelen elteltével pedig a belföldi parlament által létrehozott testület megbízatása megszűnik. A belföldi parlamenti bizottságban Gyöngyösi István alelnök a politikai felelősök megnevezésének hiányát, míg Nacsa Lőrinc képviselő politikai vádirat jelleget és a szakmai vita hiányát kifogásolta, míg a Tisza párt külön javaslatcsomagban a végrehajtói kar megszüntetését és bérplafont szorgalmazott."
+            },
+            "tolkien": {
+              "title": "A hetvenlátomású irat pusztulása a törvények csarnokában",
+              "body": "Az Országház fenséges falai között gyűltek össze a nép küldöttei, hogy a végrehajtás sötét visszaéléseit feltáró, Toroczkai László által hozott hetvenoldalas iratot és annak hetvennégy oldalas mellékletét mérlegre tegyék. Egyetlen igent gurító szavazat felelt négy ellenséges voks és egy tétova tartózkodás dühödt viharára, így a testület roppant jelentéstervezete elbukott a pecsételő ujjak előtt. E végzetes elutasítás után nem születhet meg a várt dicső határozat, csupán a magányos sorok és a határidő végéig érkező írásos jelek hírét vetik majd a nyilvánosság fenséges folyójába, míg a vizsgálók szent küldetése örökre el nem hamvad. A belföldi parlament hatalmas csarnokában megvitatott sorsfordító irat sorsa pecsétet kapott, miközben Gyöngyösi István a felelősök hiányát, Nacsa Lőrinc pedig a bélyegzők fegyverét vizslatta a belföldi színtéren."
+            },
+            "reito": {
+              "title": "Hetven oldal bánat és egy darab papír, ami végül a kukában végzi",
+              "body": "Egyetlen nyamvadt igen, négy vad nem meg egy tétova tartózkodás kellett ahhoz, hogy a végrehajtási visszaéléseket vizsgáló parlamenti bizottság elegánsan kihajtsa az ablakon a Toroczkai László által összehozott 70 oldalas jelentéstervezetet és a 74 oldalas nonprofit mellékletét. A belföldi parlament falai között kitört csetepaté után nincs itt semmi látnivaló, minthogy elfogadott jelentés híján a lemezjátszó ugrani kezd: a tervezetet és a december 31-ig beküldhető észrevételeket egyszerűen kipakolják a közös ablakba, aztán a testület megbízatása egy utolsó főhajtással meg is szűnik. Miközben Gyöngyösi István a hiányzó bűnösöket keresi a sorok között, Nacsa Lőrinc meg politikai vádiratot kiált, a belföldi politikai porondon a Tisza párt még gyorsan bedobja a saját futurisztikus mentőcsomagját a bérplafonnal és a végrehajtói kar megszüntetésével."
+            }
+          }
         },
         {
           "source": "Telex",
@@ -4743,9 +4847,22 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "37f7a8d1a41413b571923a7bdd3184a6f59cfe61e56d127ddef350f7f66736eb",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A belgiumi karácsonyi terepkerékpáros időszakban, a “Kerstperiode” rangos nemzetközi versenysorozatán a magyar cyclo-crossosok számos top tízes és egy dobogós helyezést értek el. December 22. és december 27. között Hofstade Plage, Loenhout, Zolder, Gavere és Namur helyszínein Vas Blanka egy Superprestige-bronzérmet, valamint többek között Vas Barnabás, Bruchner Regina, Hegedűs Heléna, Kovács Béla és Bruchner Máté ért el értékes helyezéseket a különböző korcsoportokban."
+        },
+        "tolkien": {
+          "title": "A sár mezején született diadalok krónikája",
+          "body": "A belgiumi téli földeken, a Kerstperiode nehéz napjaiban fémparipákon küzdő magyar bajnokok sora vívta harcát a dicsőségért. December huszonkettedikétől kezdődően Hofstade Plage, Loenhout, Zolder, Gavere és Namur fagyos porondján Vas Blanka, Vas Barnabás, Bruchner Regina, Hegedűs Heléna, Kovács Béla és Bruchner Máté viaskodott a kíméletlen mezőnnyel. A küllők szelében Zolder bércein Vas Blanka bronzzal ékesített pajzsot szerzett Aniek van Alphen és Puck Pieterse árnyékában, míg a többiek seregnyi tisztes helyezést gyűjtöttek a két keréken guruló hadjáratban. A sár és a hideg ellenére a hősök győzedelmesen zárták a karácsonyi ütközeteket."
+        },
+        "reito": {
+          "title": "Pedálcsaták karácsonyra: magyarok rohamozták meg Belgiumot",
+          "body": "A belgiumi Kerstperiode sárdagasztó ünnepén a magyar kétkerekű-hadsereg nem sokat ünnepelt, hanem rontott neki a nemzetközi mezőnynek december 22. és 27. között. Hofstade Plage, Loenhout, Zolder, Gavere és Namur aszfaltján és rögös útjain Vas Blanka, Vas Barnabás, Bruchner Regina, Hegedűs Heléna, Kovács Béla és Bruchner Máté tekerte a kilométereket."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -4757,9 +4874,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ba81032e-4443-4758-af79-0f36ec387007.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "553a380b5cafcc0cb7ee0927e086f36686e82d9f437d166164a76cd2dea5dec6",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Spiegel esszéje szerint fordulópontot jelentett a demokrácia és az autokrácia küzdelmében, amikor a múlt hónapban az amerikai választók határozott üzenetet küldtek Donald Trump elnöknek. A tengerentúlon a lakosság ezzel egyértelművé tette, hogy nem kér a feltörekvő autokratákból, a korrupt klánokból, valamint a szupergazdagokból álló körből sem. Ez a külföldi politikai fejlemény a tekintélyuralmi hullám megtörését és a demokrácia visszatérésének esélyét jelzi a nemzetközi porondon. A választók határozott fellépése megmutatta, hogy a nép nem veti alá magát egy új uralkodónak."
+        },
+        "tolkien": {
+          "title": "A Nagy Tengerten túl: Elemésztődik-e a trónra törők birodalma?",
+          "body": "A Spiegel krónikája szerint sorsfordító ütközet zajlott le a demokrácia és az önkény birodalmainak határán, amikor a múlt hónapban az amerikai nép a sötétbe taszító Donald Trump elnök tudomására hozta: eddig és ne tovább. A tengerentúli tartományokban a lakosok egy emberként vetették meg a korrupt klánokat és a trón köré sereglett, önző szupergazdagok szolgalelkű seregét. Ez a tengeren túli hatalmi vihar a nemzetközi külvilág színterén a tekintélyuralmi sötétség megtörését és a népek szabadságának hajnalát hirdeti. A szabad akarat nem hódol be egyetlen önjelölt uralkodónak sem ebben a világméretű küzdelemben."
+        },
+        "reito": {
+          "title": "Vigyázat, a trónfosztás ragadós! – Ezt üzenték a tengerentúli választók",
+          "body": "A Spiegel körképe szerint alaposan átrendeződtek a tengerentúli erőviszonyok, amikor a múlt hónapban az amerikai választók váratlanul behúzták a kéziféket Donald Trump elnök autokrata ambíciói előtt. A tengeren túli polgárok világossá tették, hogy sem az önimádó vezérből, sem a korrupt rokoni körből, sem pedig a trón körül sertepertélő szupergazdag kegyencekből nem kérnek egyetlen falatot sem. Ez a nemzetközi külpolitikai csörte ékes bizonyítéka annak, hogy a tekintélyuralmi hullám hirtelen zátonyra futott. A választók fekete levest főztek az új uralkodónak, megmutatva, hogy a korona nem mindenkin áll stabilan."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -7682,9 +7812,22 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "654ecf5e7699bae9198a0ac6b73b835ce3725d86de1f9bcb461cf49923e3ceb4",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Payton Pritchard 28 ponttal, köztük hét triplával segítette 134–120-as győzelemhez a Bostont a Cleveland Cavaliers ellen, miközben a Celtics ezzel tizenkét mérkőzés óta veretlen az alapszakaszban, és a Keleti főcsoportot vezeti 24 győzelemmel és 8 vereséggel. A győzelmi sorozatot továbbá a San Antonio ellen megnyert NBA-kupa-döntő is kiegészíti, így a csapat összesen tizenhárom egymást követő győzelemnél tart. A Boston cserejátékosai 56 pontot szereztek a Cleveland 26 pontjával szemben, a mérkőzésen pedig Jayson Tatum 22, Paul George 20, Neemias Queta 16 pontot, a clevelandi oldalon pedig Donovan Mitchell és James Harden 24-24, Evan Mobley pedig 21 pontot jegyzett. A Celtics következő mérkőzésére Chicagóban kerül sor magyar idő szerint december 31-én, 02:00-kor."
+        },
+        "tolkien": {
+          "title": "A Kelta Hadak Tizenkettedik Hajnala és a Kispad Tüzes Nyilai",
+          "body": "A Boston Celtics csapata harcba szállt a Cleveland Cavaliers ellen, és Payton Pritchard, valamint Jayson Tatum és Paul George ereje által 134–120 arányú diadalt aratott az NBA porondján, amellyel a gárda tizenkét viadalon át tartó győzelmi láncot kovácsolt az alapszakaszban. A Keleti Főcsoport trónján 24 győzelemmel és 8 vereséggel uralkodó, a San Antonio ellen megnyert NBA-kupa-döntő dicsőségét is viselő zöld sereget most sem törte meg a félidei sötétség, mert a mélyből feltörő cserepad 56 pont ércével zúzta szét a vendégek pajzsait. Pritchard hét tüzes nyíllal (triplával) és 28 ponttal vezérelte népét, míg a Cavaliers oldalán Mitchell és Harden huszonnégyes ereje is kevésnek bizonyult e zivatarban. A győzedelmes hadtest utazása nem áll meg, hiszen eposzuk következő fejezete Chicagóban íródik meg magyar idő szerint december 31-én, éji 02:00 órakor."
+        },
+        "reito": {
+          "title": "Hét Tripla és a Cserék Bosszúja: A Boston Megállíthatatlan Vonata",
+          "body": "A Boston Celtics csapata egy 134–120-as leckét adott a Cleveland Cavaliersnek az NBA parkettáján, miután Payton Pritchard 28 ponttal – benne hét triplával – és a cserepad összesen 56 termelt egységével porba zúzta a vendégek reményeit. A Keleti főcsoportot 24–8-as mérleggel és sorozatban tizenkét alapszakasz-győzelemmel – plusz a San Antonio ellen behúzott NBA-kupa-döntővel – uraló bostoniak ezzel nemcsak a harmadik negyedbeli hátrányt tüntették el, de Mitchellék négyezer tonnás győzelmi szériáját is lefékezték. Tatum 22, George 20, Queta pedig 16 ponttal asszisztált ahhoz, hogy a Cleveland 26 pontos kispadja csak pislogjon a statisztikai lapot olvasva. A megállíthatatlan turné következő állomása Chicago, ahol magyar idő szerint december 31-én, 02:00-kor dobják fel a labdát."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -7697,9 +7840,22 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/7465w6jQGugwO-Wk9liqth7USrVPFS46fpWGdI9aqsY/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOS85OGUyMDcyMTY0NGZiNjM0N2JjZjg4YTdiNThjMjVkMTg5MmZhNzlmZWY3OGYwODVjNmY5OGYwZjNmNGVkOWUx.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "1404ce5fa672c6792a1e5cc5e3115f9fbd6cf827d2fe5d06e6ae53df3c070618",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Juhász Hajnalka lett a Kereszténydemokrata Néppárt parlamenti frakciójának új vezetője január 1-jétől az egyhangú döntés értelmében, miután Rétvári Bence pártelnökké választása miatt lemondott a tisztségről. Az Országgyűlésben a keresztény társadalmi tanítás és etika alapjaira építő, szakmailag felkészült, konstruktív, de kritikus ellenzéki magatartást ígérő Juhász Hajnalka 2018 óta parlamenti képviselő, angolul felsőfokon beszél, valamint a Károli Gáspár Református Egyetemen, a University of Leicesteren és a Szegedi Tudományegyetemen szerzett diplomákat és PhD fokozatot. A parlamenti frakció vezetését átvevő politikus feladatát Slachta Margit 1942-es gondolatai mentén látja el. Ez a belföldi parlament falai között zajló vezetőváltás és a KDNP frakciójának új iránya közvetlenül érinti a Magyar Országgyűlés munkáját."
+        },
+        "tolkien": {
+          "title": "A kereszténydemokrata tanács új sáfárra lelt",
+          "body": "Ím, a belföldi parlament hajlékaiban a Kereszténydemokrata Néppárt törvényhozói közössége egyhangú akarattal Juhász Hajnalkát emelte a frakció élére január 1-jétől, miután Rétvári Bence a párt trónjának várományosaként lemondott e tisztségről. Ez a tisztségváltozás azonnal arra indítja az új vezért, hogy a keresztény tanítások és az etika páncéljában, konstruktív, de éles szemű ellenzéki harcmodorral szolgálja a teljes magyar nemzetet az Országgyűlés csarnokaiban. A nemzet e hivatott sáfára, aki 2018 óta ül a törvényhozás padjaiban, angol nyelven is ékesen szól, és a Károli Gáspár Református Egyetem, a University of Leicester, valamint a Szegedi Tudományegyetem tudatos vándoraként szerzett bölcsességet és PhD fokozatot. Slachta Margit egykori szellemi örökségét pajzsként tartva lép elő, hogy az Országgyűlés és a belföldi parlament politikai csatatérén teljesítse küldetését."
+        },
+        "reito": {
+          "title": "Vezetőcsere a parlament porondján: Őrségváltás a KDNP élén",
+          "body": "Január 1-jétől egyhangú szavazással Juhász Hajnalka vette át a Kereszténydemokrata Néppárt parlamenti frakciójának irányítását, mivel Rétvári Bence a pártelnöki székbe pattanva kénytelen volt lemondani a posztról. A frakció élére lépő politikus azonnal bejelentette, hogy a keresztény etika vezérfonalán haladva, szakmailag felkészülten, konstruktív, de tűzrőlpattant, kritikus ellenzéki stílusban fognak dolgozni az Országgyűlésben a teljes magyar nemzetért. A 2018 óta képviselőként ténykedő Juhász Hajnalka nemcsak angolul beszél felsőfokon, de papírokkal is bebizonyítottan kitanulta a mesterséget a Károli Gáspár Református Egyetemen, a University of Leicesteren és a Szegedi Tudományegyetem doktori iskolájában is. Ezzel a belföldi parlament színpadán és az Országgyűlés üléstermében egy friss diplomás tudással és Slachta Margit szavaival felszerelkezett új arc irányítja tovább a KDNP frakcióját."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -7711,8 +7867,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/1jGcM8zQjtxK7OA2fX6r4B5yyswcbEI--7YqwuikdLU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yOS9kNGZiNzEzZjEyNWI1MmI0ZTQ3NmFjMmM1MDFiMWZkYzUwMDAwYmNkMzMxZGM0ZTI4ZTU0NzNkN2FkNjBkODg2.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "fea4b763d4d71b135c5545f4d577a7fcd37cdfbdff2ccabf215b1be54373b392",
       "relatedStories": [
         {
           "source": "Telex",
@@ -7847,7 +8003,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Premier League-ben szereplő Liverpool és a magyar válogatott játékosai, Kerkez Milos és Szoboszlai Dominik érintettek abban a változásban, hogy Kerkez az ötödik sárga lapja miatti eltiltás miatt kihagyja az Aston Villa elleni, szerda 21.15-kor kezdődő évzáró rangadót, míg Szoboszlai helye a kezdőcsapatban a sajtó előrejelzései szerint bizonytalan. A gyakorlati következmény az, hogy a The Standard és a This Is Anfield előrejelzései alapján a Liverpool magyar futballisták nélkül kezdheti meg a mérkőzést, mivel Kerkez eltiltott, Szoboszlait pedig egyes angol lapok és szurkolói oldalak inkább a kispadra várják. A hazai belföldi sportéletben kiemelt figyelemmel kísért liverpooli csapat a Hull City elleni 1-1-es döntetlen után lép pályára a tabellán két pontra lévő, három és fél hónapja veretlen Aston Villa ellen. A találkozón a betegségéből felépült Florian Wirtz, valamint Alexis Mac Allister és Trey Nyoni alkothatja a középpályát a portálok várakozásai szerint."
+        },
+        "tolkien": {
+          "title": "A sárga lapok ítélete és a birminghami vihar árnyéka",
+          "body": "A sors könyvében megírattatott, hogy a magyar nemzet fiai, Kerkez Milos és Szoboszlai Dominik sötét fellegek alá jutottak a Premier League küzdőterén, miután a Liverpool csapata nem bírt a Hull City ellenállásával. A balhátvéd Kerkez sorsát ötödik sárga lapjának tüzes pecsétje végezte be, így tiltott útonállóként kell néznie az Aston Villa elleni szerdai, 21.15-kor kezdődő ütközetet, míg Szoboszlai Dominik kezdőcsapatbeli helyét a szurkolói krónikák és a lánglelkű angol lapok jóslatai szerint a kispad homálya fenyegeti. Így eshet meg, hogy a belföldi sportélet által óvott hősök nélkül vág neki a vörös sereg a három és fél hónapja veretlen birminghami fenevad, Unai Emery alakulata ellen, amely csupán két lépésre liheg a negyedik helyen. Míg a betegségből visszatérő Florian Wirtz, Mac Allister és Trey Nyoni léphetnek testvérként a gyepre a megmérettetésen, a magyar csapatkapitány korábbi dicső fegyvertényei – egy gól és két gólpassz ezen ellenfél ellen – most csupán elhalványuló emlékek a vihar előtti csendben."
+        },
+        "reito": {
+          "title": "Nincs pardon a szigeteken: a sárga lap büntet, a pad meg vár",
+          "body": "A Premier League ádáz színpadán a Liverpool és a magyar légiósok, Kerkez Milos és Szoboszlai Dominik kaptak egy olyan pofont, amit nem tesznek ki az ablakba a Hull City elleni 1-1-es botlás után. Kerkez a gyűjteménye ötödik sárga lapjával büntetést kapott, így szerda este 21.15-kor a lelátóról nézheti az Aston Villa elleni évzáró rangadót, míg honfitársa, a Hull ellen gólpasszig jutó Szoboszlai Dominik a brit lapok és a This Is Anfield szurkolói oldal próféciái szerint könnyen a kispad cserépkályhája mellett találhatja magát. A belföldi szurkolók legnagyobb bánatára a 3,5 hónapja veretlen, Unai Emery-féle Aston Villa ellen a becsületes helytállás sem lehet elég, ha a The Standard jóslata beválik, és magyar arcok nélkül indítanak a vörösök. Így aztán a betegségből feltámadó Florian Wirtz, valamint Mac Allister és Nyoni viszik majd a balhét a középpályán, míg Szoboszlai hiába villogott korábban a birminghamiek ellen, most be kell érnie a „majd meglátjuk” kategóriával."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -7859,8 +8028,8 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/ad11bb91-1272-4636-87da-04e99b402bc8.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "93420446792635bb0fc116e3b8c15d6efcd3ca86322d4ef5bdf2edca5b75029c",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -8099,7 +8268,20 @@
           },
           "archiveDate": "2026. 12. 03."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Január és február folyamán, valamint 2027-ben számos új magyar film, horror, vígjáték és dráma kerül a mozikba a Filmek rovat kínálatában, amelyekben olyan ismert színészek és alkotók szerepelnek, mint ifj. Vidnyánszky Attila, Szabó Márton István, Malcolm McDowell, Csuja László vagy Vilmányi Benett. A bemutatásra váró alkotások között szerepel Szentgyörgyi Bálint Egyke című drámája, Zomborácz Virág lottónyereményről szóló romantikus filmje, valamint Horvát Lili angol nyelvű, Mackenzie Davisszel készült űrkutató-thrillere is. A nézők emellett olyan alkotásokat is láthatnak majd, mint az 1800-as évek végén játszódó Az utolsó betyár Kulka Jánossal, a 70-es évek Balatonján játszódó Kémfeladatok kezdőknek, valamint Karácsony Péter Paprika és Puskapor című kalandfilmje."
+        },
+        "tolkien": {
+          "title": "A ezüstvászon rejtett krónikája: 2027 magyar históriái",
+          "body": "A Filmek rovat szent terében, a mozik sötét csarnokaiban bontakozik ki az év, amikor a magyar alkotások serege megrohamozza a vásznakat ifj. Vidnyánszky Attilától Vilmányi Benettig terjedő hősökkel. Január fagyos napján és a februári heteken át elindul a diadalmenet: Szentgyörgyi Bálint Egyke című műve, Szabó Márton István süketséggel dacoló DJ Pápai-története és Illés László véres mese-vadászata, az Ever After nyitja meg a kapukat Malcolm McDowell főszereplésével. A történetek sodrásában Zomborácz Virág lottónyertes házaspárja, Horvát Lili Alpokban eltűnt űrkutatója, valamint Csuja László és Karácsony Péter betyárjai kelnek életre a Vas megyei erdőktől a csehszlovák kórházak sötét kamráiig."
+        },
+        "reito": {
+          "title": "Kaszni, kaszás és lottófőnyeremény: így robbannak be a 2027-es magyar filmek",
+          "body": "A Filmek rovat igazi kánaánt ígér a mozibajáróknak, hiszen a lottónyertes lúzerstől a marskutatóig mindenki a vászonra tolakszik 2027-ben. Január 21-én Szentgyörgyi Bálint Egyke című erdei kálváriája indítja a bált ifj. Vidnyánszky Attilával, hogy aztán február elején elszabaduljon a pokol a Tinderező süket DJ-vel, a mesehősökre vadászó Malcolm McDowell-lal és a romhalmaz házban milliós szisztémát építő lottóbolond Ember Márkkal. A feszültséget Horvát Lili Alpokban fura jegyzetekkel feltűnő amerikai űrkutatója és a nyolcvanas évek csehszlovák kórházi drámája tetőzi február 18-án, míg a végén Kulka János szökevény betyárja és Vilmányi Benett balatoni londinere koronázza meg az évet."
+        }
+      }
     },
     {
       "source": "Telex",
