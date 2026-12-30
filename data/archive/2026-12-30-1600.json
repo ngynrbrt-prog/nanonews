@@ -1088,7 +1088,18 @@
           },
           "archiveDate": "2026. 11. 24."
         }
-      ]
+      ],
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Daily_Market_Groceries_Asian_supermarket_July_2025.jpg/960px-Daily_Market_Groceries_Asian_supermarket_July_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Daily_Market_Groceries_Asian_supermarket_July_2025.jpg",
+        "author": "Nick-D",
+        "credit": "Own work",
+        "title": "Daily Market Groceries Asian supermarket July 2025.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "bd1423ed484191bf"
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2695,8 +2706,21 @@
           ],
           "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8560c57a-d46e-4bca-bd49-c72d789cfd15.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "57f8f549d2f7f4492b0bcf3250fccb51b4d79c5503d3901b56b74acf5ceeac0d",
+          "variants": {
+            "original": {
+              "body": "Törökországban hajóra rakták és elindították az orosz gyártmányú, nagy hatótávolságú S–400-as légvédelmi rendszereket, amiről az ankarai védelmi minisztérium tájékoztatta a Pentagont is. Ezzel a külföldi fegyverkereskedelmi és diplomáciai konfliktussal elhárulhat az akadály a NATO-tag Törökország F–35-ös vadászgép programba való visszatérése elől, amelyet az Egyesült Államok korábban a 2,5 milliárd dolláros orosz beszerzés miatt blokkolt. Az amerikai törvények tiltották az Ankara részvételét a haditechnikai kockázatok miatt, miközben Donald Trump elnök az ankarai NATO-csúcson a rendszerektől való megszabadulást szabta feltételül. A harmadik országnak történő továbbadáshoz Moszkva, míg az F–35-ök átadásához az amerikai Kongresszus jóváhagyása szükséges, ám az átalakult programba való visszatérés részletei, valamint a már kifizetett, raktáron lévő hat kész repülőgép átvételének időpontja még nem tisztázott."
+            },
+            "tolkien": {
+              "title": "A szláv acél lángoszlopai hajóra kelnek a keleti végeken",
+              "body": "Törökország földjéről hajókon indultak útnak az orosz S–400-as nagytávolságú légvédelmi rendszerek, miután az ankarai udvar üzenetet küldött a Pentagon hatalmas bástyáinak. E fémmonstrumok távozása végleg lezárhatja a közel egy évtizedes diplomáciai vihart, amely megfosztotta a NATO-szövetségest az ég ura, az F–35-ös vadászgép hatalmától. Az amerikai törvények eddig vasfegyelemmel tiltották a frigyet a föld alatti tűzfegyvereket birtokló birodalommal, ám Donald Trump ura a csúcson kijelentette: a láncok csak akkor hullanak le, ha a keleti ajándék elhagyja a határokat. A sötétben még rejtőzik, ki lesz a harmadik örökös, aki átveszi a szörnyetegeket Moszkva pecsétjével, és az amerikai Kongresszusnak is rá kell bólintania a fémtestvérek átadására."
+            },
+            "reito": {
+              "title": "Drága orosz vaskoskodás kihajózva: Törökország bedobja a törölközőt az F–35-ért",
+              "body": "Törökország díszes hajókra pakolta az orosz S–400-as légvédelmi szörnyetegeket, és a megállóhelyükről azonnal értesítette a Pentagont is a külföldi fegyvercseréről. Ezzel a 2,5 milliárd dolláros manőverrel Ankara megpróbálja visszatornázni magát az F–35-ös vadászgépek klubjába, ahonnan az Egyesült Államok korábban kecses mozdulattal kiebrudalta a NATO-tagot. Donald Trump az ankarai csúcson világossá tette a szabályt: ha nincs orosz vas, nincs észak-amerikai szuperszonikus madárka sem. A harmadik félnek szánt bulihoz persze Moszkva áldása és az amerikai Kongresszus pecsétje is kell, ráadásul a törököknek még a raktárban porosodó hat darab, kifizetett repülőért is külön fejtörést jelentő pilótaképzést kell levezényelniük."
+            }
+          }
         },
         {
           "source": "Portfolio.hu",
@@ -2771,9 +2795,22 @@
       ],
       "image": "",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "3fe2a693e895acf5c3f82d3f1a70dc064921ab28eaeaa28d73481ff259dc262b",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Budapest IX. kerületében fogta el a rendőrség december 25-én a 36 éves A.B. szlovák állampolgárt, akit pénzmosás, csalás, költségvetési csalás, valamint más személyek HIV-fertőzés veszélyének kitétele miatt köröztek nemzetközi elfogatóparancs alapján. A belföldi hatósági intézkedés és a hazai fejvadászok gyors információcseréje révén sikerült elfogni a négy álnevet használó és saját halálát is megrendezni próbáló szökevényt."
+        },
+        "tolkien": {
+          "title": "A Hálóvető Bukása: Az Árnyékférfi elfogatása Budapest bércei között",
+          "body": "Budapest IX. kerületének szigorú utcáin, december huszonötödikén ébredt utoljára a sors a harminchat éves A.B. szlovák állampolgárra, akit nemzetközi parancs bélyegzett meg pénzmosás, csalás, költségvetési csalás és a halálos kór, a HIV-fertőzés veszélyének titkos hintése miatt. A bujdosó, ki négy hamis arc maszkját viselte és saját halálának füstjét is elhinti próbálta egy távoli birodalom határán túl, végül a magyar fejvadászok éles tekintete és a szlovák őrök hírnökei által összefonódott hálóban találtatott."
+        },
+        "reito": {
+          "title": "Négy álnév, nulla kegyelem: Karácsonyi meglepetés a IX. kerületben",
+          "body": "December 25-én Budapest IX. kerületében csapott le a magyar rendőrség a 36 éves A.B. szlovák állampolgárra, akit pénzmosás, csalás, költségvetési csalás és HIV-fertőzés veszélyének kitétele miatt köröztek nemzetközi szinten. A belföldi akció során kiderült, hogy a férfi a négy álútlevél és egy levezényelt, EU-n kívüli álhalál semmiből sem segített, ugyanis a szlovák fülest követően a hazai fejvadászok azonnal lecsaptak a rejtőzködő zsenire."
+        }
+      }
     },
     {
       "source": "Telex",
@@ -2816,8 +2853,8 @@
       ],
       "image": "https://cdn.nemzetisport.hu/2026/12/2CVibvQEJ6o68gf5jYLpN4c2rlFdlny3LvTMn2yTMpc/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjYvMTIvMjkvZmUxNWY1ODFjZDAzMDgyNWY1ZmUzYzU0MGVmNmMyNGI3MjZiNzBlYjQwMjYzM2U3OGIxMDNhZGVhNDJlZGU3MA.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "3c9faea92cf3ee75d01b70c1ccba9411bc986cbdaf7c64258767e05a93f7977d",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -2847,7 +2884,20 @@
           },
           "archiveDate": "2026. 12. 14."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A 2026-os Formula–1-es idényben Andrea Kimi Antonelli mindössze második szezonjában hódította el a világbajnoki címet a Mercedesszel, minden idők legfiatalabb bajnokává válva a királykategóriában. A siker nyomán a Mercedes az egyéni trófea mellett a konstruktőri bajnokságot is megnyerte, míg a hazai autósport szempontjából jelentős hír, hogy Michelisz Norbert a harmadik helyen zárt a TCR World Tourban a Hyundai-jal, Molnár Martin pedig a brit GB3-as bajnokság negyedik helye után 2027-ben a PREMA Racing színeiben az FIA Formula–3-as bajnokságban mutatkozik be. A nemzetközi mezőnyben a Formula–E-ben Pascal Wehrlein aratott győzelmet a Porschéval a GEN3-as korszak lezárásaként, a kamionosok között pedig Kiss Norbert nyerte meg az Európa-bajnokságot. A gyakorlati következmény az, hogy a főbb nemzetközi sorozatokban új bajnokok avatódtak, a magyar versenyzők pedig dobogós helyezésekkel és előrelépésekkel zárták az évadot."
+        },
+        "tolkien": {
+          "title": "A sebesség csarnokai: ifjú királyok és acél paripák viadala",
+          "body": "Az F1 birodalmában ifjú titán, Andrea Kimi Antonelli emelkedett a trónra a Mercedes szekerén, minden idők legifjabb fejedelmeként igázva le a száguldó világot, miközben az ezüstös istálló a konstruktőrök koronáját is magáénak tudhatta. A túraautók vad mezőnyében Michelisz Norbert a bronz fényével ragyogott a Hyundai zászlaja alatt, és Molnár Martin is messzebb repült a brit GB3 viadalairól, hogy 2027-ben a PREMA Racing lovagjaként az FIA Formula–3 kapuján lépjen be. A Formula–E porondján Pascal Wehrlein ragadta magához ismét a jogar fejedelmi ékét a GEN3-as kor végén, és Kiss Norbert is dicsőséggel védte meg birodalmát a kamionosok viadalában. E fegyverek csörgése és bajnokok koronázása nyomán új rend született a sebesség földjén, amely örökre átírta a királyok krónikáját."
+        },
+        "reito": {
+          "title": "Ahol a gumifüst száll: Antonelli rekordoztat, a magyarok pedig szántják a mezőnyt",
+          "body": "Az F1 porondján Andrea Kimi Antonelli tette zsebre a világbajnoki trófeát a Mercedesszel, minden idők legfiatalabb győzteseként utasítva maga mögé a mezőnyt, miközben a Mercedes a konstruktőri kupát is behúzta. Nem maradtak hátra a magyarok sem: Michelisz Norbert a Hyundai volánja mögött hozta a harmadik helyet a TCR World Tourban, Molnár Martin pedig a brit GB3-as negyedik pozíció után 2027-ben már a PREMA Racinggel ugrik fejest az FIA Formula–3-as bajnokságba. A villanyautók frontján Pascal Wehrlein húzta be a Formula–E trófeáját a Porschéval a GEN3-as korszak fináléjában, Kiss Norbert pedig szokás szerint kinyírta a mezőnyt a Kamion Európa-bajnokságban. Az eredmény önmagáért beszél: a kupák elfoglalták helyüket a vitrinben, a mezőny pedig gyűjtheti az alkatrészeket a következő menetre."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -2859,9 +2909,22 @@
       ],
       "image": "https://pcdn.hu/articles/images-lg/z/u/h/zuhannak-a-finomitoi-arresek-az-olaj-dragulasa-miatt-297779.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "fa5315a04eb135ce6f0bcb97ca1bd8a5a628999e875d0802240cf376c800b455",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "A Bloomberg adatai szerint a globális olajpiacon az üzemanyag kőolajhoz viszonyított finomítói árrése jelenleg hordónként 33 dollár körül alakul, ami elmarad a közel-keleti feszültségek elmérgesedése előtt mért szinttől. A kezdeti, 100 dollár fölötti csúcs után a tengeri fuvarozók és finomítók alkalmazkodása, valamint az európai OECD-országok magasabb kerozintermelése enyhítette az ellátási félelmeket. Ennek köszönhetően a decemberi repülőgép-üzemanyag készletek megközelítik a 80 millió hordót, ami meghaladja az ötéves átlagot, miközben a gázolaj, a benzin és a vegyipari benzin árrése továbbra is magasan vagy emelkedő pályán mozog. A külföldi nyersolajpiaci folyamatokat és készleteket elemző hír azt mutatja, hogyan alakulnak a nemzetközi energiaszektor árai és tartalékai."
+        },
+        "tolkien": {
+          "title": "A hordók árnyéka és a hullámok csendje",
+          "body": "A Bloomberg krónikája szerint az olaj tengerén a finomítói árrés hordónként 33 aranyló dollárra süllyedt, elhagyva a közel-keleti viharok előtti magasságokat. Mikor a háború dühöngése száz dollár fölé korbácsolta a felárat, a hajósok és finomítók dacoltak a veszedelemmel, s az európai OECD-földek mesterei idén bőségesen mérték a kerozint. A decemberi készletek hatalmas, nyolcvanmillió hordós pajzsként védik a vidéket, túlszárnyalva az évek régi átlagait, holott a gázolaj és a benzin árama még tüzesen ég. Ez a távoli földek viharairól szóló történet hűen mutatja, mint csiszolják a háborúk és a békés idők váltakozásai a nemzetközi tengeri kereskedelem rögös útjait."
+        },
+        "reito": {
+          "title": "Háború a tengeren, olcsóbb kerozin a szárazföldön",
+          "body": "A Bloomberg száraz adatai szerint a finomítói árrés lejjebb csúszott, mint egy rosszul kalkulált részvény: hordónként 33 dolláron áll, ami mélyen alulmúlja a Közel-Keleten puskaporos hordókat gurítók idején mért szintet. Miután a háború kezdetén száz dollár felett vették a levegőt a kereskedők, a finomítók és a tengeri hajósok időben kapcsoltak, így az európai OECD-országok gyorsan feltöltötték a raktárakat közel 80 millió hordó kerozinnal. Így míg a gázolaj és a benzin árrése továbbra is rendületlenül szárnyal, a repülőgép-üzemanyag felára visszatért a normális kerékvágásba, bizonyítva, hogy a külföldi olajpiacon még a vihar közepén is akad kiszámítható üzlet."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -2874,8 +2937,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/qUbDeT-lBQrYW7TzRI9XVmCpTDEGysjL9y6CXJlLTi4/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8yMS9kNzVkODgyNGZmYzBjZDgyMjcxMjBlNDcxNWM1OTNkZDYxMWU3MWI1MDYyNTM2NzUwMGIwOGU2ODlmNzc4M2I4.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "8c0702972a3164f28ffb305f52371727d0b6471eca0094d33620603beda5d43f",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -4243,7 +4306,20 @@
           "sourceHash": "9a3db6329ab17f62c00ae1174f44efa57749f2658723f4d2b3af944fcc26be5a",
           "archiveDate": "2026. 11. 23."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "Az Origo összeállítása szerint a 2026-os parlamenti szezonban számos botrányos és példátlan esemény történt a Tisza Párt megjelenése óta átalakult Országgyűlésben. Magyar Péter miniszterelnök az év során több alkalommal is összetűzésbe keveredett a képviselőkkel, köztük Gulyás Gergellyel, és a házelnökök is többször megvonták tőle a szót a ház rendjének megsértése miatt. A konfliktusok következtében a látogatói páholyból kiutasították Gulyás Virágot és Szabó Bálintot is, míg az év végén a tiszás képviselők karácsonyi énekléssel, a miniszterelnök pedig vitatott csengőhasználattal hívta fel magára a figyelmet."
+        },
+        "tolkien": {
+          "title": "A Tanácsterem Viharai és az Új Világ Krónikája",
+          "body": "Az Ősi Törvények csarnokában, hol a rendszerváltás óta nem látott szezon vette kezdetét, Magyar Péter miniszterelnök lépte át a küszöböt, s az Országgyűlés falai között viharos idők köszöntöttek a népre. A hatalmasok csatározásában a házelnökök szigora többször is elnémította a kormányfő ajkát, miközben a páholyból Szabó Bálintot és Gulyás Virágot is kiűzték a hatalom harcosai. E sötét és zajos napok krónikájában a tiszás seregek karácsonyi éneke csendült fel, ám a miniszterelnök kezében a tiltott csengő ércszava is megszólalt, megzavarva a békét. Ezen példátlan események sora pecsételte meg a 2026-os esztendőt, örök emléket hagyva a parlament csarnokának falain."
+        },
+        "reito": {
+          "title": "A Házmesterek és a Csengőbűvölők Parlamenti Cirkusza",
+          "body": "A 2026-os parlamenti idényben aztán kijutott a cirkuszból, amikor Magyar Péter miniszterelnök bevetette magát az Országgyűlés új világába, ahol a fegyelem hamar füstbe ment. A kormányfő ott kezdett vitát Gulyás Gergellyel, ahol épp érte, miközben a levezető elnökök sorra vették el a szót tőle a házszabály finomabb pontjai miatt. A nézőtér sem maradt csendes, ugyanis Gulyás Virágot és Szabó Bálintot elegáns mozdulatokkal tessékelték ki a páholyból. A szezont végül a tiszás képviselők éneke és Magyar Péter sajátos csengőjátéka koronázta meg, bizonyítva, hogy a törvényhozás idén sem szűkölködött a pimasz pillanatokban."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -4255,9 +4331,22 @@
       ],
       "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/36589289-9a00-4886-a4a7-7e580827c9bd.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "relatedStories": []
+      "contentBasis": "article",
+      "sourceHash": "4f90c39ab31a31ff4774fe7a5091cec177ed236ab1e17fe8f935193cf9affda2",
+      "relatedStories": [],
+      "variants": {
+        "original": {
+          "body": "Az Országos Gyógyszerészeti Intézet (OGYI) főigazgatója bejelentette, hogy a Kreon és a Pangrol egyes kiszereléseinek kereskedelmi célú kivitelét hat hónapra megtiltották a Magyarországon jelenleg tapasztalt komolyabb gyógyszerhiány miatt, amely mintegy tízezer beteget érint. A döntés hátterében az áll, hogy bár a hatóság arra kérte a kezelőorvosokat, hogy kizárólag azoknak a pácienseknek írják fel ezeket a készítményeket, akik számára elengedhetetlen a szedésük, ez az üzenet nem ment át teljes mértékben. A korlátozás célja, hogy azok a betegek, akik semmilyen másik gyógyszerrel nem kezelhetők, folyamatosan hozzájuthassanak a szükséges készítményekhez, míg az enyhébb panaszokkal élőknek helyettesítő gyógyszereket kell használniuk. A gyártó ígérete szerint fél év alatt rendezi a helyzetet, míg a hazai gyógyszerengedélyezést és a jövőbeli hiánykezelést érintően a gyártói értesítési határidő egy évre fog nőni a jövő évi uniós jogszabály-változásokkal."
+        },
+        "tolkien": {
+          "title": "A gyógyszerek szűk ösvényein: Az OGYI fegyverbe szólít a hiány árnyékában",
+          "body": "Az újjászületett Országos Gyógyszerészeti Intézet és annak főigazgatója az ezerarcú gyógyszerhiány viharában emelte fel szavát, miután a Kreon és a Pangrol egyes kiszereléseinek kivitelét hat hónapra szigorúan korlátozták Magyarországon. A tiltó parancs mintegy tízezer gyötrődő beteget védelmez, akiknek sorsa forog kockán, ám a gyógyítókhoz intézett intés nem ért célba teljes fényében a rászorulók kapuján. Az eltévedt üzenetek viharában a legsúlyosabb bajjal küzdők kapnak menedéket, míg a többieknek idegen ösvényeket, helyettesítő szereket kell járniuk az enyhülés reményében. A gyártó ígérete szerint fél év forgandó holdtöltéve alatt csendesül el a vihar, míg az eljövendő törvények hálójában egy esztendőre nyúlik majd az idő, mire a hiány veszedelmét hírül adják a hatalomnak."
+        },
+        "reito": {
+          "title": "Kreon, Pangrol és a tízezer türelmetlen beteg: Amikor a kiviteli tilalom kopogtat",
+          "body": "Az Országos Gyógyszerészeti Intézet főigazgatója nem aprózta el a dolgot, és hat hónapra bebörtönözte a Kreon meg a Pangrol egyes kiszereléseinek exportját Magyarországon, mivel a gyógyszerhiány éppen tízezer embert hozott kellemetlen helyzetbe. Hiába szólt a fohász a doktoroknak, hogy csak a legvégső esetben írják fel a szereket, az üzenet valahol útközben eltévedt, így most kőkemény hatósági kézzel kell védeni a készleteket. Aki nincsen falhoz szorítva, az kénytelen lesz beérni a helyettesítő pirulákkal, amíg a gyártó fél év alatt rendbe nem szedi a dolgait. A jövőben aztán minden gyáros egy évvel előre szaladhat jelenteni a hiányt, ha nem akarja, hogy a hatóság rárúgja az ajtót az új uniós szabályok szerint."
+        }
+      }
     },
     {
       "source": "HVG",
@@ -4469,8 +4558,21 @@
           ],
           "image": "https://cdn.origo.hu/2026/09/IQZB1mcn_-uhCpWM28ioa5_0ir1_u7_Cs9zSgQ5XlzI/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8wOS8yNi8yZmQ0NTJjNWUzNjBmMTk4YzdlZGNkOTJjZjY1ZDRjNDZlZTFjZmNkZmEwZTE5OTYyZjg3NzIzYjdiMmU5OTI5.jpg",
           "summaryVersion": "short-v2.1-3-4",
-          "contentBasis": "title",
-          "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          "contentBasis": "article",
+          "sourceHash": "b09b60cf0defe1a37da5a90fba75912e885215bec443d01f2927c21917284f7b",
+          "variants": {
+            "original": {
+              "body": "Szeptemberben az Országgyűlés üléstermében jogszabályt sértett a Tisza Párt két képviselője, Schummer Orsolya és Csézy Erzsébet, amikor egy kétharmados szavazás során Schummer Orsolya átnyúlt és lenyomta párttársa szavazógombját. A Fővárosi Nyomozó Ügyészség elutasította a Bóka János fideszes frakcióvezető és Tényi István által október 9-én közokirat-hamisítás bűntette miatt tett feljelentéseket, mert az elektronikus szavazási lista nem minősül közokiratnak, így a jogsértő magatartás a büntetőjog eszközeivel nem szankcionálható. A döntés ellen a feljelentők nyolc napon belül élhetnek panasszal, amellyel Tényi István már élt is, miközben az eset a belföldi parlament falai között zajlott, és alapvetően érinti a hazai belföldi közélet tisztaságát. A belföldi parlament üléstermében történt eset rámutat arra, hogy a belföldi jogszabályok megsértése ellenére a büntetőjog nem alkalmazható az elektronikus szavazás sajátosságai miatt."
+            },
+            "tolkien": {
+              "title": "A Magas Tanács csarnokának titkos gombnyomása és az elutasított ítélet",
+              "body": "Szeptember viharos napján a belföldi parlament márványcsarnokában, egy sorsfordító kétharmados szavazás viharában a Tisza Párt két küldötte, Schummer Orsolya és Csézy Erzsébet vétett a törvények szigorú rendje ellen, midőn az egyik asszony átnyúlt társa helyett a gombért. A Fővárosi Nyomozó Ügyészség bírái – kikhez Bóka János és Tényi István emelt panaszt október kilencedikén – elvetették a vádat, mondván, a szavazás elektronikus íve nem az ősi okiratok szent tekercse, így a belföldi parlament falai között elkövetett jogsértés nem bűnhődik a büntetőjog kardja által. A belföldi rögökön túlról érkező fellebbezés jogával Tényi István nyomban élt a nyolc napos határidőben, hogy e sötét rejtély végleg lezáratlan maradjon a belföldi krónikákban. E fenséges csarnok mélyén a törvény betűje csorbát szenvedett, de a hatalom pallója nem sújtott le a vétkesekre."
+            },
+            "reito": {
+              "title": "A parlamenti gombnyomás esete, avagy büntetés helyett csak egy újabb papírlap",
+              "body": "Szeptemberben a belföldi parlament díszes porondján Csézy Erzsébet és Schummer Orsolya adta elő a nap legkreatívabb szavazási show-műsorát, amikor az egyik tiszás képviselő helyett a társa nyomta le a gombot egy kétharmados voksolás során. Bóka János és Tényi István október 9-én közokirat-hamisítás címén ugyan azonnal behúzta a vészféket, de a Fővárosi Nyomozó Ügyészség határozata hűvös eleganciával söpörte le a feljelentést, mivel a digitális szavazási lista papírforma szerint nem minősül közokiratnak. Így bár a belföldi törvények szerint a képviselőknek személyesen kell nyomogatniuk a gombjaikat, a büntetőjog most inkább csendben elnézett a belföldi parlament falai között, míg Tényi István a nyolc napos határidő lejárta előtt gyorsan meg is tette a magáét egy panasszal."
+            }
+          }
         },
         {
           "source": "Portfolio.hu",
@@ -5444,8 +5546,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/a/s/gas-tank-tankolas-benzinkut-uzemanyag-benzin-gazolaj-uzemanyagar-benzinar-toltoallomas-ol-880341.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "4a9c23db06b4d70c241adb4462b6e4961b75d0875260686c7a87ad9944a90438",
       "relatedStories": [
         {
           "source": "Fűzővel kifelé!",
@@ -5474,7 +5576,20 @@
           },
           "archiveDate": "2026. 11. 25."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A Portfolio.hu belföldi gazdasági elemzése szerint a magyar benzinkutakon tapasztalható üzemanyagárakat és a 2027-es kilátásokat a hazai késztermékpiacok állapota, valamint a gázolajpiaci szűkösség határozza meg. A piacon az idei évben jelentős hullámvölgyek mentek végbe, beleértve a szeptemberben 41 napon át 709 forinton rögzített dízelárat, amely a piaci folyamatoktól elszakadva súlyos ellátásbiztonsági kockázatokat hordozott. A gázolajpiaci szűkösség és az alacsony készletszintek előrejelzései szerint a kedvezőbb olajpiaci prognózisok ellenére 2027-re is áthúzódhatnak a kockázatok, így a piaci folyamatokba való beavatkozások helyett a hazai piac importvonzó képességének megőrzése marad az elsődleges szempont. A hazai üzemanyagárak jövőbeli alakulását így továbbra is a késztermékpiacok helyzete, a finomítói prémiumok és a devizapiaci mozgások határozzák meg."
+        },
+        "tolkien": {
+          "title": "A Fekete Cseppek Krónikája: Olajmezők és Új Idők Várata",
+          "body": "Íme, a magyar táj hazai kútjainál dörrenő, sötét hullámok krónikája, hol a dízelsokk jeges acélja érte el az ország határait, miközben az autósok serege a jövő éveket fürkészi. Éjfeketén állt meg az idő, midőn a gázolaj ára hétszázkilenc ezüstpénzen fagyott meg negyvenegy napon át, mint tengeren a zord jégmező, mielőtt a piaci szelek ismét szabad utat nyertek volna. E sötét mélységekből kiindulva, a kétezer-huszonhetedik esztendő felé tekintve a késztermékpiacok viharai és a gázolaj szűkös kútjai még mindig árnyékot vetnek a magyar utakra, figyelmeztetve a népet a piactorzító igák veszedelmére. Mert bár a nyersolaj áradata csendesebb mederbe terelődik majd, a mélyből feltörő dízelszomj éles kardként lebeg a hazai föld felett, és a drága üzemanyag mindörökké jobb, mint a fojtogató semmittevés."
+        },
+        "reito": {
+          "title": "Hét-null-kilenc a betonfalon: amikor a fekete arany is fejfájást okoz",
+          "body": "A magyarországi benzinkutakon lejátszódó hazai gazdasági dráma alaposan felkavarta az állóvizet, miután a gázolaj ára 41 napon keresztül makacsul ragaszkodott a 709 forintos cetlihez, betonfalat emelve a szabadpiaci árak elé. Ez a látszólagos, kötetlennek hitt árstop pont akkor érkezett, amikor Európa nyakán a történelem egyik legmorgósabb dízelhiánya ült fel, megnehezítve az autósok és a hazai iparágak mindennapjait. A Nemzetközi Energiaügynökség és a szakértők adatai szerint a 2027-es esztendő sem ígér búfelejtő békét a gázolajfronton, mivel a késztermékpiaci szűkösség és az alacsony készletszintek makacsul velünk maradnak. Így a magyar kutakon a jövőben is érdemes lesz nyitott szemmel járni, hiszen a drága üzemanyag még mindig ezerszer jobb, mint a semmilyen üzemanyag."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
@@ -5486,8 +5601,8 @@
       ],
       "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-2261899201-grafikon-tozsde-technikai-elemzes-arfolyam-kereskedes-reszveny-befektet-864510.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "0ce5de235187141e3cbfb3dcc427751cb8b33f06f9d0dc8b6ceaeaf2537b3987",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -5841,7 +5956,20 @@
           },
           "archiveDate": "2026. 11. 26."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A kereskedési nap felénél a hazai részvénypiacon a BUX-index 0,7 százalékot emelkedett, ami a belföldi tőzsde eseményeit mutatja, és jelenleg a 20, az 50, valamint a 200 napos mozgóátlaga fölött áll. Mind a négy hazai blue chip árfolyama emelkedik, a mezőnyt az OTP vezeti 1 százalék feletti erősödéssel, és a legnagyobb forgalmat is ez a vállalat generálta 2,61 milliárd forint értékben. A midcapek piacán a CIG Pannónia 2,8, míg a Zwack 1,7 százalékot erősödött a nap folyamán. A Top5 forgalmi listájában az OTP mellett a Mol, a Richter, a Magyar Telekom és a Delta részvényei szerepelnek."
+        },
+        "tolkien": {
+          "title": "A BUX aranyló vándorlása és az OTP diadalmas felemelkedése",
+          "body": "A belföldi tőzsde csarnokában a BUX-index 0,7 százalékos dicső emelkedéssel hágott át a 20, az 50 és a 200 napos mozgóátlag ősi vonalain. A magyar mező négy büszke bástyája, a blue chipek mind felsorakodtak az emelkedés útján, miközben az OTP lobogója leng legmagasabban egy százalékot túlszárnyaló erősödéssel. A keresközpont viharában az OTP nemes papírjai váltják a legtöbb kincset, 2,61 milliárd forint súlyú forgalmat hagyva maga után, míg a Mol, a Richter, a Magyar Telekom és a Delta is a viadal öt leghatalmasabbja között tündököl. A középmezőny rögös ösvényein a CIG Pannónia 2,8 százalékos, a Zwack pedig 1,7 százalékos győzedelmes léptekkel halad előre."
+        },
+        "reito": {
+          "title": "Amikor az OTP viszi a prímet, a tőzsde meg se áll a csúcsig",
+          "body": "A belföldi tőzsde porondján a BUX-index éppen 0,7 százalékos ugrással lépte át a 20, az 50 és a 200 napos mozgóátlag bűvös küszöbét. Nem akart lemaradni senki sem, hiszen mind a négy hazai blue chip árszabása felfelé konyul, az élen pedig az OTP poroszik, magabiztosan, egy százalék feletti tempóban. A pénz nem aludt el: az OTP-papírok 2,61 milliárd forintos forgalommal vitték el a pálmát, miközben a Mol, a Richter, a Magyar Telekom és a Delta szorosan tapadnak rájuk a Top5-ben. A kiszemelt középmezőnyben a CIG Pannónia 2,8, a Zwack pedig 1,7 százalékos sprinttel bizonyította, hogy van élet a nagypapírokon túl is."
+        }
+      }
     },
     {
       "source": "Origo.hu",
@@ -5853,8 +5981,8 @@
       ],
       "image": "https://cdn.origo.hu/2026/12/APhg_U1UBQrjbYqQi7wKjwKvSkNp9GxoUBuK9hXDozU/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8zMC8yYzdiMTg5ZTQyZTc2NzdkNDcxMjdiMGU5NzgyNjIyNDI2YzRlOWI4Njk5YjUxZmM4NjcxMGFkMmMzMDA0M2Nl.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "60a5ca3144ced9279a1346934343026cb6b6a5e91b6d1442818710eee562c888",
       "relatedStories": [
         {
           "source": "Origo.hu",
@@ -5888,7 +6016,20 @@
           },
           "archiveDate": "2026. 12. 05."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A tenisz sportágát egykor aktívan űző Noszály Sándort az indonéz rendőrség letartóztatta a bali repülőtéren, miután súlyos mentális állapotban balhét csapott a terminálon. Az egykori sportoló zavart viselkedése miatt nem engedték fel a gépre, amikor pedig kártyaproblémákra és haldokló édesanyjára hivatkozva követelte a hazajutását, négy rendőrautó és három motoros érkezett a helyszínre. A Blikknek nyilatkozó szemtanú szerint hárman-négyen tudták csak lefogni a randalírozó teniszezőt. A hivatalos intézkedést követően Steiner Kristóf tájékoztatása szerint Noszály Sándor biztonságba került és megkapta a szükséges kezelést."
+        },
+        "tolkien": {
+          "title": "A Tenisz Bajnokának Végtelen Vándorútja és a Bali Sziget Végzetszerű Rácsai",
+          "body": "A tenisz nemes sportjának egykori viharvert hőse, Noszály Sándor ismét sötét árnyak közé tévedt, mikor Bali szigetének távoli repterén az indonéz hatóságok fegyveres ereje elfogta és bilincsbe verte őt. A magányos utazót lázálmok és téboly gyötörték a gépszárnyak alatt, s a haldokló szülő emlékével viaskodva négy rendőrautó és három motoros gyűrűjében ért véget a dühödt roham. A harcos végül a földre rogyott a túlerő alatt, miközben hárman-négyen küzdöttek hatalmas erejével a betonon. Ám a vihar elültével Steiner Kristóf szózata hozott békét, s a megtört bajnok végre révbe ért, biztonságos menedéket lelve a gyógyulás útján."
+        },
+        "reito": {
+          "title": "Teniszező a pácban: Balhé, GPS-mítosz és rendőrségi díszkíséret a reptéren",
+          "body": "Noszály Sándor egykori teniszező ezúttal Bali repterén rendezett egyszemélyes drámát, miután sem a bankkártyái, sem a makacsul ellenkező GPS nem akarta hazarepíteni. A zavart sportoló előbb szembe forgalommal száguldott az autópályán, majd a terminálon olyan fergeteges balhét csapott, hogy a légitársaság munkatársai kénytelenek voltak rendőrségi erősítést hívni. A Blikk szemtanúja szerint a négy rendőrautóval és három motorossal érkező egyenruhások közül hárman-négyen is kellett, hogy a földre kényszerítsék a Mátrix-szerűen eltűnt jegyeket reklamáló férfit. Végül Steiner Kristóf délutáni híradása tette teljessé a kabarét: a rakoncátlan utazót végre leszervezték, biztonságban van és megkapta a kezelését."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
