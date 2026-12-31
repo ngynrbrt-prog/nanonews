@@ -197,68 +197,26 @@ A kiadási kód a december 30-i 16:00-s zárás óta megjelent cikkeket veszi fi
 
 ## 03:00
 
-Mérési időszak 2026-12-30 16:01:15–2026-12-31 03:00. Mentés indítása 2026-12-31 03:00:40. Minden időpont budapesti idő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/95312b6116dc2276df98806b81d2febd18437a6e) · [Éles kiadás](https://github.com/ngynrbrt-prog/nanonews/blob/e713a969285656895bd923fb649048b0a167f574/data/latest.json)
+A mérési időszak budapesti idő szerint 2026-12-30 16:00:01 és 2026-12-31 03:00 között tartott. A következő kiadás tervezett ideje 2026-12-31 05:00.
 
-| Forrás | Begyűjtött cikk | Rovatba illő cikk | Rovatba illő cikk talált képpel | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Telex | 28 | 10 | 0 | 10 | 10 | 10 | 10 | 100,0% | 0 |
-| HVG | 24 | 6 | 0 | 5 | 5 | 5 | 5 | 83,3% | 0 |
-| Nemzeti Sport | 23 | 8 | 0 | 8 | 8 | 8 | 8 | 100,0% | 1 |
-| NBAnews.hu | 3 | 3 | 0 | 3 | 3 | 3 | 3 | 100,0% | 1 |
-| Fűzővel kifelé! | 1 | 1 | 0 | 1 | 1 | 1 | 1 | 100,0% | 0 |
-| 444.hu | 15 | 5 | 0 | 5 | 5 | 5 | 5 | 100,0% | 0 |
-| Portfolio.hu | 30 | 15 | 0 | 15 | 15 | 15 | 15 | 100,0% | 0 |
-| Origo.hu | 48 | 6 | 0 | 6 | 6 | 6 | 6 | 100,0% | 0 |
-| Összesen | 172 | 54 | 0 | 53 | 53 | 53 | 53 | 98,1% | 2 |
+| Forrás | Begyűjtött cikk | Rovatba illő cikk | Elkészült Eredeti | Elkészült Tolkien tollából | Elkészült Rejtő Jenő | Mindhárom elkészült | Mindhárom elkészült (%) | Éles kiadásban stílusra váró cikk |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Telex | 28 | 10 | 10 | 10 | 10 | 10 | 100,0% | 0 |
+| HVG | 24 | 6 | 5 | 5 | 5 | 5 | 83,3% | 0 |
+| Nemzeti Sport | 23 | 8 | 8 | 8 | 8 | 8 | 100,0% | 1 |
+| NBAnews.hu | 3 | 3 | 3 | 3 | 3 | 3 | 100,0% | 1 |
+| Fűzővel kifelé! | 1 | 1 | 1 | 1 | 1 | 1 | 100,0% | 0 |
+| 444.hu | 15 | 5 | 5 | 5 | 5 | 5 | 100,0% | 0 |
+| Portfolio.hu | 31 | 16 | 16 | 16 | 16 | 16 | 100,0% | 0 |
+| Origo.hu | 48 | 6 | 6 | 6 | 6 | 6 | 100,0% | 0 |
+| Mafab | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| A Hetedik Sor Közepe | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| BringaSport | 0 | 0 | 0 | 0 | 0 | 0 | — | 0 |
+| Összesen | 173 | 55 | 54 | 54 | 54 | 54 | 98,2% | 2 |
 
-A [december 30-i délutáni szám](https://github.com/ngynrbrt-prog/nanonews/actions/runs/52775712266/job/163352077394) 16:01:15-kor jelent meg. A kapcsolódó cikkekkel együtt 110 egyedi cikkből 2 várt az Eredeti, Tolkien vagy Rejtő Jenő változat pótlására vagy frissítésére. A [stílusfrissítés](https://github.com/ngynrbrt-prog/nanonews/actions/runs/52797925680) december 30-án 18:03:47-kor került ki a nyilvános oldalra.
+Az RSS-adatok utolsó elérhető mentése 2026-12-31 02:05:34. Az ezután esetleg begyűjtött vagy elkészült, még nem rögzített adatok ismeretlenek. Hiányzó észlelési idő 0 rekordnál, igazolatlan megjelenési idő 0 témába illő rekordnál fordult elő. [RSS-forráscommit](https://github.com/ngynrbrt-prog/nanonews/commit/95312b6116dc2276df98806b81d2febd18437a6e) · [Kiadás állapota](https://github.com/ngynrbrt-prog/nanonews/commit/95312b6116dc2276df98806b81d2febd18437a6e)
 
-A kiadási kód 16:00-kor zárta le a délutáni számot. A zárás és a nyilvános megjelenés között 1 további, rovatba illő cikk jelent meg. A táblázatok a nyilvános megjelenés óta érkezett cikkeket mutatják. Ehhez a mérési időszakon kívüli cikkhez mindhárom változat elkészült.
-
-**Az éles szám egyedi cikkei forrásonként** (zárójelben a stílusra várók száma)
-
-Telex 8 (0), HVG 19 (0), Nemzeti Sport 7 (1), NBAnews.hu 4 (1), Fűzővel kifelé! 7 (0), 444.hu 6 (0), Portfolio.hu 39 (0), Origo.hu 20 (0).
-
-### A következő kiadás adatállapota
-
-Tervezett kiadás **2026-12-31 05:00**. Az utolsó RSS-gyűjtés (`lastRssCollection`) ideje 2026-12-31 02:05:09,658, a gyűjtés kora a méréskor 54 perc 50 másodperc. Az RSS-forráscommit ideje 2026-12-31 02:05:34.
-
-A mérési időszakban az összes figyelt forrásból **54 egyedi cikk** lenne alkalmas a kiadásra. Ebből 53 Eredeti, 53 Tolkien tollából és 53 Rejtő Jenő-változat készült el. Mindhárom változat 53 cikknél áll rendelkezésre. A mentésben egyik alkalmas cikkhez sem tartozott érvényes Commons-kép. Ez előzetes adatállapot, a kiadásig frissebb mentés érkezhet.
-
-A kiadási kód a december 30-i 16:00-s zárás óta megjelent cikkeket veszi figyelembe. A zárás és a nyilvános megjelenés közötti cikkel együtt így 55 cikkből készülhetne a reggeli szám. Közülük 54-hez készült el mindhárom változat (98,2%), 1 még feldolgozásra vár.
-
-### Rovatok a következő kiadáshoz
-
-| Rovat | Besorolt cikkek |
-|---|---:|
-| Arsenal | 1 |
-| Manchester City | 0 |
-| Bayern München | 1 |
-| Manchester United | 1 |
-| Como | 0 |
-| Premier League | 0 |
-| Bajnokok ligája | 1 |
-| F1 | 1 |
-| NBA | 3 |
-| NFL | 2 |
-| Seattle Seahawks | 0 |
-| Kerékpár | 0 |
-| Darts | 4 |
-| Sportgazdaság | 2 |
-| Téli sportok | 4 |
-| Környezetvédelem | 4 |
-| Filmek | 0 |
-| Ingatlan | 1 |
-| Technológia / Fejlesztések | 4 |
-| Tenisz | 1 |
-| Belföldi parlament | 6 |
-| Belföld | 20 |
-| Külföld | 13 |
-| Belföldi tőzsde | 1 |
-| Külföldi tőzsde | 2 |
-| Tőzsde | 0 |
-
-Összes egyedi besorolt cikk **54**. Egy cikk minden érintett rovatban egyszer szerepel.
+Mentés indítása budapesti idő szerint 2026-12-31 09:49:57.
 
 ## 04:00
 
