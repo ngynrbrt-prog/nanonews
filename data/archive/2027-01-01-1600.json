@@ -1659,8 +1659,8 @@
       ],
       "image": "https://assets.telex.hu/images/20270101/1798809605-temp-hng07nu5h1p0aaipjgj_cimlap-normal.jpg",
       "summaryVersion": "short-v2.1-3-4",
-      "contentBasis": "title",
-      "sourceHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "contentBasis": "article",
+      "sourceHash": "62069004606765ed24b50c9563e77c2340ce8f2eb51a2f65d641a1043bd96961",
       "relatedStories": [
         {
           "source": "Portfolio.hu",
@@ -1803,7 +1803,20 @@
           },
           "archiveDate": "2026. 12. 28."
         }
-      ]
+      ],
+      "variants": {
+        "original": {
+          "body": "A 95 éves Raúl Castro volt kubai elnök az újévi beszédében nem reagált közvetlenül a hétfői amerikai bombázásra, de kijelentette, hogy országa legyőzi az összes akadályt a külföldi események és a két ország konfliktusa során. Donald Trump amerikai elnök csütörtök este arról nyilatkozott, hogy a Castro család elhagyhatja Kubát, és megerősítette, hogy a havannai haditengerészeti támaszpontra mért légi csapás célja az Egyesült Államokra veszélyt jelentő kubai drónok és rakéták megsemmisítése volt. A nemzetközi fejlemények részeként Marco Rubio külügyminiszter telefonon beszélt Raúl Guillermo Rodríguez Castróval, míg Trump arról is beszámolt, hogy az USA dolgozik a Kubában rekedt amerikaiak kijuttatásán, valamint hogy az izraeli hírszerzés értesült a floridai Mar-a-Lago birtokot célzó esetleges kubai drónokról, amit Benjámin Netanjahu volt izraeli miniszterelnök tagadott, akárcsak Irán a Kubának nyújtott katonai segítséget. Miguel Díaz-Canel kubai elnök a nemzetközi feszültségek közepette tiszteletteljes, komoly és felelősségteljes párbeszédre szólított fel a konfliktus rendezése érdekében."
+        },
+        "tolkien": {
+          "title": "A sziget bástyái felett villanó acél krónikája",
+          "body": "A 95 esztendős Raúl Castro volt uralkodó újévi beszédszózatában nem hajtott fejet a hétfői amerikai égi csapások vihara előtt, csupán dacosan hirdette, hogy népe legyőzi a tornyosuló akadályokat. A távoli birodalom trónusáról Donald Trump úr csütörtök éjjel úgy nyilatkozott, hogy a Castro nemzetség hamarosan elhagyja Kuba földjét, míg a havannai tengeri bástyákra mért légicsapásokkal az országukat fenyegető drónokat és tüzes nyílvesszőket, azaz rakétákat akarták porrá zúzni. A titkos ösvényeken Marco Rubio követ felkereste Raúl Guillermo Rodríguez Castrót, és a fegyverek füstje közepette szó esett a sziget fogságába esett vándorok hazatéréséről is, miközben Izrael és Irán palotái tagadták a suttogott szövetségeket és fenyegetéseket. Miguel Díaz-Canel kubai vezér a fegyverek zajában tiszteletteljes és felelősségteljes igézettel, békés szóra hívta az ellenfeleket a harcok csillapítására."
+        },
+        "reito": {
+          "title": "Rakéták a noteszben, és a családi pakolás havannai módra",
+          "body": "A 95 éves Raúl Castro volt elnök újévi beszédében elegánsan átugrotta a hétfői amerikai bombázás apró tényét, és inkább beharangozta, hogy Kuba lábon hordja ki az összes akadályt. Donald Trump csütörtök este megosztotta a világgal, hogy a Castro klán valószínűleg hamarosan szedi a sátorfáját, a havannai bázis bombázását pedig azzal indokolta, hogy ott bizony veszélyes kubai drónok és rakéták parkoltak. A kulisszák mögött Marco Rubio külügyminiszter felhívta ifjabb Raúl Castrót egy kis baráti csevegésre, Trump pedig bejelentette, hogy kimentik a Kubában ragadt amerikaiakat, mielőtt még a floridai birtokát célzó, izraeli hírszerzés által súgott drónok befutnának – már ha egyáltalán el tudnának jutni odáig a CIA szerint. Miközben Irán és a volt izraeli miniszterelnök gyorsan elhatárolódott a fegyveres meséktől, Miguel Díaz-Canel kubai elnök egy komoly, felelősségteljes és tiszteletteljes kávézásra, azaz párbeszédre hívta a feleket a konfliktus rendezésére."
+        }
+      }
     },
     {
       "source": "Portfolio.hu",
