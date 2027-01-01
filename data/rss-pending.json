@@ -2739,8 +2739,30 @@
         }
       },
       "preparedVividStyles": true
+    },
+    {
+      "source": "NBAnews.hu",
+      "published": "Fri, 01 Jan 2027 01:30:00 +0000",
+      "observed": "2027-01-01T03:00:55.712172+01:00",
+      "title": "Phoenix Suns – New York Knicks élő",
+      "link": "https://nbanews.hu/phoenix-suns-new-york-knicks-elo/",
+      "categories": [
+        "nba"
+      ],
+      "image": ""
+    },
+    {
+      "source": "Fűzővel kifelé!",
+      "published": "Fri, 01 Jan 2027 01:00:48 +0000",
+      "observed": "2027-01-01T03:00:55.712172+01:00",
+      "title": "Kivágta a Falcons a problémás tavalyi elsőkörösét",
+      "link": "https://fuzovelkifele.com/2027/01/kivagta-a-falcons-a-problemas-tavalyi-elsokoroset/?utm_source=rss&utm_medium=rss&utm_campaign=kivagta-a-falcons-a-problemas-tavalyi-elsokoroset",
+      "categories": [
+        "nfl"
+      ],
+      "image": ""
     }
   ],
   "lastOtherSourcesPreparation": "2026-11-24T12:11:11.116216+01:00",
-  "lastRssCollection": "2027-01-01T02:00:56.245818+01:00"
+  "lastRssCollection": "2027-01-01T03:00:55.712172+01:00"
 }
