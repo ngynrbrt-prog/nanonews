@@ -184,7 +184,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -222,7 +227,75 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b6116412-02aa-4ca4-a5df-2c842eed85f6.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b6116412-02aa-4ca4-a5df-2c842eed85f6.jpg",
+      "commonsPhoto": {
+        "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Donald_J._Trump_at_Marriott_Marquis_NYC_September_7th_2016_04.jpg/960px-Donald_J._Trump_at_Marriott_Marquis_NYC_September_7th_2016_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Donald_J._Trump_at_Marriott_Marquis_NYC_September_7th_2016_04.jpg",
+        "author": "Michael Vadon",
+        "credit": "Own work",
+        "title": "Donald J. Trump at Marriott Marquis NYC September 7th 2016 04.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "version": 5,
+        "queryKey": "a8a249b9f7ef731f"
+      },
+      "prepared": {
+        "source": "HVG",
+        "title": "Újév előtt Trump tíz százalékkal megemelte a kanadai autókra kivetett vámokat",
+        "url": "https://hvg.hu/gazdasag/20270101_ujev-elott-trump-megemelte-a-kanadai-autokra-kivetett-vamokat",
+        "published": "Fri, 01 Jan 2027 06:57:02 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/b6116412-02aa-4ca4-a5df-2c842eed85f6.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/360/20270101_ami-2027ben-var-rank-naptar-hvg",
+          "https://hvg.hu/itthon/20270101_baka-andras-ujevi-beszede-az-egyetlen-elfogadhato-es-legitim-hatalom-a-korlatok-kozotti-hatalom",
+          "https://hvg.hu/gazdasag/20261230_2027-uj-szabalyok-torvenyek-valtozas-ado-nyugdij-csalad-tamogatas-berek-kozlekedes",
+          "https://hvg.hu/itthon/20261231_magyar-peter-beszede-a-zalaszentbalazsi-gyermekgyilkossagrol-nem-fogom-hagyni-hogy-elfedjek-az-esetleges-mulasztast",
+          "https://hvg.hu/itthon/20261231_rendorsegi-sajtotajekoztato-az-elkoveto-buntetlen-eloeletu",
+          "https://hvg.hu/itthon/20261231_gyertyagyujtas-es-megemlekezes-a-zalaszentbalazsi-gyermekgyilkossag-helyszinen-galeria",
+          "https://hvg.hu/itthon/20261231_magyar-peter-a-zalaszentbalazs-galeria",
+          "https://hvg.hu/itthon/20261231_zalaszantbalazs-gyerekgyilkossag-aldozat-apja",
+          "https://hvg.hu/itthon/20270101_vasuti-gazolas-tortent-budapesten-szilveszter-ejjel",
+          "https://hvg.hu/kultura/20261231_2026-a-legjobb-nyolc-album-magyar-zene",
+          "https://hvg.hu/itthon/20270101_ejjel-negyvenharom-helyen-okoztak-tuzet-a-tuzijatekok",
+          "https://hvg.hu/itthon/20261231_orban-ujevi-uzenete-nehez-egy-elvesztett-gyermekelet-arnyekaban-boldog-uj-evet-kivanni",
+          "https://hvg.hu/gazdasag/20270101_ujev-elott-trump-megemelte-a-kanadai-autokra-kivetett-vamokat",
+          "https://hvg.hu/360/20270101_stephen-walt-tul-kell-adni-ezen-a-szelhamoson-aki-tonkretett-egy-tekintelyes-partot",
+          "https://pulzus.hvg.hu/egeszseg/20270101_rak-testmozgas-daganat-kiujulas-tuleles",
+          "https://hvg.hu/tudomany/20261231_google-gmail-kulso-levelezok-email-import-tamogatas-megszunese",
+          "https://hvg.hu/tudomany/20261231_hackertamadas-horvatorszag-otp-ikea-bankok",
+          "https://hvg.hu/tudomany/20261231_3d-nyomtatas-elektromos-auto",
+          "https://hvg.hu/tudomany/20261231_ai-hinton-csernobil",
+          "https://hvg.hu/tudomany/20261231_alkoholmentes-italok-eloallitasa-mesterseges-intelligencia",
+          "https://hvg.hu/itthon/20261231_havazast-is-hozhatnak-2027-elso-napjai-idojaras-elorejelzes-meteorologia",
+          "https://hvg.hu/vilag/20261231_az-oroszok-ezres-az-ukranok-szazas-nagysagrendben-sertettek-meg-az-ujevi-tuzszunetet",
+          "https://hvg.hu/360/20261231_kesztyus-kezzel-banik-magyarral-brusszel-moszkva-fokozza-az-arnyekhaborut-nemzetkozi-sajtoszemle",
+          "https://pulzus.hvg.hu/egeszseg/20261231_oregedes-egeszseg-tarsas-kapcsolatok-gyerekek",
+          "https://hvg.hu/elet/20261230_az-ev-dolgai-2026-ban",
+          "https://hvg.hu/360/20261229_belpolitika-2027-tisza-nehez-ev-fidesze-meg-nehezebb-palocz-eva",
+          "https://hvg.hu/360/20261230_karman-andras-hvg-interju-penzugyminiszter-koltsegvetes-adozas-euro-bevezetes-afa-csokkentes",
+          "https://hvg.hu/360/20261230_hvg-kocsis-gyorgyi-labda-ahullamokon-fulszoveg-lapajanlo"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fb3c345512b5e679052cfd3d2c3f9bab39a7f4e4b41ca5d294cd19770fbaf004",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök 25-ről 35 százalékra emelte a Kanadából importált személygépkocsikra és a legfontosabb autóalkatrészekre kivetett vámokat, amelyek az amerikai kereskedelmi minisztérium hivatalos értesítésének közzétételét követő egy héten belül lépnek hatályba. A nemzetbiztonsági érdekekre hivatkozó washingtoni döntés különösen a Kanadában is gyártó Toyotát és Hondát, valamint az amerikai gyártókat érinti, miközben az Egyesült Államok és Kanada közötti gépjármű- és alkatrészkereskedelem értéke 2026 első tíz hónapjában megközelítette a 80 milliárd dollárt. A gyakorlatban az új vámtételek megzavarják az ellátási láncokat, tovább drágítják az autókat, és amíg Mark Carney kanadai miniszterelnök válaszlépéseket helyezett kilátásba az USMCA előírásainak sértése miatt, addig Doug Ford ontariói miniszterelnök az amerikai termékekre kivetett 35 százalékos ellenvámot sürgetett. Az amerikai kereskedelmi konfliktus elmélyülésére reagálva Ron Wyden szenátor az elnök vámkivetési jogkörének korlátozását kezdeményezi, Trump korábbi kilátásba helyezése szerint pedig 2027 elejétől akár 50 százalékos vámtétel is jöhet, ha nem születik kereskedelmi megállapodás."
+          },
+          "tolkien": {
+            "title": "A vas- és gépkocsik háborúja: Észak vámsorompói",
+            "body": "A Fehér Ház trónusáról jövő parancs nyomán Donald Trump amerikai elnök huszonötről harmincöt százalékra emelte a Kanadából érkező személygépkocsik és legfőbb alkatrészek terheit, hogy az amerikai autóipar nemzetbiztonsági bástyáit védelmezze. Az újabb adók súlya mint nehéz páncél nehezedik az északi földekre, ahol a nyolcvanmilliárd dolláros kereskedelmi láncok izzó vasai és olyan mesteri műhelyek, mint a Toyota és a Honda szenvednek csapást. Mark Carney, az északiak vezére haragra gyulladt e törvénytaposás miatt, míg Doug Ford, Ontario tartomány fejedelme ugyancsak harmincöt százalékos viszonzó vasat kíván rákényszeríteni a déli birodalom portékáira. A közelgő kereskedelmi viharban Ron Wyden szenátor a királyi jogkörök megnyirbálását követeli, és ha a felek nem lelnek békére, kétezer-huszonhét küszöbén akár az ötvenszázalékos pusztító sötétség is alászállhat."
+          },
+          "reito": {
+            "title": "Vámháború keréken: harmincöt százalékos feketeleves északról délre",
+            "body": "Donald Trump amerikai elnök egy tollvonással huszonötről harmincöt százalékra tornázta fel a Kanadából jövő személygépkocsik és alkatrészek vámját, jelezve, hogy az amerikai autóipar nemzetbiztonsági érdekei éppen veszélyben forognak. A minisztériumi értesítés utáni egy héten belül élesedő szigorítás nyomán a nyolcvanmilliárd dolláros kétoldalú alkatrész-biznisz szereplői – élükön a Toyotával, a Hondával és a megdöbbent északi gyártókkal – hirtelen nagyon bámulni kezdik a számláikat. Mark Carney kanadai miniszterelnök az USMCA-t emlegetve máris válaszlépésekkel fenyegetőzik, míg Doug Ford ontariói miniszterelnök azonnal viszonzásként egy az egyben 35 százalékos amerikai-ellenes vámot követel. Ron Wyden szenátor gyorsan az elnöki jogkörök megnyirbálásáért kiált a dráguló autók láttán, és ha Trump beváltja korábbi fenyegetését, 2027 elején akár az ötvenszázalékos rekordmagasság is megérkezhet a tárgyalóasztalra."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -233,7 +306,66 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8dcabd7a-6041-4c31-97fa-b35b27ac210e.jpg"
+      "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8dcabd7a-6041-4c31-97fa-b35b27ac210e.jpg",
+      "prepared": {
+        "source": "HVG",
+        "title": "Stephen Walt: Túl kell adni ezen a szélhámoson, aki tönkretett egy tekintélyes pártot",
+        "url": "https://hvg.hu/360/20270101_stephen-walt-tul-kell-adni-ezen-a-szelhamoson-aki-tonkretett-egy-tekintelyes-partot",
+        "published": "Fri, 01 Jan 2027 06:47:37 Z",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://img.hvg.hu/Img/64092e40-39ef-4e7c-88f1-4e482711b139/8dcabd7a-6041-4c31-97fa-b35b27ac210e.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://hvg.hu/tudomany/20270101_helyes-fogmosas-tanacsok-fogorvos",
+          "https://hvg.hu/cegauto/20270101_hihetetlen-de-iden-mar-oldtimer-lehet-az-alfa-romeo-156",
+          "https://hvg.hu/gazdasag/20270101_ujev-elott-trump-megemelte-a-kanadai-autokra-kivetett-vamokat",
+          "https://hvg.hu/360/20270101_stephen-walt-tul-kell-adni-ezen-a-szelhamoson-aki-tonkretett-egy-tekintelyes-partot",
+          "https://hvg.hu/360/20270101_ami-2027ben-var-rank-naptar-hvg",
+          "https://hvg.hu/itthon/20270101_baka-andras-ujevi-beszede-az-egyetlen-elfogadhato-es-legitim-hatalom-a-korlatok-kozotti-hatalom",
+          "https://hvg.hu/gazdasag/20261230_2027-uj-szabalyok-torvenyek-valtozas-ado-nyugdij-csalad-tamogatas-berek-kozlekedes",
+          "https://hvg.hu/itthon/20261231_magyar-peter-beszede-a-zalaszentbalazsi-gyermekgyilkossagrol-nem-fogom-hagyni-hogy-elfedjek-az-esetleges-mulasztast",
+          "https://hvg.hu/itthon/20261231_rendorsegi-sajtotajekoztato-az-elkoveto-buntetlen-eloeletu",
+          "https://hvg.hu/itthon/20261231_gyertyagyujtas-es-megemlekezes-a-zalaszentbalazsi-gyermekgyilkossag-helyszinen-galeria",
+          "https://hvg.hu/itthon/20261231_magyar-peter-a-zalaszentbalazs-galeria",
+          "https://hvg.hu/itthon/20261231_zalaszantbalazs-gyerekgyilkossag-aldozat-apja",
+          "https://hvg.hu/itthon/20270101_vasuti-gazolas-tortent-budapesten-szilveszter-ejjel",
+          "https://hvg.hu/kultura/20261231_2026-a-legjobb-nyolc-album-magyar-zene",
+          "https://hvg.hu/itthon/20270101_ejjel-negyvenharom-helyen-okoztak-tuzet-a-tuzijatekok",
+          "https://hvg.hu/itthon/20261231_orban-ujevi-uzenete-nehez-egy-elvesztett-gyermekelet-arnyekaban-boldog-uj-evet-kivanni",
+          "https://pulzus.hvg.hu/egeszseg/20270101_rak-testmozgas-daganat-kiujulas-tuleles",
+          "https://hvg.hu/tudomany/20261231_google-gmail-kulso-levelezok-email-import-tamogatas-megszunese",
+          "https://hvg.hu/tudomany/20261231_hackertamadas-horvatorszag-otp-ikea-bankok",
+          "https://hvg.hu/tudomany/20261231_3d-nyomtatas-elektromos-auto",
+          "https://hvg.hu/tudomany/20261231_ai-hinton-csernobil",
+          "https://hvg.hu/tudomany/20261231_alkoholmentes-italok-eloallitasa-mesterseges-intelligencia",
+          "https://hvg.hu/itthon/20261231_havazast-is-hozhatnak-2027-elso-napjai-idojaras-elorejelzes-meteorologia",
+          "https://hvg.hu/vilag/20261231_az-oroszok-ezres-az-ukranok-szazas-nagysagrendben-sertettek-meg-az-ujevi-tuzszunetet",
+          "https://hvg.hu/360/20261231_kesztyus-kezzel-banik-magyarral-brusszel-moszkva-fokozza-az-arnyekhaborut-nemzetkozi-sajtoszemle",
+          "https://pulzus.hvg.hu/egeszseg/20261231_oregedes-egeszseg-tarsas-kapcsolatok-gyerekek",
+          "https://hvg.hu/elet/20261230_az-ev-dolgai-2026-ban",
+          "https://hvg.hu/360/20261229_belpolitika-2027-tisza-nehez-ev-fidesze-meg-nehezebb-palocz-eva",
+          "https://hvg.hu/360/20261230_karman-andras-hvg-interju-penzugyminiszter-koltsegvetes-adozas-euro-bevezetes-afa-csokkentes",
+          "https://hvg.hu/360/20261230_hvg-kocsis-gyorgyi-labda-ahullamokon-fulszoveg-lapajanlo"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "c37d4f8c10d36c74858737ade4f4da617b9171b2c6cc3ec3bcd2d910b4d38966",
+        "variants": {
+          "original": {
+            "body": "A nemzetközi kapcsolatok harvardi professzora, Stephen Walt a Foreign Policyben megjelent cikkében sajnálatát fejezte ki amiatt, hogy a nemzetközi porond főszereplői nem fogadták meg az egy évvel ezelőtti tanácsait. Az amerikai professzor külföldi és magyar vonatkozásban is lelkesítőnek nevezte, hogy a közvélemény határozottabban kiáll a véleménye mellett, ami szerinte jobb állapotba hozta volna a világot. A külföldi közügyeket érintő nemzetközi elemzés mellett a magyarországi közbiztonságot is közvetlenül érintő fejleményként a rendőrség sajtótájékoztatót tartott a zalai gyermekgyilkosság ügyében. E két esemény együtt határozza meg a külföldi és belföldi hírek fő sodvát."
+          },
+          "tolkien": {
+            "title": "A harvardi bölcs intelmei és a zalai árnyak krónikája",
+            "body": "A távoli Harvard várának tudósa, Stephen Walt a Foreign Policy krónikáiban kesergett azon, hogy a nemzetközi porond hatalmasai egy éve süket fülekre leltek az intései hallatán. Ez a külföldi földön született bölcsesség azonban gyökeret vert a népek tengerében, így Magyarország vidékén is, ahol a krónikás szerint lelkesítően ébredt fel a közvélemény igazságérzete. E nemzetközi és hazai rezdülések sodrában a zalai gyermekgyilkosság sötét rejtélye is felszínre tört, amelyről a hatóságok fegyveres őrei tartottak hivatalos beszámolót. E sorsfordító események hálózata köti össze a nagyhatalmak külföldi csarnokait a magyar rög valóságával."
+          },
+          "reito": {
+            "title": "A professzor bánata és a zalai nyomozás",
+            "body": "Stephen Walt, a harvardi nemzetközi kapcsolatok professzora a Foreign Policy hasábjain mélyen meg 韩 volt győződve arról, hogy a világ jobban festene, ha a tavalyi okos tanácsait nem engedték volna a füstbe menni. A külföldi és magyar porondon zajló eseményeket szemlélve kifejezetten üdítőnek tartja, hogy a közvélemény végre határozottan kiáll a sarkára. Míg a nemzetközi politika asztalán ezeket a jóslatokat méricskélik, addig odahaza a rendőrség hívott össze sajtótájékoztatót a zalai gyermekgyilkosság ügyében. Így kerekedik ki a nagypolitikai lamentálásból és a rideg hazai valóságból a nap mérlege."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "HVG",
@@ -271,7 +403,35 @@
       "categories": [
         "man-united"
       ],
-      "image": "https://cdn.nemzetisport.hu/2027/01/0hKOdUtmEqnjV63HpubXeLlWJmxwdT0jmmIRIqGTqIg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjcvMDEvMDEvYjQwZTY2MTRjZTIzNWM3MDViMjFjODNkY2Y4OTU2MmJhYmM5NzEwN2FiMmZjOGYwYjI2MTc5OGYyOWM3NTc5Yw.jpg"
+      "image": "https://cdn.nemzetisport.hu/2027/01/0hKOdUtmEqnjV63HpubXeLlWJmxwdT0jmmIRIqGTqIg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjcvMDEvMDEvYjQwZTY2MTRjZTIzNWM3MDViMjFjODNkY2Y4OTU2MmJhYmM5NzEwN2FiMmZjOGYwYjI2MTc5OGYyOWM3NTc5Yw.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "A Real Madridhoz kerül a Manchester United szupertehetsége – hivatalos",
+        "url": "https://nemzetisport.hu/angol-labdarugas/2027/01/a-real-madridhoz-kerul-a-manchester-united-szupertehetsege-hivatalos",
+        "published": "Fri, 01 Jan 2027 06:45:24 +0000",
+        "categories": [
+          "man-united"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2027/01/0hKOdUtmEqnjV63HpubXeLlWJmxwdT0jmmIRIqGTqIg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjcvMDEvMDEvYjQwZTY2MTRjZTIzNWM3MDViMjFjODNkY2Y4OTU2MmJhYmM5NzEwN2FiMmZjOGYwYjI2MTc5OGYyOWM3NTc5Yw.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "8ef02da9273b47bd8710469ae16c666ec2b77d369b4cf7920502db2ce452b8dc",
+        "variants": {
+          "original": {
+            "body": "A Real Madridhoz igazol a Manchester United angol utánpótlás-válogatott támadó középpályása, JJ Gabriel, miután a játékos szeptemberben maga kérte a klubváltást, és már hetek óta Spanyolországban edzett. A Premier League U18-as bajnokságában legutóbb a legjobbnak választott 15 éves tehetség – aki a Manchester United történetének legfiatalabb pályára lépő játékosa volt a felnőtt keret felkészülési mérkőzésén – távozása jelentős veszteség a manchesteriek számára a jövőt illetően. JJ Gabriel egyelőre a spanyol klub utánpótláscsapatához csatlakozik, miután a manchesteri akadémia legjobbjaként zárta az előző idényt, amelyben 21 mérkőzésen 20 gólt szerzett."
+          },
+          "tolkien": {
+            "title": "A Vörös Ördögök ifjú gyöngyszemének vándorlása a királyi trónus felé",
+            "body": "Az angol föld ifjú bajnoka, a Manchester United gárdájának egykori ékköve, JJ Gabriel a Real Madrid birodalmába távozik, miután saját kérésére Spanyolországba vetette sorsát, és ott már hetek óta koptatja a gyepet. A zöld mezők ifjú titánja, ki a Premier League U18-as viadalának trónján is ült 21 harcban szerzett 20 találatával, az MU akadémiájának legfényesebb csillagaként hagyja ott északi otthonát. A Manchester United kötelékéből felsejlő, mindössze 15 esztendős ifjú – ki a felnőttek seregszemléjén elsőként lépett pályára ily zsenge korban – elvesztése súlyos csapás a manchesteri jövőre nézve. A vándorút első állomásaként a királyi udvar ifjú harcosainak sorába lép be az ifjú tehetség."
+          },
+          "reito": {
+            "title": "A manchesteri csodagyerek átnyergel a királyi kaszinóba",
+            "body": "A Manchester United ifjú zsenije, JJ Gabriel hivatalosan a Real Madridhoz teszi át a székhelyét, miután szeptemberi kérésére már hetek óta Spanyolországban koptatja a fűszálakat. A manchesteri akadémia előző évi legjobbja, aki 21 meccsen 20 góllal tarolt az U18-as Premier League-ben, a Manchester United történetének legfiatalabb felnőtt keretes edzésen pályára lépő játékosaként int búcsút az angoloknak. A klubváltás komoly érvágás a manchesterieknek a jövőre nézve, különösen annak fényében, hogy az európai labdarúgás egyik legígéretesebb arcáról van szó. Az angol utánpótlás-válogatott támadó középpályás első körben a spanyolok utánpótláscsapatában kezdi meg a szolgálatot."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Nemzeti Sport",
@@ -291,7 +451,46 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Ja’Marr Chase megint történelmet írt, elképesztő számokat produkált a Ravens ellen",
+        "url": "https://fuzovelkifele.com/2027/01/jamarr-chase-megint-tortenelmet-irt-elkepeszto-szamokat-produkalt-a-ravens-ellen/?utm_source=rss&utm_medium=rss&utm_campaign=jamarr-chase-megint-tortenelmet-irt-elkepeszto-szamokat-produkalt-a-ravens-ellen",
+        "published": "Fri, 01 Jan 2027 06:57:01 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://t.co/psorEsXqk2",
+          "https://x.com/SumerSports/status/2138857570861552022",
+          "https://fuzovelkifele.com/tag/cincinnati-bengals/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "ae3511526095e499cfb9222bc7e533f67f05d709a813bc0cc97c564788473101",
+        "variants": {
+          "original": {
+            "body": "A Baltimore Ravens elleni győzelem során Ja’Marr Chase, a Cincinnati Bengals elkapója 185 elkapott yarddal és három touchdownnal zárta a mérkőzést, amellyel több NFL-rekordot is átírt. A teljesítmény következtében ő lett az NFL történetének első 27 év alatti játékosa hat darab 150 yardos és több touchdownos meccsel, az első négyszeres 175 yardos és három touchdownos teljesítménnyel, valamint Jerry Rice-t megelőzve a legtöbb 10 elkapásos, 150 yardos és három touchdownos összecsapást jegyző játékos. Emellett ő az egyetlen aktív NFL-játékos, aki egy ellenfél ellen többször is legalább három touchdownos meccset hozott, utolérte Chad Johnsont 66 elkapott touchdownnal a Bengals örökranglistáján, és az elmúlt három olyan NFL-mérkőzést, ahol egy elkapó legalább 185 yardot és három touchdownt szerzett (2023-ban, 2024-ben és 2026-ban), kizárólag ő teljesítette. Az NFL-ben elért történelmi rekordok révén a Bengals játékosa a liga történetének élére állt a kiemelkedő elkapási statisztikákban."
+          },
+          "tolkien": {
+            "title": "A mezők vihara és a dicsőség krónikája",
+            "body": "A Baltimore Ravens elleni harcmezőn Ja’Marr Chase, a Cincinnati Bengals bajnoka 185 yardot és három touchdownt ragadott magához, amellyel örökre bevéste nevét az NFL évkönyveibe. E gigászi tett által ő lett az első halandó 27 esztendős kora előtt, aki hat viadalon is túljutott a 150 yardon és több touchdownon, sőt, négyszer az 175 yardot és három touchdownt is elérte egyetlen csapásként. Jerry Rice árnyékát maga mögött hagyva ő birtokolja a legtöbb olyan csatát, ahol legalább 10 elkapás, 150 yard és három touchdown született. A Ravens népe ellen egyedüli aktív harcosként többször is elért három touchdownt, míg a Bengals nemzetségében Chad Johnson mellé emelkedett 66 elkapott touchdown dicsőségével."
+          },
+          "reito": {
+            "title": "A Ravens-bontó elkapó, aki átírta a ligát",
+            "body": "A Baltimore Ravens ellen magát kinövő Ja’Marr Chase, a Cincinnati Bengals elkapója 185 elkapott yarddal és három touchdownnal zárt, alaposan felforgatva az NFL történelemkönyvét. Ezzel a bravúrral ő lett az első játékos 27 év alatt, aki hat alkalommal hozott össze 150 yardos és több touchdownos meccset, ráadásul négyszer is eljutott 175 yardig és három touchdownig. Jerry Rice-t maga mögé utasítva már az övé a legtöbb olyan NFL-összecsapás, ahol legalább 10 elkapást, 150 yardot és három touchdownt termelt. Ő az egyetlen aktív játékos, aki ugyanaz ellen a csapat ellen egynél többször vágtatott be három touchdownért, a Bengals háziversenyében pedig Chad Johnsont utolérve 66 elkapott touchdownnal holtversenyes csúcstartó lett."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -302,7 +501,48 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "McCaffrey meglepetésre kihagyja az Eagles elleni mérkőzést",
+        "url": "https://fuzovelkifele.com/2027/01/mccaffrey-meglepetesre-kihagyja-az-eagles-elleni-merkozest/?utm_source=rss&utm_medium=rss&utm_campaign=mccaffrey-meglepetesre-kihagyja-az-eagles-elleni-merkozest",
+        "published": "Fri, 01 Jan 2027 06:48:05 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/hashtag/49ers",
+          "https://x.com/hashtag/Eagles",
+          "https://t.co/pDYull7W2Q",
+          "https://x.com/RapSheet/status/2138776952773218529",
+          "https://fuzovelkifele.com/tag/san-francisco-49ers/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "2456d00e2fef4b38f38790c2f43505d95fdcef4dec74bd08c4db50926eae5b43",
+        "variants": {
+          "original": {
+            "body": "Veseprobléma miatt meglepetésre felkerült a San Francisco 49ers sérülésjelentésére Christian McCaffrey futójátékos, aki emiatt kihagyja a Philadelphia Eagles elleni vasárnapi rangadót az NFL-ben. A csütörtökön edzést kihagyó sztárfutónál további vizsgálatok zajlanak, míg a csapatnál a sérülések miatt Mike Evans és Deebo Samuel sem lesz bevethető. McCaffrey helyét a futójátékban a harmadik körben kiválasztott újonc, Kaelon Black veheti át életének első NFL-kezdőmérkőzésén, míg közvetlen cseréje Jordan James lehet, de Isaac Guerendo is szerepet kaphat. Az Eagles és a Cardinals elleni szezonzárók előtt a 49ers a győzelmekkel és az első kiemelés bebiztosításával a rájátszásra készül, miközben három hét áll rendelkezésre a pihenésre."
+          },
+          "tolkien": {
+            "title": "A vese árnyéka a sasok viadalán",
+            "body": "Veseprobléma súlyos terhe sújtotta meg váratlanul a San Francisco 49ers táborát, mikor Christian McCaffrey futójátékos neve a sérültek fekete tekercsére került az NFL porondján, s így el kell kerülnie a Philadelphia Eagles elleni vasárnapi ütközetet. E titokzatos baj miatt a csillag harcos csütörtökön már nem lépett a mezőre, míg testét újabb vizsgálatok próbái érik, és a vezérlet alatt álló seregben Mike Evans meg Deebo Samuel is elveszett a csatatér számára. A futás ösvényén most a harmadik körből emelkedő újonc, Kaelon Black lép az első harcos helyébe élete legelső kezdő küzdelmében, mögötte pedig Jordan James vagy Isaac Guerendo vetheti magát a sűrűjébe. Az Eagles és a Cardinals elleni utolsó kapuk előtt a csapat még nézi az első hely fényes trónusát, remélve, hogy a következő három holdtölte alatt minden bajnok teste meggyógyul a nagy viadalra."
+          },
+          "reito": {
+            "title": "Vese-kaland a pályán: McCaffrey pihenőt fúj az Eagles ellen",
+            "body": "Veseprobléma gyűrte le hirtelen a San Francisco 49ers ünnepelt futójátékosát, Christian McCaffreyt, aki így kénytelen kihagyni az NFL-ben a Philadelphia Eagles elleni vasárnapi rangadót. Szerdán még csak a veteránok szokásos lógása ment a pályaszélen, csütörtökre viszont már a vizsgálatok csövei és a sérülésjelentés váltották fel a békés napot, ráadásul Mike Evans és Deebo Samuel is besegít a lelátóról a hiányzók klubjának. A frontvonal megmentésére a harmadik körös újonc, Kaelon Black ugrik be életének első kezdő meccsére, míg a tartalékpadon Jordan James és Isaac Guerendo lesi a pillanatot. Az Eagles és a Cardinals elleni hátralévő kanyarban a 49ers még így is simán behúzhatja az első kiemelést, miközben a következő három hét a megérdemelt téli szünet jegyében telik."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Fűzővel kifelé!",
@@ -313,7 +553,61 @@
       "categories": [
         "nfl"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "Fűzővel kifelé!",
+        "title": "Szuper meccs végén a Ravens megint nyert helyzetből kapott ki a Bengalstól",
+        "url": "https://fuzovelkifele.com/2027/01/szuper-meccs-vegen-a-ravens-megint-nyert-helyzetbol-kapott-ki-a-bengalstol/?utm_source=rss&utm_medium=rss&utm_campaign=szuper-meccs-vegen-a-ravens-megint-nyert-helyzetbol-kapott-ki-a-bengalstol",
+        "published": "Fri, 01 Jan 2027 06:36:16 +0000",
+        "categories": [
+          "nfl"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://fuzovelkifele.com/author/katonadani/",
+          "https://x.com/NFLPlus",
+          "https://t.co/KFzfPnEeML",
+          "https://x.com/NFL/status/2138810660993774060",
+          "https://t.co/KKV8Q64bqG",
+          "https://x.com/NFL/status/2138819420948779162",
+          "https://t.co/3bB9AbAhuf",
+          "https://x.com/RapSheet/status/2138825158806900886",
+          "https://t.co/jfCSONhMop",
+          "https://x.com/NFL/status/2138836064764932461",
+          "https://t.co/V5gi1FEekA",
+          "https://x.com/NFL/status/2138848130242388113",
+          "https://t.co/sgD3tKL5aP",
+          "https://x.com/NFL/status/2138851334300537061",
+          "https://t.co/h0isicAna3",
+          "https://x.com/NFL/status/2138855283363545509",
+          "https://fuzovelkifele.com/tag/baltimore-ravens/",
+          "https://fuzovelkifele.com/tag/cincinnati-bengals/",
+          "https://fuzovelkifele.com/tag/kiemelt/",
+          "https://www.facebook.com/sharer.php",
+          "https://x.com/intent/post",
+          "https://reddit.com/submit",
+          "https://www.facebook.com/dialog/send",
+          "https://api.whatsapp.com/send",
+          "https://fuzovelkifele.com/cdn-cgi/l/email-protection"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "3931a2d2b0d28223b4c0e970be7c880ec7edd843a83751db2fec48675427c6d7",
+        "variants": {
+          "original": {
+            "body": "A 2027-es esztendőt indító, magyar idő szerint lejátszott NFL-mérkőzésen a Cincinnati Bengals 37-30-ra legyőzte a Baltimore Ravenst. A találkozón a Bengals az NFL-alapszakasz ezen szakaszában megszerzett győzelmével bebiztosította a csoportgyőzelmét, míg a Ravens nyerő helyzetből kapott ki a hajrábeli hibák és Jacoby Brissett gyenge statisztikái miatt. A mérkőzésen Joe Burrow 410 yardot passzolt, Ja’Marr Chase pedig 185 yardot és 3 touchdown-t szerzett, míg a Ravens oldalán Derrick Henry és Zay Flowers is 100 yard fölé jutott. A sikerrel a Bengals a Browns elleni utolsó meccsére készül, ami érinti a Steelers és a Patriots esélyeit is."
+          },
+          "tolkien": {
+            "title": "A Bengals diadala a fagyos mezőkön",
+            "body": "Az NFL csatamezején, a 2027-es év hajnalán a Cincinnati Bengals fiai vívtak gigászi küzdelmet a Baltimore Ravens serege ellen. Joe Burrow harci mélységekből indított tüzes bombái és Ja’Marr Chase hármas dicsősége rázta meg a földet, míg a Ravens hősei, Derrick Henry és Zay Flowers vitézül küzdöttek a sérült sorok ellen. A sorsdöntő órában a baltimore-i fegyverek cserbenhagyták viselőiket, így a Bengals ragadta magához a csoport trónját. E győzelem pecsétje félelemmel tölti el a Steelers és a Patriots táborát a közelgő, Browns elleni ütközet előtt."
+          },
+          "reito": {
+            "title": "Hajrábeli leolvadás és Bengals-örömünnep az NFL-ben",
+            "body": "Az NFL 2027-es nyitányán a Cincinnati Bengals 37-30-ra kerekedett felül a Baltimore Ravenst felett, miután az ellenfél szokásos év végi leolvadása ismét pontot tett a meccs végére. Joe Burrow 410 yardig repítette a labdákat, Ja’Marr Chase pedig három touchdownnal és 185 yarddal szántotta fel a pályát, míg Jacoby Brissett fumble-je és elhibázott passzai hozták meg a szokásos vesztes finálét a Ravensnek. A Bengals ezzel a győzelemmel zsebre vágta a csoportgyőzelmet, és a jövő heti pihenés gyanús árnyékával rémisztgeti a Steelers és a Patriots csapatait a Browns ellen."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
@@ -333,7 +627,35 @@
       "categories": [
         "foreign"
       ],
-      "image": ""
+      "image": "",
+      "prepared": {
+        "source": "444.hu",
+        "title": "Elnöki évzárás: Donald Trump 2026 utolsó napján még gyorsan megemelte a Kanadára kivetett vámokat",
+        "url": "https://444.hu/2027/01/01/elnoki-evzaras-donald-trump-2026-utolso-napjan-meg-gyorsan-megemelte-a-kanadara-kivetett-vamokat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+        "published": "Fri, 01 Jan 2027 07:32:53 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "b0dc8e4ea49102ab060dd2164101d2fd07202a222de4f276d593d649184a1ae7",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök 2026 utolsó napján 25-ről 35 százalékra emelte a Kanadából érkező személyautókra és autóalkatrészekre kivetett vámokat a nemzetbiztonságra hivatkozva, ami az észak-amerikai külföldi kereskedelmi kapcsolatokat és a világ egyik legszorosabban összekapcsolódó ellátási láncát érinti. Ez a gyakorlatban azzal jár, hogy munkahelyek szűnhetnek meg, romolhat a versenyképesség, miközben leginkább a Toyota és a Honda kanadai gyáraiból exportált SUV-modelljei, valamint az amerikai autógyártók és beszállítóik által behozott milliárdos nagyságrendű alkatrészek, így a motorok is komoly tehernek vannak kitéve. A Fehér Ház által közölt intézkedés során kezdetben némi zavar alakult ki a közlemény törlése és ismételt megjelentetése miatt, és bár a korábban lebegtetett duplázást végül nem lépték meg, a két ország közti kereskedelmi háború újra fellángolhat. Mark Carney kanadai miniszterelnök indokolatlannak nevezte a döntést, és megfelelő lépéseket ígért a kanadai munkavállalók és vállalkozások védelmében az új vámok bevezetésekor."
+          },
+          "tolkien": {
+            "title": "Az Észak kapuinak fekete hálója és a vasvámok alkonya",
+            "body": "Donald Trump amerikai elnök az év utolsó napján, 2026 homokórájának peregve fogyó percében huszadrangú alkuk helyett 25-ről 35 százalékra srófolta fel a Kanadából érkező személyautókra és autóalkatrészekre kirótt vasvámokat, megrengetve ezzel a külföldi birodalmak kereskedelmi útjait. E súlyos teher következtében a világ legfinomabb szálakon összefonódott gazdasági hálója megroggyan, és munkahelyek ezrei veszhetnek el a rideg szorításban. A fémből és sebességből épült szekerek közül leginkább a Toyota és a Honda kanadai csarnokaiból áradó, az Egyesült Államok földjére tartó büszke SUV-vadászok, valamint az óriási kincseket érő motorok sorsa függ a döntéstől, amelyet a Fehér Ház ura az amerikai autóipar nemzetbiztonságának pajzsára hivatkozva hozott. Bár a duplázás tüzes fenyegetése végül elkerülte a vidéket, és a kezdeti hírnökök is megzavarodtak, a Fehér Ház kétszer is kihirdetett rendelete új kereskedelmi háború viharfelhőit gyűjtötte össze a határok fölött."
+          },
+          "reito": {
+            "title": "A vámpírpótlék éve: Trump huszáros húzása az északi határon",
+            "body": "Donald Trump 2026 utolsó órájában elegáns mozdulattal 25-ről 35 százalékra tornázta fel a Kanadából érkező személyautók és autóalkatrészek vámját, átrajzolva ezzel a külföldi gazdasági kapcsolatok térképét. A gyakorlatban ez azt jelenti, hogy a Toyota és a Honda kanadai üzemeiből érkező népszerű SUV-k, valamint az amerikai gyártók által milliárdokért behozott motorok és alkatrészek komoly prémiumot kapnak, miközben a szakértők munkahelyek megszűnését és a világgazdaság egyik legösszetettebb ellátási láncának lassulását vizionálják. A Fehér Ház a bénázás múzsájának is adózott egy kört, hiszen először kirakta a 35 százalékos tételt, aztán gyorsan törölte, majd újra feltette – bizonyítva, hogy a bürokrácia is tud izgulni, ha kereskedelmi háborúról van szó. Mark Carney kanadai miniszterelnök erre csak annyit reagált, hogy az egész dolog teljesen indokolatlan, és ígéretet tett a kanadai dolgozók és cégek megvédésére, mielőtt még a papírok teljesen kihűlnének."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "444.hu",
