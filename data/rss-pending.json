@@ -48,7 +48,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4f53cda18c2baa0c"
+      }
     },
     {
       "source": "Origo.hu",
@@ -149,7 +154,37 @@
       "categories": [
         "environment"
       ],
-      "image": "https://cdn.origo.hu/2026/12/oHufcclj-GPGGhL7WuoPh-gn_Az5gdyiWd3UX1Cl1Ko/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8zMS9kOTc4ZTE1YWZhMmM5MDk5YjU0NjhkOTUwNGIyMjlkNTEyOWQ2MDk5YTQ0MGQ1ZmYxZjAwZmIxOTkzZWJmZGMw.jpg"
+      "image": "https://cdn.origo.hu/2026/12/oHufcclj-GPGGhL7WuoPh-gn_Az5gdyiWd3UX1Cl1Ko/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8zMS9kOTc4ZTE1YWZhMmM5MDk5YjU0NjhkOTUwNGIyMjlkNTEyOWQ2MDk5YTQ0MGQ1ZmYxZjAwZmIxOTkzZWJmZGMw.jpg",
+      "prepared": {
+        "source": "Origo.hu",
+        "title": "Napsütés, viharos szél és havazás – mutatjuk, milyen időjárással indul 2027",
+        "url": "https://www.origo.hu/itthon/2027/01/idojaras-uj-ev-2027-napsutes-eso-havazas",
+        "published": "Fri, 01 Jan 2027 05:15:00 +0000",
+        "categories": [
+          "environment"
+        ],
+        "image": "https://cdn.origo.hu/2026/12/oHufcclj-GPGGhL7WuoPh-gn_Az5gdyiWd3UX1Cl1Ko/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1vcmlnby9pbWFnZXMvMjAyNi8xMi8zMS9kOTc4ZTE1YWZhMmM5MDk5YjU0NjhkOTUwNGIyMjlkNTEyOWQ2MDk5YTQ0MGQ1ZmYxZjAwZmIxOTkzZWJmZGMw.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.origo.hu/cimke/idojaras-2"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "4669817172e6a7e6d42b952d6e3ebde5da668e9d001328e548630844ce380628",
+        "variants": {
+          "original": {
+            "body": "Január elsején a HungaroMet előrejelzése szerint a változékony időjárás közepette országszerte legalább néhány órás napsütésre számíthatunk, ami kedvez a környezetvédelemhez kapcsolódó szabadtéri programok megszervezésének. A délutáni 5–10 fokos hőmérsékletet követően késő délutántól ismét megnövekszik a felhőzet, és északnyugaton viharossá fokozódhat a szél, amely az új év első hétvégéjén esőt, valamint estétől az ország északnyugati harmadán havas esőt és havazást hoz. A Köpönyeg előrejelzése alapján a heves esőre és viharos széllökésekre való felkészülés részeként a környezetünk védelmében érdemes rögzíteni a szabadban hagyott tárgyakat, kerti bútorokat, és kerülni a fák alatti parkolást."
+          },
+          "tolkien": {
+            "title": "Az Új Esztendő Változó Arcai és a Viharos Szelek Haragja",
+            "body": "Január első napján a HungaroMet krónikája szerint a borongós szilveszter után néhány órára a nap is kisüt, teret engedve a környezet szépségeit megélő szabadtéri programoknak. A délutáni 5–10 fokos tavaszias meleg után azonban a határok mentén és az esti órákban északnyugat felől feltámadó, viharossá fokozódó szél feni fogát a tájra, miközben az új év első hétvégéjén szombaton sokfelé eső, estétől pedig az ország északnyugati harmadán havas eső és havazás borítja be a vidéket. A Köpönyeg intelmei szerint a környezetünk megóvása érdekében a viharos széllökések és heves esők eljövettele előtt szigorúan rögzíteni kell a szabadban hagyott tárgyakat és kerti bútorokat, valamint kerülni kell a fák alatti parkolást."
+          },
+          "reito": {
+            "title": "Kerti bútorok mentőakciója: Így indul 2027 időjárási akadályversenye",
+            "body": "Január elsején a HungaroMet jóvoltából a borongós szilveszter után hirtelen kisüt a nap, ami kifejezetten hívogatóan hat a környezetünket felfedező szabadtéri programokra. A délelőtti keleti esők és a délutáni 5–10 fokos mérsékelt meleg azonban hamar átadja a helyét az esti északnyugati viharos szélnek, amely az új év első hétvégéjén szombaton esővel, estétől pedig az ország északnyugati harmadán havas esővel és havazással teszi próbára a lakosságot. A Köpönyeg előrejelzése alapján a heves esők és orkánszerű lökések ellen a környezetünk biztonsága érdekében kötelező sportág a kerti bútorok rögzítése és a fák alatti parkolás elkerülése."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Origo.hu",
