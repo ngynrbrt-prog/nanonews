@@ -174,7 +174,12 @@
           }
         }
       },
-      "preparedVividStyles": true
+      "preparedVividStyles": true,
+      "commonsPhoto": {
+        "unavailable": true,
+        "version": 5,
+        "queryKey": "4cd9558c5c6fb1c7"
+      }
     },
     {
       "source": "HVG",
@@ -2328,7 +2333,37 @@
         "nfl",
         "darts"
       ],
-      "image": "https://cdn.nemzetisport.hu/2027/01/ZOrmOApw5vPR6JsEM09ZHFsXvTtd2bsLHgc4dzP_0jg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjcvMDEvMDEvZmNkN2JkZDE0YzA3MzdiZjNlZGRlNWMyM2E4OGM4MmMwODQ4ODQxNGNkOTUyNjRkZDM3ZjhjMjIzNGExOTcwNg.jpg"
+      "image": "https://cdn.nemzetisport.hu/2027/01/ZOrmOApw5vPR6JsEM09ZHFsXvTtd2bsLHgc4dzP_0jg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjcvMDEvMDEvZmNkN2JkZDE0YzA3MzdiZjNlZGRlNWMyM2E4OGM4MmMwODQ4ODQxNGNkOTUyNjRkZDM3ZjhjMjIzNGExOTcwNg.jpg",
+      "prepared": {
+        "source": "Nemzeti Sport",
+        "title": "Szombati sportműsor: pályán a Liverpool és a Barcelona; elődöntő a darts-vb-n",
+        "url": "https://nemzetisport.hu/minden-mas-foci/2027/01/szombati-sportmusor-palyan-a-liverpool-es-a-barcelona-elodonto-a-darts-vb-n",
+        "published": "Fri, 01 Jan 2027 23:35:12 +0000",
+        "categories": [
+          "nba",
+          "nfl",
+          "darts"
+        ],
+        "image": "https://cdn.nemzetisport.hu/2027/01/ZOrmOApw5vPR6JsEM09ZHFsXvTtd2bsLHgc4dzP_0jg/fill/1200/675/no/1/czM6Ly9jbXMtcHJvZC1uc28vaW1hZ2VzLzIwMjcvMDEvMDEvZmNkN2JkZDE0YzA3MzdiZjNlZGRlNWMyM2E4OGM4MmMwODQ4ODQxNGNkOTUyNjRkZDM3ZjhjMjIzNGExOTcwNg.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [],
+        "contentBasis": "article",
+        "sourceHash": "018895fb58e558fa5baa7facbd767d62d5a4440d9a17ff332aa6dcded2ff5e60",
+        "variants": {
+          "original": {
+            "body": "A Nemzeti Sport szombati sportműsora nyilvánosságra hozta a nap legfontosabb hazai és nemzetközi közvetítéseit, amelyek érintik a labdarúgás mellett az NFL alapszakaszának 17. fordulóját a Jacksonville Jaguars és a Washington Commanders mérkőzésével, az NBA alapszakaszának 19. fordulóját a Charlotte Hornets és a Cleveland Cavaliers összecsapásával, valamint a londoni PDC-világbajnokság elődöntőjét. A sportkedvelők a Sport2 csatornán 19.00-kor követhetik az NBA-meccset, az Arena4-en 22.30-kor az NFL-találkozót, a Sport1-en pedig 20.30-tól a darts-vb esti szakaszának összecsapásait, köztük a Ross Smith–Ryan Joyce és a Luke Humphries–Luke Littler párosítást."
+          },
+          "tolkien": {
+            "title": "A mezők és táblák krónikája: a viadalok szombatja",
+            "body": "Íme a szombati nap hatalmas jegyzéke, melyben a labdarúgás tüze mellett az észak-amerikai kosarasok csarnokai, az NFL mezőinek gigászi küzdelmei és a londoni darts-tábla dárda vetései is megméretnek. A Charlotte és a Cleveland harca tizenkilenc órakor éled fel a Sport2 lángoló tükrén, míg a kosarasok és a futballisták csatái után a dartsvilágbajnokság elődöntőjének órája üti a huszonharmadik percet hússzal a Sport1 rúnáin. Ross Smith, Ryan Joyce, valamint Luke Humphries és az első kiemelt Luke Littler lépnek a tábla elé a messzi Londonban, míg az NFL birodalmában a Jacksonville és a Washington feszül egymásnak huszonkét óra harminc perckor az Arena4 égi ablakán keresztül. Az idők ezen határkövén a szurkolók serege élőben kísérheti figyelemmel a sorsfordító ütközeteket."
+          },
+          "reito": {
+            "title": "Kosár, sisak meg a nyíl: amikor a szombat nem az alvásról szól",
+            "body": "A Nemzeti Sport szombati menetlevele pontosan kijelöli az utat a kanapé és a képernyő között, hiszen a labdarúgás mellett az NBA, az NFL és a darts-vb elődöntői is terítékre kerülnek. Pontosan 19.00-kor a Charlotte Hornets és a Cleveland Cavaliers csap össze az NBA alapszakaszának 19. fordulójában a Sport2 műsorán, míg a füstös NFL-arénák parazsát az Arena4 hozza el 22.30-kor a Jacksonville Jaguars és a Washington Commanders révén. A londoni PDC-világbajnokság elődöntője 20.30-kor indítja az esti szakaszt a Sport1-en, ahol Ross Smith és Ryan Joyce, valamint Luke Humphries és a ચોth kiemelt Luke Littler dobál egymás ellen."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2339,7 +2374,74 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1213220827-koolaj-olaj-nyersolaj-olajipar-nyersanyag-energia-energiaszektor-brent-wti-o-851728.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1213220827-koolaj-olaj-nyersolaj-olajipar-nyersanyag-energia-energiaszektor-brent-wti-o-851728.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Olajársokkal indulhat az év, azonnal kilőttek az árak az Irán elleni támadások hírére",
+        "url": "https://www.portfolio.hu/gazdasag/20270102/olajarsokkal-indulhat-az-ev-azonnal-kilottek-az-arak-az-iran-elleni-tamadasok-hirere-886599",
+        "published": "Sat, 02 Jan 2027 00:41:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/g/e/t/gettyimages-1213220827-koolaj-olaj-nyersolaj-olajipar-nyersanyag-energia-energiaszektor-brent-wti-o-851728.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.portfolio.hu/global/20270101/rendkivuli-megtamadta-irant-az-egyesult-allamok-es-izrael-886593",
+          "https://www.portfolio.hu/gazdasag/20261231/hirtelen-kilott-az-olaj-es-a-gaz-ara-886417",
+          "https://www.portfolio.hu/global/20261228/langba-boritotta-trump-a-kozel-keletet-es-nem-latni-a-veget-885271",
+          "https://www.portfolio.hu/global/20270102/megszolalt-trump-az-iran-elleni-tamadasrol-rendkivul-sulyos-uzenetet-kuldott-az-elnok-886597",
+          "https://www.timesofisrael.com/liveblog_entry/idf-operation-seeks-to-distance-nuclear-chemical-other-threats-posed-by-iran-weaken-regime/",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/irán",
+          "https://www.portfolio.hu/cimke/olajár",
+          "https://www.portfolio.hu/cimke/olaj",
+          "https://www.portfolio.hu/cimke/izrael",
+          "https://www.portfolio.hu/cimke/amerikai egyesült államok",
+          "https://www.portfolio.hu/cimke/teherán",
+          "https://www.portfolio.hu/cimke/katonai csapás",
+          "https://www.portfolio.hu/cimke/Izrael-Irán háború",
+          "https://www.portfolio.hu/cimke/brent",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20270101/tisza-kormany-fontos-uzenetet-kuldott-a-koztarsasagi-elnok-ujevi-beszedet-mondott-magyar-peter-886537",
+          "https://www.portfolio.hu/unios-forrasok/20270101/brusszel-kidobatja-a-klimankat-korlatozza-a-keszpenzhasznalatot-de-olcsobb-lesz-az-eletunk-883782",
+          "https://www.portfolio.hu/gazdasag/20270101/nyugdijasok-figyelem-igy-valtozik-a-nyugdijrendszer-2027-ben-mutatjuk-ki-mennyivel-kap-tobb-penzt-886583",
+          "https://www.portfolio.hu/gazdasag/20270101/varatlan-fordulat-a-gaztaroloknal-ilyet-ritkan-latni-a-tel-kellos-kozepen-886239",
+          "https://www.portfolio.hu/podcast/20261231/kimondtak-az-igazsagot-a-szakma-nagyagyui-itt-vannak-2026-legutosebb-mondatai-885005",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20270102/olajarsokkal-indulhat-az-ev-azonnal-kilottek-az-arak-az-iran-elleni-tamadasok-hirere-886599",
+          "https://www.portfolio.hu/global/20270102/izrael-megprobalta-megolni-iran-legfobb-vezetojet-886595",
+          "https://www.portfolio.hu/gazdasag/20270101/olyan-csucsszerv-all-fel-magyarorszagon-amire-egy-evtizede-nem-volt-pelda-milliardos-birsagok-johetnek-886591",
+          "https://www.portfolio.hu/global/20270101/kiszivargott-trump-ujra-csapast-merhet-kubara-886589",
+          "https://www.portfolio.hu/global/20270101/vege-az-orosz-ukran-tuzszunetnek-886587",
+          "https://www.portfolio.hu/gazdasag/20261230/jon-a-hatalmas-vihar-harom-meter-havat-es-120-kilometeres-szellokeseket-hozhat-magaval-amerikaban-886381",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/global/20261229/elore-megmondta-oroszorszag-ha-megtamadja-a-nato-ebben-a-ket-kelet-europai-orszagban-fog-eloszor-lecsapni-886185",
+          "https://www.portfolio.hu/global/20261227/kiszivargott-trump-uzenete-elkerulhetetlen-a-kinai-tamadas-kitorhet-a-harmadik-vilaghaboru-885827",
+          "https://www.portfolio.hu/ingatlan/20261225/izraeli-ingatlanorias-szall-be-az-etele-plazaba-meg-a-bevasarlokozpont-nevet-is-megvaltoztatjak-885661",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024",
+          "https://www.portfolio.hu/podcast/20261230/a-kockazatok-ujak-a-hibak-a-regiek-a-kiberbiztonsag-eve-lesz-2027-884534",
+          "https://www.portfolio.hu/podcast/20261228/a-magyar-videk-nagy-eselye-lehet-hogy-mar-nem-csak-a-legismertebb-helyeket-keresik-a-turistak-884044"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "fdd563b8b6dbe0b803d1d0e368baf0d82a9ca2dedb8c21fe7e3e62234695c4ae",
+        "variants": {
+          "original": {
+            "body": "Az Egyesült Államok és Izrael ismételt támadása Irán ellen azonnali drágulást váltott ki a külföldi energiapiacon, miután a globális benchmarknak számító Brent olaj hordónkénti jegyzése 88 dollárig emelkedett, majd jelenleg 86 dollár körül mozog, ami 7 százalékos áremelkedést jelent. Ez a nemzetközi feszültség közvetlenül befolyásolja az üzemanyag- és energiapiacokat, amelyek az iráni energetikai létesítményeket fenyegető pusztítás hírére azonnal lángra lobbantották a tőzsdéket. Donald Trump amerikai elnök megerősítette a támadást, és arra figyelmeztetett, hogy Teherán válaszcsapása esetén Washington teljesen megsemmisíti Irán energiaellátó és más gazdasági célpontjait. Ezzel párhuzamosan a Times of Israel jelentése szerint az izraeli hadsereg arra számít, hogy a hadművelet előrehaladtával Irán energetikai és infrastrukturális létesítményei még súlyosabb károkat szenvednek majd."
+          },
+          "tolkien": {
+            "title": "A keleti lángok haragja és az olaj sötét hullámai",
+            "body": "Az Egyesült Államok és Izrael hadai ismét megrohanták Iránt a távoli földrészek határán, mire a globális olaj sötét áradata vad szökkenéssel 88 dollárra hágott, majd 86 dollár magasságában hullámzott tovább, hétszázalékos drágulás tüzes bélyegét égetve a piacokra. Ez a végzetes ütközés azonnal felkorbácsolta a világ tengereit és kereskedelmi útjait, mert a fegyverek szava nyomán az energiaszolgáltatás egész birodalma megrendült. Donald Trump fejedelem megerősítette a dörrenő csapást, és szigorú intéssel fohászkodott: ha Teherán népe bosszút áll a szent tájak energiakútjain, Washington egyetlen csapással porrá zúzza Irán minden éltető forrását és gazdasági bástyáját. A Times of Israel krónikája szerint pedig az izraeli fegyveresek úgy látják, a háború óráinak múlásával Irán minden energiája és kőbe vésett infrastruktúrája mély és menthetetlen romlásba süllyed."
+          },
+          "reito": {
+            "title": "Hordónkénti tűzijáték: amikor az amerikai-izraeli csapatok megkeverik az iráni olajkeveréket",
+            "body": "Az Egyesült Államok és Izrael ismételten nyakon öntötte Iránt egy friss katonai akcióval, mire a nemzetközi olajpiacon olyan rekωordsebességgel lőttek ki az árak, mint a szilveszteri rakéták: a Brent hordónkénti ára meg sem állt 88 dollárig, jelenleg pedig 86 dollár körül kóstálgatja a vásárlókat, ami csinos, 7 százalékos drágulást hozott a konyhára. Ez a kis geopolitikai bumm azonnal gondoskodott arról, hogy senki se unatkozzon a benzinkutak és a tőzsdék környékén. Donald Trump mindezt méltpztetett személyesen megerősíteni, mellé pedig bedobott egy baráti figyelmeztetést: ha Teherán netán visszalőne a helyi energetikai központokra, Washington villámgyorsan porrá zúzza Irán összes energiaellátó és gazdasági büszkeségét. A Times of Israel jelentése pedig már csak a hab a tortán, hiszen az izraeli hadsereg előrejelzése szerint a buli folytatásaként Irán energetikai és egyéb építményei még jó adag súlyos pofont fognak beszedni."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
@@ -2350,7 +2452,73 @@
       "categories": [
         "foreign"
       ],
-      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-815334-donald-trump-amerikai-elnok-amerikai-egyesult-allamok-politika-sajtotajeko-816524.jpg"
+      "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-815334-donald-trump-amerikai-elnok-amerikai-egyesult-allamok-politika-sajtotajeko-816524.jpg",
+      "prepared": {
+        "source": "Portfolio.hu",
+        "title": "Megszólalt Trump az Irán elleni támadásról, rendkívül súlyos üzenetet küldött az elnök",
+        "url": "https://www.portfolio.hu/global/20270102/megszolalt-trump-az-iran-elleni-tamadasrol-rendkivul-sulyos-uzenetet-kuldott-az-elnok-886597",
+        "published": "Sat, 02 Jan 2027 00:32:00 +0100",
+        "categories": [
+          "foreign"
+        ],
+        "image": "https://pcdn.hu/articles/images-xl/d/o/n/donald-trump-815334-donald-trump-amerikai-elnok-amerikai-egyesult-allamok-politika-sajtotajeko-816524.jpg",
+        "summaryVersion": "short-v2.1-3-4",
+        "sourceArticleLinks": [
+          "https://www.google.com/preferences/favorites",
+          "https://www.portfolio.hu/global/20270101/rendkivuli-megtamadta-irant-az-egyesult-allamok-es-izrael-886593",
+          "https://www.portfolio.hu/global/20261231/teljes-harckeszultsegben-az-iszlam-koztarsasag-egy-egesz-terseg-langba-borulhat-trump-miatt-886465",
+          "https://www.portfolio.hu/global/20270101/titkos-osszefonodas-miatt-tamadt-kubara-az-egyesult-allamok-trump-eskudt-ellensege-tagadja-a-vadakat-886567",
+          "https://www.portfolio.hu/cimke/Donald Trump",
+          "https://www.portfolio.hu/cimke/irán",
+          "https://www.portfolio.hu/cimke/hormuzi-szoros",
+          "https://www.portfolio.hu/cimke/atomfegyver",
+          "https://www.portfolio.hu/cimke/amerikai egyesült államok",
+          "https://www.portfolio.hu/cimke/amerikai elnök",
+          "https://www.portfolio.hu/cimke/teherán",
+          "https://www.portfolio.hu/cimke/katonai csapás",
+          "https://www.portfolio.hu/cimke/iráni atomprogram",
+          "https://www.portfolio.hu/cimke/b-2 Spirit",
+          "https://www.portfolio.hu/global",
+          "https://www.portfolio.hu/gazdasag/20270101/tisza-kormany-fontos-uzenetet-kuldott-a-koztarsasagi-elnok-ujevi-beszedet-mondott-magyar-peter-886537",
+          "https://www.portfolio.hu/unios-forrasok/20270101/brusszel-kidobatja-a-klimankat-korlatozza-a-keszpenzhasznalatot-de-olcsobb-lesz-az-eletunk-883782",
+          "https://www.portfolio.hu/gazdasag/20270101/nyugdijasok-figyelem-igy-valtozik-a-nyugdijrendszer-2027-ben-mutatjuk-ki-mennyivel-kap-tobb-penzt-886583",
+          "https://www.portfolio.hu/gazdasag/20270101/varatlan-fordulat-a-gaztaroloknal-ilyet-ritkan-latni-a-tel-kellos-kozepen-886239",
+          "https://www.portfolio.hu/podcast/20261231/kimondtak-az-igazsagot-a-szakma-nagyagyui-itt-vannak-2026-legutosebb-mondatai-885005",
+          "https://www.portfolio.hu/podcast",
+          "https://indexadhu.hit.gemius.pl/hitredir",
+          "https://www.portfolio.hu/gazdasag/20270102/olajarsokkal-indulhat-az-ev-azonnal-kilottek-az-arak-az-iran-elleni-tamadasok-hirere-886599",
+          "https://www.portfolio.hu/global/20270102/megszolalt-trump-az-iran-elleni-tamadasrol-rendkivul-sulyos-uzenetet-kuldott-az-elnok-886597",
+          "https://www.portfolio.hu/global/20270102/izrael-megprobalta-megolni-iran-legfobb-vezetojet-886595",
+          "https://www.portfolio.hu/gazdasag/20270101/olyan-csucsszerv-all-fel-magyarorszagon-amire-egy-evtizede-nem-volt-pelda-milliardos-birsagok-johetnek-886591",
+          "https://www.portfolio.hu/global/20270101/kiszivargott-trump-ujra-csapast-merhet-kubara-886589",
+          "https://www.portfolio.hu/global/20270101/vege-az-orosz-ukran-tuzszunetnek-886587",
+          "https://www.portfolio.hu/gazdasag/20261230/jon-a-hatalmas-vihar-harom-meter-havat-es-120-kilometeres-szellokeseket-hozhat-magaval-amerikaban-886381",
+          "https://www.portfolio.hu/gazdasag/20261226/kimondtak-amit-egyik-dolgozo-sem-akart-hallani-nem-jott-be-az-elektromos-atallas-lakat-kerul-az-ikonikus-autogyarra-885737",
+          "https://www.portfolio.hu/global/20261229/elore-megmondta-oroszorszag-ha-megtamadja-a-nato-ebben-a-ket-kelet-europai-orszagban-fog-eloszor-lecsapni-886185",
+          "https://www.portfolio.hu/global/20261227/kiszivargott-trump-uzenete-elkerulhetetlen-a-kinai-tamadas-kitorhet-a-harmadik-vilaghaboru-885827",
+          "https://www.portfolio.hu/ingatlan/20261225/izraeli-ingatlanorias-szall-be-az-etele-plazaba-meg-a-bevasarlokozpont-nevet-is-megvaltoztatjak-885661",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3046",
+          "https://www.portfolio.hu/investmentservices/oktatas/webinarium/3024",
+          "https://www.portfolio.hu/podcast/20261230/a-kockazatok-ujak-a-hibak-a-regiek-a-kiberbiztonsag-eve-lesz-2027-884534",
+          "https://www.portfolio.hu/podcast/20261228/a-magyar-videk-nagy-eselye-lehet-hogy-mar-nem-csak-a-legismertebb-helyeket-keresik-a-turistak-884044"
+        ],
+        "contentBasis": "article",
+        "sourceHash": "47afbf335541f816cfd83b2f276107fd5b80d41afe0eb2410dfa126663c65ca4",
+        "variants": {
+          "original": {
+            "body": "Donald Trump amerikai elnök hivatalos közleményében megerősítette, hogy az Egyesült Államok rakétákkal, repülőgépekkel és drónokkal mért csapásokat Iránra, miután Teherán szerinte atomfegyver fejlesztésén dolgozik, amerikai vezetők elleni merényleteket tervez, és a Hormuzi-szoros lezárásával globális energiaválságot kíván előidézni. A nemzetközi külpolitikai konfliktus közvetlen következményeként az amerikai elnök arra figyelmeztetett: ha Irán bármilyen formában megtámadja a térség energetikai létesítményeit, az Egyesült Államok megsemmisíti az ország teljes energetikai infrastruktúráját, és csapást mér a gazdaság más területeire is. Trump bírálta az elődöket, akikből hiányzott a bátorság e lépéshez, elszalasztottnak nevezte a diplomáciai lehetőségeket, és a közelmúltban feloldott titkosítású hírszerzési jelentések megismerésére szólította fel a világot. A Teheránban már aktivált légvédelem és a külföldi fegyveres konfliktusok alakulása közvetlenül érinti a nemzetközi biztonságot."
+          },
+          "tolkien": {
+            "title": "A Vörös Sivatag Haragja és a Végzet Tüze",
+            "body": "Az Egyesült Államok fegyveres seregei rakéták, repülőgépek és égi drónok záporával mértek pusztító csapást az iráni birodalom földjére, amint azt Donald Trump amerikai elnök a külföldi csataterek híreként hivatalosan kihirdette. E fegyveres összecsapás legfőbb következményeként az elnök kíméletlen átkot szórt Teherán fejére: ha az iráni nép meg meri érinteni a térség kútjait és tüzelő lángjait, az Egyesült Államok porrá zúzza az ország szentnek hitt energetikai oszlopait és gazdaságának minden egyéb bástyáját. Az uralkodó szavai szerint e háborús útra azért kellett rálépni, mert az iráni hatalom sötét műhelyekben atomfegyvert kovácsol, amerikai főemberek vérét áhítja, és a Hormuzi-szoros kapuinak lezárásával a világra akarja szabadítani az éhség és fagy sötétségét. A diplomácia békés útjai mind elestek e vihar előtt, s most a titkok fátylától megszabadított ódon tekercsek hirdetik a nagyvilágnak a fegyverek szavát, míg Teherán kapuinál már felbúgott a harci kürtként zúgó égi védelem."
+          },
+          "reito": {
+            "title": "Rakéták a Hormuzi-szoros árnyékában: Trump kiosztotta Teheránt",
+            "body": "Donald Trump amerikai elnök egy friss közleményben hivatalosan is bevallotta, hogy az Egyesült Államok nem finomkodott, hanem rakétákkal, repülőgépekkel és drónokkal szórta meg Iránt. A külföldi diplomácia asztalán ezúttal nem kávé, hanem egy olyan ultimatum landolt, amely szerint ha Irán akárcsak csúnyán néz a térség olajára vagy energetikai létesítményeire, az Egyesült Államok azonnal porrá zúzza az ország energiainfrastruktúráját és gazdaságának gerincét. Az elnök indoklása szerint az iráni vezetők éppen atomfegyvert gyúrnak, amerikai fejesek ellen szerveznek merényleteket, és a Hormuzi-szoros eltorlaszolásával csinálnának globális energiafiesztát, miközben a békés tárgyalások hajóját végleg zátonyra futtatták. Trump a korábbi amerikai elnököket hiányzó tökölődésért és bátorságért kritizálta, a népet pedig arra buzdította, hogy olvassák csak el a frissen felnyitott titkos hírszerzési iratokat, amíg Teheránban már szorgosan kattognak a légvédelmi szirénák."
+          }
+        }
+      },
+      "preparedVividStyles": true
     },
     {
       "source": "Portfolio.hu",
